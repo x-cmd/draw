@@ -121,3 +121,19 @@ cd draw && npm i && npm run build:client
 ---
 
 **相关**:[/draw 端点的参数](/draw/docs/1-overview/07-params/) · [数据格式两种写法](/draw/docs/1-overview/04-data-and-api/)
+
+---
+
+## 七、从哪儿引(CDN)
+
+| CDN | 地址 | 适合 |
+|---|---|---|
+| jsDelivr(Fastly) | `https://cdn.jsdelivr.net/npm/@x-cmd/draw@<版本>/dist/draw-client.iife.js` | 全球 |
+| unpkg(Cloudflare) | `https://unpkg.com/@x-cmd/draw@<版本>/dist/draw-client.iife.js` | 全球 |
+| npm 源站 | `https://registry.npmjs.org/@x-cmd/draw/-/draw-client.iife.js` | 兜底 |
+| **JSR** | `npx jsr add @x-cmd/draw` | Deno / Node / 打包器(**发的是 TS 源码**,不是浏览器包) |
+
+浏览器要的是 **npm 包里的 IIFE**(`dist/*.iife.js`);JSR 发的是 TS 源码,给 Deno/Node/打包器用。
+
+国内:jsDelivr/unpkg 在国内时快时慢 ⇒ 报告要**稳**,就把 `dist/draw-client.iife.js`(1.3MB)
+拷一份放自己的静态托管上,或者引站上自己的域。

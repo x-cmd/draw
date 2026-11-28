@@ -120,3 +120,17 @@ agnostic (a small DOM shim in the Worker, the real DOM in the browser).
 ---
 
 **See also**: [parameters](/draw/docs/1-overview/07-params/) · [data formats](/draw/docs/1-overview/04-data-and-api/)
+
+---
+
+## 7. Where to load it from (CDN)
+
+| CDN | URL | Good for |
+|---|---|---|
+| jsDelivr (Fastly) | `https://cdn.jsdelivr.net/npm/@x-cmd/draw@<version>/dist/draw-client.iife.js` | global |
+| unpkg (Cloudflare) | `https://unpkg.com/@x-cmd/draw@<version>/dist/draw-client.iife.js` | global |
+| npm registry | `https://registry.npmjs.org/@x-cmd/draw/-/draw-client.iife.js` | fallback |
+| **JSR** | `npx jsr add @x-cmd/draw` | Deno / Node / bundlers (**the TS source**, not the browser bundle) |
+
+The browser wants the **IIFE in the npm tarball** (`dist/*.iife.js`); JSR serves the TypeScript
+source, for Deno / Node / bundlers.
