@@ -12,7 +12,7 @@
 // 投影是**一份**:服务端出 SVG、客户端画 canvas 用同一个配置 ⇒ 两张画才对得上 ✓。
 
 import { geoOrthographic, geoPath, geoInterpolate, geoDistance, geoCentroid, geoGraticule10 } from 'd3-geo';
-import type { GeoPermissibleObjects } from 'd3-geo';
+import type { GeoPermissibleObjects, GeoProjection } from 'd3-geo';
 
 import { simplifyPath } from './simplify.js';
 import { worldNeGeoJson } from './vendor/world-ne.js';
@@ -75,7 +75,7 @@ export const GLOBE_COUNTRIES: GlobeCountry[] = raw.features.map((f) => {
  * 判正反面只看一个点 ⇒ 俄罗斯横跨 11 个时区必然判错 ✗)。
  * `precision(0.4)` ⇒ 陆地的边贴着球面走(不是屏幕上的弦 ✓)。
  */
-export function globeProjection(w: number, h: number, view: GlobeView = DEFAULT_VIEW) {
+export function globeProjection(w: number, h: number, view: GlobeView = DEFAULT_VIEW): GeoProjection {
   // 半径 = 画面的 44% ⇒ 球占九成,四周留一点边 ✓
   // (大气圈不再往外伸 ✓ —— 那圈光晕伸到画布外会被切掉,看着像「地球超出了画面」✗)
   // (边要留够:弧会挑离球面一点 ⇒ 挑到画布外就看不见了 ✗ ⇒ 边得比挑起的高度大 ✓)

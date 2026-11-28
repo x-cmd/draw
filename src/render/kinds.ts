@@ -210,4 +210,4 @@ export function renderKindFromUrl(
   });
 }
 
-export const KIND_NAMES = Object.keys(KINDS);
+export const KIND_NAMES: string[] = Object.keys(KINDS);
