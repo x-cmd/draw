@@ -319,7 +319,8 @@ export function autoRender(
 
 /** 浏览器里自动跑一遍(引了脚本就出图,不用再调一次) */
 if (typeof document !== 'undefined') {
-  const boot = (): void => { autoRender(document); };
+  // **懒画**是缺省:进视口才画 ⇒ 一页几十张图也不会卡住主线程
+  const boot = (): void => { autoRender(document, { lazy: true }); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
   // 动态加进来的图也画
@@ -331,7 +332,10 @@ if (typeof document !== 'undefined') {
 
 // 球面那几样(地球仪/三维架构图)浏览器端也要用 ⇒ 从这里一并导出,
 // 免得宿主为了它们去引整个 source 入口(那一族要外部库,浏览器包扛不住)
-export { renderEarthGlobe, earthSceneFromUrl, type EarthScene, type EarthOpts } from './render/globe-earth.js';
+export {
+  renderEarthGlobe, earthSceneFromUrl, type EarthScene, type EarthOpts,
+  type EarthNode, type EarthLink,
+} from './render/globe-earth.js';
 export { projectScene, DEFAULT_CAMERA, type Camera, type Scene } from './render/scene3d.js';
 export { WORLD_COUNTRIES, WORLD_YEAR, type WorldCountry } from './world-data.js';
 
