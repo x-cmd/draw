@@ -280,11 +280,15 @@ export function renderDiagramTo(
  *
  * 后加的元素也会被画上(MutationObserver)—— 报告是动态生成的时候用得上。
  */
-export function autoRender(root: ParentNode = typeof document !== 'undefined' ? document : (undefined as never)): number {
+export function autoRender(
+  root: ParentNode = typeof document !== 'undefined' ? document : (undefined as never),
+  opts?: { lazy?: boolean },
+): number {
   if (typeof document === 'undefined') return 0;
   const scope = root ?? document;
+  const lazy = !!opts?.lazy;
   let n = 0;
-  scope.querySelectorAll('[data-draw]').forEach((el) => {
+  const draw = (el: Element): void => {
     const src = el.getAttribute('data-draw');
     if (!src || el.getAttribute('data-drawed') === '1') return;
     try {
@@ -295,7 +299,21 @@ export function autoRender(root: ParentNode = typeof document !== 'undefined' ? 
       // 画不出来就在元素上留一句说明,别让整页静默少一张图
       el.textContent = `[draw] ${e instanceof Error ? e.message : String(e)}`;
     }
-  });
+  };
+  const all = Array.from(scope.querySelectorAll('[data-draw]'));
+  if (!lazy || typeof IntersectionObserver === 'undefined') {
+    all.forEach(draw);
+    return n;
+  }
+  // 懒画:**进视口才画** —— 一页几十张图时一次画完会卡住主线程
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      draw(e.target as Element);
+      io.unobserve(e.target);
+    }
+  }, { rootMargin: '200px' });
+  all.forEach((el) => { if (el.getAttribute('data-drawed') !== '1') io.observe(el); });
   return n;
 }
 
