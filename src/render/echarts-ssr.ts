@@ -260,7 +260,8 @@ export function headLayout(option: Obj): void {
 }
 
 
-function withDrawDefaults(user: Obj, skin: Skin, width: number, height: number): EChartsOption {
+/** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
+export function echartsOption(user: Obj, skin: Skin, width: number, height: number): EChartsOption {
   const option: Obj = {
     animation: false, // 静态 SVG:开动画只会输出第 0 帧
     color: skin.series.map((_, i) => `var(--d-s${i + 1})`), // 皮肤系列色板(padSeries 已补足 10 色)
@@ -518,7 +519,7 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams): P
       height = Math.min(1200, Math.max(140, h));
     }
   }
-  const option = withDrawDefaults(user, skin, width, height);
+  const option = echartsOption(user, skin, width, height);
   // 世界地图挪到某个经度时:底图绕一圈(registerMaps 已注册绕圈后的数据),
   // 布局按份数放大 —— 两步都在 maps.ts,浏览器端跑同一份源码
   worldWrapLayout(option);

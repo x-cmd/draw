@@ -37,6 +37,10 @@
     "./render/*": {
       "types": "./dist/render/*.d.ts",
       "default": "./dist/render/*.js"
+    },
+    "./echarts": {
+      "types": "./dist/echarts-client.d.ts",
+      "default": "./dist/echarts-client.js"
     }
   },
   "bin": {
@@ -76,7 +80,8 @@
     "diagrams:check": "node scripts/diagrams.mjs --check",
     "release-notes": "node scripts/release-notes.mjs",
     "prepublishOnly": "npm run build",
-    "build:client": "esbuild src/client.ts --bundle --minify --format=iife --global-name=DrawChart --platform=browser --target=es2020 --outfile=dist/draw-client.iife.js"
+    "build:client": "esbuild src/client.ts --bundle --minify --format=iife --global-name=DrawChart --platform=browser --target=es2020 --outfile=dist/draw-client.iife.js",
+    "build:echarts": "esbuild src/echarts-client.ts --bundle --minify --format=iife --global-name=DrawEcharts --platform=browser --target=es2020 --outfile=dist/draw-echarts.iife.js"
   },
   "dependencies": {
     "@resvg/resvg-wasm": "^2.6.2",
