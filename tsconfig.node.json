@@ -9,5 +9,6 @@
     "lib": ["ES2022"]
   },
   "include": ["src", "test"],
-  "exclude": ["node_modules", "src/index.ts", "src/env.d.ts"]
+  "exclude": ["node_modules", "src/index.ts", "src/env.d.ts",
+    "src/client.ts", "src/echarts-client.ts"]   // 浏览器入口要 DOM lib ⇒ 不进 node 那套
 }
