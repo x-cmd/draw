@@ -63,9 +63,11 @@ const r2 = (v: number): number => Math.round(v * 100) / 100;
  * 垫一层底色 —— 图是独立的一张图,得有底,不然在白底页面上看不见深色的线。
  *
  * 底色垫在**最下面**:插到 <svg> 开头(第一个子元素之前)。
+ *
+ * @param y 画布左上角的 y(viewBox 的原点不是 0 时,底要从那儿开始铺)
  */
-export function withBackground(svg: string, theme: SvgTheme, w: number, h: number): string {
-  const rect = `<rect x="0" y="0" width="${r2(w)}" height="${r2(h)}" fill="${theme.bg}"/>`;
+export function withBackground(svg: string, theme: SvgTheme, w: number, h: number, y = 0): string {
+  const rect = `<rect x="0" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" fill="${theme.bg}"/>`;
   const at = svg.indexOf('>');
   if (at < 0) return svg;
   return svg.slice(0, at + 1) + rect + svg.slice(at + 1);
