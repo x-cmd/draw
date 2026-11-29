@@ -857,7 +857,8 @@ describe('measure 层纯函数', () => {
   it('textW:与内嵌字体同源(数字精确、CJK=1em、未知拉丁保守)', () => {
     expect(textW('123', 10)).toBeCloseTo(10 * (INTER_WIDTHS['1'] + INTER_WIDTHS['2'] + INTER_WIDTHS['3']), 5);
     expect(textW('速度', 10)).toBe(20); // CJK 1em
-    expect(textW('é', 10)).toBe(10); // 子集外保守 1em
+    expect(textW('é', 10)).toBeCloseTo(10 * INTER_WIDTHS['é'], 5); // 拉丁扩展区已进子集(x-cmd/draw#48)
+    expect(textW('ā', 10)).toBe(10); // 子集外(拉丁扩展 A 区)保守 1em
     expect(textW('iiii', 10)).toBeLessThan(textW('mmmm', 10)); // 逐字符 advance 生效
   });
 
