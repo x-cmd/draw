@@ -20,6 +20,7 @@ import {
   THEMES, FONT_STACK, withBackground, withFont, setSize, ensureSvgNs, ensureViewBox,
   type Scheme,
 } from './source-theme.js';
+import { textW } from './svg.js';
 import { parseAbc, keyAlterations, beatsOf, transposeKey, AbcError, type AbcNote, type AbcTune } from './abc-parse.js';
 
 /* ---------------------------------------------------------------- 布局常数 */
@@ -97,7 +98,14 @@ export async function renderJianpu(src: string, opts: SourceOpts = {}): Promise<
   const meter = /^(\d+)\/(\d+)$/.exec(tune.meter);
   head.push(`<text x="86" y="26" font-size="15" fill="${theme.muted}">${meter ? `${meter[1]}/${meter[2]}` : tune.meter}</text>`);
   if (tune.tempo) head.push(`<text x="140" y="26" font-size="14" fill="${theme.muted}">${esc(tune.tempo)}</text>`);
-  if (tune.title) head.push(`<text x="${(opts.width ?? 560) / 2}" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="${theme.ink}">${esc(tune.title)}</text>`);
+  // 标题:在**头部剩下的地方**里居中(原来在整个画布居中 ⇒ 标题长了就压到拍号/速度上 ✗)
+  if (tune.title) {
+    const headEnd = 140 + (tune.tempo ? 60 : 0); // 拍号/速度占的那一段
+    const tw = textW(tune.title, 16);
+    const avail = (opts.width ?? 560) - headEnd - 16;
+    const tx = tw < avail ? headEnd + avail / 2 : (opts.width ?? 560) / 2;
+    head.push(`<text x="${r2(tx)}" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="${theme.ink}">${esc(tune.title)}</text>`);
+  }
 
   // 正文:一格一个音符
   const cells: string[] = [];
@@ -110,10 +118,13 @@ export async function renderJianpu(src: string, opts: SourceOpts = {}): Promise<
     cells.push(`<line x1="${r2(x - 5)}" y1="${y - 22}" x2="${r2(x - 5)}" y2="${y + 18}" stroke="${theme.line}" stroke-width="1"/>`);
   };
 
+  // 每行几个音符:按画布宽算(死用 PER_LINE ⇒ 窄画布上音符跑出右边界 ✗)
+  const width = opts.width ?? 560;
+  const perLine = Math.max(1, Math.min(PER_LINE, Math.floor((width - 28) / SLOT)));
   // 谱杠的位置(ABC 里小节线前面的音符个数)
   const barAt = new Set(tune.bars);
   tune.notes.forEach((n, i) => {
-    if (col >= PER_LINE) {
+    if (col >= perLine) {
       col = 0;
       y += LINE_GAP;
       x = 14;
@@ -125,7 +136,6 @@ export async function renderJianpu(src: string, opts: SourceOpts = {}): Promise<
   });
   bar();
 
-  const width = opts.width ?? 560;
   const height = y + 40;
 
   let out = `<svg xmlns="http://www.w3.org/2000/svg" width="${r2(width)}" height="${r2(height)}" viewBox="0 0 ${r2(width)} ${r2(height)}">`;

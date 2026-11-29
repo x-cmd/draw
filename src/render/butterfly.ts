@@ -267,6 +267,8 @@ export function renderButterfly(spec: ButterflySpec, o: RenderOpts): string {
     }
   } else {
     /* ---- 上下版:类别是列,柱自中轴往上/往下长 */
+    // 柱端数值的盒子(折线的数值要躲开它 ⇒ 两个数字不叠在一起 ✗)
+    const barLabelBoxes: { x0: number; y0: number; x1: number; y1: number }[] = [];
     const labelH = 22;
     // 往下长的柱子,数值写在柱底外侧 → 底下要给数值留一条带,
     // 否则最长的那根柱(数值到头)会和类目标签叠在一起
@@ -337,9 +339,14 @@ export function renderButterfly(spec: ButterflySpec, o: RenderOpts): string {
         // 零长度的柱不写数字(同上)
         if (!(v > 0)) return;
         const vy = dir < 0 ? centreY - totalLen - 6 : centreY + totalLen + 6;
+        const tv = fmtFull(v);
+        const ty2 = vy + (dir < 0 ? 0 : 10);
         tbLabels.push(
-          `<text x="${r2(cx)}" y="${r2(vy + (dir < 0 ? 0 : 10))}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--d-text)" style="${TAB}">${esc(fmtFull(v))}</text>`,
+          `<text x="${r2(cx)}" y="${r2(ty2)}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--d-text)" style="${TAB}">${esc(tv)}</text>`,
         );
+        // 柱端数值的盒子(折线的数值要躲开它 ⇒ 两个数字不叠在一起 ✗)
+        const tw2 = textW(tv, 12);
+        barLabelBoxes.push({ x0: cx - tw2 / 2, x1: cx + tw2 / 2, y0: ty2 - 12, y1: ty2 + 3 });
       };
       drawSide(left, leftTot, -1);
       drawSide(right, rightTot, 1);
@@ -357,12 +364,23 @@ export function renderButterfly(spec: ButterflySpec, o: RenderOpts): string {
       if (pts.length > 1) {
         parts.push(`<path d="${pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${r2(p[0])} ${r2(p[1])}`).join('')}" fill="none" stroke="var(--d-s9)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`);
         pts.forEach((p) => parts.push(`<circle cx="${r2(p[0])}" cy="${r2(p[1])}" r="3" fill="var(--d-s9)" stroke="var(--d-card)" stroke-width="1.5"/>`));
+        // 线的数值:在点周围几个位置里挑一个**不撞柱端数值**的,并垫一块画布色
+        // (柱短的时候,柱端的数值就在点的旁边 ⇒ 两个数字叠在一起 ✗)
+        const cand: [number, number][] = [[-16, 0], [-16, -18], [-16, 18], [14, 0], [14, -18], [14, 18]];
         line.values.forEach((v, i) => {
           const text = fmtFull(v);
           const tw = textW(text, 11);
+          let bx = pts[i][0] - tw / 2 - 4;
+          let by = pts[i][1] - 24;
+          for (const [dy, dx] of cand) {
+            const cx = pts[i][0] + dx - tw / 2 - 4;
+            const cy = pts[i][1] + dy - 11;
+            const hit = barLabelBoxes.some((b) => cx < b.x1 && cx + tw + 8 > b.x0 && cy < b.y1 && cy + 14 > b.y0);
+            if (!hit) { bx = cx; by = cy; break; }
+          }
           parts.push(
-            `<rect x="${r2(pts[i][0] - tw / 2 - 4)}" y="${r2(pts[i][1] - 24)}" width="${r2(tw + 8)}" height="14" rx="4" fill="var(--d-card)" fill-opacity="0.92"/>`,
-            `<text x="${r2(pts[i][0])}" y="${r2(pts[i][1] - 14)}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--d-s9)" style="${TAB}">${esc(text)}</text>`,
+            `<rect x="${r2(bx)}" y="${r2(by)}" width="${r2(tw + 8)}" height="14" rx="4" fill="var(--d-card)" fill-opacity="0.92"/>`,
+            `<text x="${r2(bx + 4 + tw / 2)}" y="${r2(by + 11)}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--d-s9)" style="${TAB}">${esc(text)}</text>`,
           );
         });
       }
