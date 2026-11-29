@@ -134,3 +134,7 @@ agnostic (a small DOM shim in the Worker, the real DOM in the browser).
 
 The browser wants the **IIFE in the npm tarball** (`dist/*.iife.js`); JSR serves the TypeScript
 source, for Deno / Node / bundlers.
+
+Bundle size: the globe's basemap (GeoJSON, half a megabyte) and the world data are **not** in
+the main bundle — load `@x-cmd/draw/globe` when you draw a globe (projection + basemap), and
+`@x-cmd/draw/world` when you only need "which country, which year, how much" (a few KB).

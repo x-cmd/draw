@@ -330,13 +330,16 @@ if (typeof document !== 'undefined') {
   }
 }
 
-// 球面那几样(地球仪/三维架构图)浏览器端也要用 ⇒ 从这里一并导出,
-// 免得宿主为了它们去引整个 source 入口(那一族要外部库,浏览器包扛不住)
-export {
-  renderEarthGlobe, earthSceneFromUrl, type EarthScene, type EarthOpts,
-  type EarthNode, type EarthLink,
+// 球面那几样(地球仪/三维架构图)浏览器端也要用 —— 但这里**只给类型**。
+//
+// 为什么不给值:地球仪要带底图的 GeoJSON(世界东北非 357KB + 中国省县 184KB)
+// ⇒ 打进主包就白涨 540KB(CND 那个 IIFE 从 1.3MB 降到 0.74MB ✓)。
+// 球面的**值**在 @x-cmd/draw/globe 那一个入口里(真要画球面时引它),
+// 世界的国家数据在 @x-cmd/draw/world(十几 KB)。
+export type {
+  EarthScene, EarthOpts, EarthNode, EarthLink,
 } from './render/globe-earth.js';
 export { projectScene, DEFAULT_CAMERA, type Camera, type Scene } from './render/scene3d.js';
-export { WORLD_COUNTRIES, WORLD_YEAR, type WorldCountry } from './world-data.js';
+export type { WorldCountry } from './world-data.js';
 
 export { parseAbc, beatsOf, pitchInfo, type AbcTune } from './render/abc-parse.js';

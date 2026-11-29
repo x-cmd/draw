@@ -135,5 +135,9 @@ cd draw && npm i && npm run build:client
 
 浏览器要的是 **npm 包里的 IIFE**(`dist/*.iife.js`);JSR 发的是 TS 源码,给 Deno/Node/打包器用。
 
-国内:jsDelivr/unpkg 在国内时快时慢 ⇒ 报告要**稳**,就把 `dist/draw-client.iife.js`(1.3MB)
+国内:jsDelivr/unpkg 在国内时快时慢 ⇒ 报告要**稳**,就把 `dist/draw-client.iife.js`(0.7MB)
 拷一份放自己的静态托管上,或者引站上自己的域。
+
+包体:球面的底图(GeoJSON,半兆多)与世界的国家数据**不在**主包里 ——
+要画球面就另外引 `@x-cmd/draw/globe`(投影 + 底图),
+只要「哪个国家哪一年多少人口」就引 `@x-cmd/draw/world`(十几 KB)。
