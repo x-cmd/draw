@@ -6,7 +6,7 @@
 import type { CalendarSpec, CalDay, CalItem, CalLayout } from '../specs/calendar.js';
 import { dayIso, daysInMonth, firstWeekday, isoDay, isoParts, isoWeekday } from '../specs/calendar.js';
 import { TAB, card } from '../theme.js';
-import { esc, r2, svgDoc, textW, titleBlock, topLegend, trunc, type RenderOpts } from './svg.js';
+import { esc, r2, svgDoc, TAG_RESERVE, textW, titleBlock, topLegend, trunc, type RenderOpts } from './svg.js';
 import { footerUnit, headerMeta, tipHeight, tipUnit } from './units.js';
 
 const PAD = 24;
@@ -76,10 +76,15 @@ function fitText(s: string, maxW: number, fs: number): string {
   return `<title>${esc(s)}</title>${esc(t)}…`;
 }
 
-/** 按像素宽度折行(最多 maxLines 行)—— 挤的格子里文字不能串到隔壁格,也不能截掉一半 */
+/**
+ * 按像素宽度折行(最多 maxLines 行)—— 挤的格子里文字不能串到隔壁格,也不能截掉一半。
+ *
+ * 返回的是**可以直接塞进 SVG 的片段**(已转义;放不下的那一行带 `<title>`)——
+ * 调用方不要再转义一次,不然 `<title>` 会变成字面量。
+ */
 function wrapLines(s: string, maxW: number, fs: number, maxLines = 2): string[] {
   if (!s) return [''];
-  if (textW(s, fs) <= maxW) return [s];
+  if (textW(s, fs) <= maxW) return [esc(s)];
   const words = s.split(/\s+/).filter(Boolean);
   const lines: string[] = [];
   let line = '';
@@ -93,7 +98,7 @@ function wrapLines(s: string, maxW: number, fs: number, maxLines = 2): string[] 
   }
   if (line && lines.length < maxLines) lines.push(line);
   // 还是太长 ⇒ 最后一行再截(但带上 title,悬停能看全)
-  return lines.map((l) => (textW(l, fs) > maxW ? fitText(l, maxW, fs) : l));
+  return lines.map((l) => (textW(l, fs) > maxW ? fitText(l, maxW, fs) : esc(l)));
 }
 
 /** 某一天是休息日吗(默认:周末) */
@@ -194,9 +199,10 @@ function monthGrid(
       }
       const fill = today ? '#ffffff' : holiday ? 'var(--d-mark)' : rest ? 'var(--d-muted)' : 'var(--d-ink)';
       parts.push(`<text x="${r2(nx)}" y="${r2(ny)}" text-anchor="end" font-size="${NUM_FS}" font-weight="${today || holiday ? 600 : 400}" fill="${fill}" style="${TAB}">${dayNum}</text>`);
-      // 假日的名字
+      // 假日的名字(密集的格子放不下 ⇒ 不写:半截名字比没有更糟,
+      // 假日在**日期号**上已经是红的,名字在下面的备注里)
       const dl = ctx.dayOf(iso)?.label;
-      if (dl) {
+      if (dl && !dense) {
         const dfill = holiday ? 'var(--d-mark)' : 'var(--d-text)';
         parts.push(`<text x="${r2(cx + 6)}" y="${r2(cy + 16)}" font-size="${EV_FS}" fill="${dfill}">${fitText(dl, cw - 30, EV_FS)}</text>`);
       }
@@ -220,7 +226,7 @@ function monthGrid(
           parts.push(`<circle cx="${r2(cx + 9)}" cy="${r2(ey - 4)}" r="3" fill="${ctx.colorOf(it.kind)}"/>`);
           // 月历不写时间(苹果的月视图也不写)—— 格子窄,时间会把名字挤没
           lines.forEach((ln, li) => {
-            parts.push(`<text x="${r2(cx + 16)}" y="${r2(ey + li * 13)}" font-size="${EV_FS}" fill="var(--d-text)">${esc(ln)}</text>`);
+            parts.push(`<text x="${r2(cx + 16)}" y="${r2(ey + li * 13)}" font-size="${EV_FS}" fill="var(--d-text)">${ln}</text>`);
           });
           ey += lines.length * 13 + 2;
         }
@@ -315,8 +321,13 @@ function timeGrid(
       parts.push(
         `<rect x="${r2(bx)}" y="${r2(by)}" width="${r2(bw)}" height="${r2(bh)}" rx="6" fill="${ctx.colorOf(it.kind)}" fill-opacity="0.14"/>`,
         `<rect x="${r2(bx)}" y="${r2(by)}" width="3" height="${r2(bh)}" rx="1.5" fill="${ctx.colorOf(it.kind)}"/>`,
-        `<text x="${r2(bx + 8)}" y="${r2(by + 14)}" font-size="11" fill="var(--d-ink)">${esc(trunc(it.label, 14))}</text>`,
       );
+      // 名字**折行**而不是截断(截一半等于给错信息):格子放得下几行就折几行
+      const room = bw - 14;
+      const maxLines = Math.max(1, Math.min(2, Math.floor((bh - 8) / 13)));
+      wrapLines(it.label, room, EV_FS, maxLines).forEach((ln, li) => {
+        parts.push(`<text x="${r2(bx + 8)}" y="${r2(by + 14 + li * 13)}" font-size="${EV_FS}" fill="var(--d-ink)">${ln}</text>`);
+      });
     }
   }
   return parts.join('');
@@ -344,7 +355,12 @@ function planBoard(ctx: Ctx, start: string, days: number, x: number, y0: number,
   rows.forEach((it, r) => {
     const ry = y0 + r * rowH;
     parts.push(`<line x1="${r2(x)}" y1="${r2(ry)}" x2="${r2(x + w)}" y2="${r2(ry)}" stroke="var(--d-grid)" stroke-width="1"/>`);
-    parts.push(`<text x="${r2(x + 4)}" y="${r2(ry + rowH / 2 + 4)}" font-size="13" fill="var(--d-ink)">${esc(trunc(it.label, 20))}</text>`);
+    // 名字折行(行高够就折两行;截一半等于给错信息)
+    const lines = wrapLines(it.label, labelW - 10, 13, Math.max(1, Math.min(2, Math.floor(rowH / 16))));
+    const ty = ry + rowH / 2 - (lines.length - 1) * 7 + 4;
+    lines.forEach((ln, li) => {
+      parts.push(`<text x="${r2(x + 4)}" y="${r2(ty + li * 15)}" font-size="13" fill="var(--d-ink)">${ln}</text>`);
+    });
     const s = isoDay(it.date);
     const e = isoDay(it.until ?? it.date);
     const bx = x + labelW + (s - d0) * per;
@@ -489,8 +505,8 @@ export function renderCalendar(spec: CalendarSpec, o: RenderOpts): string {
   const nDays = spec.days.length;
   const nNotes = spec.notes.length;
   const meta = [nItems ? `${nItems} 个日程` : '', nNotes ? `${nNotes} 条备注` : ''].filter(Boolean).join(' · ');
-  // 右边让开 Edit @X-CMD 角标(它占右上角那一块,最多 ~100px)
-  const badgeRoom = Math.min(108, bodyW * 0.32);
+  // 右边让开 Edit @X-CMD 角标(它占右上角那一块 —— 标题 18px 时角标有 139px 宽)
+  const badgeRoom = Math.min(TAG_RESERVE, bodyW * 0.45);
   const titleSvg = titleBlock(title) + headerMeta(meta, PAD, 38, bodyW - badgeRoom);
   // 图例:出现过的类别(坐底部一行 —— 类别多的时候放标题那行会压住标题)
   const legendSvg = legendItems.length
