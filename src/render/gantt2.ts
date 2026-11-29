@@ -7,7 +7,7 @@ import { ApiError } from '../specs/index.js';
 import { parseGantt, resolveSpans, type GanttDoc, type Span } from './gantt.js';
 import { resolveSkin } from '../styles/index.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
-import { esc, r2, svgDoc, textW } from './svg.js';
+import { esc, legendRowY, r2, svgDoc, textW } from './svg.js';
 
 const DAY = 86400000;
 const PAD = 44;
@@ -15,7 +15,6 @@ const AXIS_H = 34;
 const SECTION_H = 30;
 const ROW_H = 40;
 const BAR_H = 22;
-const LEGEND_H = 46;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -91,10 +90,14 @@ export function renderGantt2Core(o: Gantt2Opts): DrawResult {
   const xOf = (t: number): number => x0 + ((t - minT) / span) * plotW;
 
   const rowsTotal = doc.sections.reduce((n, s) => n + s.tasks.length, 0);
-  const axisTop = o.title ? PAD + 34 : PAD;
+  // 图例:house 规矩 —— 坐**标题下一行、左缘**(#186);原来吊在底部一条带,离条老远。
+  // (这张图有标题 ⇒ 图例在标题下面一行;没标题 ⇒ 坐标题本该坐的那一行。)
+  const titleY = o.title ? PAD + 16 : undefined;
+  const legendY = legendRowY(titleY, PAD);
+  const axisTop = legendY + 14;
   const bodyTop = axisTop + AXIS_H;
   const bodyH = doc.sections.length * SECTION_H + rowsTotal * ROW_H;
-  const height = Math.max(o.height ?? 0, bodyTop + bodyH + LEGEND_H + PAD);
+  const height = Math.max(o.height ?? 0, bodyTop + bodyH + PAD);
 
   const parts: string[] = [];
 
@@ -172,11 +175,11 @@ export function renderGantt2Core(o: Gantt2Opts): DrawResult {
     }
   });
 
-  // 图例(架构图同款:色块 + 名字 + 个数)
+  // 图例(架构图同款:色块 + 名字 + 个数)—— 坐标题下一行的左缘(#186)
   const legendTypes = STATUS_ORDER.filter((st) => counts.has(st));
   if (legendTypes.length) {
     let lx = PAD;
-    const ly = bodyTop + bodyH + 26;
+    const ly = legendY;
     const legend: string[] = [];
     for (const st of legendTypes) {
       const meta = STATUS[st];
@@ -194,7 +197,7 @@ export function renderGantt2Core(o: Gantt2Opts): DrawResult {
   }
 
   const titleSvg = o.title
-    ? `<text x="${PAD}" y="${PAD + 16}" font-size="19" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
+    ? `<text x="${PAD}" y="${r2(titleY!)}" font-size="19" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
     : '';
   const defs = `<defs><marker id="g2-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--d-border)"/></marker></defs>`;
   const spec = { type: 'gantt2', title: o.title, sections: doc.sections };

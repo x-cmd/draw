@@ -99,6 +99,19 @@ export function scaleMeta(
   return `<metadata id="dscale">${esc(json)}</metadata>`;
 }
 
+/**
+ * 图例坐哪一行(#186 house 规矩):**标题基线的下一行**,一律**左缘**起排。
+ * 没有标题 ⇒ 坐画布上边距那一行(标题本该坐的位置)。
+ *
+ * 规矩的由来:图例独占一条带(顶部居中一条 / 底部一条)⇒ 标题与图例离得老远,
+ * 读者得来回找;贴上标题 ⇒ 一眼看完「这张图讲什么 + 那几色是什么」。
+ *
+ * @param titleBaseline 标题基线 y;没有标题传 undefined
+ */
+export function legendRowY(titleBaseline: number | undefined, pad = 24): number {
+  return titleBaseline === undefined ? pad + 14 : titleBaseline + 22;
+}
+
 // 顶部图例:anchor='left' 从左往右(shadcn 圆点) | 'right' 从右往左(Evil 方块)
 // item.index is only passed by interactive embedders: the legend item gets a
 // data-legend attribute plus an invisible hit rect (for click-to-toggle series).

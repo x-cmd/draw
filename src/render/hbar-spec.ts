@@ -3,7 +3,7 @@
 import { ApiError } from '../specs/index.js';
 import type { ChartSpec, MultiSpec, ChartInput } from '../specs/index.js';
 import { TAB, card } from '../theme.js';
-import { esc, fmtFull, fmtNum, niceTicks, onVar, r2, refLineLayer, sVar, textW, trunc, type RenderOpts, svgDoc } from './svg.js';
+import { esc, fmtFull, fmtNum, legendRowY, niceTicks, onVar, r2, refLineLayer, sVar, textW, trunc, type RenderOpts, svgDoc } from './svg.js';
 import { fitCut } from './measure.js';
 import { renderHBar } from './hbar.js';
 
@@ -201,16 +201,19 @@ export function renderHbarDiverging(spec: MultiSpec, o: RenderOpts): string {
   // 行名在 0.0707w..0.2707w 之间(其后是左值):放不下按预算截短(fs16)
   const lblCut = fitCut(spec.labels, 12, width * 0.2707 - width * 0.0707 - 10, 16);
   const parts: string[] = [card(width, height, true)];
-  // 图例(规范:圆点 swatch,中上)
-  const ly = shrunk ? 30 : height * 0.0811;
-  const lx1 = width * 0.4756;
-  const lx2 = width * 0.5756;
+  // 图例:house 规矩 —— **左缘**、坐顶那一行(#186)。
+  // (原来在中间偏右:离左边的行名列老远,看着像另一张图的图例;
+  //  也独占一条带,标题跟图例离得远。)
+  // 这张图没有标题 ⇒ 图例坐标题本该坐的那一行(legendRowY(undefined))。
+  const lgY = legendRowY(undefined);
+  const lgX = width * 0.0707; // 与行名列左缘对齐
+  const lgGap = Math.max(58, textW(trunc(left.name, 12), 13) + 34);
   const lg0 = o.interactive ? ' data-legend="0"' : '';
   const lg1 = o.interactive ? ' data-legend="1"' : '';
-  parts.push(`<circle cx="${r2(lx1)}" cy="${r2(shrunk ? 20 : height * 0.0541)}" r="5" fill="var(--d-s1)"${lg0}/>`);
-  parts.push(`<text x="${r2(lx1 + 16)}" y="${r2(ly)}" font-size="13" fill="var(--d-muted)"${lg0}>${esc(trunc(left.name, 12))}</text>`);
-  parts.push(`<circle cx="${r2(lx2)}" cy="${r2(shrunk ? 20 : height * 0.0541)}" r="5" fill="var(--d-s2)"${lg1}/>`);
-  parts.push(`<text x="${r2(lx2 + 16)}" y="${r2(ly)}" font-size="13" fill="var(--d-muted)"${lg1}>${esc(trunc(right.name, 12))}</text>`);
+  parts.push(`<circle cx="${r2(lgX)}" cy="${r2(lgY - 4)}" r="5" fill="var(--d-s1)"${lg0}/>`);
+  parts.push(`<text x="${r2(lgX + 16)}" y="${r2(lgY)}" font-size="13" fill="var(--d-muted)"${lg0}>${esc(trunc(left.name, 12))}</text>`);
+  parts.push(`<circle cx="${r2(lgX + lgGap)}" cy="${r2(lgY - 4)}" r="5" fill="var(--d-s2)"${lg1}/>`);
+  parts.push(`<text x="${r2(lgX + lgGap + 16)}" y="${r2(lgY)}" font-size="13" fill="var(--d-muted)"${lg1}>${esc(trunc(right.name, 12))}</text>`);
   spec.labels.forEach((l, i) => {
     const y = top + i * pitch;
     const lw = (half * left.values[i]) / max;
@@ -239,6 +242,9 @@ export function renderHbarLift(spec: MultiSpec, o: RenderOpts): string {
   // 整图自适应:行少时贴内容收缩(规范行距 43/条高 22/底带 96),宽度等比跟随
   const shrunk = o.autoHeight && n <= 10; // 规范行数(10)也走绝对几何:比例压缩会给 39.8≠43
   if (shrunk) {
+    // 画布尺寸照旧(规范 960×560):图例搬去顶上一行后底部会空出一段 ——
+    // 但画布一缩,宽度跟着缩 ⇒ 行名列跟着窄 ⇒ 名字被截断(house 规矩:文字别截断)✗
+    // ⇒ 画布不动,空出来的那段由展示层贴紧内容时裁掉。
     height = Math.round(Math.max(200, 55 + (n - 1) * 43 + 22 + 96)); // n=10 验算:560 ✓(规范行距43/条高22)
     if (o.autoWidth) width = Math.round(Math.max(400, o.width * (height / o.height)));
   }
@@ -287,12 +293,16 @@ export function renderHbarLift(spec: MultiSpec, o: RenderOpts): string {
     }
     parts.push(`<text x="${r2(x0 + tw + 8)}" y="${r2(y + barH * 0.73)}" font-size="13" fill="var(--d-muted)" style="${TAB}">${fmtFull(total)}  +${fmtFull(lift.values[i])}</text>`);
   });
-  // 底部图例:系列名直读
-  const lgY = shrunk ? gridBottom + 66 : height * 0.9643;
-  parts.push(`<rect x="${r2(x0)}" y="${r2(lgY - 10)}" width="10" height="10" rx="2" fill="${baseColor}"/>`);
-  parts.push(`<text x="${r2(x0 + 16)}" y="${r2(lgY)}" font-size="11" fill="var(--d-muted)">${esc(trunc(base.name, 12))}</text>`);
-  parts.push(`<rect x="${r2(x0 + width * 0.1042)}" y="${r2(lgY - 10)}" width="10" height="10" rx="2" fill="url(#dgl-hatch)" stroke="${baseColor}"/>`);
-  parts.push(`<text x="${r2(x0 + width * 0.1042 + 16)}" y="${r2(lgY)}" font-size="11" fill="var(--d-muted)">${esc(trunc(lift.name, 12))}</text>`);
+  // 图例:house 规矩 —— 坐**顶**那一行、左缘(#186)。
+  // (原来吊在底部一条带:离条老远,像脚注;实色/斜纹各是什么,读者得往回翻。)
+  // 这张图没有标题 ⇒ 图例坐标题本该坐的那一行。
+  const lgY = legendRowY(undefined);
+  const lgX = width * 0.0292; // 与名次列左缘对齐
+  const lgGap = Math.max(52, textW(trunc(base.name, 12), 11) + 30);
+  parts.push(`<rect x="${r2(lgX)}" y="${r2(lgY - 9)}" width="10" height="10" rx="2" fill="${baseColor}"/>`);
+  parts.push(`<text x="${r2(lgX + 16)}" y="${r2(lgY)}" font-size="11" fill="var(--d-muted)">${esc(trunc(base.name, 12))}</text>`);
+  parts.push(`<rect x="${r2(lgX + lgGap)}" y="${r2(lgY - 9)}" width="10" height="10" rx="2" fill="url(#dgl-hatch)" stroke="${baseColor}"/>`);
+  parts.push(`<text x="${r2(lgX + lgGap + 16)}" y="${r2(lgY)}" font-size="11" fill="var(--d-muted)">${esc(trunc(lift.name, 12))}</text>`);
 
   return svgDoc(width, height, 'hbar', version, spec.title ?? 'ranking', spec, skin, parts.join(''));
 }

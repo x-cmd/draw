@@ -6,7 +6,7 @@
 import { ApiError } from '../specs/index.js';
 import { resolveVersion, type VersionInfo } from '../version.js';
 import { resolveSkin, type Skin } from '../styles/index.js';
-import { esc, r2, svgDoc, textW, sVar } from './svg.js';
+import { esc, legendRowY, r2, svgDoc, textW, sVar } from './svg.js';
 import { schemeParam, type DrawResult } from './query.js';
 import { mermaidGanttParser } from './vendor/mermaid-gantt-parser.js';
 
@@ -152,7 +152,18 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
   const spanDays = Math.max(1, Math.round((maxT - minT) / DAY));
 
   const PAD = 26;
+  // 图例:house 规矩 —— 坐**标题下一行、左缘**(#186);原来吊在底部一条带,离条老远。
+  // (这张图有标题 ⇒ 图例在标题下面一行;没标题 ⇒ 坐标题本该坐的那一行。)
+  const flagSet = new Set<string>();
+  spans.forEach((s) => s.flags.forEach((f) => flagSet.add(f)));
+  const legendItems = ([['done', 'Done'], ['active', 'Active'], ['crit', 'Critical'], ['milestone', 'Milestone']] as [string, string][])
+    .filter(([k]) => flagSet.has(k));
+  const titleY = doc.title ? PAD + 14 : undefined;
+  const legendY = legendRowY(titleY, PAD);
   const titleH = doc.title ? 40 : 0;
+  // 图例行:标题下面那一行(有图例才占位);轴头条从图例下面开始
+  const legendH = legendItems.length ? 26 : 0;
+  const headH = legendItems.length ? Math.max(titleH + legendH, legendY + 12) : titleH;
   const upperH = 20; // 上行轴:月/年带
   const lowerH = 24; // 下行轴:日/周/月刻度
   const axisH = upperH + lowerH;
@@ -169,22 +180,22 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
   const needW = labelW + PAD * 2 + Math.max(spanDays * 14, 240);
   const width = opts.width !== undefined ? Math.max(200, Math.min(2400, opts.width)) : Math.min(Math.max(needW, 560), 2400);
   if (width < labelW + PAD * 2 + 80) labelW = Math.max(70, width - PAD * 2 - 80); // 窄画布压缩标签列,保时间轴最小可用
-  let height = opts.height !== undefined ? Math.max(140, Math.min(2000, opts.height)) : Math.min(Math.max(titleH + axisH + rows * rowH + PAD * 2, 200), 2000);
+  let height = opts.height !== undefined ? Math.max(140, Math.min(2000, opts.height)) : Math.min(Math.max(headH + axisH + rows * rowH + PAD * 2, 200), 2000);
   let topOff = 0;
   if (opts.height !== undefined) {
-    const bodyH = opts.height - PAD * 2 - titleH - axisH;
+    const bodyH = opts.height - PAD * 2 - headH - axisH;
     const unit = Math.min(48, Math.max(22, bodyH / rows));
     rowH = Math.floor(unit); // floor 保证内容不超高;余量进 topOff 垂直居中
     sectionH = Math.max(22, Math.round(unit * 0.92));
     barH = Math.min(20, Math.max(14, Math.round(rowH * 0.57)));
     const contentH = rows * rowH;
     topOff = Math.max(0, Math.round((bodyH - contentH) / 2));
-    height = Math.max(height, titleH + axisH + topOff + contentH + PAD * 2); // 行过多时允许超高(画框 contain 兜底)
+    height = Math.max(height, headH + axisH + topOff + contentH + PAD * 2); // 行过多时允许超高(画框 contain 兜底)
   }
 
   const x0 = PAD + labelW;
   const x1 = width - PAD;
-  const bodyTop = titleH + axisH;
+  const bodyTop = headH + axisH;
   const bodyBottom = height - PAD;
   const pxPerDay = (x1 - x0) / spanDays;
   const xOf = (t: number): number => x0 + ((t - minT) / DAY) * pxPerDay;
@@ -237,8 +248,8 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
 
   const parts: string[] = [];
   // 表头带(轴两行+标签列同铺浅底,"表格+时间轴"结构感)+ 标签列|时间线竖分隔
-  parts.push(`<rect x="${PAD}" y="${titleH}" width="${r2(x1 - PAD)}" height="${axisH}" fill="var(--d-ink)" fill-opacity="0.03"/>`);
-  parts.push(`<line x1="${x0}" y1="${titleH}" x2="${x0}" y2="${bodyBottom}" stroke="var(--d-border)" data-x0="${x0}"/>`);
+  parts.push(`<rect x="${PAD}" y="${headH}" width="${r2(x1 - PAD)}" height="${axisH}" fill="var(--d-ink)" fill-opacity="0.03"/>`);
+  parts.push(`<line x1="${x0}" y1="${headH}" x2="${x0}" y2="${bodyBottom}" stroke="var(--d-border)" data-x0="${x0}"/>`);
   // 周末底纹(日粒度、每列足够宽才铺,否则成噪点)
   if (pxPerDay >= 8) {
     for (let t = minT; t <= maxT; t += DAY) {
@@ -264,16 +275,16 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
     parts.push(`<line x1="${r2(x)}" y1="${bodyTop}" x2="${r2(x)}" y2="${bodyBottom}" stroke="var(--d-grid)"/>`);
     if (!doc.title && x > width - 140) continue; // 角标胶囊区,只画线不画字
     const weekend = daily && (new Date(tk.t).getUTCDay() === 0 || new Date(tk.t).getUTCDay() === 6);
-    parts.push(`<text x="${r2(x)}" y="${titleH + upperH + 16}" text-anchor="middle" font-size="${daily ? 10 : 11}" fill="${weekend ? 'var(--d-faint)' : 'var(--d-muted)'}">${esc(tk.label)}</text>`);
+    parts.push(`<text x="${r2(x)}" y="${headH + upperH + 16}" text-anchor="middle" font-size="${daily ? 10 : 11}" fill="${weekend ? 'var(--d-faint)' : 'var(--d-muted)'}">${esc(tk.label)}</text>`);
   }
   // 上行带标签 + 加强边界线(画在细网格之上)+ 上下轴分隔线
   for (const us of upperSpans) {
     const bx = Math.min(Math.max(xOf(us.start), x0), x1);
     const cx = (Math.max(xOf(us.start), x0) + Math.min(xOf(us.end), x1)) / 2;
     parts.push(`<line x1="${r2(bx)}" y1="${bodyTop}" x2="${r2(bx)}" y2="${bodyBottom}" stroke="var(--d-border)"/>`);
-    parts.push(`<text x="${r2(cx)}" y="${titleH + 14}" text-anchor="middle" font-size="11" font-weight="500" fill="var(--d-text)">${esc(us.label)}</text>`);
+    parts.push(`<text x="${r2(cx)}" y="${headH + 14}" text-anchor="middle" font-size="11" font-weight="500" fill="var(--d-text)">${esc(us.label)}</text>`);
   }
-  parts.push(`<line x1="${x0}" y1="${titleH + upperH}" x2="${x1}" y2="${titleH + upperH}" stroke="var(--d-border)"/>`);
+  parts.push(`<line x1="${x0}" y1="${headH + upperH}" x2="${x1}" y2="${headH + upperH}" stroke="var(--d-border)"/>`);
   parts.push(`<line x1="${x0}" y1="${bodyBottom}" x2="${x1}" y2="${bodyBottom}" stroke="var(--d-baseline)" stroke-width="1"/>`);
 
   // 行与时间条(interactive:数据带 data-row=行号/data-node=任务 id/data-after=前置,
@@ -332,28 +343,23 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
     parts.push(`<line x1="${r2(tx)}" y1="${bodyTop}" x2="${r2(tx)}" y2="${bodyBottom}" stroke="var(--d-mark)" stroke-width="1.5" data-today=""/>`);
   }
 
-  // 状态图例(只画图里出现过的 flag;惯例放底部一行)
-  {
-    const flagSet = new Set<string>();
-    spans.forEach(s => s.flags.forEach(f => flagSet.add(f)));
-    const legendItems: [string, string][] = ([['done', 'Done'], ['active', 'Active'], ['crit', 'Critical'], ['milestone', 'Milestone']] as [string, string][]).filter(([k]) => flagSet.has(k));
-    if (legendItems.length) {
-      let lx = PAD;
-      const ly = bodyBottom + 7;
-      for (const [k, label] of legendItems) {
-        if (k === 'milestone') parts.push(`<polygon points="${r2(lx + 5)},${r2(ly)} ${r2(lx + 10)},${r2(ly + 5)} ${r2(lx + 5)},${r2(ly + 10)} ${r2(lx)},${r2(ly + 5)}" fill="var(--d-ink)"/>`);
-        else if (k === 'done') parts.push(`<rect x="${r2(lx)}" y="${r2(ly)}" width="10" height="10" rx="2" fill="var(--d-faint)"/>`);
-        else if (k === 'active') parts.push(`<rect x="${r2(lx)}" y="${r2(ly)}" width="10" height="10" rx="2" fill="${sVar(0)}" stroke="var(--d-ink)" stroke-width="1"/>`);
-        else parts.push(`<rect x="${r2(lx)}" y="${r2(ly)}" width="10" height="10" rx="2" fill="var(--d-mark)" fill-opacity="0.16" stroke="var(--d-mark)" stroke-width="1.2"/>`);
-        lx += 14;
-        parts.push(`<text x="${r2(lx)}" y="${r2(ly + 9)}" font-size="10" fill="var(--d-muted)">${label}</text>`);
-        lx += textW(label, 10) + 18;
-      }
+  // 状态图例(只画图里出现过的 flag)—— 坐标题下一行的左缘(#186)
+  if (legendItems.length) {
+    let lx = PAD;
+    const ly = legendY - 9; // 色块顶
+    for (const [k, label] of legendItems) {
+      if (k === 'milestone') parts.push(`<polygon points="${r2(lx + 5)},${r2(ly)} ${r2(lx + 10)},${r2(ly + 5)} ${r2(lx + 5)},${r2(ly + 10)} ${r2(lx)},${r2(ly + 5)}" fill="var(--d-ink)"/>`);
+      else if (k === 'done') parts.push(`<rect x="${r2(lx)}" y="${r2(ly)}" width="10" height="10" rx="2" fill="var(--d-faint)"/>`);
+      else if (k === 'active') parts.push(`<rect x="${r2(lx)}" y="${r2(ly)}" width="10" height="10" rx="2" fill="${sVar(0)}" stroke="var(--d-ink)" stroke-width="1"/>`);
+      else parts.push(`<rect x="${r2(lx)}" y="${r2(ly)}" width="10" height="10" rx="2" fill="var(--d-mark)" fill-opacity="0.16" stroke="var(--d-mark)" stroke-width="1.2"/>`);
+      lx += 14;
+      parts.push(`<text x="${r2(lx)}" y="${r2(legendY)}" font-size="10" fill="var(--d-muted)">${label}</text>`);
+      lx += textW(label, 10) + 18;
     }
   }
 
   const titleSvg = doc.title
-    ? `<text x="${PAD}" y="${PAD + 14}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(doc.title)}</text>`
+    ? `<text x="${PAD}" y="${r2(titleY!)}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(doc.title)}</text>`
     : '';
   // interactive:内嵌解析后的任务元数据(explore 详情卡数据源:起止/时长/状态/进度/依赖)
   let gtasksSvg = '';
