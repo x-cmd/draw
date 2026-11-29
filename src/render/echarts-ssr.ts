@@ -278,6 +278,8 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   if (isObj(option.legend)) fillDefaults(option.legend, { textStyle: { color: 'var(--d-muted)' } });
   // 标题带/图例/绘图区排开:图例在顶部时不能压住标题(仓库硬规则:文字不得重叠)
   headLayout(option);
+  // 块里面的字按那一块的底色取色(漏斗那块深蓝上的字原先是深色 ⇒ 看不见 ✗)
+  applyInsideLabelInk(option, skin);
   // SSR 补轴:echarts SSR 不像浏览器那样为笛卡尔系列自动建坐标系,裸 option 会抛
   // 'xAxis "0" not found'。按浏览器对等行为补空轴对象({} = 缺省 x=category/y=value),
   // 仅在用户完全没写该轴时落;写了一根(多轴场景)也不动
@@ -320,6 +322,50 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
     }
   }
   return option as EChartsOption;
+}
+
+/**
+ * 扇区/块**里面**的字:颜色跟**那一块的底色**走。
+ *
+ * 浅块用深字、深块用白字 —— 漏斗最下面那块深蓝上的字用深色就看不见了 ✗(#188)。
+ * 规则跟地图那一处一样(inkOf),只是这边算的是**色板**上的颜色。
+ *
+ * 只在用户没写颜色时落值(用户值恒优先)✓;
+ * 服务端与浏览器端**共用这一份** ⇒ 两端同图 ✓。
+ */
+export function applyInsideLabelInk(option: Obj, skin: Skin): void {
+  const series = Array.isArray(option.series) ? option.series : isObj(option.series) ? [option.series] : [];
+  for (const s of series) {
+    if (!isObj(s) || s.type !== 'funnel') continue;
+    // 标签在块**里面**才需要跟着底色走(在外面的字压在页面上 ⇒ 用墨色 ✓)
+    if (!isObj(s.label) || s.label.position !== 'inside') continue;
+    if (!Array.isArray(s.data)) continue;
+    (s.data as Obj[]).forEach((it, i) => {
+      if (!isObj(it)) return;
+      const duo = skin.series[i];
+      const hex = pickHex(it, duo, skin.scheme);
+      if (!hex) return;
+      const label = isObj(it.label) ? { ...it.label } : {};
+      if (label.color === undefined) label.color = inkOn(hex);
+      it.label = label;
+    });
+  }
+}
+
+/** 这一块的颜色:显式写的 ?? 色板上的第 i 号(按当前明暗取那一档) */
+function pickHex(item: Obj, duo: { light: string; dark: string } | undefined, scheme: string): string | undefined {
+  const own = isObj(item.itemStyle) && typeof item.itemStyle.color === 'string' ? item.itemStyle.color : undefined;
+  if (own) return own;
+  if (typeof item.color === 'string') return item.color;
+  return duo ? duo[scheme === 'dark' ? 'dark' : 'light'] : undefined;
+}
+
+/** 一块底色上的字该是什么色:底色亮 ⇒ 墨字,底色暗 ⇒ 白字 */
+export function inkOn(hex: string): string {
+  const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex.trim());
+  if (!m) return 'var(--d-text)';
+  const [r, g, b] = [m[1], m[2], m[3]].map((h) => parseInt(h, 16));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b < 140 ? '#ffffff' : '#0f172a';
 }
 
 // 无障碍标签:取 title.text(与核心层 aria=标题 的约定一致)
