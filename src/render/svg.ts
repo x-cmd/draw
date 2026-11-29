@@ -2,6 +2,7 @@
 import { FONT, TAB } from '../theme.js';
 import { ticks as d3Ticks, tickStep } from 'd3-array';
 import { ApiError, type Mark } from '../specs/base.js';
+import { BASELINE } from '../styles/baseline.js';
 import { INTER_FACE_CSS, INTER_WIDTHS } from '../styles/inter.js';
 import { isSlot, type Skin, type Duo } from '../styles/types.js';
 
@@ -138,7 +139,7 @@ export function topLegend(
     for (const it of items) {
       const w = textW(it.name, 12);
       parts.push(swatch(cx, it.color, it.index));
-      parts.push(`<text x="${r2(cx + gap)}" y="${r2(y)}" font-size="12" font-weight="500" fill="var(--d-text)"${lg(it.index)}>${esc(it.name)}</text>`);
+      parts.push(`<text x="${r2(cx + gap)}" y="${r2(y)}" font-size="${BASELINE.legend}" font-weight="500" fill="var(--d-text)"${lg(it.index)}>${esc(it.name)}</text>`);
       parts.push(hit(cx - 10, gap + w + 16, it.index));
       cx += gap + w + 26;
     }
@@ -148,7 +149,7 @@ export function topLegend(
       const it = items[i];
       const w = textW(it.name, 12);
       const swatchX = cx - w - (shape === 'square' ? 18 : 10);
-      parts.push(`<text x="${r2(cx)}" y="${r2(y)}" text-anchor="end" font-size="12" font-weight="500" fill="var(--d-text)"${lg(it.index)}>${esc(it.name)}</text>`);
+      parts.push(`<text x="${r2(cx)}" y="${r2(y)}" text-anchor="end" font-size="${BASELINE.legend}" font-weight="500" fill="var(--d-text)"${lg(it.index)}>${esc(it.name)}</text>`);
       parts.push(swatch(swatchX, it.color, it.index));
       parts.push(hit(swatchX - 8, w + (shape === 'square' ? 18 : 10) + 14, it.index));
       cx -= w + 28 + (shape === 'square' ? 8 : 0);

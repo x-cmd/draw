@@ -8,11 +8,13 @@ import { dayIso, daysInMonth, firstWeekday, isoDay, isoParts, isoWeekday } from 
 import { TAB, card } from '../theme.js';
 import { esc, r2, svgDoc, TAG_RESERVE, textW, titleBlock, topLegend, trunc, type RenderOpts } from './svg.js';
 import { footerUnit, headerMeta, tipHeight, tipUnit } from './units.js';
+import { BASELINE } from '../styles/baseline.js';
 
 const PAD = 24;
 const HEAD_FS = 12;
 const NUM_FS = 13;
-const EV_FS = 12;
+// 事件名/节日名:跟基准表走(13 —— 读者上了年纪,12 读不清)
+const EV_FS = BASELINE.eventName;
 
 /** 事件类别 → 色板序号 + 名字(中英) */
 const KINDS: Record<string, { c: number; zh: string; en: string }> = {
