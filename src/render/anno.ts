@@ -33,6 +33,14 @@
 // (`@x-cmd/draw/anno`),把渲染库整个打进浏览器包不合适 ✓。
 import { ApiError } from '../specs/base.js';
 
+/** 一个矩形(标注避让用) */
+export interface Box {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
 export interface Anno {
   kind: 'oval' | 'text' | 'hl' | 'note' | 'arrow' | 'path';
   /** 椭圆:中心;文字:标签中心;高亮:左上角;评论:引线的落点;箭头:起点;折线:第一点(都是百分比) */
@@ -523,7 +531,7 @@ export function annoLayer(
   annos: Anno[],
   frame: { x: number; y: number; w: number; h: number },
   k = 1,
-  opts?: { uniform?: boolean },
+  opts?: { uniform?: boolean; avoid?: Box[] },
 ): string {
   if (!annos.length) return '';
   const parts: string[] = [];
@@ -674,11 +682,38 @@ export function annoLayer(
       bx = frame.x + (a.tx / 100) * frame.w;
       by = frame.y + (a.ty / 100) * frame.h;
     } else {
-      // 缺省:框放在引线的哪一侧 —— 先试右边,再试左边;上面放不下就放下面
-      bx = ax + gap;
-      if (bx + bw > frame.x + frame.w) bx = ax - gap - bw;
-      by = ay - gap - bh;
-      if (by < frame.y) by = ay + gap;
+      // 缺省:框自己挑位置 —— **躲开图里的字**(标注压住字 = 读者读不到)。
+      // 候选位置:引线四周的一圈(右/左/上/下 × 几档远近)⇒ 挑压字最少、离锚点最近的那个。
+      const xs: number[] = [ax + gap, ax + gap * 2.5, ax + gap * 4, ax - bw / 2, ax - gap - bw, ax - gap * 2.5 - bw, ax - gap * 4 - bw];
+      const ys: number[] = [ay - gap - bh, ay - bh / 2, ay + gap, ay + gap + bh / 2];
+      const hits = (x: number, y: number): number => {
+        let n = 0;
+        for (const b of opts?.avoid ?? []) {
+          if (x < b.x + b.w && x + bw > b.x && y < b.y + b.h && y + bh > b.y) n++;
+        }
+        // 框不能盖住**锚点** —— 锚点就是「指着哪儿」的那个记号,盖住了等于没说
+        if (x < ax + 8 && x + bw > ax - 8 && y < ay + 8 && y + bh > ay - 8) n += 3;
+        return n;
+      };
+      let best: [number, number] = [xs[0]!, ys[0]!];
+      let bestScore = Infinity;
+      let bestDist = Infinity;
+      for (const cy0 of ys) {
+        for (const cx0 of xs) {
+          const x0 = Math.min(Math.max(cx0, frame.x), Math.max(frame.x, frame.x + frame.w - bw));
+          const y0 = Math.min(Math.max(cy0, frame.y), Math.max(frame.y, frame.y + frame.h - bh));
+          const score = hits(x0, y0);
+          const dist = Math.hypot(x0 + bw / 2 - ax, y0 + bh / 2 - ay);
+          // 压字少的优先;一样多 ⇒ 离锚点近的优先(引线短 ⇒ 好读)
+          if (score < bestScore || (score === bestScore && dist < bestDist)) {
+            bestScore = score;
+            bestDist = dist;
+            best = [x0, y0];
+          }
+        }
+      }
+      bx = best[0];
+      by = best[1];
     }
     // 夹回画布(太小放不下时宁可压边,也不能跑出去)
     bx = Math.min(Math.max(bx, frame.x), Math.max(frame.x, frame.x + frame.w - bw));
@@ -756,6 +791,44 @@ export function plotAreaOf(svg: string): { x: number; y: number; w: number; h: n
  * 把标注层塞进一张已经画好的 SVG(盖在最后面 = 最上面)。
  * 坐标按**绘图区**换算 —— 画布尺寸变了,百分比的位置不变 ✓。
  */
+/**
+ * 图里已有的**文字块** —— 标注要躲开它们。
+ *
+ * 为什么:标注(评论气泡)是自己挑位置的 ⇒ 可能正好落在某个标签上
+ * (架构图那个「auth」副标题、导图那个「Agents」)⇒ 读者两样都读不到。
+ *
+ * 做法:把图里的 `<text>` 扫一遍,按字号与锚点推出每段字的盒子。
+ * 组上的 translate 也要算进去(有些渲染器把东西放在平移过的组里)。
+ */
+export function textBoxesOf(svg: string): Box[] {
+  const out: Box[] = [];
+  const stack: [number, number][] = [[0, 0]];
+  const tagRe = /<g\b([^>]*?)\/>|<g\b([^>]*?)>|<\/g>|<text\b([^>]*?)>([\s\S]*?)<\/text>/g;
+  for (let m = tagRe.exec(svg); m; m = tagRe.exec(svg)) {
+    if (m[1] !== undefined) continue;                       // 自闭合的 <g/>
+    if (m[2] !== undefined) {
+      const tr = /translate\((-?[\d.]+)[ ,]+(-?[\d.]+)\)/.exec(m[2]);
+      const [ox, oy] = stack[stack.length - 1]!;
+      stack.push(tr ? [ox + Number(tr[1]), oy + Number(tr[2])] : [ox, oy]);
+      continue;
+    }
+    if (m[0].startsWith('</g')) { if (stack.length > 1) stack.pop(); continue; }
+    const attrs = m[3] ?? '';
+    const content = (m[4] ?? '').replace(/<[^>]*>/g, '').trim();
+    if (!content) continue;
+    const x = Number(/\bx="(-?[\d.]+)"/.exec(attrs)?.[1] ?? NaN);
+    const y = Number(/\by="(-?[\d.]+)"/.exec(attrs)?.[1] ?? NaN);
+    if (!Number.isFinite(x) || !Number.isFinite(y)) continue;
+    const fs = Number(/font-size="([\d.]+)"/.exec(attrs)?.[1] ?? 13);
+    const anchor = /text-anchor="(\w+)"/.exec(attrs)?.[1] ?? 'start';
+    const tw = textWidth(content, fs);
+    const [ox, oy] = stack[stack.length - 1]!;
+    const x0 = anchor === 'end' ? x - tw : anchor === 'middle' ? x - tw / 2 : x;
+    out.push({ x: x0 + ox, y: y + oy - fs * 0.8, w: tw, h: fs * 1.05 });
+  }
+  return out;
+}
+
 export function injectAnnos(svg: string, annos: Anno[] | undefined): string {
   if (!annos?.length) return svg;
   if (svg.includes('data-anno="1"')) return svg;      // 已经注过(别叠两层)
@@ -795,7 +868,7 @@ export function injectAnnos(svg: string, annos: Anno[] | undefined): string {
     d ? annoValuesToPct(annos, d) : annos,
     plot ?? { x: x0, y: y0, w: vw, h: vh },
     k,
-    { uniform: !d },
+    { uniform: !d, avoid: textBoxesOf(svg) },
   );
   const at = svg.lastIndexOf('</svg>');
   if (at < 0) return svg;
