@@ -6,15 +6,21 @@
 import { describe, expect, it } from 'vitest';
 import { renderArchFromUrl, renderCloudFromUrl } from '../src/render/arch.js';
 import { renderArchmapFromUrl as renderArchmap } from '../src/render/archmap.js';
+import { pathPoints } from './path-points';
 
 type Pt = [number, number];
 /** 一个矩形的四条边(给「点在边上吗」用) */
 interface Box2 { x0: number; y0: number; x1: number; y1: number }
 
-/** 每条边的折点(去掉 <defs> —— 箭头也是 path,不然会被当成边) */
+/**
+ * 每条边的折点(去掉 <defs> —— 箭头也是 path,不然会被当成边)。
+ *
+ * 拐角画成**圆角**(弧)⇒ 只按 M/L 切会把弧漏掉 ⇒ 相邻两点看着是斜的
+ * ⇒ 「不许绕远」「不许有斜线」会误判。pathPoints 把弧的终点也算进去 ✓
+ */
 const routesOf = (svg: string): Pt[][] =>
   [...svg.replace(/<defs>[\s\S]*?<\/defs>/g, '').matchAll(/<path d="(M[^"]+)"/g)]
-    .map((m) => m[1].split(/[ML]/).filter(Boolean).map((p) => p.trim().split(' ').map(Number) as Pt));
+    .map((m) => pathPoints(m[1]));
 
 /** 线段(无向):同一段就是同一个 key */
 const segKey = (a: Pt, b: Pt): string =>
@@ -182,7 +188,13 @@ describe('布线的规矩', () => {
       undefined,
       { routing: () => [[[10, 10], [90, 10], [90, 40]]] },
     );
-    expect(svg).toContain('M10 10L90 10L90 40');
+    // 引擎给的是**折点**,渲染层把拐角画成圆角(弧)⇒ 拐角那个点被切掉了,
+    // 断的是「起止点」不是「字符串」(起止点只有引擎给得出 ✓)
+    const d = /<path d="(M10 10[^"]*)"/.exec(svg)?.[1] ?? '';
+    const pts = pathPoints(d);
+    expect(pts[0]).toEqual([10, 10]);
+    expect(pts[pts.length - 1]).toEqual([90, 40]);
+    expect(pts.length).toBeGreaterThanOrEqual(3);
   });
 });
 

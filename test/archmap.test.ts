@@ -3,6 +3,7 @@ import { draw } from '../src/lib.js';
 import { renderArchmapFromUrl } from '../src/render/archmap.js';
 import { handleRequest } from '../src/handler.js';
 import { ApiError } from '../src/specs/index.js';
+import { pathSegments } from './path-points';
 
 // /draw/archmap(x-cmd-hub/draw#17/#20):网格拓扑图 — 解析/打包/路由/避让的确定性,
 // 以及三种入口(子路径 /draw/archmap、type=archmap 透传、CLI 同参)同输出。
@@ -70,10 +71,10 @@ describe('archmap rendering', () => {
     const paths = [...body.matchAll(/<path d="([^"]+)"/g)].map(m => m[1]);
     expect(paths.length).toBeGreaterThanOrEqual(5);
     for (const d of paths) {
-      const pts = [...d.matchAll(/([ML])([\d.]+) ([\d.]+)/g)].map(m => [+m[2], +m[3]]);
-      for (let i = 1; i < pts.length; i++) {
-        const sameX = pts[i][0] === pts[i - 1][0];
-        const sameY = pts[i][1] === pts[i - 1][1];
+      // 只问**直线段**:拐角画成圆角(弧)⇒ 弧不是直线,拿折点问会误判成斜线
+      for (const seg of pathSegments(d)) {
+        const sameX = seg.a[0] === seg.b[0];
+        const sameY = seg.a[1] === seg.b[1];
         expect(sameX || sameY).toBe(true);
       }
     }
