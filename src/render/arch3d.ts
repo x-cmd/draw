@@ -122,7 +122,12 @@ export function renderArch3d(scene: Scene, opts: Arch3dOpts = {}): string {
     `font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" ` +
     `role="img" aria-label="3D architecture diagram">` +
     style() +
-    `<g id="am">${body}</g>` +
+    `<g id="am">` +
+    // 底色:这张图本来就是暗的(配色写死)⇒ 自己铺一块底,
+    // 不然存成 SVG 或者转成 PNG 时,白字落在透明底上 ⇒ 看不见 ✗
+    `<rect class="a3d-bg" x="${r2(vb.x)}" y="${r2(vb.y)}" width="${r2(vb.w)}" height="${r2(vb.h)}" fill="var(--d-card)"/>` +
+    body +
+    `</g>` +
     `</svg>`
   );
 }
@@ -353,7 +358,11 @@ export function renderArch3dFlat(scene: Scene, opts: Arch3dOpts = {}): string {
     `font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" ` +
     `role="img" aria-label="3D architecture diagram (flat)">` +
     style() +
-    `<g id="am">${parts.join('')}</g>` +
+    `<g id="am">` +
+    // 底色:同三维那版(暗色场景 ⇒ 自己铺底,转成 PNG 才看得见字)
+    `<rect class="a3d-bg" x="${r2(-40)}" y="${r2(baseY - 40)}" width="${r2(totalW + 80)}" height="${r2(totalH + 100)}" fill="var(--d-card)"/>` +
+    parts.join('') +
+    `</g>` +
     `</svg>`
   );
 }
