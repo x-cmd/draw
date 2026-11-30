@@ -1,6 +1,7 @@
 ---
 x-title: Charts in an HTML report — one `<script>` line
-x-desc: draw's browser entry: include one script and the chart draws itself — **no backend request**. The parameters are exactly the ones /draw takes — what is in the URL is the whole chart.
+x-desc: >-
+  draw's browser entry: include one script and the chart draws itself — **no backend request**. The parameters are exactly the ones /draw takes — what is in the URL is the whole chart.
 x-sidebar: Charts in reports
 x-keywords: html report, script tag, client side rendering, csr, data-draw, embed chart, draw
 x-json-ld:
