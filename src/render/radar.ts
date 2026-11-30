@@ -3,7 +3,7 @@
 import type { ChartSpec, ChartInput, MultiSpec } from '../specs/index.js';
 import { ApiError } from '../specs/index.js';
 import { card, TAB } from '../theme.js';
-import { esc, fmtFull, fmtNum, r2, subtitleBlock, sVar, svgDoc, textW, titleBlock, trunc, type RenderOpts } from './svg.js';
+import { esc, fmtFull, fmtNum, r2, subtitleBlock, sVar, svgDoc, textW, titleBlock, topLegend, trunc, type RenderOpts } from './svg.js';
 import { radialFit } from './measure.js';
 
 const HAND_FONT = "Handlee,'Comic Sans MS','Chalkboard SE','Comic Neue','Segoe Print',cursive";
@@ -105,16 +105,19 @@ function renderRadarEvil(spec: MultiSpec, o: RenderOpts): string {
   // 几何(规范 900×540 实测):心 (450,258)、半径 166。
   // 轴端标签在 R+58 处,预算走 radialFit(保图优先):放不下先撤内嵌数值、
   // 再截短名、再压"标签与图的间距"(58→≥18),R 下限 0.45×,标签绝不溢出画布
+  // 标题带:同族的另外两个变体都有图内标题 ⇒ 这一个也得有 ✓(#190)
+  const headH = spec.title || spec.subtitle ? 32 : 0;
+  const innerH = height - headH;
   const cx = width / 2;
-  const cy = height * 0.478;
+  const cy = headH + innerH * 0.478;
   const PAD = 16;
   const axisW = (nameCut: number, withVals: boolean): number =>
     Math.max(...spec.labels.map((l, i) =>
       textW(trunc(l, nameCut), 16)
       + (withVals ? spec.series.reduce((s, ser) => s + textW(fmtNum(ser.values[i]) + ' / ', 13), 0) : 0)));
   const sideRoom = Math.min(cx, width - cx) - PAD;
-  const hR = height * 0.3074;
-  const natural = Math.min(hR, cy - PAD - 74, height * 0.93 - 70 - cy);
+  const hR = innerH * 0.3074;
+  const natural = Math.min(hR, cy - PAD - 74, innerH * 0.93 - 70 - cy);
   // 数值列先于截名撤(规范 14 字全宽放不下 → 撤数值);预判用 natural(含纵向约束)
   const withVals = !(58 + axisW(14, true) > sideRoom - natural * 0.45);
   const fit = radialFit({
@@ -179,18 +182,13 @@ function renderRadarEvil(spec: MultiSpec, o: RenderOpts): string {
       `<text x="${r2(lx)}" y="${r2(ly + dy)}" text-anchor="${anchor}" font-size="16" fill="var(--d-text)">${esc(trunc(l, nameCut))} ${vals}</text>`,
     );
   });
-  // 底部居中图例(方块 10×10 rx3)
+  // 图例:坐**标题基线**那一行、靠右(同族其它变体都在那儿 ✓ —— 一族一份气质)
+  // 用**公共那份**画法(topLegend ✓):它会向左让出右上角「Edit @X-CMD」的宽度 ✓
   const items = spec.series.map((s, i) => ({ name: trunc(s.name, 14), color: colors[i] }));
-  const rowW = items.reduce((s, it) => s + 15 + textW(it.name, 12) + 28, -28);
-  let lx2 = cx - rowW / 2;
-  const legendY = height * 0.959;
-  for (const it of items) {
-    parts.push(`<rect x="${r2(lx2)}" y="${r2(legendY - 10)}" width="10" height="10" rx="3" fill="${it.color}"/>`);
-    parts.push(`<text x="${r2(lx2 + 16)}" y="${r2(legendY)}" font-size="13" fill="var(--d-muted)">${esc(it.name)}</text>`);
-    lx2 += 15 + textW(it.name, 12) + 28;
-  }
+  parts.push(topLegend(items, width - 24, 24 + 14, 'right', 'square'));
 
-  return svgDoc(width, height, 'radar', version, spec.title ?? 'radar', spec, skin, parts.join(''));
+  return svgDoc(width, height, 'radar', version, spec.title ?? 'radar', spec, skin,
+    titleBlock(spec.title) + subtitleBlock(spec.subtitle) + parts.join(''));
 }
 
 // 雷达图 2 · X-CMD 手绘五维(规范 radar-2,900×490):
@@ -203,12 +201,15 @@ function renderRadarXcmd(spec: ChartSpec, o: RenderOpts): string {
 
   // 几何(规范 900×490 实测):心 (450,245)、半径 102.5。
   // 手写标签在 R+52 处:同 evil 款走 radialFit 保图优先降级
+  // 标题带(同族的另外两个变体都有图内标题 ⇒ 这一个也得有 ✓ #190)
+  const headH = spec.title || spec.subtitle ? 32 : 0;
+  const innerH = height - headH;
   const cx = width / 2;
-  const cy = height / 2;
-  const hR = height * 0.2092;
+  const cy = headH + innerH / 2;
+  const hR = innerH * 0.2092;
   const sideRoom = Math.min(cx, width - cx) - 24;
   const fit = radialFit({
-    natural: Math.min(hR, height / 2 - 24 - 66),
+    natural: Math.min(hR, innerH / 2 - 24 - 66),
     budget: sideRoom,
     lead: 52,
     minLead: 16,
@@ -261,5 +262,6 @@ function renderRadarXcmd(spec: ChartSpec, o: RenderOpts): string {
     );
   });
 
-  return svgDoc(width, height, 'radar', version, spec.title ?? 'radar', spec, skin, parts.join(''));
+  return svgDoc(width, height, 'radar', version, spec.title ?? 'radar', spec, skin,
+    titleBlock(spec.title) + subtitleBlock(spec.subtitle) + parts.join(''));
 }

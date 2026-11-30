@@ -26,7 +26,8 @@ export const RADAR_VARIANTS: Variant[] = [
       canvas: 'plain',
       radarMode: 'evil',
       radarMax: 100,
-      legend: 'bottom', legendShape: 'square',
+      // 图例坐**标题基线**那一行(同族另外两个变体都在那儿 ✓ —— 一族一份气质)
+      legend: 'top-right', legendShape: 'square',
       num: 'none',
     },
   }),

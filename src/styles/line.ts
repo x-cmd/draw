@@ -20,7 +20,8 @@ export const LINE_VARIANTS: Variant[] = [
       canvas: 'plain',
       grid: 'dashed', gridDash: '3 8', baseline: 'none',
       points: 'hollow', pointR: 5, lineWidth: 2.75, smooth: true,
-      areaGradient: false, legend: 'top-left', legendShape: 'circle',
+      // 图例:同族都坐**标题基线**那一行、靠右(左下那个位置留给别的变体 ✓)
+      areaGradient: false, legend: 'top-right', legendShape: 'circle',
       num: 'none',
     },
   }),
@@ -53,7 +54,8 @@ export const LINE_VARIANTS: Variant[] = [
       canvas: 'plain',
       grid: 'dashed', gridDash: '4 7', baseline: 'none',
       glow: true, points: 'none', lineWidth: 3, smooth: true,
-      areaGradient: false, legend: 'none',
+      // 图例:两条线**不标就分不出谁是谁** ✗ ⇒ 补上(标题基线那一行,同族其它变体都在那儿 ✓)
+      areaGradient: false, legend: 'top-right',
       num: 'none',
     },
   }),
@@ -70,7 +72,8 @@ export const LINE_VARIANTS: Variant[] = [
       canvas: 'plain',
       grid: 'dashed', gridDash: '4 7', baseline: 'dots',
       points: 'none', lineWidth: 2, smooth: false, dashSecondary: true,
-      areaGradient: false, legend: 'none',
+      // 图例:黑白两条(一条虚线)不标就分不出谁是谁 ✗ ⇒ 补上 ✓
+      areaGradient: false, legend: 'top-right',
       num: 'none',
     },
   }),
@@ -102,7 +105,7 @@ export const LINE_VARIANTS: Variant[] = [
   ...SKINS.map((s) => {
     const extra: Partial<Rules> =
       s.family === 'wabi-sabi' ? { endLabels: true, legend: 'none' }
-      : s.family === 'primer' ? { lineWidth: 2, points: 'none', legend: 'top-left' }
+      : s.family === 'primer' ? { lineWidth: 2, points: 'none' }
       : {};
     return makeVariant({ ...s, rules: { ...s.rules, ...extra } });
   }),

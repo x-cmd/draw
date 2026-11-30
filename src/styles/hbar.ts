@@ -48,7 +48,7 @@ export const HBAR_VARIANTS: Variant[] = [
       canvas: 'plain',
       hbarMode: 'diverging',
       grid: 'none', baseline: 'none',
-      legend: 'top-left', legendShape: 'circle',
+      legend: 'top-right', legendShape: 'circle',
       num: 'none',
     },
   }),

@@ -3,6 +3,7 @@ import type { ChartSpec, Datum } from '../specs/index.js';
 import { card, TAB } from '../theme.js';
 import { colorRef, editorialTitle, esc, fmtFull, fmtNum, grayVar, LabelPlacer, r2, subtitleBlock, sVar, svgDoc, textW, titleBlock, trunc, type RenderOpts } from './svg.js';
 import { radialFit } from './measure.js';
+import { BASELINE } from '../styles/baseline.js';
 
 const MAX_SLICES = 9; // 8 个分类 + "Other"
 
@@ -350,8 +351,10 @@ export function renderPie(spec: ChartSpec, o: RenderOpts): string {
   }
 
   // 环心(total:market-mono/revenue)
+  // 字号**固定**(BASELINE.centerValue)—— 原来按半径算 ⇒ 同一族里两张图
+  // (环的大小不一样)那个数字一个大一号 ⇒ 看着不像一张图 ✗
   if (r > 0 && rules.pieCenter === 'total') {
-    const fs = Math.min(34, Math.max(18, r * 0.42));
+    const fs = BASELINE.centerValue;
     parts.push(`<text x="${r2(cx)}" y="${r2(cy + fs * 0.26)}" text-anchor="middle" font-size="${r2(fs)}" font-weight="600" letter-spacing="-0.03em" fill="var(--d-ink)" style="${TAB}">${fmtFull(total)}</text>`);
     if (spec.unit) {
       parts.push(`<text x="${r2(cx)}" y="${r2(cy + fs * 0.26 + 18)}" text-anchor="middle" font-size="11" fill="var(--d-muted)">${esc(trunc(spec.unit, 18))}</text>`);
