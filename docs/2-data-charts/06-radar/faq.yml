@@ -4,16 +4,67 @@ data:
   - name:
       en: radar chart
       cn: 雷达图
+      cs: paprskový graf
+      de: Netzdiagramm
+      es: gráfico de radar
+      fr: diagramme radar
+      id: diagram radar
+      it: grafico radar
+      ja: レーダーチャート
+      ko: 방사형 차트
+      pl: wykres radarowy
+      pt-br: gráfico de radar
+      pt-pt: gráfico de radar
+      ro: diagramă radar
+      ru: лепестковая диаграмма
+      th: แผนภูมิเรดาร์
+      tr: radar grafik
+      uk: пелюсткова діаграма
+      vi: biểu đồ radar
     qa:
       - id: dimensions
         question:
           en: "How many dimensions should a radar chart have?"
           cn: "雷达图放几个维度合适?"
+          cs: "Kolik rozměrů má mít paprskový graf?"
+          de: "Wie viele Dimensionen soll ein Netzdiagramm haben?"
+          es: "¿Cuántas dimensiones debe tener un gráfico de radar?"
+          fr: "Combien de dimensions pour un diagramme radar ?"
+          id: "Diagram radar sebaiknya punya berapa dimensi?"
+          it: "Quante dimensioni deve avere un grafico radar?"
+          ja: "レーダーチャートの次元はいくつがよいですか?"
+          ko: "방사형 차트는 차원을 몇 개로 하는 게 좋나요?"
+          pl: "Ile wymiarów powinien mieć wykres radarowy?"
+          pt-br: "Quantas dimensões um gráfico de radar deve ter?"
+          pt-pt: "Quantas dimensões deve ter um gráfico de radar?"
+          ro: "Câte dimensiuni trebuie să aibă o diagramă radar?"
+          ru: "Сколько измерений должно быть у лепестковой диаграммы?"
+          th: "แผนภูมิเรดาร์ควรมีกี่มิติ?"
+          tr: "Bir radar grafiğinde kaç boyut olmalı?"
+          uk: "Скільки вимірів має мати пелюсткова діаграма?"
+          vi: "Biểu đồ radar nên có bao nhiêu chiều?"
         answer:
           en: >
             Three to seven. Below three the shape says nothing; above seven it turns into a spiderweb.
           cn: >
             三到七个。少于三个形状说明不了什么,多于七个就成了一张蛛网。
+          cs: "Tři až sedm. Pod tři tvar nic neřekne; nad sedm se z toho stane pavučina."
+          de: "Drei bis sieben. Unter drei sagt die Form nichts; über sieben wird es ein Spinnennetz."
+          es: "De tres a siete. Por debajo de tres la forma no dice nada; por encima de siete se vuelve una telaraña."
+          fr: "De trois à sept. En dessous de trois la forme ne dit rien ; au-dessus de sept cela devient une toile d'araignée."
+          id: "Tiga sampai tujuh. Di bawah tiga bentuknya tidak berkata apa-apa; di atas tujuh menjadi jaring laba-laba."
+          it: "Da tre a sette. Sotto tre la forma non dice nulla; sopra sette diventa una ragnatela."
+          ja: "三つから七つです。三つ未満では形が何も語らず、七つを超えると蜘蛛の巣になります。"
+          ko: "셋에서 일곱입니다. 셋보다 적으면 형태가 아무것도 말해주지 않고, 일곱을 넘으면 거미줄이 됩니다."
+          pl: "Od trzech do siedmiu. Poniżej trzech kształt nic nie mówi; powyżej siedmiu robi się pajęczyna."
+          pt-br: "De três a sete. Abaixo de três a forma não diz nada; acima de sete vira uma teia de aranha."
+          pt-pt: "De três a sete. Abaixo de três a forma não diz nada; acima de sete transforma-se numa teia de aranha."
+          ro: "De la trei la șapte. Sub trei forma nu spune nimic; peste șapte devine o pânză de păianjen."
+          ru: "От трёх до семи. Меньше трёх форма ничего не говорит; больше семи получается паутина."
+          th: "สามถึงเจ็ด น้อยกว่าสามรูปทรงไม่บอกอะไร มากกว่าเจ็ดกลายเป็นใยแมงมุม"
+          tr: "Üç ile yedi. Üçün altında biçim bir şey söylemez; yedinin üstü örümcek ağına döner."
+          uk: "Від трьох до семи. Менше за три форма нічого не каже; більше за сім виходить павутина."
+          vi: "Từ ba đến bảy. Dưới ba hình không nói được gì; trên bảy thì thành mạng nhện."
         confidence: 9
         reference:
           - docs/2-data-charts/06-radar/en.md
@@ -22,11 +73,45 @@ data:
         question:
           en: "Why does my radar look distorted?"
           cn: "为什么我的雷达图是歪的?"
+          cs: "Proč je můj paprskový graf zkreslený?"
+          de: "Warum sieht mein Netzdiagramm verzerrt aus?"
+          es: "¿Por qué mi gráfico de radar se ve deformado?"
+          fr: "Pourquoi mon diagramme radar a-t-il l'air déformé ?"
+          id: "Mengapa diagram radar saya terlihat melenceng?"
+          it: "Perché il mio grafico radar appare distorto?"
+          ja: "レーダーチャートがゆがんで見えるのはなぜですか?"
+          ko: "방사형 차트가 찌그러져 보이는 이유는?"
+          pl: "Dlaczego mój wykres radarowy wygląda na zniekształcony?"
+          pt-br: "Por que meu gráfico de radar parece distorcido?"
+          pt-pt: "Porque é que o meu gráfico de radar parece distorcido?"
+          ro: "De ce diagrama mea radar arată distorsionat?"
+          ru: "Почему лепестковая диаграмма выглядит искажённой?"
+          th: "ทำไมแผนภูมิเรดาร์ของฉันถึงดูเพี้ยน?"
+          tr: "Radar grafiğim neden çarpık görünüyor?"
+          uk: "Чому пелюсткова діаграма виглядає спотвореною?"
+          vi: "Vì sao biểu đồ radar của tôi trông méo?"
         answer:
           en: >
             Every dimension must use the same value range. Mixing 0-100 and 0-10 scales makes the comparison meaningless.
           cn: >
             每个维度必须用同一套数值范围。把 0-100 和 0-10 混在一起,对比就没有意义了。
+          cs: "Každý rozměr musí používat stejný rozsah hodnot. Míchání stupnic 0-100 a 0-10 dělá srovnání bezvýznamným."
+          de: "Jede Dimension muss denselben Wertebereich nutzen. Die Skalen 0-100 und 0-10 zu mischen macht den Vergleich bedeutungslos."
+          es: "Cada dimensión debe usar el mismo rango de valores. Mezclar escalas 0-100 y 0-10 deja la comparación sin sentido."
+          fr: "Chaque dimension doit utiliser la même plage de valeurs. Mélanger les échelles 0-100 et 0-10 rend la comparaison sans objet."
+          id: "Setiap dimensi harus memakai rentang nilai yang sama. Mencampur skala 0-100 dan 0-10 membuat perbandingan tidak berarti."
+          it: "Ogni dimensione deve usare lo stesso intervallo di valori. Mescolare le scale 0-100 e 0-10 rende il confronto privo di senso."
+          ja: "すべての次元は同じ値の範囲を使わなければなりません。0-100 と 0-10 を混ぜると比較は意味を失います。"
+          ko: "모든 차원은 같은 값 범위를 써야 합니다. 0-100 과 0-10 눈금을 섞으면 비교가 무의미해집니다."
+          pl: "Każdy wymiar musi używać tego samego zakresu wartości. Mieszanie skal 0-100 i 0-10 odbiera porównaniu sens."
+          pt-br: "Cada dimensão precisa usar a mesma faixa de valores. Misturar escalas 0-100 e 0-10 torna a comparação sem sentido."
+          pt-pt: "Cada dimensão tem de usar o mesmo intervalo de valores. Misturar escalas 0-100 e 0-10 torna a comparação sem sentido."
+          ro: "Fiecare dimensiune trebuie să folosească același interval de valori. Amestecul scalelor 0-100 și 0-10 face comparația fără sens."
+          ru: "Каждое измерение должно использовать один диапазон значений. Смешение шкал 0-100 и 0-10 лишает сравнение смысла."
+          th: "ทุกมิติต้องใช้ช่วงค่าเดียวกัน ปนสเกล 0-100 กับ 0-10 ทำให้การเทียบไร้ความหมาย"
+          tr: "Her boyut aynı değer aralığını kullanmalıdır. 0-100 ile 0-10 ölçeklerini karıştırmak karşılaştırmayı anlamsız kılar."
+          uk: "Кожен вимір має використовувати той самий діапазон значень. Змішування шкал 0-100 і 0-10 позбавляє порівняння сенсу."
+          vi: "Mỗi chiều phải dùng cùng một khoảng giá trị. Trộn thang 0-100 với 0-10 khiến so sánh vô nghĩa."
         confidence: 9
         reference:
           - docs/2-data-charts/06-radar/en.md

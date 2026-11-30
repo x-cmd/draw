@@ -4,11 +4,45 @@ data:
   - name:
       en: Ladder and butterfly ladder
       cn: 天梯图与双翼天梯图
+      cs: "Žebříček a motýlí žebříček"
+      de: "Leiter und Schmetterlingsleiter"
+      es: "Escalera y escalera mariposa"
+      fr: "Échelle et échelle papillon"
+      id: "Tangga dan tangga kupu-kupu"
+      it: "Scala e scala a farfalla"
+      ja: "ラダーとバタフライラダー"
+      ko: "래더와 버터플라이 래더"
+      pl: "Drabinka i drabinka motylkowa"
+      pt-br: "Escada e escada borboleta"
+      pt-pt: "Escada e escada em borboleta"
+      ro: "Scară și scară fluture"
+      ru: "Лестница и лестница-бабочка"
+      th: "บันไดและบันไดผีเสื้อ"
+      tr: "Merdiven ve kelebek merdiven"
+      uk: "Драбина і драбина-метелик"
+      vi: "Thang và thang cánh bướm"
     qa:
       - id: difference
         question:
           en: "How is the butterfly ladder different from the butterfly chart?"
           cn: "双翼天梯图跟双翼条形图差在哪?"
+          cs: "Čím se motýlí žebříček liší od grafu butterfly?"
+          de: "Wie unterscheidet sich die Schmetterlingsleiter vom Schmetterlingsdiagramm?"
+          es: "¿En qué se diferencia la escalera mariposa del gráfico butterfly?"
+          fr: "En quoi l'échelle papillon diffère-t-elle du graphique butterfly ?"
+          id: "Apa beda tangga kupu-kupu dengan grafik butterfly?"
+          it: "In che cosa la scala a farfalla differisce dal grafico butterfly?"
+          ja: "バタフライラダーはバタフライ図とどこが違いますか?"
+          ko: "버터플라이 래더는 버터플라이 차트와 어떻게 다릅니까?"
+          pl: "Czym drabinka motylkowa różni się od wykresu butterfly?"
+          pt-br: "Em que a escada borboleta difere do gráfico butterfly?"
+          pt-pt: "Em que é que a escada em borboleta difere do gráfico butterfly?"
+          ro: "Prin ce diferă scara fluture de graficul butterfly?"
+          ru: "Чем лестница-бабочка отличается от диаграммы butterfly?"
+          th: "บันไดผีเสื้อต่างจากแผนภูมิ butterfly อย่างไร?"
+          tr: "Kelebek merdiven, butterfly grafiğinden nasıl ayrılır?"
+          uk: "Чим драбина-метелик відрізняється від діаграми butterfly?"
+          vi: "Thang cánh bướm khác biểu đồ butterfly ở điểm nào?"
         answer:
           en: >
             Butterfly is a general two-series chart — population pyramids, "on vs off" by age — and its two
@@ -18,6 +52,85 @@ data:
           cn: >
             双翼条形图是通用双系列图(人口金字塔、「开了 vs 关了」的按龄分布),两侧**共用一套**行标签。
             天梯图要的是一行两个型号(左边 N 卡、右边 A 卡),还要能分档 —— 那是另一套语义、另一套读法。
+          cs: >
+            Butterfly je obecný graf se dvěma řadami — populační pyramidy, „zapnuto proti vypnuto“
+            podle věku — a obě strany sdílejí jednu sadu popisků řádků. Žebříček potřebuje dva
+            modely na řádek (karta NVIDIA vlevo, karta AMD vpravo) a třídy, což je jiná sémantika a
+            jiný způsob čtení.
+          de: >
+            Butterfly ist ein allgemeines Diagramm mit zwei Reihen — Bevölkerungspyramiden, „an
+            gegen aus“ nach Alter — und beide Seiten teilen sich einen Satz Zeilenbeschriftungen.
+            Eine Leiter braucht zwei Modelle je Zeile (die NVIDIA-Karte links, die AMD-Karte rechts)
+            und Stufen, und das ist eine andere Semantik und eine andere Art zu lesen.
+          es: >
+            Butterfly es un gráfico general de dos series — pirámides de población, «encendido
+            contra apagado» por edad — y los dos lados comparten un solo conjunto de etiquetas de
+            fila. Una escalera necesita dos modelos por fila (la tarjeta NVIDIA a la izquierda, la
+            tarjeta AMD a la derecha) y niveles, y eso es otra semántica y otra forma de leer.
+          fr: >
+            Butterfly est un graphique général à deux séries — pyramides des âges, « allumé contre
+            éteint » par âge — et ses deux côtés partagent un seul jeu d'étiquettes de ligne. Une
+            échelle exige deux modèles par ligne (la carte NVIDIA à gauche, la carte AMD à droite)
+            et des paliers, ce qui est une autre sémantique et une autre lecture.
+          id: >
+            Butterfly adalah grafik dua seri yang umum — piramida penduduk, «nyala lawan mati»
+            menurut umur — dan kedua sisinya berbagi satu set label baris. Tangga butuh dua model
+            per baris (kartu NVIDIA di kiri, kartu AMD di kanan) plus tingkat, dan itu semantik lain
+            serta cara baca lain.
+          it: >
+            Butterfly è un grafico generale a due serie — piramidi della popolazione, «acceso contro
+            spento» per età — e i due lati condividono un solo insieme di etichette di riga. Una
+            scala ha bisogno di due modelli per riga (la scheda NVIDIA a sinistra, la scheda AMD a
+            destra) e di livelli, ed è un'altra semantica e un altro modo di leggere.
+          ja: >
+            butterfly は汎用の二系列図です。人口ピラミッドや、年齢ごとの「オン対オフ」で、両側は行ラベルを一組共有します。ラダーが要るのは一行に二つの型番（左が NVIDIA
+            のカード、右が AMD のカード）と段で、意味も読み方も別です。
+          ko: >
+            butterfly 는 일반적인 두 계열 차트입니다. 인구 피라미드, 나이별 「켜짐 대 꺼짐」이고, 양쪽은 행 라벨 한 벌을 공유합니다. 래더가 필요한 것은 한
+            줄에 모델 둘(왼쪽 NVIDIA 카드, 오른쪽 AMD 카드)과 등급이며, 뜻도 읽는 법도 다릅니다.
+          pl: >
+            Butterfly to ogólny wykres o dwóch seriach — piramidy ludności, „włączone przeciw
+            wyłączonemu” według wieku — a obie strony dzielą jeden zestaw etykiet wierszy. Drabinka
+            potrzebuje dwóch modeli w wierszu (karta NVIDIA po lewej, karta AMD po prawej) i stopni,
+            a to inna semantyka i inny sposób czytania.
+          pt-br: >
+            Butterfly é um gráfico geral de duas séries — pirâmides populacionais, «ligado contra
+            desligado» por idade — e os dois lados compartilham um só conjunto de rótulos de linha.
+            A escada precisa de dois modelos por linha (a placa NVIDIA à esquerda, a placa AMD à
+            direita) e de faixas, e isso é outra semântica e outro jeito de ler.
+          pt-pt: >
+            O butterfly é um gráfico geral de duas séries — pirâmides populacionais, «ligado contra
+            desligado» por idade — e os dois lados partilham um único conjunto de etiquetas de
+            linha. A escada precisa de dois modelos por linha (a placa NVIDIA à esquerda, a placa
+            AMD à direita) e de patamares, e isso é outra semântica e outra forma de ler.
+          ro: >
+            Butterfly este o diagramă generală cu două serii — piramide ale populației, «pornit
+            contra oprit» după vârstă — iar cele două laturi împart un singur set de etichete de
+            rând. O scară are nevoie de două modele pe rând (placa NVIDIA la stânga, placa AMD la
+            dreapta) și de trepte, iar asta este altă semantică și alt fel de a citi.
+          ru: >
+            Butterfly — это общая диаграмма из двух рядов: пирамиды населения, «включено против
+            выключено» по возрасту, и обе стороны делят один набор подписей строк. Лестнице нужны
+            две модели в строке (карта NVIDIA слева, карта AMD справа) и ступени, а это другая
+            семантика и другой способ чтения.
+          th: >
+            butterfly เป็นแผนภูมิสองชุดแบบทั่วไป คือพีระมิดประชากร และ「เปิดเทียบปิด」ตามอายุ
+            ทั้งสองข้างใช้ป้ายแถวชุดเดียวกัน บันไดต้องการสองรุ่นต่อแถว (การ์ด NVIDIA ทางซ้าย การ์ด
+            AMD ทางขวา) และชั้น ซึ่งเป็นความหมายอีกชุดและวิธีอ่านอีกแบบ
+          tr: >
+            Butterfly genel bir iki serili grafiktir — nüfus piramitleri, yaşa göre «açık karşı
+            kapalı» — ve iki yan bir satır etiketi kümesini paylaşır. Merdiven satır başına iki
+            model ister (solda NVIDIA kartı, sağda AMD kartı) ve basamaklar, bu da başka bir anlam
+            ve başka bir okuma biçimidir.
+          uk: >
+            Butterfly — це загальна діаграма з двох рядів: піраміди населення, «увімкнено проти
+            вимкнено» за віком, і обидва боки ділять один набір підписів рядків. Драбині потрібні
+            дві моделі в рядку (картка NVIDIA ліворуч, картка AMD праворуч) і щаблі, а це інша
+            семантика й інший спосіб читання.
+          vi: >
+            Butterfly là biểu đồ hai chuỗi dùng chung — tháp dân số, «bật với tắt» theo tuổi — và
+            hai bên dùng chung một bộ nhãn dòng. Thang cần hai mẫu mỗi dòng (thẻ NVIDIA bên trái,
+            thẻ AMD bên phải) và bậc, đó là một nghĩa khác và một cách đọc khác.
         confidence: 9
         reference:
           - docs/2-data-charts/13-ladder/en.md
@@ -26,6 +139,23 @@ data:
         question:
           en: "What does match= do?"
           cn: "match= 是干什么的?"
+          cs: "Co dělá match=?"
+          de: "Was macht match=?"
+          es: "¿Qué hace match=?"
+          fr: "Que fait match= ?"
+          id: "Apa yang dilakukan match=?"
+          it: "Che cosa fa match=?"
+          ja: "match= は何をしますか?"
+          ko: "match= 는 무엇을 합니까?"
+          pl: "Co robi match=?"
+          pt-br: "O que match= faz?"
+          pt-pt: "O que faz o match=?"
+          ro: "Ce face match=?"
+          ru: "Что делает match=?"
+          th: "match= ทำอะไร?"
+          tr: "match= ne yapar?"
+          uk: "Що робить match=?"
+          vi: "match= làm gì?"
         answer:
           en: >
             The cards of both wings form one ladder, sorted overall. `rank` (the default) is fully offset:
@@ -36,6 +166,103 @@ data:
             两翼的卡合成一条梯子,整体按强弱排。`rank`(缺省)是完全错位:谁强谁在前,
             每一行只有一张卡,在它自己那一侧;`value` 把值相近的卡排在同一行,回答的是
             「这两张差不多,谁快一点」。rank 那种排法下两翼共用一把标尺,跨翼的长度才能比。
+          cs: >
+            Karty obou křídel tvoří jeden žebříček, seřazený celkově. `rank` (výchozí) je úplně
+            přesazený: nejsilnější první a každý řádek drží jedinou kartu na své straně. `value`
+            dává karty s blízkými hodnotami na stejný řádek a odpovídá na „tyhle dvě jsou skoro
+            stejné, která je rychlejší?“. V režimu `rank` obě křídla sdílejí jednu stupnici, takže
+            se délky dají srovnávat napříč.
+          de: >
+            Die Karten beider Flügel bilden eine Leiter, insgesamt sortiert. `rank` (die Vorgabe)
+            ist voll versetzt: der Stärkste zuerst, und jede Zeile hält eine einzige Karte auf ihrer
+            eigenen Seite. `value` legt Karten mit nahen Werten in dieselbe Zeile und beantwortet
+            „diese beiden sind ungefähr gleich, welche ist schneller?“. Im Modus `rank` teilen sich
+            die Flügel eine Skala, sodass die Längen über sie hinweg vergleichbar sind.
+          es: >
+            Las tarjetas de las dos alas forman una escalera, ordenada en conjunto. `rank` (el
+            predeterminado) está del todo desfasado: el más fuerte primero, y cada fila sostiene una
+            sola tarjeta en su propio lado. `value` pone en la misma fila las tarjetas de valores
+            cercanos, y responde «estas dos están casi igual, ¿cuál es más rápida?». En el modo
+            `rank` las dos alas comparten una escala, así que las longitudes se comparan de un ala a
+            la otra.
+          fr: >
+            Les cartes des deux ailes forment une échelle, triée dans l'ensemble. `rank` (la valeur
+            par défaut) est entièrement décalé : le plus fort d'abord, et chaque ligne ne tient
+            qu'une carte, sur son propre côté. `value` place sur la même ligne les cartes aux
+            valeurs proches, ce qui répond à « ces deux-là sont à peu près égales, laquelle est la
+            plus rapide ? ». En mode `rank` les deux ailes partagent une échelle, donc les longueurs
+            se comparent de l'une à l'autre.
+          id: >
+            Kartu kedua sayap membentuk satu tangga, diurutkan secara keseluruhan. `rank` (bawaan)
+            sepenuhnya bergeser: yang terkuat di depan, dan tiap baris memegang satu kartu di
+            sisinya sendiri. `value` menaruh kartu yang nilainya dekat pada baris yang sama,
+            menjawab «dua ini hampir sama, mana yang lebih cepat?». Dalam mode `rank` kedua sayap
+            berbagi satu skala, jadi panjangnya bisa dibandingkan antar sayap.
+          it: >
+            Le schede delle due ali formano una scala, ordinata nell'insieme. `rank` (il
+            predefinito) è del tutto sfalsato: il più forte per primo, e ogni riga tiene una sola
+            scheda, sul proprio lato. `value` mette sulla stessa riga le schede dai valori vicini, e
+            risponde a «queste due sono quasi uguali, quale è più veloce?». In modalità `rank` le
+            due ali condividono una scala, quindi le lunghezze si confrontano dall'una all'altra.
+          ja: >
+            両翼のカードは一つの梯子になり、全体で強さ順に並びます。`rank`（既定）は完全にずらします。強い者が先で、一行には自分の側のカードが一枚だけです。`value`
+            は値が近いカードを同じ行に置き、「この二枚はほぼ同じ、どちらが速いか」に答えます。`rank` では両翼が一つの目盛りを共有するので、翼をまたいで長さを比べられます。
+          ko: >
+            두 날개의 카드는 하나의 사다리가 되어 전체로 세기에 따라 정렬됩니다. `rank`(기본)는 완전히 어긋납니다. 센 것이 앞이고, 각 줄은 자기 쪽에 카드
+            하나만 둡니다. `value` 는 값이 가까운 카드를 같은 줄에 두어 「이 둘은 거의 같다, 어느 쪽이 더 빠른가」에 답합니다. `rank` 에서는 두 날개가
+            눈금 하나를 공유하므로 날개 사이로 길이를 견줄 수 있습니다.
+          pl: >
+            Karty obu skrzydeł tworzą jedną drabinkę, sortowaną łącznie. `rank` (domyślnie) jest w
+            pełni przesunięty: najsilniejszy pierwszy, a każdy wiersz trzyma jedną kartę po swojej
+            stronie. `value` kładzie karty o bliskich wartościach w tym samym wierszu i odpowiada na
+            „te dwie są prawie równe, która jest szybsza?”. W trybie `rank` oba skrzydła dzielą
+            jedną skalę, więc długości da się porównać między nimi.
+          pt-br: >
+            As placas das duas asas formam uma escada, ordenada no conjunto. `rank` (o padrão) é
+            totalmente deslocado: o mais forte primeiro, e cada linha segura uma só placa no próprio
+            lado. `value` põe na mesma linha as placas de valores próximos, e responde «essas duas
+            estão empatadas, qual é mais rápida?». No modo `rank` as duas asas compartilham uma
+            escala, então os comprimentos se comparam de uma asa à outra.
+          pt-pt: >
+            As placas das duas asas formam uma escada, ordenada no conjunto. `rank` (a predefinição)
+            é totalmente desfasado: o mais forte primeiro, e cada linha segura uma só placa no
+            respetivo lado. `value` coloca na mesma linha as placas de valores próximos, e responde
+            «estas duas estão empatadas, qual é a mais rápida?». No modo `rank` as duas asas
+            partilham uma escala, pelo que os comprimentos se comparam de uma asa à outra.
+          ro: >
+            Cardurile ambelor aripi formează o singură scară, sortată în ansamblu. `rank`
+            (implicitul) este pe deplin decalat: cel mai puternic întâi, iar fiecare rând ține un
+            singur card, pe latura lui. `value` pune pe același rând cardurile cu valori apropiate
+            și răspunde la «aceste două sunt cam egale, care este mai rapidă?». În modul `rank` cele
+            două aripi împart o singură scală, deci lungimile se compară între ele.
+          ru: >
+            Карты обоих крыльев образуют одну лестницу, отсортированную в целом. `rank` (по
+            умолчанию) полностью смещён: сильнейший первый, и в каждой строке одна карта на своей
+            стороне. `value` ставит карты с близкими значениями в одну строку и отвечает на «эти две
+            почти равны, какая быстрее?». В режиме `rank` крылья делят одну шкалу, поэтому длины
+            сравнимы между крыльями.
+          th: >
+            การ์ดของสองปีกประกอบเป็นบันไดเส้นเดียว เรียงตามกำลังทั้งก้อน `rank` (ค่าเริ่มต้น)
+            เหลื่อมทั้งหมด ผู้ที่แรงกว่ามาก่อน และแต่ละแถวมีการ์ดใบเดียวที่ฝั่งของมัน `value`
+            วางการ์ดที่ค่าใกล้กันไว้แถวเดียวกัน เพื่อตอบว่า「สองใบนี้พอๆ กัน ใบไหนเร็วกว่า」 ในโหมด
+            `rank` สองปีกใช้สเกลเดียวกัน จึงเทียบความยาวข้ามปีกได้
+          tr: >
+            İki kanadın kartları tek bir merdiven olur, bütün olarak sıralanır. `rank` (varsayılan)
+            tam kaydırılmıştır: en güçlü önde, her satır kendi yanında tek bir kart tutar. `value`
+            değeri yakın kartları aynı satıra koyar ve «bu ikisi hemen hemen eşit, hangisi daha
+            hızlı?» sorusuna yanıt verir. `rank` kipinde iki kanat bir ölçeği paylaşır, böylece
+            uzunluklar kanatlar arasında karşılaştırılır.
+          uk: >
+            Картки обох крил утворюють одну драбину, впорядковану в цілому. `rank` (типово) повністю
+            зсунутий: найсильніший перший, і в кожному рядку одна картка на своєму боці. `value`
+            ставить картки з близькими значеннями в один рядок і відповідає на «ці дві майже рівні,
+            яка швидша?». У режимі `rank` крила ділять одну шкалу, тож довжини порівнюються між
+            крилами.
+          vi: >
+            Thẻ của hai cánh hợp thành một thang, sắp cả khối. `rank` (mặc định) lệch hẳn: mạnh nhất
+            đứng trước, mỗi dòng chỉ giữ một thẻ ở phía của nó. `value` đặt các thẻ có giá trị gần
+            nhau trên cùng một dòng, trả lời «hai thẻ này xấp xỉ nhau, thẻ nào nhanh hơn?». Ở chế độ
+            `rank` hai cánh dùng chung một thước, nên độ dài so được từ cánh này sang cánh kia.
         confidence: 9
         reference:
           - docs/2-data-charts/13-ladder/en.md
@@ -44,6 +271,23 @@ data:
         question:
           en: "Can the data live in a file?"
           cn: "数据可以放在文件里吗?"
+          cs: "Mohou data žít v souboru?"
+          de: "Können die Daten in einer Datei leben?"
+          es: "¿Los datos pueden vivir en un archivo?"
+          fr: "Les données peuvent-elles vivre dans un fichier ?"
+          id: "Bisakah data tinggal di sebuah berkas?"
+          it: "I dati possono stare in un file?"
+          ja: "データはファイルに置けますか?"
+          ko: "데이터를 파일에 둘 수 있습니까?"
+          pl: "Czy dane mogą żyć w pliku?"
+          pt-br: "Os dados podem ficar num arquivo?"
+          pt-pt: "Os dados podem residir num ficheiro?"
+          ro: "Datele pot sta într-un fișier?"
+          ru: "Могут ли данные лежать в файле?"
+          th: "ข้อมูลอยู่ในไฟล์ได้ไหม?"
+          tr: "Veri bir dosyada durabilir mi?"
+          uk: "Чи можуть дані лежати у файлі?"
+          vi: "Dữ liệu có thể nằm trong tệp không?"
         answer:
           en: >
             Yes — `src=<url>` fetches the spec from a JSON file and renders it. A ladder can have a
@@ -53,6 +297,88 @@ data:
           cn: >
             可以 —— `src=<url>` 去取那个 JSON 文件再画。天梯图会有上千行,URL 装不下(浏览器几千字符、
             代理几 KB 都有上限)。github blob 链接自动转 raw;回环和私网地址不取;上限 1MB。
+          cs: >
+            Ano — `src=<url>` stáhne specifikaci ze souboru JSON a vykreslí ji. Žebříček může mít
+            tisíc řádků, což je daleko za tím, co má URL unést (prohlížeče končí u pár tisíc znaků,
+            proxy u pár KB). Odkazy GitHub blob se samy převedou na raw; adresy loopback a soukromé
+            adresy se odmítnou; strop je 1MB.
+          de: >
+            Ja — `src=<url>` holt die Spezifikation aus einer JSON-Datei und zeichnet sie. Eine
+            Leiter kann tausend Zeilen haben, weit mehr, als eine URL tragen sollte (Browser enden
+            bei ein paar tausend Zeichen, Proxys bei ein paar KB). GitHub-Blob-Links werden
+            automatisch zu raw; Loopback- und private Adressen werden abgelehnt; höchstens 1MB.
+          es: >
+            Sí — `src=<url>` trae la especificación de un archivo JSON y la dibuja. Una escalera
+            puede tener mil filas, mucho más de lo que una URL debe cargar (los navegadores cortan
+            en unos miles de caracteres, los proxies en unos KB). Los enlaces blob de GitHub se
+            convierten a raw solos; las direcciones de loopback y las privadas se rechazan; el
+            máximo es 1MB.
+          fr: >
+            Oui — `src=<url>` va chercher la spécification dans un fichier JSON et la dessine. Une
+            échelle peut avoir un millier de lignes, bien au-delà de ce qu'une URL doit porter (les
+            navigateurs plafonnent à quelques milliers de caractères, les proxys à quelques KB). Les
+            liens blob de GitHub sont convertis en raw tout seuls ; les adresses loopback et privées
+            sont refusées ; maximum 1MB.
+          id: >
+            Bisa — `src=<url>` mengambil spesifikasi dari berkas JSON lalu menggambarkannya. Sebuah
+            tangga bisa punya seribu baris, jauh melewati yang semestinya dibawa URL (peramban
+            mentok di beberapa ribu karakter, proksi di beberapa KB). Tautan blob GitHub diubah
+            menjadi raw sendiri; alamat loopback dan alamat privat ditolak; paling banyak 1MB.
+          it: >
+            Sì — `src=<url>` preleva la specifica da un file JSON e la disegna. Una scala può avere
+            un migliaio di righe, molto oltre ciò che un URL dovrebbe portare (i browser si fermano
+            a qualche migliaio di caratteri, i proxy a qualche KB). I link blob di GitHub diventano
+            raw da soli; gli indirizzi di loopback e quelli privati sono rifiutati; al massimo 1MB.
+          ja: >
+            置けます。`src=<url>` が JSON ファイルから仕様を取り、描きます。ラダーは千行になり得て、URL が担う量を大きく超えます（ブラウザは数千文字、プロキシは数
+            KB で切れます）。GitHub の blob リンクは自動で raw になり、ループバックと私設アドレスは拒み、上限は 1MB です。
+          ko: >
+            됩니다. `src=<url>` 가 JSON 파일에서 사양을 가져와 그립니다. 래더는 천 줄이 될 수 있어 URL 이 실을 양을 한참 넘습니다(브라우저는 수천
+            자, 프록시는 수 KB 에서 잘립니다). GitHub blob 링크는 알아서 raw 가 되고, 루프백과 사설 주소는 거부되며, 한도는 1MB 입니다.
+          pl: >
+            Tak — `src=<url>` pobiera specyfikację z pliku JSON i ją rysuje. Drabinka może mieć
+            tysiąc wierszy, znacznie więcej, niż URL powinien nieść (przeglądarki kończą na kilku
+            tysiącach znaków, proxy na kilku KB). Linki blob z GitHub same stają się raw; adresy
+            loopback i prywatne są odrzucane; maksimum to 1MB.
+          pt-br: >
+            Sim — `src=<url>` busca a especificação num arquivo JSON e a desenha. Uma escada pode
+            ter mil linhas, bem além do que uma URL deve carregar (os navegadores cortam em alguns
+            milhares de caracteres, os proxies em alguns KB). Links blob do GitHub viram raw
+            sozinhos; endereços de loopback e privados são recusados; o máximo é 1MB.
+          pt-pt: >
+            Sim — `src=<url>` obtém a especificação de um ficheiro JSON e desenha-a. Uma escada pode
+            ter mil linhas, muito para além do que um URL deve transportar (os navegadores
+            limitam-se a uns milhares de caracteres, os proxies a uns KB). As ligações blob do
+            GitHub passam a raw por si; os endereços de loopback e os privados são recusados; o
+            máximo é 1MB.
+          ro: >
+            Da — `src=<url>` aduce specificația dintr-un fișier JSON și o desenează. O scară poate
+            avea o mie de rânduri, mult peste ce ar trebui să ducă un URL (browserele se opresc la
+            câteva mii de caractere, proxy-urile la câțiva KB). Legăturile blob de pe GitHub devin
+            raw singure; adresele loopback și cele private sunt refuzate; maximul este 1MB.
+          ru: >
+            Да — `src=<url>` забирает спецификацию из файла JSON и рисует её. У лестницы может быть
+            тысяча строк, куда больше, чем стоит класть в URL (браузеры обрывают на нескольких
+            тысячах символов, прокси — на нескольких KB). Ссылки GitHub blob сами становятся raw;
+            адреса loopback и частные отклоняются; предел 1MB.
+          th: >
+            ได้ — `src=<url>` ไปดึงข้อกำหนดจากไฟล์ JSON แล้ววาด บันไดมีได้เป็นพันแถว เกินกว่าที่ URL
+            ควรแบก (เบราว์เซอร์ตัดที่หลักพันอักขระ พร็อกซีที่ไม่กี่ KB) ลิงก์ blob ของ GitHub
+            กลายเป็น raw เอง ที่อยู่ loopback และที่อยู่ส่วนตัวถูกปฏิเสธ สูงสุด 1MB
+          tr: >
+            Evet — `src=<url>` belirtimi bir JSON dosyasından alır ve çizer. Bir merdivende bin
+            satır olabilir; bu, bir URL'nin taşıması gerekenden çok fazladır (tarayıcılar birkaç bin
+            karakterde, vekiller birkaç KB'de keser). GitHub blob bağlantıları kendiliğinden raw
+            olur; loopback ve özel adresler reddedilir; tavan 1MB'dir.
+          uk: >
+            Так — `src=<url>` бере специфікацію з файлу JSON і малює її. У драбини може бути тисяча
+            рядків, значно більше, ніж варто класти в URL (браузери обривають на кількох тисячах
+            символів, проксі — на кількох KB). Посилання GitHub blob самі стають raw; адреси
+            loopback і приватні відхиляються; межа 1MB.
+          vi: >
+            Có — `src=<url>` lấy đặc tả từ tệp JSON rồi vẽ. Một thang có thể có một nghìn dòng, vượt
+            xa phần URL nên mang (trình duyệt cắt ở vài nghìn ký tự, proxy ở vài KB). Liên kết blob
+            trên GitHub tự thành raw; địa chỉ loopback và địa chỉ riêng bị từ chối; tối đa 1MB.
         confidence: 9
         reference:
           - docs/2-data-charts/13-ladder/en.md

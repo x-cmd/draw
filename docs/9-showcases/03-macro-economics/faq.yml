@@ -4,16 +4,106 @@ data:
   - name:
       en: Macro showcase
       cn: 宏观场景
+      cs: Makroukázka
+      de: Makro-Showcase
+      es: Escaparate macro
+      fr: Vitrine macro
+      id: Contoh makro
+      it: Vetrina macro
+      ja: マクロの実例
+      ko: 거시 사례
+      pl: Pokaz makro
+      pt-br: Vitrine macro
+      pt-pt: Montra macro
+      ro: Vitrina macro
+      ru: Макровитрина
+      th: ตัวอย่างมหภาค
+      tr: Makro vitrin
+      uk: Макровітрина
+      vi: Tủ trưng bày vĩ mô
     qa:
       - id: which-chart
         question:
           en: "Trade flows — why not a pie chart?"
           cn: "贸易流向为什么不用饼图?"
+          cs: "Obchodní toky — proč ne koláčový graf?"
+          de: "Handelsströme — warum kein Kreisdiagramm?"
+          es: "Flujos comerciales: ¿por qué no un gráfico de tarta?"
+          fr: "Flux commerciaux — pourquoi pas un camembert ?"
+          id: "Arus perdagangan — mengapa bukan diagram pai?"
+          it: "Flussi commerciali — perché non un grafico a torta?"
+          ja: "貿易の流れに円グラフを使わないのはなぜですか?"
+          ko: "무역 흐름에 원그래프를 쓰지 않는 이유는?"
+          pl: "Przepływy handlowe — dlaczego nie wykres kołowy?"
+          pt-br: "Fluxos de comércio — por que não um gráfico de pizza?"
+          pt-pt: "Fluxos comerciais — porque não um gráfico circular?"
+          ro: "Fluxuri comerciale — de ce nu o diagramă disc?"
+          ru: "Торговые потоки — почему не круговая диаграмма?"
+          th: "กระแสการค้า — ทำไมไม่ใช้แผนภูมิวงกลม?"
+          tr: "Ticaret akışları — neden pasta grafik değil?"
+          uk: "Торговельні потоки — чому не кругова діаграма?"
+          vi: "Dòng thương mại — sao không dùng biểu đồ tròn?"
         answer:
           en: >
             A pie shows shares of one whole. Trade is not one whole — it is several sources feeding several destinations, so the Sankey keeps both ends of every flow visible.
           cn: >
             饼图画的是「一个整体的份额」。贸易不是一个整体,是几个来源流向几个去处,桑基图能把每条流的两头都留住。
+          cs: >
+            Koláč ukazuje podíly jednoho celku. Obchod není jeden celek — několik zdrojů zásobuje
+            několik cílů, takže Sankeyův diagram nechá vidět oba konce každého toku.
+          de: >
+            Ein Kreis zeigt Anteile eines Ganzen. Handel ist kein Ganzes — mehrere Quellen speisen
+            mehrere Ziele, deshalb lässt das Sankey-Diagramm beide Enden jedes Stroms sichtbar.
+          es: >
+            Una tarta muestra partes de un solo todo. El comercio no es un solo todo: varias fuentes
+            alimentan varios destinos, así que el Sankey deja visibles los dos extremos de cada
+            flujo.
+          fr: >
+            Un camembert montre les parts d'un seul tout. Le commerce n'est pas un seul tout :
+            plusieurs sources alimentent plusieurs destinations, donc le Sankey garde visibles les
+            deux bouts de chaque flux.
+          id: >
+            Diagram pai menunjukkan bagian dari satu keseluruhan. Perdagangan bukan satu keseluruhan
+            — beberapa sumber mengalir ke beberapa tujuan, jadi Sankey menjaga kedua ujung setiap
+            arus tetap terlihat.
+          it: >
+            Una torta mostra le quote di un solo intero. Il commercio non è un solo intero: diverse
+            fonti alimentano diverse destinazioni, quindi il Sankey tiene visibili entrambe le
+            estremità di ogni flusso.
+          ja: >
+            円グラフは一つの全体に占める割合を示す。貿易は一つの全体ではなく、複数の供給元が複数の行き先へ流れる。サンキー図なら各流れの両端が残る。
+          ko: >
+            원은 하나의 전체에서 차지하는 몫을 보여 준다. 무역은 하나의 전체가 아니다. 여러 출발지가 여러 도착지로 이어지므로, 생키 그림이 각 흐름의 양쪽을 남긴다.
+          pl: >
+            Koło pokazuje udziały jednej całości. Handel nie jest jedną całością — kilka źródeł
+            zasila kilka celów, więc Sankey zostawia widoczne oba końce każdego przepływu.
+          pt-br: >
+            Uma pizza mostra fatias de um único todo. O comércio não é um único todo — várias
+            origens alimentam vários destinos, então o Sankey deixa visíveis as duas pontas de cada
+            fluxo.
+          pt-pt: >
+            Um gráfico circular mostra partes de um único todo. O comércio não é um único todo:
+            várias origens alimentam vários destinos, pelo que o Sankey mantém visíveis as duas
+            pontas de cada fluxo.
+          ro: >
+            Un disc arată părțile unui singur întreg. Comerțul nu este un singur întreg — mai multe
+            surse alimentează mai multe destinații, așa că Sankey păstrează vizibile ambele capete
+            ale fiecărui flux.
+          ru: >
+            Круг показывает доли одного целого. Торговля — не одно целое: несколько источников
+            питают несколько назначений, поэтому Санкей оставляет видимыми оба конца каждого потока.
+          th: >
+            วงกลมแสดงส่วนของทั้งหมดก้อนเดียว การค้าไม่ใช่ทั้งหมดก้อนเดียว
+            มีหลายต้นทางไหลไปหลายปลายทาง แผนภูมิแซงกีจึงเก็บปลายทั้งสองของแต่ละกระแสไว้ให้เห็น
+          tr: >
+            Pasta, tek bir bütünün paylarını gösterir. Ticaret tek bir bütün değildir: birkaç kaynak
+            birkaç varış yerini besler, bu yüzden Sankey her akışın iki ucunu da görünür bırakır.
+          uk: >
+            Коло показує частки одного цілого. Торгівля — не одне ціле: кілька джерел живлять кілька
+            призначень, тож Санкей лишає видимими обидва кінці кожного потоку.
+          vi: >
+            Biểu đồ tròn cho thấy phần của một tổng thể. Thương mại không phải một tổng thể — nhiều
+            nguồn chảy tới nhiều đích, nên Sankey giữ cả hai đầu của mỗi dòng cho thấy.
         confidence: 9
         reference:
           - docs/9-showcases/03-macro-economics/en.md

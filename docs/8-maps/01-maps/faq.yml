@@ -4,16 +4,102 @@ data:
   - name:
       en: Map
       cn: 地图
+      cs: mapa
+      de: Karte
+      es: mapa
+      fr: carte
+      id: peta
+      it: mappa
+      ja: 地図
+      ko: 지도
+      pl: mapa
+      pt-br: mapa coroplético
+      pt-pt: mapa coropletho
+      ro: hartă
+      ru: карта
+      th: แผนที่
+      tr: harita
+      uk: карта
+      vi: bản đồ
     qa:
       - id: which-regions
         question:
           en: "Which maps are available?"
           cn: "有哪些地图?"
+          cs: "Jaké mapy jsou k dispozici?"
+          de: "Welche Karten gibt es?"
+          es: "¿Qué mapas hay disponibles?"
+          fr: "Quelles cartes sont disponibles ?"
+          id: "Peta apa saja yang tersedia?"
+          it: "Quali mappe sono disponibili?"
+          ja: "どの地図が使えますか?"
+          ko: "어떤 지도를 쓸 수 있나요?"
+          pl: "Jakie mapy są dostępne?"
+          pt-br: "Quais mapas estão disponíveis?"
+          pt-pt: "Que mapas estão disponíveis?"
+          ro: "Ce hărți sunt disponibile?"
+          ru: "Какие карты доступны?"
+          th: "มีแผนที่ใดบ้าง?"
+          tr: "Hangi haritalar var?"
+          uk: "Які карти доступні?"
+          vi: "Có những bản đồ nào?"
         answer:
           en: >
             USA (50 states + DC), CN (provinces), EU (27 countries), JP (47 prefectures), BR, AU, DE, KR. The GeoJSON ships with the service, so `series.map` just names the region.
           cn: >
             美国(50 州 + DC)、中国(各省市)、欧盟(27 国)、日本(47 都道府县)、巴西、澳大利亚、德国、韩国。GeoJSON 随服务分发,`series.map` 直接写区域名就行。
+          cs: >
+            USA (50 států + DC), CN (provincie), EU (27 zemí), JP (47 prefektur), BR, AU, DE, KR.
+            GeoJSON jde se službou, takže `series.map` jen jmenuje oblast.
+          de: >
+            USA (50 Staaten + DC), CN (Provinzen), EU (27 Länder), JP (47 Präfekturen), BR, AU, DE,
+            KR. Das GeoJSON kommt mit dem Dienst, `series.map` nennt also nur die Region.
+          es: >
+            USA (50 estados + DC), CN (provincias), EU (27 países), JP (47 prefecturas), BR, AU, DE,
+            KR. El GeoJSON viaja con el servicio, así que `series.map` solo nombra la región.
+          fr: >
+            USA (50 États + DC), CN (provinces), EU (27 pays), JP (47 préfectures), BR, AU, DE, KR. Le
+            GeoJSON est livré avec le service, donc `series.map` nomme seulement la région.
+          id: >
+            USA (50 negara bagian + DC), CN (provinsi), EU (27 negara), JP (47 prefektur), BR, AU, DE,
+            KR. GeoJSON ikut bersama layanan, jadi `series.map` cukup menamai wilayah.
+          it: >
+            USA (50 stati + DC), CN (province), EU (27 paesi), JP (47 prefetture), BR, AU, DE, KR. Il
+            GeoJSON viaggia con il servizio, quindi `series.map` nomina soltanto la regione.
+          ja: >
+            USA（50 州 + DC）、CN（省）、EU（27 か国）、JP（47 都道府県）、BR、AU、DE、KR。GeoJSON はサービスに同梱なので、`series.map`
+            は地域の名を書くだけです。
+          ko: >
+            USA(50개 주 + DC), CN(성), EU(27개국), JP(47개 도도부현), BR, AU, DE, KR. GeoJSON 은 서비스에 함께 오므로 `series.map`
+            은 지역 이름만 적으면 됩니다.
+          pl: >
+            USA (50 stanów + DC), CN (prowincje), EU (27 krajów), JP (47 prefektur), BR, AU, DE, KR.
+            GeoJSON jedzie z usługą, więc `series.map` tylko nazywa region.
+          pt-br: >
+            USA (50 estados + DC), CN (províncias), EU (27 países), JP (47 prefeituras), BR, AU, DE,
+            KR. O GeoJSON vem com o serviço, então `series.map` só nomeia a região.
+          pt-pt: >
+            USA (cinquenta estados e o DC), CN (províncias), EU (vinte e sete países), JP (quarenta e
+            sete prefeituras), BR, AU, DE, KR. O GeoJSON segue com o serviço, pelo que `series.map` apenas
+            nomeia a região.
+          ro: >
+            USA (50 de state + DC), CN (provincii), EU (27 de țări), JP (47 de prefecturi), BR, AU,
+            DE, KR. GeoJSON-ul vine cu serviciul, așa că `series.map` doar numește regiunea.
+          ru: >
+            USA (50 штатов + DC), CN (провинции), EU (27 стран), JP (47 префектур), BR, AU, DE, KR.
+            GeoJSON идёт со службой, поэтому `series.map` просто называет регион.
+          th: >
+            USA (50 รัฐ + DC), CN (มณฑล), EU (27 ประเทศ), JP (47 จังหวัด), BR, AU, DE, KR GeoJSON
+            มากับบริการ ดังนั้น `series.map` แค่ตั้งชื่อภูมิภาค
+          tr: >
+            USA (50 eyalet + DC), CN (iller), EU (27 ülke), JP (47 il), BR, AU, DE, KR. GeoJSON
+            hizmetle gelir, bu yüzden `series.map` yalnızca bölgeyi adlandırır.
+          uk: >
+            USA (50 штатів + DC), CN (провінції), EU (27 країн), JP (47 префектур), BR, AU, DE, KR.
+            GeoJSON іде зі службою, тож `series.map` просто називає регіон.
+          vi: >
+            USA (50 bang + DC), CN (các tỉnh), EU (27 nước), JP (47 tỉnh), BR, AU, DE, KR. GeoJSON đi
+            kèm dịch vụ, nên `series.map` chỉ cần đặt tên vùng.
         confidence: 9
         reference:
           - docs/8-maps/01-maps/en.md
@@ -21,16 +107,99 @@ data:
   - name:
       en: Region names
       cn: 地名写法
+      cs: názvy oblastí
+      de: Regionsnamen
+      es: nombres de región
+      fr: noms de région
+      id: nama wilayah
+      it: nomi delle regioni
+      ja: 地域名の書き方
+      ko: 지역 이름 표기
+      pl: nazwy regionów
+      pt-br: nomes das regiões
+      pt-pt: grafia dos nomes
+      ro: numele regiunilor
+      ru: написание названий
+      th: การเขียนชื่อภูมิภาค
+      tr: bölge adlarının yazımı
+      uk: написання назв
+      vi: cách viết tên vùng
     qa:
       - id: names
         question:
           en: "What are the region names written in?"
           cn: "地名要用什么写法?"
+          cs: "V čem se píšou názvy oblastí?"
+          de: "In welcher Schreibweise stehen die Regionsnamen?"
+          es: "¿En qué se escriben los nombres de región?"
+          fr: "Dans quelle écriture sont les noms de région ?"
+          id: "Nama wilayah ditulis dalam bahasa apa?"
+          it: "In quale scrittura sono i nomi delle regioni?"
+          ja: "地域名はどの書き方ですか?"
+          ko: "지역 이름은 어떤 표기인가요?"
+          pl: "W jakim zapisie są nazwy regionów?"
+          pt-br: "Os nomes das regiões são escritos em quê?"
+          pt-pt: "Em que escrita vão os nomes das regiões?"
+          ro: "În ce scriere sunt numele regiunilor?"
+          ru: "На каком языке пишутся названия регионов?"
+          th: "ชื่อภูมิภาคเขียนด้วยภาษาอะไร?"
+          tr: "Bölge adları hangi yazımla yazılır?"
+          uk: "Якою мовою пишуться назви регіонів?"
+          vi: "Tên vùng viết bằng cách nào?"
         answer:
           en: >
             Whatever the GeoJSON uses: English for the US and the EU, Chinese short forms for China (`北京`), German for Germany (`Hamburg`), Portuguese for Brazil.
           cn: >
             跟着 GeoJSON 走:美国和欧盟用英文,中国用简称(`北京`),德国用德语(`Hamburg`),巴西用葡萄牙语。
+          cs: >
+            Tak, jak to má GeoJSON: anglicky pro USA a EU, čínské zkratky pro Čínu (`北京`), německy pro
+            Německo (`Hamburg`), portugalsky pro Brazílii.
+          de: >
+            So, wie es das GeoJSON vorgibt: Englisch für die USA und die EU, chinesische Kurzformen
+            für China (`北京`), Deutsch für Deutschland (`Hamburg`), Portugiesisch für Brasilien.
+          es: >
+            Lo que use el GeoJSON: inglés para EE. UU. y la UE, formas cortas chinas para China (`北京`),
+            alemán para Alemania (`Hamburg`), portugués para Brasil.
+          fr: >
+            Ce qu'utilise le GeoJSON : anglais pour les États-Unis et l'UE, formes courtes chinoises
+            pour la Chine (`北京`), allemand pour l'Allemagne (`Hamburg`), portugais pour le Brésil.
+          id: >
+            Mengikuti GeoJSON: bahasa Inggris untuk AS dan UE, bentuk pendek bahasa Tionghoa untuk
+            Tiongkok (`北京`), bahasa Jerman untuk Jerman (`Hamburg`), bahasa Portugis untuk Brasil.
+          it: >
+            Quello che usa il GeoJSON: inglese per gli USA e l'UE, forme brevi cinesi per la Cina
+            (`北京`), tedesco per la Germania (`Hamburg`), portoghese per il Brasile.
+          ja: >
+            GeoJSON の通りです。米国と EU は英語、中国は短い形（`北京`）、ドイツはドイツ語（`Hamburg`）、ブラジルはポルトガル語です。
+          ko: >
+            GeoJSON 이 쓰는 그대로입니다. 미국과 EU 는 영어, 중국은 짧은 형태(`北京`), 독일은 독일어(`Hamburg`), 브라질은 포르투갈어입니다.
+          pl: >
+            Tak, jak ma to GeoJSON: angielski dla USA i UE, chińskie skróty dla Chin (`北京`), niemiecki
+            dla Niemiec (`Hamburg`), portugalski dla Brazylii.
+          pt-br: >
+            O que o GeoJSON usar: inglês para os EUA e a UE, formas curtas em chinês para a China
+            (`北京`), alemão para a Alemanha (`Hamburg`), português para o Brasil.
+          pt-pt: >
+            Aquilo que o GeoJSON empregar: inglês para os EUA e a UE, formas breves em chinês para a
+            China (`北京`), alemão para a Alemanha (`Hamburg`), português para o Brasil.
+          ro: >
+            Ce folosește GeoJSON-ul: engleză pentru SUA și UE, forme scurte chineze pentru China
+            (`北京`), germană pentru Germania (`Hamburg`), portugheză pentru Brazilia.
+          ru: >
+            Как в GeoJSON: английский для США и ЕС, китайские краткие формы для Китая (`北京`), немецкий
+            для Германии (`Hamburg`), португальский для Бразилии.
+          th: >
+            ตามที่ GeoJSON ใช้: อังกฤษสำหรับสหรัฐและ EU รูปสั้นภาษาจีนสำหรับจีน (`北京`)
+            เยอรมันสำหรับเยอรมนี (`Hamburg`) โปรตุเกสสำหรับบราซิล
+          tr: >
+            GeoJSON ne kullanıyorsa: ABD ve AB için İngilizce, Çin için Çince kısa biçimler (`北京`),
+            Almanya için Almanca (`Hamburg`), Brezilya için Portekizce.
+          uk: >
+            Як у GeoJSON: англійська для США та ЄС, китайські короткі форми для Китаю (`北京`), німецька
+            для Німеччини (`Hamburg`), португальська для Бразилії.
+          vi: >
+            Theo đúng GeoJSON: tiếng Anh cho Hoa Kỳ và EU, dạng ngắn tiếng Trung cho Trung Quốc (`北京`),
+            tiếng Đức cho Đức (`Hamburg`), tiếng Bồ Đào Nha cho Brasil.
         confidence: 9
         reference:
           - docs/8-maps/01-maps/en.md

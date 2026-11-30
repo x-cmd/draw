@@ -4,11 +4,45 @@ data:
   - name:
       en: Quadrant chart
       cn: 四象限图
+      cs: graf kvadrantů
+      de: Quadrantendiagramm
+      es: gráfico de cuadrantes
+      fr: graphique en quadrants
+      id: grafik kuadran
+      it: grafico a quadranti
+      ja: 四象限図
+      ko: 사분면 차트
+      pl: wykres kwadrantów
+      pt-br: gráfico de quadrantes
+      pt-pt: gráfico de quadrantes
+      ro: grafic pe cadrane
+      ru: диаграмма квадрантов
+      th: แผนภูมิสี่จตุรัส
+      tr: çeyrek grafik
+      uk: діаграма квадрантів
+      vi: biểu đồ bốn góc
     qa:
       - id: order
         question:
           en: "In which order do the four quadrants go?"
           cn: "四个象限的顺序是怎么定的?"
+          cs: "V jakém pořadí jdou čtyři kvadranty?"
+          de: "In welcher Reihenfolge gehen die vier Quadranten?"
+          es: "¿En qué orden van los cuatro cuadrantes?"
+          fr: "Dans quel ordre vont les quatre quadrants ?"
+          id: "Empat kuadran urutannya bagaimana?"
+          it: "In che ordine vanno i quattro quadranti?"
+          ja: "四つの象限はどの順ですか?"
+          ko: "네 사분면의 순서는 어떻게 되나요?"
+          pl: "W jakiej kolejności idą cztery kwadranty?"
+          pt-br: "Qual é a ordem dos quatro quadrantes?"
+          pt-pt: "Em que ordem se dispõem os quatro quadrantes?"
+          ro: "În ce ordine merg cele patru cadrane?"
+          ru: "В каком порядке идут четыре квадранта?"
+          th: "สี่จตุรัสเรียงลำดับอย่างไร?"
+          tr: "Dört çeyrek hangi sırayla gider?"
+          uk: "У якому порядку йдуть чотири квадранти?"
+          vi: "Bốn góc đi theo thứ tự nào?"
         answer:
           en: >
             Top-left, top-right, bottom-left, bottom-right — the order you read them in.
@@ -16,6 +50,69 @@ data:
           cn: >
             左上、右上、左下、右下 —— 读图顺序。quadrants= 里按这个顺序写四个名字，
             quaddescs= 的说明也按同序。
+          cs: >
+            Vlevo nahoře, vpravo nahoře, vlevo dole, vpravo dole — pořadí, v jakém je čtete. Do
+            `quadrants=` je dejte jako čtyři jména oddělená čárkou a totéž pořadí do `quaddescs=`
+            pro poznámky.
+          de: >
+            Links oben, rechts oben, links unten, rechts unten — die Lesereihenfolge. Schreiben Sie
+            sie in `quadrants=` als vier kommagetrennte Namen und dieselbe Reihenfolge in
+            `quaddescs=` für die Notizen.
+          es: >
+            Arriba a la izquierda, arriba a la derecha, abajo a la izquierda, abajo a la derecha —
+            el orden en que se leen. Póngalos en `quadrants=` como cuatro nombres separados por
+            comas, y el mismo orden en `quaddescs=` para las notas.
+          fr: >
+            En haut à gauche, en haut à droite, en bas à gauche, en bas à droite — l'ordre de
+            lecture. Mettez-les dans `quadrants=` comme quatre noms séparés par des virgules, et le
+            même ordre dans `quaddescs=` pour les notes.
+          id: >
+            Kiri atas, kanan atas, kiri bawah, kanan bawah — urutan saat Anda membacanya. Tulis di
+            `quadrants=` sebagai empat nama dipisah koma, dan urutan yang sama di `quaddescs=` untuk
+            catatan.
+          it: >
+            In alto a sinistra, in alto a destra, in basso a sinistra, in basso a destra — l'ordine
+            di lettura. Mettili in `quadrants=` come quattro nomi separati da virgole, e lo stesso
+            ordine in `quaddescs=` per le note.
+          ja: >
+            左上、右上、左下、右下 — 読む順です。`quadrants=` にカンマ区切りの四つの名前で書き、注記の `quaddescs=` も同じ順です。
+          ko: >
+            왼쪽 위, 오른쪽 위, 왼쪽 아래, 오른쪽 아래 — 읽는 순서입니다. `quadrants=`에 쉼표로 나눈 이름 네 개로 넣고, 메모인
+            `quaddescs=`도 같은 순서입니다.
+          pl: >
+            Lewy górny, prawy górny, lewy dolny, prawy dolny — kolejność czytania. Wpisz je w
+            `quadrants=` jako cztery nazwy rozdzielone przecinkiem i tę samą kolejność w
+            `quaddescs=` dla notatek.
+          pt-br: >
+            Superior esquerdo, superior direito, inferior esquerdo, inferior direito — a ordem em
+            que você lê. Ponha os quatro nomes separados por vírgula em `quadrants=`, e a mesma
+            ordem nas notas de `quaddescs=`.
+          pt-pt: >
+            Canto superior esquerdo, superior direito, inferior esquerdo e inferior direito — a
+            ordem de leitura. Indiquem-se em `quadrants=` como quatro nomes separados por vírgula, e
+            pela mesma ordem nas notas de `quaddescs=`.
+          ro: >
+            Stânga-sus, dreapta-sus, stânga-jos, dreapta-jos — ordinea în care le citiți. Puneți-le
+            în `quadrants=` ca patru nume separate prin virgulă, și aceeași ordine în `quaddescs=`
+            pentru note.
+          ru: >
+            Слева сверху, справа сверху, слева снизу, справа снизу — порядок чтения. Запишите их в
+            `quadrants=` четырьмя именами через запятую и в том же порядке в `quaddescs=` для
+            заметок.
+          th: >
+            บนซ้าย, บนขวา, ล่างซ้าย, ล่างขวา — ลำดับที่อ่าน ใส่ใน `quadrants=`
+            เป็นสี่ชื่อคั่นด้วยจุลภาค และลำดับเดียวกันใน `quaddescs=` สำหรับบันทึก
+          tr: >
+            Sol üst, sağ üst, sol alt, sağ alt — okuma sırası. Bunları `quadrants=` içine virgülle
+            ayrılmış dört ad olarak yazın ve notlar için `quaddescs=` içine aynı sırayla koyun.
+          uk: >
+            Ліворуч зверху, праворуч зверху, ліворуч знизу, праворуч знизу — порядок читання.
+            Запишіть їх у `quadrants=` чотирма назвами через кому і в тому самому порядку в
+            `quaddescs=` для нотаток.
+          vi: >
+            Trên trái, trên phải, dưới trái, dưới phải — thứ tự khi đọc. Đặt chúng trong
+            `quadrants=` thành bốn tên cách nhau bằng dấu phẩy, và cùng thứ tự đó trong `quaddescs=`
+            cho ghi chú.
         confidence: 9
         reference:
           - docs/4-strategy/01-quadrant/en.md
@@ -24,6 +121,23 @@ data:
         question:
           en: "How are the points placed?"
           cn: "散点怎么定位?"
+          cs: "Jak se umisťují body?"
+          de: "Wie werden die Punkte platziert?"
+          es: "¿Cómo se colocan los puntos?"
+          fr: "Comment les points sont-ils placés ?"
+          id: "Titik-titiknya diletakkan bagaimana?"
+          it: "Come vengono collocati i punti?"
+          ja: "点はどう置かれますか?"
+          ko: "점은 어떻게 놓이나요?"
+          pl: "Jak rozmieszczane są punkty?"
+          pt-br: "Como os pontos são posicionados?"
+          pt-pt: "Como se colocam os pontos?"
+          ro: "Cum sunt plasate punctele?"
+          ru: "Как размещаются точки?"
+          th: "จุดถูกวางอย่างไร?"
+          tr: "Noktalar nasıl yerleştirilir?"
+          uk: "Як розміщуються точки?"
+          vi: "Các điểm được đặt thế nào?"
         answer:
           en: >
             items= takes name@x,y where x and y are 0..1: 0 is the low end of that axis, 1 the high end.
@@ -31,6 +145,56 @@ data:
           cn: >
             items= 写 名称@x,y,x/y 取 0..1:0 是该轴的低端,1 是高端。
             出界的值会被夹住,不会报错。
+          cs: >
+            `items=` bere `name@x,y`, kde `x` a `y` jsou 0..1: 0 je dolní konec té osy, 1 horní.
+            Hodnoty mimo rozsah se oříznou, neodmítnou.
+          de: >
+            `items=` nimmt `name@x,y`, wobei `x` und `y` 0..1 sind: 0 ist das untere Ende dieser
+            Achse, 1 das obere. Werte außerhalb des Bereichs werden geklemmt, nicht abgelehnt.
+          es: >
+            `items=` toma `name@x,y`, donde `x` e `y` van de 0 a 1: 0 es el extremo bajo de ese eje,
+            1 el alto. Los valores fuera de rango se recortan, no se rechazan.
+          fr: >
+            `items=` prend `name@x,y`, où `x` et `y` valent 0..1 : 0 est le bout bas de cet axe, 1
+            le bout haut. Les valeurs hors plage sont bornées, pas rejetées.
+          id: >
+            `items=` memakai `name@x,y`, dengan `x` dan `y` 0..1: 0 adalah ujung rendah sumbu itu, 1
+            ujung tinggi. Nilai di luar rentang dijepit, tidak ditolak.
+          it: >
+            `items=` prende `name@x,y`, dove `x` e `y` sono 0..1: 0 è l'estremo basso di quell'asse,
+            1 l'estremo alto. I valori fuori intervallo vengono bloccati, non rifiutati.
+          ja: >
+            `items=` は `name@x,y` を取り、`x` と `y` は 0..1 です。0 はその軸の低い端、1 は高い端です。範囲外は切り詰められ、拒否はされません。
+          ko: >
+            `items=`는 `name@x,y`를 받으며 `x`와 `y`는 0..1입니다. 0은 그 축의 낮은 끝, 1은 높은 끝입니다. 범위를 벗어나면 잘리고,
+            거부되지 않습니다.
+          pl: >
+            `items=` przyjmuje `name@x,y`, gdzie `x` i `y` to 0..1: 0 to dolny koniec tej osi, 1
+            górny. Wartości poza zakresem są obcinane, nie odrzucane.
+          pt-br: >
+            `items=` recebe `name@x,y`, em que `x` e `y` vão de 0 a 1: 0 é a ponta baixa daquele
+            eixo, 1 a ponta alta. Valor fora da faixa é limitado, não rejeitado.
+          pt-pt: >
+            `items=` aceita `name@x,y`, em que `x` e `y` vão de 0 a 1: 0 é a extremidade baixa desse
+            eixo, 1 a extremidade alta. Um valor fora do intervalo é limitado, não rejeitado.
+          ro: >
+            `items=` primește `name@x,y`, unde `x` și `y` sunt 0..1: 0 este capătul de jos al acelei
+            axe, 1 capătul de sus. Valorile în afara intervalului sunt limitate, nu respinse.
+          ru: >
+            `items=` принимает `name@x,y`, где `x` и `y` от 0 до 1: 0 — нижний конец этой оси, 1 —
+            верхний. Значения вне диапазона обрезаются, а не отвергаются.
+          th: >
+            `items=` รับ `name@x,y` โดย `x` และ `y` เป็น 0..1: 0 คือปลายต่ำของแกนนั้น 1 คือปลายสูง
+            ค่านอกช่วงถูกหนีบ ไม่ถูกปฏิเสธ
+          tr: >
+            `items=` `name@x,y` alır; `x` ve `y` 0..1 aralığındadır: 0 o eksenin alt ucu, 1 üst
+            ucudur. Aralık dışı değerler kırpılır, reddedilmez.
+          uk: >
+            `items=` приймає `name@x,y`, де `x` і `y` від 0 до 1: 0 — нижній кінець цієї осі, 1 —
+            верхній. Значення поза діапазоном обрізаються, а не відхиляються.
+          vi: >
+            `items=` nhận `name@x,y`, trong đó `x` và `y` là 0..1: 0 là đầu thấp của trục đó, 1 là
+            đầu cao. Giá trị ngoài khoảng bị kẹp, không bị từ chối.
         confidence: 9
         reference:
           - docs/4-strategy/01-quadrant/en.md
@@ -39,11 +203,76 @@ data:
         question:
           en: "Can I use three cells?"
           cn: "能只画三个格吗?"
+          cs: "Můžu použít tři buňky?"
+          de: "Kann ich drei Zellen verwenden?"
+          es: "¿Puedo usar tres celdas?"
+          fr: "Puis-je utiliser trois cases ?"
+          id: "Bolehkah saya memakai tiga sel?"
+          it: "Posso usare tre celle?"
+          ja: "セルを三つにできますか?"
+          ko: "칸을 세 개만 쓸 수 있나요?"
+          pl: "Czy mogę użyć trzech komórek?"
+          pt-br: "Posso usar três células?"
+          pt-pt: "Dá para indicar apenas três células?"
+          ro: "Pot folosi trei celule?"
+          ru: "Можно использовать три ячейки?"
+          th: "ใช้สามช่องได้ไหม?"
+          tr: "Üç hücre kullanabilir miyim?"
+          uk: "Чи можна використати три комірки?"
+          vi: "Tôi có thể dùng ba ô không?"
         answer:
           en: >
             No — exactly four. Fewer or more is a 400 with a corrective example, never a silent truncation.
           cn: >
             不行 —— 必须正好四个。少一个多一个都 400 并给出正确写法,不会静默截断。
+          cs: >
+            Ne — přesně čtyři. Méně nebo více je 400 s opravným příkladem, nikdy tiché oříznutí.
+          de: >
+            Nein — genau vier. Weniger oder mehr ist ein 400 mit einem korrigierenden Beispiel,
+            niemals ein stilles Abschneiden.
+          es: >
+            No — exactamente cuatro. Menos o más es un 400 con un ejemplo correctivo, nunca un
+            recorte silencioso.
+          fr: >
+            Non — exactement quatre. Moins ou plus donne un 400 avec un exemple correctif, jamais
+            une troncature silencieuse.
+          id: >
+            Tidak — tepat empat. Lebih sedikit atau lebih banyak adalah 400 dengan contoh perbaikan,
+            bukan pemotongan diam-diam.
+          it: >
+            No — esattamente quattro. Di meno o di più è un 400 con un esempio correttivo, mai un
+            troncamento silenzioso.
+          ja: >
+            いいえ。ちょうど四つです。少ないか多いと、直し方の例付きの 400 になり、黙って切り詰めることはありません。
+          ko: >
+            아니요. 정확히 네 개입니다. 적거나 많으면 고치는 예시와 함께 400이 되고, 말없이 잘라 내지는 않습니다.
+          pl: >
+            Nie — dokładnie cztery. Mniej albo więcej to 400 z przykładem poprawki, nigdy ciche
+            obcięcie.
+          pt-br: >
+            Não. Tem de ser exatamente quatro. Se você passar menos ou mais, a resposta é 400 com um
+            exemplo do jeito certo, nunca um corte calado.
+          pt-pt: >
+            Não. São exatamente quatro. Menos ou mais devolve 400 com um exemplo de correção, nunca
+            um corte em silêncio.
+          ro: >
+            Nu — exact patru. Mai puține sau mai multe înseamnă un 400 cu un exemplu corectiv,
+            niciodată o trunchiere tăcută.
+          ru: >
+            Нет — ровно четыре. Меньше или больше — это 400 с примером исправления, никогда не тихое
+            обрезание.
+          th: >
+            ไม่ได้ — ต้องสี่ช่องพอดี น้อยกว่าหรือมากกว่าเป็น 400 พร้อมตัวอย่างที่ถูก
+            ไม่มีการตัดทิ้งแบบเงียบ
+          tr: >
+            Hayır — tam dört. Daha az ya da daha çok, düzeltici bir örnekle 400 döndürür; sessiz bir
+            kırpma hiç olmaz.
+          uk: >
+            Ні — рівно чотири. Менше чи більше — це 400 із прикладом виправлення, ніколи не тихе
+            обрізання.
+          vi: >
+            Không — đúng bốn ô. Ít hơn hoặc nhiều hơn là 400 kèm ví dụ sửa, không bao giờ cắt bớt
+            trong im lặng.
         confidence: 9
         reference:
           - docs/4-strategy/01-quadrant/en.md

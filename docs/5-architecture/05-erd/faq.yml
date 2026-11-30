@@ -4,16 +4,106 @@ data:
   - name:
       en: ERD
       cn: 实体关系图
+      cs: diagram entit a vztahů
+      de: Entity-Relationship-Diagramm
+      es: diagrama entidad-relación
+      fr: diagramme entité-association
+      id: diagram entitas-hubungan
+      it: diagramma entità-relazione
+      ja: ER図
+      ko: ERD 다이어그램
+      pl: diagram związków encji
+      pt-br: diagrama entidade-relacionamento
+      pt-pt: diagrama entidade-relação
+      ro: diagramă entitate-relație
+      ru: диаграмма «сущность-связь»
+      th: แผนภาพความสัมพันธ์เอนทิตี
+      tr: varlık-ilişki diyagramı
+      uk: діаграма сутність-зв'язок
+      vi: sơ đồ thực thể-quan hệ
     qa:
       - id: fields
         question:
           en: "How do I write the field list?"
           cn: "字段表怎么写?"
+          cs: "Jak se píše seznam polí?"
+          de: "Wie schreibe ich die Feldliste?"
+          es: "¿Cómo escribo la lista de campos?"
+          fr: "Comment écrire la liste des champs ?"
+          id: "Bagaimana cara menulis daftar kolom?"
+          it: "Come si scrive l'elenco dei campi?"
+          ja: "フィールド一覧はどう書きますか?"
+          ko: "필드 목록은 어떻게 쓰나요?"
+          pl: "Jak zapisuje się listę pól?"
+          pt-br: "Como eu escrevo a lista de campos?"
+          pt-pt: "Como se escreve a lista de campos?"
+          ro: "Cum se scrie lista de câmpuri?"
+          ru: "Как записать список полей?"
+          th: "เขียนรายการฟิลด์อย่างไร?"
+          tr: "Alan listesini nasıl yazarım?"
+          uk: "Як записати список полів?"
+          vi: "Danh sách trường viết thế nào?"
         answer:
           en: >
             As the node's fourth field, lines separated by %0A (a newline): `id:int (pk)%0Aname:text`. Mark keys yourself — `(pk)` and `(fk)` are just text draw leaves alone.
           cn: >
             节点的第四个字段,行之间用 %0A(换行):`id:int (pk)%0Aname:text`。键自己标 —— `(pk)` `(fk)` 只是文字,draw 不改。
+          cs: >
+            Seznam je čtvrté pole uzlu, řádky odděluje %0A (konec řádku): `id:int (pk)%0Aname:text`. Klíče si označte sami — `(pk)` a `(fk)` jsou jen text, draw
+            je nechá být.
+          de: >
+            Als viertes Feld des Knotens, Zeilen getrennt durch %0A (ein Zeilenumbruch):
+            `id:int (pk)%0Aname:text`. Schlüssel markieren Sie selbst — `(pk)` und `(fk)`
+            sind nur Text, den draw in Ruhe lässt.
+          es: >
+            Como cuarto campo del nodo, líneas separadas por %0A (un salto de línea):
+            `id:int (pk)%0Aname:text`. Marque las claves usted mismo — `(pk)` y `(fk)` son
+            solo texto y draw los deja quietos.
+          fr: >
+            Comme quatrième champ du nœud, lignes séparées par %0A (un saut de ligne) :
+            `id:int (pk)%0Aname:text`. Marquez les clés vous-même — `(pk)` et `(fk)` ne
+            sont que du texte, que draw laisse tel quel.
+          id: >
+            Sebagai kolom keempat simpul, baris dipisah %0A (baris baru): `id:int (pk)%0Aname:text`. Tandai kunci sendiri — `(pk)` dan `(fk)` hanya teks yang
+            draw biarkan apa adanya.
+          it: >
+            Come quarto campo del nodo, righe separate da %0A (un a capo): `id:int (pk)%0Aname:text`. Segnate voi le chiavi — `(pk)` e `(fk)` sono solo testo e
+            draw li lascia stare.
+          ja: >
+            ノードの4番目のフィールドとして、行は %0A（改行）で区切ります: `id:int (pk)%0Aname:text`。キーは自分で印を付けます。`(pk)` と `(fk)` はただの文字で、draw は手を加えません。
+          ko: >
+            노드의 네 번째 필드로, 줄은 %0A(줄바꿈)로 나눕니다: `id:int (pk)%0Aname:text`. 키는 직접 표시합니다.
+            `(pk)`와 `(fk)`는 글자일 뿐이고 draw는 그대로 둡니다.
+          pl: >
+            Jako czwarte pole węzła, wiersze rozdzielone przez %0A (koniec linii): `id:int (pk)%0Aname:text`. Klucze oznacz sam — `(pk)` i `(fk)` to tylko tekst, który
+            draw zostawia w spokoju.
+          pt-br: >
+            Como quarto campo do nó, com as linhas separadas por %0A (uma quebra de
+            linha): `id:int (pk)%0Aname:text`. Marque as chaves você mesmo — `(pk)` e
+            `(fk)` são só texto, e o draw deixa quieto.
+          pt-pt: >
+            Como quarto campo do nó, linhas separadas por %0A (uma quebra de linha):
+            `id:int (pk)%0Aname:text`. Marquem-se as chaves — `(pk)` e `(fk)` são apenas
+            texto, que o draw deixa estar.
+          ro: >
+            Ca al patrulea câmp al nodului, rânduri separate prin %0A (un rând nou):
+            `id:int (pk)%0Aname:text`. Marcați cheile dumneavoastră — `(pk)` și `(fk)`
+            sunt doar text, pe care draw îl lasă în pace.
+          ru: >
+            Четвёртым полем узла, строки разделяет %0A (перевод строки): `id:int (pk)%0Aname:text`. Ключи помечаете сами — `(pk)` и `(fk)` это просто текст,
+            draw его не трогает.
+          th: >
+            เป็นฟิลด์ที่สี่ของโหนด แยกบรรทัดด้วย %0A (ขึ้นบรรทัดใหม่): `id:int (pk)%0Aname:text` ทำเครื่องหมายคีย์เอง — `(pk)` กับ `(fk)` เป็นแค่ข้อความ draw
+            ไม่ไปยุ่ง
+          tr: >
+            Düğümün dördüncü alanı olarak, satırlar %0A (satır sonu) ile ayrılır: `id:int (pk)%0Aname:text`. Anahtarları kendiniz işaretleyin — `(pk)` ve `(fk)`
+            yalnızca metindir, draw onlara dokunmaz.
+          uk: >
+            Четвертим полем вузла, рядки розділяє %0A (переведення рядка): `id:int (pk)%0Aname:text`. Ключі позначаєте самі — `(pk)` і `(fk)` це лише текст, draw
+            його не чіпає.
+          vi: >
+            Là trường thứ tư của nút, các dòng tách bằng %0A (xuống dòng): `id:int (pk)%0Aname:text`. Bạn tự đánh dấu khóa — `(pk)` và `(fk)` chỉ là chữ, draw để
+            nguyên.
         confidence: 9
         reference:
           - docs/5-architecture/05-erd/en.md
@@ -21,16 +111,99 @@ data:
   - name:
       en: ERD
       cn: 实体关系图
+      cs: diagram entit a vztahů
+      de: Entity-Relationship-Diagramm
+      es: diagrama entidad-relación
+      fr: diagramme entité-association
+      id: diagram entitas-hubungan
+      it: diagramma entità-relazione
+      ja: ER図
+      ko: ERD 다이어그램
+      pl: diagram związków encji
+      pt-br: diagrama entidade-relacionamento
+      pt-pt: diagrama entidade-relação
+      ro: diagramă entitate-relație
+      ru: диаграмма «сущность-связь»
+      th: แผนภาพความสัมพันธ์เอนทิตี
+      tr: varlık-ilişki diyagramı
+      uk: діаграма сутність-зв'язок
+      vi: sơ đồ thực thể-quan hệ
     qa:
       - id: relation
         question:
           en: "Does draw work out the relationships?"
           cn: "关系是 draw 推出来的吗?"
+          cs: "Odvozuje draw vztahy sám?"
+          de: "Leitet draw die Beziehungen ab?"
+          es: "¿Deduce draw las relaciones?"
+          fr: "draw déduit-il les relations ?"
+          id: "Apakah draw menyimpulkan hubungannya?"
+          it: "draw ricava da solo le relazioni?"
+          ja: "draw は関係を推測しますか?"
+          ko: "draw가 관계를 추론하나요?"
+          pl: "Czy draw sam wyprowadza związki?"
+          pt-br: "O draw deduz os relacionamentos?"
+          pt-pt: "O draw deduz as relações?"
+          ro: "Deduce draw relațiile?"
+          ru: "draw сам выводит связи?"
+          th: "draw คำนวณความสัมพันธ์ให้เองหรือไม่?"
+          tr: "draw ilişkileri kendisi çıkarır mı?"
+          uk: "draw сам виводить зв'язки?"
+          vi: "draw có tự suy ra quan hệ không?"
         answer:
           en: >
             No. Put the relationship on the edge: `e=repos;charts;1:N`. The fields are drawn as written.
           cn: >
             不是。关系写在边上:`e=repos;charts;1:N`。字段就按写的画。
+          cs: >
+            Ne. Vztah napište na hranu: `e=repos;charts;1:N`. Pole se kreslí tak, jak jsou
+            zapsaná.
+          de: >
+            Nein. Die Beziehung steht auf der Kante: `e=repos;charts;1:N`. Die Felder
+            werden so gezeichnet, wie sie geschrieben sind.
+          es: >
+            No. Ponga la relación en la arista: `e=repos;charts;1:N`. Los campos se
+            dibujan tal como están escritos.
+          fr: >
+            Non. Mettez la relation sur l'arête : `e=repos;charts;1:N`. Les champs sont
+            dessinés tels qu'ils sont écrits.
+          id: >
+            Tidak. Tuliskan hubungan pada sisi: `e=repos;charts;1:N`. Kolom digambar
+            persis seperti yang ditulis.
+          it: >
+            No. Mettete la relazione sul lato: `e=repos;charts;1:N`. I campi sono
+            disegnati come sono scritti.
+          ja: >
+            いいえ。関係は辺に書きます: `e=repos;charts;1:N`。フィールドは書いたとおりに描かれます。
+          ko: >
+            아닙니다. 관계는 변에 적습니다: `e=repos;charts;1:N`. 필드는 쓴 그대로 그려집니다.
+          pl: >
+            Nie. Związek zapisz na krawędzi: `e=repos;charts;1:N`. Pola są rysowane tak,
+            jak je zapisano.
+          pt-br: >
+            Não. Coloque o relacionamento na aresta: `e=repos;charts;1:N`. Os campos são
+            desenhados como você escreveu.
+          pt-pt: >
+            Não. Ponha a relação na aresta: `e=repos;charts;1:N`. Os campos desenham-se
+            tal como foram escritos.
+          ro: >
+            Nu. Puneți relația pe muchie: `e=repos;charts;1:N`. Câmpurile sunt desenate
+            așa cum au fost scrise.
+          ru: >
+            Нет. Связь пишется на ребре: `e=repos;charts;1:N`. Поля рисуются так, как
+            записаны.
+          th: >
+            ไม่ ความสัมพันธ์เขียนบนเส้นเชื่อม: `e=repos;charts;1:N`
+            ฟิลด์ถูกวาดตามที่เขียนไว้
+          tr: >
+            Hayır. İlişkiyi kenara yazın: `e=repos;charts;1:N`. Alanlar yazıldığı gibi
+            çizilir.
+          uk: >
+            Ні. Зв'язок пишіть на ребрі: `e=repos;charts;1:N`. Поля малюються так, як
+            записані.
+          vi: >
+            Không. Hãy ghi quan hệ trên cạnh: `e=repos;charts;1:N`. Các trường được vẽ
+            đúng như đã viết.
         confidence: 9
         reference:
           - docs/5-architecture/05-erd/en.md

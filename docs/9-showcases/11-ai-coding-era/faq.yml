@@ -4,11 +4,45 @@ data:
   - name:
       en: The AI-coding era
       cn: AI-coding 时代
+      cs: 'Éra programování s AI'
+      de: 'Die KI-Coding-Ära'
+      es: 'La era del código con IA'
+      fr: 'L''ère du code avec l''IA'
+      id: 'Era pengodean AI'
+      it: 'L''era del codice con l''IA'
+      ja: 'AI コーディングの時代'
+      ko: 'AI 코딩 시대'
+      pl: 'Era kodowania z AI'
+      pt-br: 'A era do código com IA'
+      pt-pt: 'A era da programação com IA'
+      ro: 'Era programării cu IA'
+      ru: 'Эпоха кода с ИИ'
+      th: 'ยุคเขียนโค้ดด้วย AI'
+      tr: 'Yapay zekâyla kodlama çağı'
+      uk: 'Епоха коду з ШІ'
+      vi: 'Thời đại lập trình với AI'
     qa:
       - id: macro
         question:
           en: "Why charts, when the agent writes the code?"
           cn: "agent 都写代码了,还要图表干什么?"
+          cs: "Proč grafy, když kód píše agent?"
+          de: "Warum Diagramme, wenn der Agent den Code schreibt?"
+          es: "¿Por qué gráficos, si el agente escribe el código?"
+          fr: "Pourquoi des graphiques, alors que l'agent écrit le code ?"
+          id: "Mengapa perlu bagan, kalau agen yang menulis kode?"
+          it: "Perché i grafici, se il codice lo scrive l'agente?"
+          ja: "エージェントがコードを書くのに、なぜチャートが要るのですか?"
+          ko: "에이전트가 코드를 쓰는데, 왜 차트가 필요한가요?"
+          pl: "Po co wykresy, skoro kod pisze agent?"
+          pt-br: "Por que gráficos, se o agente escreve o código?"
+          pt-pt: "Porque há gráficos, se o agente escreve o código?"
+          ro: "De ce grafice, dacă agentul scrie codul?"
+          ru: "Зачем диаграммы, если код пишет агент?"
+          th: "เอเจนต์เขียนโค้ดแล้ว ทำไมยังต้องมีชาร์ต?"
+          tr: "Kodu ajan yazıyorsa grafik neden gerekir?"
+          uk: "Навіщо діаграми, якщо код пише агент?"
+          vi: "Vì sao cần biểu đồ, khi agent viết mã?"
         answer:
           en: >
             Because the code is no longer what you hold in your head. You wrote three hundred lines
@@ -18,6 +52,40 @@ data:
           cn: >
             因为代码已经不是你脑子里的那件事了。昨天你写了三百行,项目的形状就没了 —— 而且也没有别人
             替你拿着。图把全局交还给你:项目由什么组成、各部分怎么拼起来、这次改动到底碰了什么。
+          cs: >
+            Protože kód už není to, co držíte v hlavě. Včera jste napsali tři sta řádků a tvar projektu je pryč — a nedrží ho ani nikdo jiný. Graf vrací makro pohled: z čeho se projekt skládá, jak do sebe části zapadají a čeho se poslední změna skutečně dotkla.
+          de: >
+            Weil der Code nicht mehr das ist, was du im Kopf hältst. Gestern hast du dreihundert Zeilen geschrieben und die Form des Projekts ist weg — und niemand sonst hält sie. Das Diagramm gibt den Makroblick zurück: woraus das Projekt besteht, wie die Teile ineinandergreifen, was die letzte Änderung tatsächlich berührt hat.
+          es: >
+            Porque el código ya no es lo que tienes en la cabeza. Ayer escribiste trescientas líneas y la forma del proyecto se fue — y nadie más la sostiene. El gráfico te devuelve la vista macro: de qué está hecho el proyecto, cómo encajan las partes, qué tocó de verdad el último cambio.
+          fr: >
+            Parce que le code n'est plus ce que vous tenez en tête. Vous avez écrit trois cents lignes hier et la forme du projet a disparu — et personne d'autre ne la tient. Le graphique rend la vue macro : de quoi le projet est fait, comment les parties s'emboîtent, ce que le dernier changement a vraiment touché.
+          id: >
+            Karena kode sudah bukan hal yang Anda pegang di kepala. Kemarin Anda menulis tiga ratus baris dan bentuk proyek hilang — dan tidak ada orang lain yang memegangnya. Bagan mengembalikan pandangan makro: proyek terdiri dari apa, bagaimana bagian-bagian saling pas, dan apa yang benar-benar disentuh perubahan terakhir.
+          it: >
+            Perché il codice non è più ciò che tenete in testa. Ieri avete scritto trecento righe e la forma del progetto è sparita — e nessun altro la tiene. Il grafico restituisce la vista macro: di che cosa è fatto il progetto, come si incastrano le parti, che cosa ha toccato davvero l'ultima modifica.
+          ja: >
+            コードは、もう頭の中に持っているものではないからです。きのう三百行書いて、プロジェクトの形は消えました。ほかの誰もそれを持っていません。チャートはマクロな見通しを返します。プロジェクトが何でできているか、部分がどう組み合うか、直近の変更が実際に何へ触れたかです。
+          ko: >
+            코드는 이제 머리속에 쥐고 있는 것이 아니기 때문이에요. 어제 삼백 줄을 썼고 프로젝트의 모양은 사라졌어요. 그걸 쥐고 있는 다른 사람도 없어요. 차트는 거시 시야를 돌려줘요. 프로젝트가 무엇으로 이루어졌는지, 부분이 어떻게 맞물리는지, 최근 변경이 실제로 무엇을 건드렸는지예요.
+          pl: >
+            Bo kod nie jest już tym, co trzymacie w głowie. Wczoraj napisaliście trzysta linii i kształt projektu zniknął — i nikt inny go nie trzyma. Wykres oddaje widok makro: z czego projekt się składa, jak części się składają i czego ostatnia zmiana naprawdę dotknęła.
+          pt-br: >
+            Porque o código já não é aquilo que você segura na cabeça. Ontem você escreveu trezentas linhas e a forma do projeto sumiu — e ninguém mais está segurando. O gráfico devolve a visão macro: do que o projeto é feito, como as partes se encaixam, o que a última mudança de fato tocou.
+          pt-pt: >
+            Porque o código já não é aquilo que se guarda na cabeça. Ontem escreveram-se trezentas linhas e a forma do projecto desapareceu — e mais ninguém a segura. O gráfico devolve a vista macro: de que é feito o projecto, como encaixam as partes, o que a última alteração tocou de facto.
+          ro: >
+            Pentru că codul nu mai este ceea ce țineți în cap. Ieri ați scris trei sute de linii și forma proiectului a dispărut — și nimeni altcineva nu o ține. Graficul înapoiază vederea macro: din ce este făcut proiectul, cum se îmbină părțile, ce a atins de fapt ultima schimbare.
+          ru: >
+            Потому что код уже не то, что вы держите в голове. Вчера вы написали триста строк, и форма проекта пропала — и никто другой её не держит. Диаграмма возвращает вид макро: из чего состоит проект, как части складываются, чего последнее изменение на самом деле коснулось.
+          th: >
+            เพราะโค้ดไม่ใช่สิ่งที่คุณถือไว้ในหัวอีกต่อไป เมื่อวานคุณเขียนสามร้อยบรรทัด รูปทรงของโปรเจกต์หายไป และไม่มีใครอีกคนถือมัน ชาร์ตคืนมุมมองมหภาคให้คุณ โปรเจกต์ประกอบด้วยอะไร ส่วนต่าง ๆ ประกบกันอย่างไร และการเปลี่ยนแปลงล่าสุดแตะอะไรจริง ๆ
+          tr: >
+            Çünkü kod artık kafanızda tuttuğunuz şey değil. Dün üç yüz satır yazdınız ve projenin biçimi gitti — onu tutan başka kimse de yok. Grafik makro bakışı geri verir: proje neden oluşur, parçalar nasıl oturur, son değişiklik gerçekten neye değdi.
+          uk: >
+            Бо код уже не те, що ви тримаєте в голові. Учора ви написали триста рядків, і форма проєкту зникла — і ніхто інший її не тримає. Діаграма повертає погляд макро: з чого складається проєкт, як частини складаються, чого остання зміна справді торкнулася.
+          vi: >
+            Vì mã không còn là thứ bạn giữ trong đầu. Hôm qua bạn viết ba trăm dòng và hình dạng dự án đã mất — cũng không có ai khác đang giữ nó. Biểu đồ trao lại góc nhìn vĩ mô: dự án được làm từ gì, các phần khớp nhau thế nào, thay đổi gần nhất thực sự chạm tới gì.
         confidence: 9
         reference:
           - docs/9-showcases/11-ai-coding-era/en.md
@@ -26,6 +94,23 @@ data:
         question:
           en: "Is this a page of pictures or a page of URLs?"
           cn: "这是一页图片,还是一页 URL?"
+          cs: "Je tohle stránka obrázků, nebo stránka URL?"
+          de: "Ist das eine Seite mit Bildern oder eine Seite mit URLs?"
+          es: "¿Es una página de imágenes o una página de URL?"
+          fr: "Est-ce une page d'images ou une page d'URL ?"
+          id: "Ini halaman gambar, atau halaman URL?"
+          it: "È una pagina di immagini o una pagina di URL?"
+          ja: "これは絵のページですか、それとも URL のページですか?"
+          ko: "이건 그림의 페이지인가요, URL의 페이지인가요?"
+          pl: "Czy to strona obrazków, czy strona URL-i?"
+          pt-br: "Esta página é de figuras ou de URLs?"
+          pt-pt: "Esta página é de figuras ou de URL?"
+          ro: "Este o pagină de imagini sau o pagină de URL-uri?"
+          ru: "Это страница картинок или страница URL?"
+          th: "นี่คือหน้าของรูป หรือหน้าของ URL?"
+          tr: "Bu bir resim sayfası mı, bir URL sayfası mı?"
+          uk: "Це сторінка картинок чи сторінка URL?"
+          vi: "Đây là trang hình hay trang URL?"
         answer:
           en: >
             URLs. Every picture is a link you can paste into an issue, a release note or a README — and
@@ -33,6 +118,38 @@ data:
           cn: >
             是 URL。每一张图都是一个能粘进 issue、release note 或 README 的链接 —— 而且全都用 draw
             自己的仓库搭的,数字是真的。
+          cs: >
+            URL. Každý obrázek je odkaz, který můžete vložit do issue, do poznámky k vydání nebo do README — a každý je postavený z vlastního repozitáře draw, takže čísla jsou skutečná.
+          de: >
+            URLs. Jedes Bild ist ein Link, den du in ein Issue, eine Release Note oder ein README einfügen kannst — und jedes ist aus dem eigenen Repository von draw gebaut, die Zahlen sind also echt.
+          es: >
+            De URL. Cada imagen es un enlace que puedes pegar en un issue, en una nota de versión o en un README — y cada una está hecha con el propio repositorio de draw, así que los números son reales.
+          fr: >
+            Des URL. Chaque image est un lien que vous pouvez coller dans une issue, une note de release ou un README — et chacune est construite à partir du dépôt de draw lui-même, donc les nombres sont réels.
+          id: >
+            URL. Setiap gambar adalah tautan yang dapat Anda tempel ke issue, catatan rilis, atau README — dan masing-masing dibangun dari repositori draw sendiri, jadi angkanya nyata.
+          it: >
+            Di URL. Ogni immagine è un link che potete incollare in un issue, in una nota di rilascio o in un README — e ognuna è costruita dal repository stesso di draw, quindi i numeri sono veri.
+          ja: "URL です。どの絵も、issue やリリースノートや README に貼れるリンクです。どれも draw 自身のリポジトリから組んであるので、数字は本物です。"
+          ko: "URL이에요. 어느 그림이든 issue나 릴리스 노트나 README에 붙일 수 있는 링크예요. 전부 draw 자신의 저장소로 만들었으니 숫자는 진짜예요."
+          pl: >
+            URL-i. Każdy obrazek to odnośnik, który możecie wkleić do issue, do notki wydania albo do README — i każdy jest zbudowany z własnego repozytorium draw, więc liczby są prawdziwe.
+          pt-br: >
+            De URLs. Cada figura é um link que você cola num issue, numa nota de versão ou num README — e cada uma é montada a partir do próprio repositório do draw, então os números são de verdade.
+          pt-pt: >
+            De URL. Cada figura é uma ligação que se cola numa issue, numa nota de lançamento ou num README — e cada uma é construída a partir do repositório do próprio draw, pelo que os números são reais.
+          ro: >
+            De URL-uri. Fiecare imagine este o legătură pe care o puteți lipi într-un issue, într-o notă de lansare sau într-un README — și fiecare este construită din depozitul lui draw însuși, deci numerele sunt reale.
+          ru: >
+            URL. Каждая картинка — ссылка, которую можно вставить в issue, в заметку к выпуску или в README, и каждая собрана из собственного репозитория draw, так что числа настоящие.
+          th: >
+            เป็น URL รูปทุกใบคือลิงก์ที่คุณแปะลง issue บันทึกการออกเวอร์ชัน หรือ README ได้ และทุกใบสร้างจากรีโพซิทอรีของ draw เอง ตัวเลขจึงเป็นของจริง
+          tr: >
+            URL. Her resim, bir issue'ya, bir sürüm notuna ya da bir README'ye yapıştırabileceğiniz bir bağlantıdır — ve her biri draw'un kendi deposundan kuruludur, sayılar bu yüzden gerçektir.
+          uk: >
+            URL. Кожна картинка — посилання, яке можна вставити в issue, у примітку до випуску або в README, і кожна зібрана з власного сховища draw, тож числа справжні.
+          vi: >
+            Là URL. Mỗi hình là một liên kết bạn dán vào issue, ghi chú phát hành hoặc README — và mỗi hình được dựng từ chính kho của draw, nên các con số là thật.
         confidence: 9
         reference:
           - docs/9-showcases/11-ai-coding-era/en.md
@@ -40,11 +157,45 @@ data:
   - name:
       en: Files against lines
       cn: 文件数与行数
+      cs: 'Soubory proti řádkům'
+      de: 'Dateien gegen Zeilen'
+      es: 'Archivos frente a líneas'
+      fr: 'Fichiers face aux lignes'
+      id: 'Berkas lawan baris'
+      it: 'File contro righe'
+      ja: 'ファイル数と行数'
+      ko: '파일 수 대 줄 수'
+      pl: 'Pliki wobec linii'
+      pt-br: 'Arquivos contra linhas'
+      pt-pt: 'Ficheiros face às linhas'
+      ro: 'Fișiere față de linii'
+      ru: 'Файлы против строк'
+      th: 'ไฟล์เทียบกับบรรทัด'
+      tr: 'Dosyalar satırlara karşı'
+      uk: 'Файли проти рядків'
+      vi: 'Tệp đối với dòng'
     qa:
       - id: two-measures
         question:
           en: "How do you show file counts and line counts together?"
           cn: "文件数和行数怎么放在一起?"
+          cs: "Jak ukážete počty souborů a počty řádků najednou?"
+          de: "Wie zeigst du Dateizahlen und Zeilenzahlen zusammen?"
+          es: "¿Cómo muestras a la vez el número de archivos y el de líneas?"
+          fr: "Comment montrer ensemble le nombre de fichiers et le nombre de lignes ?"
+          id: "Bagaimana Anda menampilkan jumlah berkas dan jumlah baris bersama-sama?"
+          it: "Come si mostrano insieme il numero di file e il numero di righe?"
+          ja: "ファイル数と行数をどう一緒に見せるのですか?"
+          ko: "파일 수와 줄 수를 어떻게 함께 보여 주나요?"
+          pl: "Jak pokazać razem liczbę plików i liczbę linii?"
+          pt-br: "Como você mostra a contagem de arquivos e a de linhas juntas?"
+          pt-pt: "Como se mostram em conjunto a contagem de ficheiros e a de linhas?"
+          ro: "Cum arătați împreună numărul de fișiere și numărul de linii?"
+          ru: "Как показать число файлов и число строк вместе?"
+          th: "จะแสดงจำนวนไฟล์และจำนวนบรรทัดพร้อมกันอย่างไร?"
+          tr: "Dosya sayısını ve satır sayısını birlikte nasıl gösterirsiniz?"
+          uk: "Як показати кількість файлів і кількість рядків разом?"
+          vi: "Làm sao cho số tệp và số dòng đứng cùng nhau?"
         answer:
           en: >
             As two sides with two scales — `tokei?layout=files` puts the file counts on the left and the
@@ -53,6 +204,38 @@ data:
           cn: >
             两侧各一套标尺 —— `tokei?layout=files` 左边文件数、右边行数。它们是两个量,不放同一根轴上;
             另一种做法是给其中一条线一根自己的轴。
+          cs: >
+            Jako dvě strany se dvěma měřítky — `tokei?layout=files` dává počty souborů vlevo a počty řádků vpravo. Jsou to různé veličiny, takže nesdílejí osu; čára s vlastní osou je ten druhý způsob.
+          de: >
+            Als zwei Seiten mit zwei Skalen — `tokei?layout=files` legt die Dateizahlen links und die Zeilenzahlen rechts. Es sind verschiedene Maße, also teilen sie sich keine Achse; eine Linie mit eigener Achse ist der andere Weg.
+          es: >
+            Como dos lados con dos escalas — `tokei?layout=files` pone el número de archivos a la izquierda y el de líneas a la derecha. Son medidas distintas, así que no comparten eje; una línea con eje propio es la otra forma de hacerlo.
+          fr: >
+            Comme deux côtés avec deux échelles — `tokei?layout=files` met le nombre de fichiers à gauche et le nombre de lignes à droite. Ce sont des mesures différentes, elles ne partagent donc pas un axe ; une ligne avec son propre axe est l'autre façon de faire.
+          id: >
+            Sebagai dua sisi dengan dua skala — `tokei?layout=files` menaruh jumlah berkas di kiri dan jumlah baris di kanan. Keduanya ukuran yang berbeda, jadi tidak berbagi sumbu; garis dengan sumbunya sendiri adalah cara yang lain.
+          it: >
+            Come due lati con due scale — `tokei?layout=files` mette il numero di file a sinistra e il numero di righe a destra. Sono misure diverse, quindi non condividono un asse; una linea con asse proprio è l'altro modo.
+          ja: "左右に二つの目盛りを置きます。`tokei?layout=files` は左にファイル数、右に行数を置きます。別の尺度なので軸を共有しません。自分の軸を持つ折れ線が、もう一つのやり方です。"
+          ko: "양쪽에 눈금을 하나씩 둬요. `tokei?layout=files` 는 왼쪽에 파일 수, 오른쪽에 줄 수를 놓아요. 서로 다른 척도라 축을 같이 쓰지 않아요. 자기 축을 가진 선이 다른 방법이에요."
+          pl: >
+            Jako dwa boki z dwiema skalami — `tokei?layout=files` kładzie liczbę plików po lewej i liczbę linii po prawej. To różne miary, więc nie dzielą osi; linia z własną osią jest tym drugim sposobem.
+          pt-br: >
+            Como dois lados com duas escalas — `tokei?layout=files` põe a contagem de arquivos à esquerda e a de linhas à direita. São medidas diferentes, então não compartilham um eixo; uma linha com eixo próprio é o outro jeito.
+          pt-pt: >
+            Como dois lados com duas escalas — `tokei?layout=files` põe a contagem de ficheiros à esquerda e a de linhas à direita. São medidas distintas, logo não partilham um eixo; uma linha com eixo próprio é a outra maneira.
+          ro: >
+            Ca două laturi cu două scări — `tokei?layout=files` pune numărul de fișiere în stânga și numărul de linii în dreapta. Sunt măsuri diferite, deci nu împart o axă; o linie cu axa ei este celălalt fel.
+          ru: >
+            Как две стороны с двумя шкалами — `tokei?layout=files` кладёт число файлов слева и число строк справа. Это разные величины, поэтому они не делят ось; линия со своей осью — другой способ.
+          th: >
+            เป็นสองข้าง สองมาตรวัด — `tokei?layout=files` วางจำนวนไฟล์ไว้ซ้ายและจำนวนบรรทัดไว้ขวา คนละมาตรจึงไม่ใช้แกนเดียวกัน เส้นที่มีแกนของตัวเองเป็นอีกวิธีหนึ่ง
+          tr: >
+            İki yan, iki ölçek olarak — `tokei?layout=files` dosya sayısını sola, satır sayısını sağa koyar. Farklı ölçülerdir, bu yüzden bir ekseni paylaşmazlar; kendi ekseni olan bir çizgi diğer yoldur.
+          uk: >
+            Як два боки з двома шкалами — `tokei?layout=files` кладе кількість файлів ліворуч і кількість рядків праворуч. Це різні величини, тому вони не ділять вісь; лінія зі своєю віссю — інший спосіб.
+          vi: >
+            Như hai phía với hai thước — `tokei?layout=files` đặt số tệp bên trái và số dòng bên phải. Đó là hai thước khác nhau, nên không dùng chung một trục; một đường có trục riêng là cách còn lại.
         confidence: 9
         reference:
           - docs/9-showcases/11-ai-coding-era/en.md

@@ -4,16 +4,106 @@ data:
   - name:
       en: Ops showcase
       cn: 运维场景
+      cs: "Ukázka provozu"
+      de: "Betriebsbeispiel"
+      es: "Caso de operación"
+      fr: "Vitrine d'exploitation"
+      id: "Contoh operasi"
+      it: "Caso operativo"
+      ja: "運用の例"
+      ko: "운영 사례"
+      pl: "Przykład utrzymania"
+      pt-br: "Vitrine de operação"
+      pt-pt: "Montra de operação"
+      ro: "Exemplu de operare"
+      ru: "Пример эксплуатации"
+      th: "ตัวอย่างการปฏิบัติการ"
+      tr: "İşletim vitrini"
+      uk: "Приклад експлуатації"
+      vi: "Ví dụ vận hành"
     qa:
       - id: which-chart
         question:
           en: "Uptime as a gauge — does 99.95 read as almost 100?"
           cn: "可用率用仪表盘,99.95 看起来会不会像 100?"
+          cs: "Dostupnost jako měřidlo — čte se 99.95 skoro jako 100?"
+          de: "Verfügbarkeit als Messanzeige — liest sich 99.95 fast wie 100?"
+          es: "La disponibilidad como medidor — ¿99.95 se lee casi como 100?"
+          fr: "La disponibilité en jauge — 99.95 se lit-il presque comme 100 ?"
+          id: "Ketersediaan sebagai pengukur — apakah 99.95 terbaca hampir 100?"
+          it: "La disponibilità come indicatore — 99.95 si legge quasi come 100?"
+          ja: "稼働率をゲージにすると、99.95 はほとんど 100 に見えるか?"
+          ko: "가동률을 게이지로 두면 99.95가 거의 100처럼 보이나?"
+          pl: "Dostępność jako wskaźnik — czy 99.95 czyta się prawie jak 100?"
+          pt-br: "Disponibilidade como medidor — 99.95 parece quase 100?"
+          pt-pt: "Disponibilidade como mostrador — 99.95 lê-se quase como 100?"
+          ro: "Disponibilitatea ca indicator — 99.95 se citește aproape ca 100?"
+          ru: "Доступность как индикатор — 99.95 читается почти как 100?"
+          th: "ความพร้อมใช้งานเป็นเกจ — 99.95 อ่านเกือบเป็น 100 หรือไม่?"
+          tr: "Çalışırlık bir gösterge olarak — 99.95 neredeyse 100 gibi mi okunur?"
+          uk: "Доступність як індикатор — чи 99.95 читається майже як 100?"
+          vi: "Thời gian hoạt động là đồng hồ đo — 99.95 có đọc gần như 100 không?"
         answer:
           en: >
             Not with the reliability style: the ring is segmented and carries a scale, so the last 0.05% is visible instead of rounding away. A plain gauge without a scale would hide it.
           cn: >
             用 reliability 风格就不会:环是分段的、还带刻度,最后那 0.05% 看得见,不会四舍五入掉。没有刻度的普通仪表盘就会把它藏起来。
+          cs: >
+            Se stylem reliability ne: prstenec je dělený a nese stupnici, takže posledních 0.05% je
+            vidět a nezaokrouhlí se pryč. Obyčejné měřidlo bez stupnice by to schovalo.
+          de: >
+            Mit dem Stil reliability nicht: der Ring ist segmentiert und trägt eine Skala, sodass
+            die letzten 0.05% sichtbar bleiben, statt weggerundet zu werden. Eine schlichte
+            Messanzeige ohne Skala würde sie verstecken.
+          es: >
+            Con el estilo reliability no: el anillo está segmentado y lleva una escala, así que el
+            último 0.05% se ve y no se redondea. Un medidor liso sin escala lo escondería.
+          fr: >
+            Pas avec le style reliability : l'anneau est segmenté et porte une échelle, donc le
+            dernier 0.05% reste visible au lieu d'être arrondi. Une jauge nue sans échelle le
+            cacherait.
+          id: >
+            Tidak dengan gaya reliability: cincinnya bersegmen dan membawa skala, jadi 0.05%
+            terakhir tetap terlihat, tidak terbulatkan hilang. Pengukur polos tanpa skala akan
+            menyembunyikannya.
+          it: >
+            Non con lo stile reliability: l'anello è segmentato e porta una scala, così l'ultimo
+            0.05% resta visibile invece di essere arrotondato via. Un indicatore liscio senza scala
+            lo nasconderebbe.
+          ja: >
+            reliability のスタイルならそうはならない。環は分割され目盛りがあるので、最後の 0.05% は見え、丸められて消えない。目盛りのない普通のゲージはそれを隠す。
+          ko: >
+            reliability 스타일이면 그렇지 않다. 고리가 나뉘어 있고 눈금이 있어 마지막 0.05%가 보이며, 반올림되어 사라지지 않는다. 눈금 없는 보통
+            게이지는 그것을 숨긴다.
+          pl: >
+            Ze stylem reliability nie: pierścień jest podzielony i ma skalę, więc ostatnie 0.05%
+            widać, zamiast zaokrąglić je w dal. Zwykły wskaźnik bez skali by to ukrył.
+          pt-br: >
+            Com o estilo reliability, não: o anel é segmentado e traz uma escala, então os últimos
+            0.05% ficam visíveis em vez de serem arredondados para fora. Um medidor liso sem escala
+            os esconderia.
+          pt-pt: >
+            Com o estilo reliability, não: o anel é segmentado e traz uma escala, pelo que os
+            últimos 0.05% ficam visíveis em vez de serem arredondados. Um mostrador liso sem escala
+            escondia-os.
+          ro: >
+            Nu cu stilul reliability: inelul este segmentat și poartă o scală, așa că ultimul 0.05%
+            rămâne vizibil în loc să fie rotunjit. Un indicator simplu fără scală l-ar ascunde.
+          ru: >
+            Со стилем reliability нет: кольцо сегментировано и несёт шкалу, поэтому последние 0.05%
+            видны, а не округляются прочь. Обычный индикатор без шкалы спрятал бы их.
+          th: >
+            ด้วยสไตล์ reliability ไม่เป็นเช่นนั้น วงแบ่งช่วงและมีสเกล ดังนั้น 0.05%
+            สุดท้ายยังมองเห็น ไม่ถูกปัดหาย เกจธรรมดาที่ไม่มีสเกลจะซ่อนมัน
+          tr: >
+            reliability biçimiyle hayır: halka parçalıdır ve bir ölçek taşır, bu yüzden son 0.05%
+            görünür kalır, yuvarlanıp gitmez. Ölçeksiz düz bir gösterge onu gizlerdi.
+          uk: >
+            Зі стилем reliability ні: кільце сегментоване і має шкалу, тож останні 0.05% видно, а не
+            округлюються геть. Звичайний індикатор без шкали сховав би їх.
+          vi: >
+            Với kiểu reliability thì không: vòng được chia đoạn và có thang, nên 0.05% cuối vẫn
+            thấy, không bị làm tròn mất. Đồng hồ đo trơn không thang sẽ giấu nó.
         confidence: 9
         reference:
           - docs/9-showcases/06-ops-reliability/en.md

@@ -4,11 +4,45 @@ data:
   - name:
       en: Chemistry
       cn: 生化
+      cs: "Chemie"
+      de: "Chemie"
+      es: "Química"
+      fr: "Chimie"
+      id: "Kimia"
+      it: "Chimica"
+      ja: "化学"
+      ko: "화학"
+      pl: "Chemia"
+      pt-br: "Química"
+      pt-pt: "Química"
+      ro: "Chimie"
+      ru: "Химия"
+      th: "เคมี"
+      tr: "Kimya"
+      uk: "Хімія"
+      vi: "Hóa học"
     qa:
       - id: smiles
         question:
           en: "How do I draw a molecule with draw?"
           cn: "怎么用 draw 画分子?"
+          cs: "Jak nakreslím molekulu pomocí draw?"
+          de: "Wie zeichne ich mit draw ein Molekül?"
+          es: "¿Cómo dibujo una molécula con draw?"
+          fr: "Comment dessiner une molécule avec draw ?"
+          id: "Bagaimana menggambar molekul dengan draw?"
+          it: "Come disegno una molecola con draw?"
+          ja: "draw で分子を描くには?"
+          ko: "draw 로 분자를 그리려면?"
+          pl: "Jak narysować cząsteczkę za pomocą draw?"
+          pt-br: "Como desenhar uma molécula com o draw?"
+          pt-pt: "Como se desenha uma molécula com o draw?"
+          ro: "Cum desenez o moleculă cu draw?"
+          ru: "Как нарисовать молекулу через draw?"
+          th: "วาดโมเลกุลด้วย draw อย่างไร?"
+          tr: "draw ile bir molekül nasıl çizilir?"
+          uk: "Як намалювати молекулу за допомогою draw?"
+          vi: "Vẽ phân tử bằng draw thế nào?"
         answer:
           en: >
             Call `/draw/chem?smiles=<SMILES>` — for example `?smiles=CCO` for ethanol,
@@ -20,6 +54,88 @@ data:
             `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` 是阿司匹林。排版由服务内的
             smilesdrawer(MIT)完成,不走外部化学绘图 API;约 200KB 的排版库
             也只有这个端点才会载入。
+          cs: >
+            Zavolejte `/draw/chem?smiles=<SMILES>` — třeba `?smiles=CCO` pro ethanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` pro aspirin. Skládání dělá smilesdrawer (MIT) uvnitř
+            služby; žádné vnější chemické API se neúčastní a knihovna skládání o ~200 KB se načte
+            jen pro tento konec.
+          de: >
+            Rufen Sie `/draw/chem?smiles=<SMILES>` auf — zum Beispiel `?smiles=CCO` für Ethanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` für Aspirin. Die Anordnung macht smilesdrawer (MIT)
+            im Dienst; ein externes Chemie-API ist nicht dabei, und die Layoutbibliothek von ~200 KB
+            lädt nur für diesen Endpunkt.
+          es: >
+            Llame a `/draw/chem?smiles=<SMILES>` — por ejemplo `?smiles=CCO` para etanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` para aspirina. La disposición la hace smilesdrawer
+            (MIT) dentro del servicio; no interviene ninguna API química externa, y la biblioteca de
+            disposición de ~200 KB solo se carga para este extremo.
+          fr: >
+            Appelez `/draw/chem?smiles=<SMILES>` — par exemple `?smiles=CCO` pour l'éthanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` pour l'aspirine. La disposition est faite par
+            smilesdrawer (MIT) dans le service ; aucune API de chimie externe n'intervient, et la
+            bibliothèque de disposition de ~200 KB ne se charge que pour cette adresse.
+          id: >
+            Panggil `/draw/chem?smiles=<SMILES>` — misalnya `?smiles=CCO` untuk etanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` untuk aspirin. Tata letak dikerjakan smilesdrawer
+            (MIT) di dalam layanan; tidak ada API kimia luar, dan pustaka tata letak ~200 KB hanya
+            dimuat untuk alamat ini.
+          it: >
+            Chiama `/draw/chem?smiles=<SMILES>` — per esempio `?smiles=CCO` per l'etanolo,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` per l'aspirina. La disposizione la fa smilesdrawer
+            (MIT) dentro il servizio; non entra nessuna API chimica esterna, e la libreria di
+            disposizione di ~200 KB si carica solo per questo indirizzo.
+          ja: >
+            `/draw/chem?smiles=<SMILES>` を呼ぶ。たとえばエタノールは `?smiles=CCO`、アスピリンは
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O`。配置はサービス内の smilesdrawer (MIT) が行い、外部の化学 API
+            は関わらない。~200 KB の配置ライブラリはこの端点だけで読み込まれる。
+          ko: >
+            `/draw/chem?smiles=<SMILES>` 를 호출한다. 예를 들어 에탄올은 `?smiles=CCO`, 아스피린은
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` 이다. 배치는 서비스 안의 smilesdrawer (MIT)가 하고 외부 화학 API 는 끼지
+            않는다. ~200 KB 배치 라이브러리는 이 끝점에서만 읽힌다.
+          pl: >
+            Wywołaj `/draw/chem?smiles=<SMILES>` — na przykład `?smiles=CCO` dla etanolu,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` dla aspiryny. Układ robi smilesdrawer (MIT) w
+            usłudze; zewnętrzne API chemiczne nie bierze udziału, a biblioteka układu o ~200 KB
+            ładuje się tylko dla tego końca.
+          pt-br: >
+            Chame `/draw/chem?smiles=<SMILES>` — por exemplo `?smiles=CCO` para o etanol e
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` para a aspirina. A disposição fica com o
+            smilesdrawer (MIT) dentro do serviço; nenhuma API externa de química entra, e a
+            biblioteca de disposição de ~200 KB só é carregada neste endereço.
+          pt-pt: >
+            Chame `/draw/chem?smiles=<SMILES>` — por exemplo `?smiles=CCO` para o etanol e
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` para a aspirina. A disposição fica a cargo do
+            smilesdrawer (MIT) dentro do serviço; não entra nenhuma API externa de química, e a
+            biblioteca de disposição de ~200 KB só é carregada neste endereço.
+          ro: >
+            Apelați `/draw/chem?smiles=<SMILES>` — de exemplu `?smiles=CCO` pentru etanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` pentru aspirină. Așezarea o face smilesdrawer (MIT)
+            în serviciu; nu intervine niciun API chimic extern, iar biblioteca de așezare de ~200 KB
+            se încarcă doar pentru acest capăt.
+          ru: >
+            Вызовите `/draw/chem?smiles=<SMILES>` — например `?smiles=CCO` для этанола,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` для аспирина. Раскладку делает smilesdrawer (MIT)
+            внутри службы; внешнего химического API нет, и библиотека раскладки размером ~200 KB
+            грузится только для этого конца.
+          th: >
+            เรียก `/draw/chem?smiles=<SMILES>` — เช่น `?smiles=CCO` สำหรับเอทานอล และ
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` สำหรับแอสไพริน. การจัดวางทำโดย smilesdrawer (MIT)
+            ในบริการ ไม่มี API เคมีภายนอก และไลบรารีจัดวาง ~200 KB โหลดเฉพาะจุดปลายนี้
+          tr: >
+            `/draw/chem?smiles=<SMILES>` çağırın — örneğin etanol için `?smiles=CCO`, aspirin için
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O`. Yerleşimi hizmetin içindeki smilesdrawer (MIT)
+            yapar; dış kimya API'si yoktur ve ~200 KB'lık yerleşim kitaplığı yalnız bu uç için
+            yüklenir.
+          uk: >
+            Викличте `/draw/chem?smiles=<SMILES>` — наприклад `?smiles=CCO` для етанолу,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` для аспірину. Розклад робить smilesdrawer (MIT)
+            усередині служби; зовнішнього хімічного API немає, і бібліотека розкладу розміром ~200
+            KB вантажиться лише для цього кінця.
+          vi: >
+            Gọi `/draw/chem?smiles=<SMILES>` — ví dụ `?smiles=CCO` cho etanol,
+            `?smiles=CC(%3DO)Oc1ccccc1C(%3DO)O` cho aspirin. Cách xếp do smilesdrawer (MIT) trong
+            dịch vụ làm; không có API hóa học bên ngoài, và thư viện xếp ~200 KB chỉ nạp cho đầu
+            cuối này.
         confidence: 9
         reference:
           - docs/7-infographics/02-chemistry/en.md
@@ -28,6 +144,23 @@ data:
         question:
           en: "Which parameters does /draw/chem take?"
           cn: "/draw/chem 收哪些参数?"
+          cs: "Jaké parametry bere /draw/chem?"
+          de: "Welche Parameter nimmt /draw/chem?"
+          es: "¿Qué parámetros acepta /draw/chem?"
+          fr: "Quels paramètres /draw/chem accepte-t-il ?"
+          id: "Parameter apa yang diterima /draw/chem?"
+          it: "Quali parametri accetta /draw/chem?"
+          ja: "/draw/chem はどのパラメータを受ける?"
+          ko: "/draw/chem 은 어떤 매개변수를 받나?"
+          pl: "Jakie parametry przyjmuje /draw/chem?"
+          pt-br: "Quais parâmetros /draw/chem aceita?"
+          pt-pt: "Que parâmetros aceita /draw/chem?"
+          ro: "Ce parametri primește /draw/chem?"
+          ru: "Какие параметры принимает /draw/chem?"
+          th: "/draw/chem รับพารามิเตอร์อะไร?"
+          tr: "/draw/chem hangi parametreleri alır?"
+          uk: "Які параметри приймає /draw/chem?"
+          vi: "/draw/chem nhận những tham số nào?"
         answer:
           en: >
             `smiles=` (required; alias `s=`), `w=` and `h=` for the canvas
@@ -38,6 +171,74 @@ data:
             `smiles=`(必填,别名 `s=`)、画布 `w=`(120–1600)和 `h=`(120–1200,
             默认 400×360)、配色 `theme=dark|light`(默认 dark;`scheme=light`
             也认)。SMILES 解析失败返回 400,带解析器自己的错误信息。
+          cs: >
+            `smiles=` (povinné; alias `s=`), `w=` a `h=` pro plátno (w 120–1600, h 120–1200, výchozí
+            400×360) a `theme=dark|light` (výchozí dark; `scheme=light` také platí). Neplatné SMILES
+            vrací 400 s chybovou zprávou rozkladače.
+          de: >
+            `smiles=` (erforderlich; Alias `s=`), `w=` und `h=` für die Zeichenfläche (w 120–1600, h
+            120–1200, Vorgabe 400×360) und `theme=dark|light` (Vorgabe dark; `scheme=light` gilt
+            auch). Ungültiges SMILES gibt 400 mit der Fehlermeldung des Zerlegers zurück.
+          es: >
+            `smiles=` (obligatorio; alias `s=`), `w=` y `h=` para el lienzo (w 120–1600, h 120–1200,
+            predeterminado 400×360) y `theme=dark|light` (predeterminado dark; `scheme=light`
+            también vale). Un SMILES inválido devuelve 400 con el mensaje de error del analizador.
+          fr: >
+            `smiles=` (obligatoire ; alias `s=`), `w=` et `h=` pour la toile (w 120–1600, h
+            120–1200, défaut 400×360) et `theme=dark|light` (défaut dark ; `scheme=light` marche
+            aussi). Un SMILES invalide renvoie 400 avec le message d'erreur de l'analyseur.
+          id: >
+            `smiles=` (wajib; alias `s=`), `w=` dan `h=` untuk kanvas (w 120–1600, h 120–1200,
+            bawaan 400×360), serta `theme=dark|light` (bawaan dark; `scheme=light` juga berlaku).
+            SMILES yang tidak sah mengembalikan 400 dengan pesan kesalahan pengurai.
+          it: >
+            `smiles=` (obbligatorio; alias `s=`), `w=` e `h=` per la tela (w 120–1600, h 120–1200,
+            predefinito 400×360) e `theme=dark|light` (predefinito dark; `scheme=light` vale
+            anch'esso). Uno SMILES non valido restituisce 400 con il messaggio d'errore
+            dell'analizzatore.
+          ja: >
+            `smiles=`（必須、別名 `s=`）、キャンバスの `w=` と `h=`（w は 120–1600、h は 120–1200、既定 400×360）、そして
+            `theme=dark|light`（既定は dark。`scheme=light` も通る）。無効な SMILES は解析器のエラーメッセージ付きで 400 を返す。
+          ko: >
+            `smiles=`(필수, 별칭 `s=`), 캔버스용 `w=` 와 `h=`(w 120–1600, h 120–1200, 기본 400×360), 그리고
+            `theme=dark|light`(기본 dark, `scheme=light` 도 된다). 잘못된 SMILES 는 해석기의 오류 메시지와 함께 400 을
+            돌려준다.
+          pl: >
+            `smiles=` (wymagane; alias `s=`), `w=` i `h=` dla płótna (w 120–1600, h 120–1200,
+            domyślnie 400×360) oraz `theme=dark|light` (domyślnie dark; `scheme=light` też działa).
+            Niepoprawne SMILES zwraca 400 z komunikatem błędu analizatora.
+          pt-br: >
+            `smiles=` (obrigatório; apelido `s=`), `w=` e `h=` para o quadro (w 120–1600, h
+            120–1200, padrão 400×360) e `theme=dark|light` (padrão dark; `scheme=light` também
+            vale). SMILES inválido devolve 400 com a mensagem de erro do analisador.
+          pt-pt: >
+            `smiles=` (obrigatório; nome alternativo `s=`), `w=` e `h=` para a tela (w 120–1600, h
+            120–1200, predefinição 400×360) e `theme=dark|light` (predefinição dark; `scheme=light`
+            também vale). Um SMILES inválido devolve 400 com a mensagem de erro do analisador.
+          ro: >
+            `smiles=` (obligatoriu; alias `s=`), `w=` și `h=` pentru pânză (w 120–1600, h 120–1200,
+            implicit 400×360) și `theme=dark|light` (implicit dark; `scheme=light` merge și el). Un
+            SMILES nevalid întoarce 400 cu mesajul de eroare al analizorului.
+          ru: >
+            `smiles=` (обязателен; псевдоним `s=`), `w=` и `h=` для полотна (w 120–1600, h 120–1200,
+            по умолчанию 400×360) и `theme=dark|light` (по умолчанию dark; `scheme=light` тоже
+            годится). Неверное SMILES возвращает 400 с сообщением об ошибке разборщика.
+          th: >
+            `smiles=` (จำเป็น; นามแฝง `s=`), `w=` และ `h=` สำหรับผ้าใบ (w 120–1600, h 120–1200,
+            ค่าเริ่มต้น 400×360) และ `theme=dark|light` (ค่าเริ่มต้น dark; `scheme=light` ก็ใช้ได้).
+            SMILES ที่ใช้ไม่ได้คืน 400 พร้อมข้อความผิดพลาดของตัวแปล
+          tr: >
+            `smiles=` (zorunlu; takma ad `s=`), tuval için `w=` ve `h=` (w 120–1600, h 120–1200,
+            varsayılan 400×360) ve `theme=dark|light` (varsayılan dark; `scheme=light` de olur).
+            Geçersiz SMILES, ayrıştırıcının hata iletisiyle 400 döner.
+          uk: >
+            `smiles=` (обов'язковий; псевдонім `s=`), `w=` і `h=` для полотна (w 120–1600, h
+            120–1200, усталено 400×360) і `theme=dark|light` (усталено dark; `scheme=light` теж
+            годиться). Невірне SMILES повертає 400 із повідомленням про помилку розбирача.
+          vi: >
+            `smiles=` (bắt buộc; bí danh `s=`), `w=` và `h=` cho khung vẽ (w 120–1600, h 120–1200,
+            mặc định 400×360) và `theme=dark|light` (mặc định dark; `scheme=light` cũng được).
+            SMILES không hợp lệ trả về 400 kèm thông báo lỗi của bộ phân tích.
         confidence: 9
         reference:
           - docs/7-infographics/02-chemistry/en.md
@@ -46,6 +247,23 @@ data:
         question:
           en: "My molecule looks cramped — what can I do?"
           cn: "分子图画出来很挤,怎么办?"
+          cs: "Molekula vypadá namačkaně — co s tím?"
+          de: "Mein Molekül wirkt gedrängt — was kann ich tun?"
+          es: "Mi molécula se ve apretada — ¿qué puedo hacer?"
+          fr: "Ma molécule a l'air serrée — que faire ?"
+          id: "Molekul saya tampak sesak — apa yang bisa dilakukan?"
+          it: "La mia molecola sembra stretta — che posso fare?"
+          ja: "分子が詰まって見える。どうする?"
+          ko: "분자가 비좁아 보인다. 어떻게 하나?"
+          pl: "Moja cząsteczka wygląda na ściśniętą — co robić?"
+          pt-br: "Minha molécula ficou apertada — o que faço?"
+          pt-pt: "A minha molécula ficou apertada — o que faço?"
+          ro: "Molecula mea arată înghesuită — ce pot face?"
+          ru: "Молекула выглядит тесно — что делать?"
+          th: "โมเลกุลดูเบียด จะทำอย่างไร?"
+          tr: "Molekülüm sıkışık duruyor — ne yapabilirim?"
+          uk: "Молекула виглядає тісно — що робити?"
+          vi: "Phân tử của tôi trông chật — làm gì được?"
         answer:
           en: >
             Give it a bigger canvas: `?smiles=…&w=760&h=560`. Big structures
@@ -55,6 +273,72 @@ data:
             把画布调大:`?smiles=…&w=760&h=560`。胆固醇、ATP 这种大结构
             在 400×360 的默认尺寸里塞不下。还大,那就是分子本身的事儿了 ——
             几十个原子对任何平面图都多。
+          cs: >
+            Dejte jí větší plátno: `?smiles=…&w=760&h=560`. Velké struktury (cholesterol, ATP)
+            přetékají výchozích 400×360. Když je to pořád husté, je to molekula sama — desítky atomů
+            jsou na každý plochý diagram moc.
+          de: >
+            Geben Sie ihm eine größere Zeichenfläche: `?smiles=…&w=760&h=560`. Große Strukturen
+            (Cholesterin, ATP) laufen über die Vorgabe 400×360. Bleibt es dicht, liegt es am Molekül
+            — Dutzende Atome sind für jedes flache Diagramm viel.
+          es: >
+            Déle un lienzo mayor: `?smiles=…&w=760&h=560`. Las estructuras grandes (colesterol, ATP)
+            se salen del predeterminado 400×360. Si sigue densa, es la molécula — decenas de átomos
+            son mucho para cualquier diagrama plano.
+          fr: >
+            Donnez-lui une plus grande toile : `?smiles=…&w=760&h=560`. Les grandes structures
+            (cholestérol, ATP) débordent du défaut 400×360. Si c'est encore dense, c'est la molécule
+            — des dizaines d'atomes, c'est beaucoup pour tout diagramme plat.
+          id: >
+            Beri kanvas lebih besar: `?smiles=…&w=760&h=560`. Struktur besar (kolesterol, ATP)
+            meluber dari bawaan 400×360. Jika masih rapat, itu molekulnya — puluhan atom terlalu
+            banyak untuk diagram datar mana pun.
+          it: >
+            Datele una tela più grande: `?smiles=…&w=760&h=560`. Le strutture grandi (colesterolo,
+            ATP) escono dal predefinito 400×360. Se resta densa, è la molecola — decine di atomi
+            sono tanti per qualsiasi diagramma piatto.
+          ja: >
+            キャンバスを大きくする: `?smiles=…&w=760&h=560`。大きい構造（コレステロール、ATP）は既定の 400×360
+            からあふれる。それでも密なら、それが分子だ。数十個の原子はどの平面図にも多い。
+          ko: >
+            캔버스를 키운다: `?smiles=…&w=760&h=560`. 큰 구조(콜레스테롤, ATP)는 기본 400×360 을 넘친다. 그래도 빽빽하면 분자 탓이다.
+            원자 수십 개는 어떤 평면 그림에도 많다.
+          pl: >
+            Daj jej większe płótno: `?smiles=…&w=760&h=560`. Duże struktury (cholesterol, ATP)
+            wychodzą poza domyślne 400×360. Jeśli nadal jest gęsto, to cząsteczka — dziesiątki
+            atomów to dużo dla każdego płaskiego diagramu.
+          pt-br: >
+            Dê um quadro maior: `?smiles=…&w=760&h=560`. Estruturas grandes (colesterol, ATP)
+            transbordam o padrão 400×360. Se ainda ficar densa, é a molécula — dezenas de átomos são
+            demais para qualquer diagrama plano.
+          pt-pt: >
+            Dê uma tela maior: `?smiles=…&w=760&h=560`. Estruturas grandes (colesterol, ATP)
+            transbordam a predefinição 400×360. Se continuar densa, é a molécula — dezenas de átomos
+            são demais para qualquer diagrama plano.
+          ro: >
+            Dați-i o pânză mai mare: `?smiles=…&w=760&h=560`. Structurile mari (colesterol, ATP) ies
+            din implicitul 400×360. Dacă rămâne densă, asta e molecula — zeci de atomi sunt mult
+            pentru orice diagramă plată.
+          ru: >
+            Дайте полотно крупнее: `?smiles=…&w=760&h=560`. Большие структуры (холестерин, ATP) не
+            влезают в размер по умолчанию 400×360. Если всё ещё плотно, дело в молекуле — десятки
+            атомов много для любой плоской диаграммы.
+          th: >
+            ให้ผ้าใบใหญ่ขึ้น: `?smiles=…&w=760&h=560`. โครงสร้างใหญ่ (คอเลสเตอรอล, ATP)
+            ล้นค่าเริ่มต้น 400×360. ถ้ายังแน่น นั่นคือตัวโมเลกุล —
+            อะตอมเป็นสิบมากไปสำหรับแผนภาพแบนใดๆ
+          tr: >
+            Daha büyük bir tuval verin: `?smiles=…&w=760&h=560`. Büyük yapılar (kolesterol, ATP)
+            varsayılan 400×360 ölçüsünden taşar. Hâlâ yoğunsa molekülün kendisidir — onlarca atom
+            her düz diyagram için çoktur.
+          uk: >
+            Дайте більше полотно: `?smiles=…&w=760&h=560`. Великі структури (холестерин, ATP) не
+            вміщаються в усталений розмір 400×360. Якщо й далі щільно, річ у молекулі — десятки
+            атомів забагато для будь-якої плоскої діаграми.
+          vi: >
+            Cho khung lớn hơn: `?smiles=…&w=760&h=560`. Cấu trúc lớn (cholesterol, ATP) tràn khỏi
+            mặc định 400×360. Nếu vẫn dày, đó là phân tử — vài chục nguyên tử là nhiều với mọi sơ đồ
+            phẳng.
         confidence: 8
         reference:
           - docs/7-infographics/02-chemistry/en.md

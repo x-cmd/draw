@@ -4,16 +4,67 @@ data:
   - name:
       en: Lifecycle
       cn: 生命周期图
+      cs: 'Diagram životního cyklu'
+      de: 'Lebenszyklusdiagramm'
+      es: 'Diagrama de ciclo de vida'
+      fr: 'Diagramme de cycle de vie'
+      id: 'Diagram siklus hidup'
+      it: 'Diagramma del ciclo di vita'
+      ja: 'ライフサイクル図'
+      ko: '생명 주기 다이어그램'
+      pl: 'Diagram cyklu życia'
+      pt-br: 'Diagrama de ciclo de vida'
+      pt-pt: 'Diagrama do ciclo de vida'
+      ro: 'Diagramă a ciclului de viață'
+      ru: 'Диаграмма жизненного цикла'
+      th: 'แผนภาพวงจรชีวิต'
+      tr: 'Yaşam döngüsü diyagramı'
+      uk: 'Діаграма життєвого циклу'
+      vi: 'Sơ đồ vòng đời'
     qa:
       - id: types
         question:
           en: "What are the node types?"
           cn: "节点有哪几种?"
+          cs: "Jaké jsou typy uzlů?"
+          de: "Welche Knotentypen gibt es?"
+          es: "¿Cuáles son los tipos de nodo?"
+          fr: "Quels sont les types de nœud ?"
+          id: "Apa saja jenis simpulnya?"
+          it: "Quali sono i tipi di nodo?"
+          ja: "ノードの型は何ですか？"
+          ko: "노드 유형은 무엇인가요?"
+          pl: "Jakie są typy węzłów?"
+          pt-br: "Quais são os tipos de nó?"
+          pt-pt: "Quais são os tipos de nó?"
+          ro: "Care sunt tipurile de nod?"
+          ru: "Какие бывают типы узлов?"
+          th: "โหนดมีชนิดอะไรบ้าง?"
+          tr: "Düğüm türleri nelerdir?"
+          uk: "Які бувають типи вузлів?"
+          vi: "Các loại nút là gì?"
         answer:
           en: >
             `state` is a state, `decision` is a branch point, `terminal` is where it starts or ends.
           cn: >
             `state` 是状态、`decision` 是分叉点、`terminal` 是开始或结束。
+          cs: "`state` je stav, `decision` je místo větvení, `terminal` je místo, kde to začíná nebo končí."
+          de: "`state` ist ein Zustand, `decision` ist eine Verzweigung, `terminal` ist der Ort, wo es anfängt oder endet."
+          es: "`state` es un estado, `decision` es un punto de ramificación, `terminal` es donde empieza o termina."
+          fr: "`state` est un état, `decision` est un point de branchement, `terminal` est l'endroit où cela commence ou finit."
+          id: "`state` adalah keadaan, `decision` adalah titik percabangan, `terminal` adalah tempat mulai atau selesai."
+          it: "`state` è uno stato, `decision` è un punto di diramazione, `terminal` è dove inizia o finisce."
+          ja: "`state` は状態、`decision` は分岐点、`terminal` は始まる場所または終わる場所です。"
+          ko: "`state` 는 상태, `decision` 은 갈림점, `terminal` 은 시작하거나 끝나는 곳이에요."
+          pl: "`state` to stan, `decision` to punkt rozgałęzienia, `terminal` to miejsce, gdzie się zaczyna albo kończy."
+          pt-br: "`state` é um estado, `decision` é um ponto de ramificação, `terminal` é onde começa ou termina."
+          pt-pt: "`state` é um estado, `decision` é um ponto de ramificação, `terminal` é onde começa ou termina."
+          ro: "`state` este o stare, `decision` este un punct de ramificare, `terminal` este locul unde începe sau se termină."
+          ru: "`state` — это состояние, `decision` — точка ветвления, `terminal` — место, где это начинается или кончается."
+          th: "`state` คือสถานะ `decision` คือจุดแยกทาง `terminal` คือจุดที่เริ่มหรือจบ"
+          tr: "`state` bir durumdur, `decision` bir dallanma noktasıdır, `terminal` başladığı ya da bittiği yerdir."
+          uk: "`state` — це стан, `decision` — точка розгалуження, `terminal` — місце, де це починається або закінчується."
+          vi: "`state` là một trạng thái, `decision` là một điểm rẽ nhánh, `terminal` là nơi nó bắt đầu hoặc kết thúc."
         confidence: 9
         reference:
           - docs/4-strategy/04-lifecycle/en.md
@@ -21,16 +72,67 @@ data:
   - name:
       en: Lifecycle
       cn: 生命周期图
+      cs: 'Diagram životního cyklu'
+      de: 'Lebenszyklusdiagramm'
+      es: 'Diagrama de ciclo de vida'
+      fr: 'Diagramme de cycle de vie'
+      id: 'Diagram siklus hidup'
+      it: 'Diagramma del ciclo di vita'
+      ja: 'ライフサイクル図'
+      ko: '생명 주기 다이어그램'
+      pl: 'Diagram cyklu życia'
+      pt-br: 'Diagrama de ciclo de vida'
+      pt-pt: 'Diagrama do ciclo de vida'
+      ro: 'Diagramă a ciclului de viață'
+      ru: 'Диаграмма жизненного цикла'
+      th: 'แผนภาพวงจรชีวิต'
+      tr: 'Yaşam döngüsü diyagramı'
+      uk: 'Діаграма життєвого циклу'
+      vi: 'Sơ đồ vòng đời'
     qa:
       - id: trigger
         question:
           en: "What goes on the arrows?"
           cn: "箭头上写什么?"
+          cs: "Co se píše na šipky?"
+          de: "Was steht auf den Pfeilen?"
+          es: "¿Qué va en las flechas?"
+          fr: "Qu'écrit-on sur les flèches ?"
+          id: "Apa yang tertulis pada panah?"
+          it: "Che cosa si scrive sulle frecce?"
+          ja: "矢印には何を書きますか？"
+          ko: "화살표에는 무엇을 적나요?"
+          pl: "Co się pisze na strzałkach?"
+          pt-br: "O que vai nas setas?"
+          pt-pt: "O que se escreve nas setas?"
+          ro: "Ce se scrie pe săgeți?"
+          ru: "Что пишется на стрелках?"
+          th: "บนลูกศรเขียนอะไร?"
+          tr: "Oklara ne yazılır?"
+          uk: "Що пишеться на стрілках?"
+          vi: "Trên mũi tên viết gì?"
         answer:
           en: >
             The trigger — `payment ok`, `fail`, `reopen`. That is what makes it a state machine.
           cn: >
             触发条件 —— `payment ok`、`fail`、`reopen`。这才让它成为状态机。
+          cs: "Spouštěč — `payment ok`, `fail`, `reopen`. Právě ten z toho dělá stavový automat."
+          de: "Der Auslöser — `payment ok`, `fail`, `reopen`. Das macht daraus einen Zustandsautomaten."
+          es: "El disparador — `payment ok`, `fail`, `reopen`. Eso es lo que lo convierte en una máquina de estados."
+          fr: "Le déclencheur — `payment ok`, `fail`, `reopen`. C'est ce qui en fait une machine à états."
+          id: "Pemicunya — `payment ok`, `fail`, `reopen`. Itulah yang menjadikannya mesin keadaan."
+          it: "L'innesco — `payment ok`, `fail`, `reopen`. È ciò che ne fa una macchina a stati."
+          ja: "きっかけです — `payment ok`、`fail`、`reopen`。これがあるから状態機械になります。"
+          ko: "계기예요 — `payment ok`, `fail`, `reopen`. 이것이 상태 기계로 만들어요."
+          pl: "Wyzwalacz — `payment ok`, `fail`, `reopen`. To właśnie robi z tego automat stanów."
+          pt-br: "O gatilho — `payment ok`, `fail`, `reopen`. É isso que faz dela uma máquina de estados."
+          pt-pt: "O gatilho — `payment ok`, `fail`, `reopen`. É isso que faz dele uma máquina de estados."
+          ro: "Declanșatorul — `payment ok`, `fail`, `reopen`. Asta face din ea un automat de stări."
+          ru: "Триггер — `payment ok`, `fail`, `reopen`. Именно он делает из этого конечный автомат."
+          th: "ตัวกระตุ้น — `payment ok`, `fail`, `reopen` สิ่งนี้ทำให้มันเป็นเครื่องสถานะ"
+          tr: "Tetik — `payment ok`, `fail`, `reopen`. Onu durum makinesi yapan budur."
+          uk: "Тригер — `payment ok`, `fail`, `reopen`. Саме він робить із цього скінченний автомат."
+          vi: "Điều kích hoạt — `payment ok`, `fail`, `reopen`. Chính nó làm cho đây là một máy trạng thái."
         confidence: 9
         reference:
           - docs/4-strategy/04-lifecycle/en.md

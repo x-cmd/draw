@@ -4,16 +4,84 @@ data:
   - name:
       en: gauge
       cn: 仪表盘
+      cs: budík
+      de: Messuhr
+      es: medidor
+      fr: jauge
+      id: pengukur
+      it: indicatore
+      ja: ゲージ
+      ko: 게이지
+      pl: miernik
+      pt-br: medidor
+      pt-pt: indicador
+      ro: indicator
+      ru: индикатор
+      th: เกจ
+      tr: gösterge
+      uk: індикатор
+      vi: đồng hồ đo
     qa:
       - id: one-value
         question:
           en: "Can I show several values on one gauge?"
           cn: "一张图里能放几个值吗?"
+          cs: "Můžu na jednom budíku ukázat několik hodnot?"
+          de: "Kann ich auf einer Messuhr mehrere Werte zeigen?"
+          es: "¿Puedo mostrar varios valores en un solo medidor?"
+          fr: "Puis-je afficher plusieurs valeurs sur une seule jauge ?"
+          id: "Bisakah saya menampilkan beberapa nilai pada satu pengukur?"
+          it: "Posso mostrare più valori su un solo indicatore?"
+          ja: "一つのゲージに複数の値を出せますか?"
+          ko: "게이지 하나에 값을 여러 개 넣을 수 있나요?"
+          pl: "Czy na jednym mierniku da się pokazać kilka wartości?"
+          pt-br: "Dá para mostrar vários valores num medidor só?"
+          pt-pt: "Posso mostrar vários valores num único indicador?"
+          ro: "Pot arăta mai multe valori pe un singur indicator?"
+          ru: "Можно показать несколько значений на одном индикаторе?"
+          th: "แสดงหลายค่าบนเกจเดียวได้ไหม?"
+          tr: "Tek bir göstergede birkaç değer gösterebilir miyim?"
+          uk: "Чи можна показати кілька значень на одному індикаторі?"
+          vi: "Một đồng hồ đo có hiện được nhiều giá trị không?"
         answer:
           en: >
             No — one gauge per chart. Use combo (bars plus a line) or line for multiple values.
           cn: >
             一个表盘只能放一个值。要多个值就用 combo(柱加线)或者 line。
+          cs: >
+            Ne — jeden graf, jeden budík. Pro víc hodnot použijte combo (sloupce a čára) nebo line.
+          de: >
+            Nein — eine Messuhr pro Diagramm. Für mehrere Werte combo (Balken plus Linie) oder line nehmen.
+          es: >
+            No — un medidor por gráfico. Para varios valores use combo (barras más una línea) o line.
+          fr: >
+            Non — une jauge par graphique. Pour plusieurs valeurs, passez par combo (barres plus une courbe) ou line.
+          id: >
+            Tidak — satu pengukur per grafik. Untuk beberapa nilai, pakai combo (batang plus garis) atau line.
+          it: >
+            No — un indicatore per grafico. Per più valori usi combo (barre più una linea) o line.
+          ja: >
+            いいえ——グラフにつきゲージは一つです。複数の値は combo(棒に線)か line を使います。
+          ko: >
+            아니요. 차트당 게이지는 하나입니다. 값이 여러 개면 combo(막대에 선)나 line을 쓰세요.
+          pl: >
+            Nie — jeden miernik na wykres. Kilka wartości: combo (słupki plus linia) albo line.
+          pt-br: >
+            Não. Cada gráfico leva um medidor só. Vários valores pedem combo (barras com uma linha) ou line.
+          pt-pt: >
+            Não. Um gráfico admite um único indicador. Para vários valores recorra a combo (barras e uma linha) ou a line.
+          ro: >
+            Nu — un indicator pe grafic. Pentru mai multe valori folosiți combo (bare plus o linie) sau line.
+          ru: >
+            Нет — один индикатор на диаграмму. Несколько значений — это combo (столбцы плюс линия) или line.
+          th: >
+            ไม่ได้ — หนึ่งกราฟหนึ่งเกจ ถ้ามีหลายค่าให้ใช้ combo (แท่งกับเส้น) หรือ line
+          tr: >
+            Hayır — grafik başına bir gösterge. Birden çok değer için combo (çubuk artı çizgi) veya line kullanın.
+          uk: >
+            Ні — один індикатор на діаграму. Кілька значень — це combo (стовпці плюс лінія) або line.
+          vi: >
+            Không — mỗi biểu đồ một đồng hồ. Nhiều giá trị thì dùng combo (cột cộng một đường) hoặc line.
         confidence: 9
         reference:
           - docs/2-data-charts/07-gauge/en.md
@@ -22,11 +90,62 @@ data:
         question:
           en: "What is max= for?"
           cn: "max= 是干什么的?"
+          cs: "K čemu slouží max=?"
+          de: "Wofür ist max= da?"
+          es: "¿Para qué sirve max=?"
+          fr: "À quoi sert max= ?"
+          id: "max= untuk apa?"
+          it: "A che serve max=?"
+          ja: "max= は何のため?"
+          ko: "max= 는 무슨 역할인가요?"
+          pl: "Do czego służy max=?"
+          pt-br: "Para que serve o max=?"
+          pt-pt: "Para que serve o parâmetro max=?"
+          ro: "La ce folosește max=?"
+          ru: "Для чего нужен max=?"
+          th: "max= ใช้ทำอะไร?"
+          tr: "max= ne işe yarar?"
+          uk: "Для чого потрібен max=?"
+          vi: "max= dùng để làm gì?"
         answer:
           en: >
             It sets the scale. Too small and the needle pegs at the end, which loses all precision.
           cn: >
             它定刻度上限。设太小指针会顶死在尽头,精度全丢了。
+          cs: >
+            Nastavuje horní hranici stupnice. Příliš malé a ručička narazí na konec — přesnost je pryč.
+          de: >
+            Es legt den Skalenendwert fest. Zu klein, und der Zeiger klebt am Anschlag — die Genauigkeit ist weg.
+          es: >
+            Fija el tope de la escala. Si es demasiado bajo, la aguja se clava al final y se pierde toda la precisión.
+          fr: >
+            Il fixe le plafond de l'échelle. Trop petit, l'aiguille se bloque au bout et toute la précision disparaît.
+          id: >
+            Ia mengatur batas skala. Terlalu kecil, jarum mentok di ujung dan presisinya hilang.
+          it: >
+            Imposta il fondo scala. Se è troppo basso, la lancetta si inchioda in fondo e si perde ogni precisione.
+          ja: >
+            目盛りの上限を決めます。小さすぎると針が端で張り付いて、精度が全部落ちます。
+          ko: >
+            눈금의 상한을 정합니다. 너무 작으면 바늘이 끝에 붙어 정밀도가 전부 사라집니다.
+          pl: >
+            Ustawia górną granicę skali. Za mała — wskazówka dobija do końca i cała precyzja przepada.
+          pt-br: >
+            Ele define o teto da escala. Se ficar baixo demais, o ponteiro gruda no fim e a precisão some.
+          pt-pt: >
+            Define o topo da escala. Se for demasiado baixo, o ponteiro fica preso na extremidade e perde-se toda a precisão.
+          ro: >
+            Stabilește plafonul scalei. Prea mic, și acul se lipește de capăt — precizia dispare.
+          ru: >
+            Задаёт верх шкалы. Слишком маленький — стрелка упирается в край и точность пропадает.
+          th: >
+            มันกำหนดเพดานของสเกล ถ้าน้อยเกินไปเข็มจะค้างที่ปลายและความละเอียดหายไป
+          tr: >
+            Ölçeğin tavanını belirler. Çok küçük olursa ibre uca yapışır ve hassasiyet tamamen gider.
+          uk: >
+            Задає верх шкали. Надто малий — стрілка впирається в край, і точність зникає.
+          vi: >
+            Nó đặt trần của thang đo. Quá nhỏ thì kim dính ở cuối và mất hết độ chính xác.
         confidence: 9
         reference:
           - docs/2-data-charts/07-gauge/en.md

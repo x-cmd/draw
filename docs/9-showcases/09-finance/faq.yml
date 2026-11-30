@@ -4,16 +4,109 @@ data:
   - name:
       en: Finance showcase
       cn: 金融场景
+      cs: "Finanční ukázka"
+      de: "Finanzbeispiel"
+      es: "Muestra de finanzas"
+      fr: "Vitrine finance"
+      id: "Etalase keuangan"
+      it: "Vetrina finanza"
+      ja: "金融の見本"
+      ko: "금융 전시"
+      pl: "Pokaz finansów"
+      pt-br: "Mostra de finanças"
+      pt-pt: "Montra de finanças"
+      ro: "Vitrină de finanțe"
+      ru: "Финансовая витрина"
+      th: "ชุดตัวอย่างการเงิน"
+      tr: "Finans vitrini"
+      uk: "Фінансова вітрина"
+      vi: "Tủ mẫu tài chính"
     qa:
       - id: which-chart
         question:
           en: "Scatter or line for return against risk?"
           cn: "收益对风险用散点还是折线?"
+          cs: "Body, nebo čára pro výnos proti riziku?"
+          de: "Streuung oder Linie für Rendite gegen Risiko?"
+          es: "¿Dispersión o línea para el rendimiento frente al riesgo?"
+          fr: "Nuage ou courbe pour le rendement face au risque ?"
+          id: "Sebaran atau garis untuk imbal hasil terhadap risiko?"
+          it: "Dispersione o linea per il rendimento contro il rischio?"
+          ja: "リスクに対する収益は散布ですか、折れ線ですか。"
+          ko: "위험 대비 수익은 산점입니까, 꺾은선입니까?"
+          pl: "Punkty czy linia dla stopy zwrotu wobec ryzyka?"
+          pt-br: "Dispersão ou linha para o retorno contra o risco?"
+          pt-pt: "Dispersão ou linha para a rendibilidade face ao risco?"
+          ro: "Împrăștiere sau linie pentru randamentul față de risc?"
+          ru: "Рассеяние или линия для доходности против риска?"
+          th: "ผลตอบแทนเทียบความเสี่ยงใช้กระจายหรือเส้น"
+          tr: "Riske karşı getiri için saçılım mı, çizgi mi?"
+          uk: "Розкид чи лінія для дохідності проти ризику?"
+          vi: "Phân tán hay đường cho lợi suất so với rủi ro?"
         answer:
           en: >
             Scatter — each point is a portfolio, and the question is which combination of return and volatility you would pick. A line would force the points into an order that does not exist.
           cn: >
             用散点 —— 一个点一个组合,问题是「你要选哪一份收益和波动」。折线会把这些点硬排成一个并不存在的顺序。
+          cs: >
+            Body — každý bod je portfolio a otázka zní, kterou dvojici výnosu a kolísání
+            si vzít. Čára by body natlačila do pořadí, které neexistuje.
+          de: >
+            Streuung — jeder Punkt ist ein Portfolio, und die Frage ist, welche
+            Kombination aus Rendite und Schwankung man nähme. Eine Linie würde die
+            Punkte in eine Ordnung zwingen, die es nicht gibt.
+          es: >
+            Dispersión — cada punto es una cartera, y la pregunta es qué combinación de
+            rendimiento y volatilidad se elegiría. Una línea forzaría los puntos a un
+            orden que no existe.
+          fr: >
+            Nuage — chaque point est un portefeuille, et la question est quelle
+            combinaison de rendement et de volatilité on choisirait. Une courbe
+            forcerait les points dans un ordre qui n'existe pas.
+          id: >
+            Sebaran — setiap titik adalah portofolio, dan pertanyaannya kombinasi imbal
+            hasil dan gejolak yang mana yang dipilih. Garis akan memaksa titik-titik ke
+            urutan yang tidak ada.
+          it: >
+            Dispersione — ogni punto è un portafoglio, e la domanda è quale combinazione
+            di rendimento e volatilità si sceglierebbe. Una linea costringerebbe i punti
+            in un ordine che non esiste.
+          ja: >
+            散布です。点の一つが一つの組み合わせで、問いはどの収益と変動の組を選ぶかです。折れ線は、存在しない順序に点を無理やり並べます。
+          ko: >
+            산점입니다. 점 하나가 조합 하나이고, 질문은 어느 수익과 변동의 짝을 고르는가입니다. 꺾은선은 없는 순서로 점을 억지로 늘어놓습니다.
+          pl: >
+            Punkty — każdy punkt to portfel, a pytanie brzmi, którą parę stopy zwrotu i
+            zmienności się bierze. Linia wepchnęłaby punkty w porządek, którego nie ma.
+          pt-br: >
+            Dispersão — cada ponto é um portfólio, e a pergunta é qual combinação de
+            retorno e volatilidade você escolheria. Uma linha forçaria os pontos numa
+            ordem que não existe.
+          pt-pt: >
+            Dispersão — cada ponto é uma carteira, e a pergunta é qual combinação de
+            rendibilidade e volatilidade se escolheria. Uma linha obrigaria os pontos a
+            uma ordem que não existe.
+          ro: >
+            Împrăștiere — fiecare punct este un portofoliu, iar întrebarea este ce
+            combinație de randament și volatilitate s-ar alege. O linie ar împinge
+            punctele într-o ordine care nu există.
+          ru: >
+            Рассеяние — каждая точка это портфель, и вопрос в том, какое сочетание
+            доходности и колебания выбрали бы. Линия заставила бы точки встать в
+            порядок, которого нет.
+          th: >
+            ใช้กระจาย จุดหนึ่งคือพอร์ตหนึ่ง
+            และคำถามคือจะเลือกคู่ใดของผลตอบแทนกับความผันผวน
+            เส้นจะบังคับจุดให้เรียงลำดับที่ไม่มีอยู่จริง
+          tr: >
+            Saçılım — her nokta bir portföydür ve soru, getiri ile oynaklığın hangi
+            çiftinin seçileceğidir. Bir çizgi noktaları var olmayan bir sıraya zorlardı.
+          uk: >
+            Розкид — кожна точка це портфель, і питання в тому, яку пару дохідності й
+            коливання обрали б. Лінія змусила б точки стати в порядок, якого немає.
+          vi: >
+            Phân tán — mỗi điểm là một danh mục, và câu hỏi là chọn cặp lợi suất và biến
+            động nào. Một đường sẽ ép các điểm vào một thứ tự không có thật.
         confidence: 9
         reference:
           - docs/9-showcases/09-finance/en.md

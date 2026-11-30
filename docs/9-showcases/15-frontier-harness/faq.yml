@@ -4,11 +4,45 @@ data:
   - name:
       en: FrontierHarness agent benchmark
       cn: FrontierHarness Agent 实测
+      cs: "Srovnání agentů FrontierHarness"
+      de: "FrontierHarness-Agentenvergleich"
+      es: "Comparativa de agentes FrontierHarness"
+      fr: "Banc d'essai d'agents FrontierHarness"
+      id: "Tolok ukur agen FrontierHarness"
+      it: "Banco di prova degli agenti FrontierHarness"
+      ja: "FrontierHarness のエージェント実測"
+      ko: "FrontierHarness 에이전트 실측"
+      pl: "Porównanie agentów FrontierHarness"
+      pt-br: "Comparativo de agentes FrontierHarness"
+      pt-pt: "Ensaio de agentes FrontierHarness"
+      ro: "Evaluarea agenților FrontierHarness"
+      ru: "Сравнение агентов FrontierHarness"
+      th: "เกณฑ์วัดเอเจนต์ FrontierHarness"
+      tr: "FrontierHarness ajan kıyası"
+      uk: "Порівняння агентів FrontierHarness"
+      vi: "Đo thử tác nhân FrontierHarness"
     qa:
       - id: tied
         question:
           en: "Which AI coding agent wins the benchmark?"
           cn: "这场实测里哪个 AI 编程 Agent 赢了?"
+          cs: "Který AI agent na kód ve srovnání vyhrál?"
+          de: "Welcher KI-Coding-Agent gewinnt den Vergleich?"
+          es: "¿Qué agente de código con IA gana la comparativa?"
+          fr: "Quel agent de code IA gagne le banc d'essai ?"
+          id: "Agen kode AI mana yang menang di tolok ukur?"
+          it: "Quale agente di codice IA vince la prova?"
+          ja: "この実測で勝った AI コーディングエージェントはどれか?"
+          ko: "이 실측에서 이긴 AI 코딩 에이전트는 어느 쪽인가?"
+          pl: "Który agent AI do kodu wygrywa pomiar?"
+          pt-br: "Qual agente de código com IA vence o comparativo?"
+          pt-pt: "Qual agente de código com IA vence o ensaio?"
+          ro: "Care agent AI de cod câștigă evaluarea?"
+          ru: "Какой ИИ-агент для кода выигрывает сравнение?"
+          th: "เอเจนต์เขียนโค้ดตัวไหนชนะเกณฑ์วัด?"
+          tr: "Hangi yapay zeka kod aracısı kıyası kazanır?"
+          uk: "Який ШІ-агент для коду виграє порівняння?"
+          vi: "Tác nhân lập trình AI nào thắng đợt đo?"
         answer:
           en: >
             ZCode has the highest pooled pass rate at 61.94%, but the mainstream agents are
@@ -18,6 +52,80 @@ data:
             ZCode 以 61.94% 的池化通过率排第一,但主流 Agent 在统计意义上几乎打平 —— 前四名差距
             不到 1.94 个百分点,而每个 Agent 的 95% 置信区间约为 ±2.7 个百分点。Exo 以 50.65%
             垫底。
+          cs: >
+            ZCode má nejvyšší sloučenou míru úspěchu 61.94%, ale hlavní agenti jsou statisticky
+            vyrovnaní. První čtyři se vejdou do 1.94 procentního bodu a 95% interval spolehlivosti
+            každého agenta je asi ±2.7 bodu. Exo je poslední s 50.65%.
+          de: >
+            ZCode hat die höchste zusammengefasste Erfolgsquote mit 61.94%, doch die gängigen
+            Agenten liegen statistisch gleichauf. Die ersten vier liegen innerhalb von 1.94
+            Prozentpunkten, und das 95%-Konfidenzintervall jedes Agenten beträgt etwa ±2.7 Punkte.
+            Exo ist mit 50.65% Letzter.
+          es: >
+            ZCode tiene la tasa de aprobación agrupada más alta, 61.94%, pero los agentes
+            principales están estadísticamente empatados. Los cuatro primeros caben en 1.94 puntos
+            porcentuales y el intervalo de confianza del 95% de cada agente es de unos ±2.7 puntos.
+            Exo queda último con 50.65%.
+          fr: >
+            ZCode a le taux de réussite agrégé le plus haut, 61.94%, mais les agents courants sont
+            statistiquement à égalité. Les quatre premiers tiennent dans 1.94 point de pourcentage
+            et l'intervalle de confiance à 95 % de chaque agent est d'environ ±2.7 points. Exo est
+            dernier à 50.65%.
+          id: >
+            ZCode punya tingkat lulus gabungan tertinggi, 61.94%, tetapi agen arus utama secara
+            statistik imbang. Empat teratas berada dalam 1.94 poin persentase dan interval
+            kepercayaan 95% tiap agen sekitar ±2.7 poin. Exo terakhir di 50.65%.
+          it: >
+            ZCode ha il tasso di superamento aggregato più alto, 61.94%, ma gli agenti principali
+            sono statisticamente pari. I primi quattro stanno entro 1.94 punti percentuali e
+            l'intervallo di confidenza al 95% di ogni agente è di circa ±2.7 punti. Exo è ultimo al
+            50.65%.
+          ja: >
+            ZCode のプール通過率は最高の 61.94% だが、主流エージェントは統計上ほぼ同点だ。上位四つは 1.94 パーセントポイント以内に収まり、各エージェントの 95%
+            信頼区間は約 ±2.7 ポイントだ。Exo は 50.65% で最下位。
+          ko: >
+            ZCode 의 풀링 통과율 61.94% 가 가장 높지만, 주류 에이전트는 통계적으로 거의 비긴다. 상위 넷은 1.94 퍼센트포인트 안에 있고, 각 에이전트의
+            95% 신뢰구간은 약 ±2.7 포인트다. Exo 는 50.65% 로 꼴찌다.
+          pl: >
+            ZCode ma najwyższy zbiorczy wskaźnik zaliczenia 61.94%, ale główni agenci są
+            statystycznie remisowi. Pierwsza czwórka mieści się w 1.94 punktu procentowego, a 95%
+            przedział ufności każdego agenta to około ±2.7 punktu. Exo jest ostatni z 50.65%.
+          pt-br: >
+            O ZCode tem a maior taxa de aprovação agrupada, 61.94%, mas os agentes principais ficam
+            estatisticamente empatados. Os quatro primeiros cabem em 1.94 ponto percentual e o
+            intervalo de confiança de 95% de cada agente é de cerca de ±2.7 pontos. O Exo fica em
+            último com 50.65%.
+          pt-pt: >
+            O ZCode tem a maior taxa de êxito agregada, 61.94%, mas os agentes principais ficam
+            estatisticamente empatados. Os quatro primeiros cabem em 1.94 ponto percentual e o
+            intervalo de confiança de 95% de cada agente é de cerca de ±2.7 pontos. O Exo fica no
+            fim com 50.65%.
+          ro: >
+            ZCode are cea mai mare rată de trecere agregată, 61.94%, dar agenții de vârf sunt
+            statistic la egalitate. Primii patru încap în 1.94 puncte procentuale, iar intervalul de
+            încredere de 95% al fiecărui agent este de circa ±2.7 puncte. Exo este ultimul cu
+            50.65%.
+          ru: >
+            У ZCode самая высокая объединённая доля прохождения, 61.94%, но основные агенты
+            статистически вничью. Первые четыре укладываются в 1.94 процентного пункта, а
+            95-процентный доверительный интервал каждого агента около ±2.7 пункта. Exo последний с
+            50.65%.
+          th: >
+            ZCode มีอัตราผ่านรวมสูงสุดที่ 61.94% แต่เอเจนต์กระแสหลักเสมอกันในเชิงสถิติ.
+            สี่อันดับแรกอยู่ในช่วง 1.94 จุดเปอร์เซ็นต์ และช่วงความเชื่อมั่น 95%
+            ของแต่ละเอเจนต์อยู่ราว ±2.7 จุด. Exo เป็นสุดท้ายที่ 50.65%.
+          tr: >
+            ZCode en yüksek birleşik geçme oranına sahiptir, 61.94%, ama ana akım aracılar
+            istatistiksel olarak berabere kalır. İlk dört 1.94 yüzde puanı içine sığar ve her
+            aracının 95% güven aralığı yaklaşık ±2.7 puandır. Exo 50.65% ile sondadır.
+          uk: >
+            У ZCode найвища зведена частка проходження, 61.94%, але основні агенти статистично
+            внічию. Перші чотири вкладаються в 1.94 відсоткового пункту, а 95-відсотковий довірчий
+            інтервал кожного агента близько ±2.7 пункту. Exo останній із 50.65%.
+          vi: >
+            ZCode có tỷ lệ vượt gộp cao nhất, 61.94%, nhưng các tác nhân chủ lưu hòa nhau về mặt
+            thống kê. Bốn hạng đầu nằm trong 1.94 điểm phần trăm và khoảng tin cậy 95% của mỗi tác
+            nhân là khoảng ±2.7 điểm. Exo đứng cuối với 50.65%.
         confidence: 9
         reference:
           - docs/9-showcases/15-frontier-harness/en.md
@@ -26,6 +134,23 @@ data:
         question:
           en: "Should I spend on a better agent or a better model?"
           cn: "钱该花在更好的 Agent 上,还是更好的模型上?"
+          cs: "Mám utratit za lepšího agenta, nebo za lepší model?"
+          de: "Soll ich für einen besseren Agenten oder ein besseres Modell ausgeben?"
+          es: "¿Debo gastar en un agente mejor o en un modelo mejor?"
+          fr: "Faut-il dépenser pour un meilleur agent ou un meilleur modèle ?"
+          id: "Uang sebaiknya untuk agen yang lebih baik atau model yang lebih baik?"
+          it: "Conviene spendere per un agente migliore o per un modello migliore?"
+          ja: "費用はより良いエージェントとより良いモデルのどちらに使うべきか?"
+          ko: "돈은 더 나은 에이전트와 더 나은 모델 중 어디에 써야 하는가?"
+          pl: "Wydać na lepszego agenta czy na lepszy model?"
+          pt-br: "O gasto deve ir para um agente melhor ou para um modelo melhor?"
+          pt-pt: "A despesa deve ir para um agente melhor ou para um modelo melhor?"
+          ro: "Banii merg la un agent mai bun sau la un model mai bun?"
+          ru: "Тратить на агента получше или на модель получше?"
+          th: "ควรจ่ายให้เอเจนต์ที่ดีกว่าหรือโมเดลที่ดีกว่า?"
+          tr: "Parayı daha iyi bir aracıya mı, daha iyi bir modele mi harcamalı?"
+          uk: "Витрачати на кращого агента чи на кращу модель?"
+          vi: "Nên chi cho tác nhân tốt hơn hay mô hình tốt hơn?"
         answer:
           en: >
             The model sets the cost tier. A two-factor variance decomposition on log cost
@@ -36,6 +161,87 @@ data:
             模型决定成本档位。对对数口径的单任务成本做两因素方差分解,模型解释约 93% 的成本波动,
             Agent 只占 2%:模型之间平均成本相差 6.3 倍,Agent 之间只有 1.65 倍。但固定模型后,
             换 Agent 仍能让单任务成本相差 1.8～4.6 倍。
+          cs: >
+            Model nastavuje nákladový stupeň. Dvoufaktorový rozklad rozptylu logaritmických nákladů
+            přiřazuje 93% rozptylu modelu a jen 2% agentovi. Průměrné náklady se mezi modely liší
+            6.3x a mezi agenty 1.65x. Při pevném modelu může agent pořád pohnout náklady na úlohu o
+            1.8–4.6x.
+          de: >
+            Das Modell setzt die Kostenstufe. Eine zweifaktorielle Varianzzerlegung der
+            logarithmierten Kosten schreibt 93% der Kostenstreuung dem Modell zu und nur 2% dem
+            Agenten. Die Durchschnittskosten unterscheiden sich zwischen Modellen um 6.3x und
+            zwischen Agenten um 1.65x. Bei festem Modell kann der Agent die Kosten je Aufgabe aber
+            immer noch um 1.8–4.6x verschieben.
+          es: >
+            El modelo fija el nivel de coste. Una descomposición de varianza de dos factores sobre
+            el coste logarítmico atribuye 93% de la varianza al modelo y solo 2% al agente. El coste
+            medio difiere 6.3x entre modelos y 1.65x entre agentes. Con el modelo fijo, el agente
+            aún puede mover el coste por tarea en 1.8–4.6x.
+          fr: >
+            Le modèle fixe le palier de coût. Une décomposition de variance à deux facteurs sur le
+            coût logarithmique attribue 93% de la variance au modèle et seulement 2% à l'agent. Le
+            coût moyen diffère de 6.3x entre les modèles et de 1.65x entre les agents. À modèle
+            fixe, l'agent peut encore faire varier le coût par tâche de 1.8–4.6x.
+          id: >
+            Model yang menetapkan tingkat biaya. Dekomposisi varians dua faktor pada biaya
+            logaritmik mengaitkan 93% varians biaya ke model dan hanya 2% ke agen. Biaya rata-rata
+            berbeda 6.3x antarmodel dan 1.65x antaragen. Pada model yang tetap, agen masih bisa
+            menggeser biaya per tugas sebesar 1.8–4.6x.
+          it: >
+            Il modello fissa la fascia di costo. Una decomposizione della varianza a due fattori sul
+            costo logaritmico attribuisce 93% della varianza al modello e solo 2% all'agente. Il
+            costo medio differisce di 6.3x tra i modelli e di 1.65x tra gli agenti. A modello fisso,
+            l'agente può ancora spostare il costo per compito di 1.8–4.6x.
+          ja: >
+            コストの層を決めるのはモデルだ。対数コストの二要因分散分解では、コスト分散の 93% がモデル、2% だけがエージェントに当たる。平均コストはモデル間で
+            6.3x、エージェント間で 1.65x 違う。ただしモデルを固定しても、エージェントはタスク単価を 1.8–4.6x 動かし得る。
+          ko: >
+            비용 층을 정하는 것은 모델이다. 로그 비용의 이요인 분산 분해는 비용 분산의 93% 를 모델에, 2% 만 에이전트에 돌린다. 평균 비용은 모델 사이에서
+            6.3x, 에이전트 사이에서 1.65x 다르다. 모델을 고정해도 에이전트는 과제당 비용을 1.8–4.6x 움직일 수 있다.
+          pl: >
+            Model ustala próg kosztu. Dwuczynnikowy rozkład wariancji kosztu logarytmicznego
+            przypisuje modelowi 93% wariancji, a agentowi tylko 2%. Średni koszt różni się 6.3x
+            między modelami i 1.65x między agentami. Przy ustalonym modelu agent nadal może
+            przesunąć koszt zadania o 1.8–4.6x.
+          pt-br: >
+            O modelo define a faixa de custo. Uma decomposição de variância de dois fatores no custo
+            logarítmico atribui 93% da variância ao modelo e só 2% ao agente. O custo médio difere
+            6.3x entre modelos e 1.65x entre agentes. Com o modelo fixo, o agente ainda pode mover o
+            custo por tarefa em 1.8–4.6x.
+          pt-pt: >
+            O modelo fixa o patamar de custo. Uma decomposição de variância a dois fatores no custo
+            logarítmico atribui 93% da variância ao modelo e apenas 2% ao agente. O custo médio
+            difere 6.3x entre modelos e 1.65x entre agentes. Com o modelo fixo, o agente ainda pode
+            mover o custo por tarefa em 1.8–4.6x.
+          ro: >
+            Modelul fixează treapta de cost. O descompunere a varianței cu doi factori pe costul
+            logaritmic atribuie 93% din varianță modelului și doar 2% agentului. Costul mediu diferă
+            6.3x între modele și 1.65x între agenți. Cu modelul fix, agentul poate totuși muta
+            costul pe sarcină cu 1.8–4.6x.
+          ru: >
+            Модель задаёт ценовой ярус. Двухфакторное разложение дисперсии логарифмической стоимости
+            относит 93% дисперсии к модели и только 2% к агенту. Средняя стоимость различается на
+            6.3x между моделями и на 1.65x между агентами. При фиксированной модели агент всё ещё
+            может сдвинуть стоимость задачи на 1.8–4.6x.
+          th: >
+            โมเดลเป็นตัวกำหนดชั้นต้นทุน. การแยกความแปรปรวนสองปัจจัยของต้นทุนเชิงลอการิทึมโยง 93%
+            ของความแปรปรวนให้โมเดล และเพียง 2% ให้เอเจนต์. ต้นทุนเฉลี่ยต่างกัน 6.3x ระหว่างโมเดล และ
+            1.65x ระหว่างเอเจนต์. เมื่อตรึงโมเดล เอเจนต์ยังขยับต้นทุนต่องานได้ 1.8–4.6x.
+          tr: >
+            Maliyet katmanını model belirler. Logaritmik maliyet üzerindeki iki etkenli varyans
+            ayrıştırması, maliyet varyansının 93% kadarını modele ve yalnızca 2% kadarını aracıya
+            yazar. Ortalama maliyet modeller arasında 6.3x, aracılar arasında 1.65x değişir. Model
+            sabitken aracı görev başına maliyeti hâlâ 1.8–4.6x oynatabilir.
+          uk: >
+            Модель задає ціновий щабель. Двофакторний розклад дисперсії логарифмічної вартості
+            відносить 93% дисперсії до моделі і лише 2% до агента. Середня вартість різниться на
+            6.3x між моделями і на 1.65x між агентами. За фіксованої моделі агент усе ще може
+            зсунути вартість завдання на 1.8–4.6x.
+          vi: >
+            Mô hình ấn định bậc chi phí. Phân rã phương sai hai nhân tố trên chi phí logarit gán 93%
+            phương sai cho mô hình và chỉ 2% cho tác nhân. Chi phí trung bình khác 6.3x giữa các mô
+            hình và 1.65x giữa các tác nhân. Khi giữ mô hình cố định, tác nhân vẫn có thể đẩy chi
+            phí mỗi nhiệm vụ đi 1.8–4.6x.
         confidence: 9
         reference:
           - docs/9-showcases/15-frontier-harness/en.md
@@ -44,6 +250,23 @@ data:
         question:
           en: "Which agent is the safest default pick?"
           cn: "最省心的默认 Agent 是哪个?"
+          cs: "Který agent je nejbezpečnější výchozí volba?"
+          de: "Welcher Agent ist die sicherste Standardwahl?"
+          es: "¿Qué agente es la opción predeterminada más segura?"
+          fr: "Quel agent est le choix par défaut le plus sûr ?"
+          id: "Agen mana yang paling aman sebagai bawaan?"
+          it: "Quale agente è la scelta predefinita più sicura?"
+          ja: "最も無難な既定のエージェントはどれか?"
+          ko: "가장 마음 편한 기본 에이전트는 어느 쪽인가?"
+          pl: "Który agent jest najbezpieczniejszym wyborem domyślnym?"
+          pt-br: "Qual agente é a opção padrão mais segura?"
+          pt-pt: "Qual agente é a predefinição mais segura?"
+          ro: "Care agent este alegerea implicită cea mai sigură?"
+          ru: "Какой агент самый безопасный выбор по умолчанию?"
+          th: "เอเจนต์ใดเป็นค่าเริ่มต้นที่ปลอดภัยสุด?"
+          tr: "En güvenli varsayılan aracı hangisi?"
+          uk: "Який агент є найбезпечнішим усталеним вибором?"
+          vi: "Tác nhân nào là mặc định an toàn nhất?"
         answer:
           en: >
             Codex CLI. It ranks 3rd or 4th on every one of the five models, has the lowest pooled
@@ -53,6 +276,75 @@ data:
             Codex CLI。它在五个模型上的排名始终在第 3、4 名之间,池化超时率 7.18% 全场最低,
             每通过成本 0.935 美元也是全场最低。Claude Code 则是特长型选手 —— 排名随模型从
             第 2 名漂到第 17 名。
+          cs: >
+            Codex CLI. Na každém z pěti modelů je třetí nebo čtvrtý, má nejnižší sloučenou míru
+            vypršení času (7.18%) a nejnižší náklad na úspěch ze všech ($0.935). Claude Code je
+            specialista a jeho pořadí podle modelu přeskakuje z 2nd na 17th.
+          de: >
+            Codex CLI. Auf jedem der fünf Modelle liegt er auf Platz 3 oder 4, hat die niedrigste
+            zusammengefasste Timeout-Quote (7.18%) und die niedrigsten Kosten je Erfolg insgesamt
+            ($0.935). Claude Code ist dagegen ein Spezialist, dessen Platz je nach Modell von 2nd
+            auf 17th springt.
+          es: >
+            Codex CLI. En cada uno de los cinco modelos queda 3.º o 4.º, tiene la menor tasa de
+            tiempo agotado agrupada (7.18%) y el menor coste por aprobación de todos ($0.935).
+            Claude Code es un especialista y su puesto salta de 2nd a 17th según el modelo.
+          fr: >
+            Codex CLI. Sur chacun des cinq modèles il est 3e ou 4e, avec le plus bas taux
+            d'expiration agrégé (7.18%) et le plus bas coût par réussite au total ($0.935). Claude
+            Code est un spécialiste dont le rang passe de 2nd à 17th selon le modèle.
+          id: >
+            Codex CLI. Pada kelima model ia di urutan 3 atau 4, dengan tingkat waktu habis gabungan
+            terendah (7.18%) dan biaya per lulus terendah secara keseluruhan ($0.935). Claude Code
+            justru spesialis, dan urutannya meloncat dari 2nd ke 17th tergantung model.
+          it: >
+            Codex CLI. Su ciascuno dei cinque modelli è 3° o 4°, con il tasso di timeout aggregato
+            più basso (7.18%) e il costo per superamento più basso in assoluto ($0.935). Claude Code
+            è invece uno specialista, e il suo posto salta da 2nd a 17th secondo il modello.
+          ja: >
+            Codex CLI だ。五つのモデルのどれでも 3 位か 4 位で、プールしたタイムアウト率 7.18% は最低、通過あたり費用 $0.935 も全体で最低だ。Claude
+            Code は特化型で、順位はモデル次第で 2nd から 17th へ揺れる。
+          ko: >
+            Codex CLI 다. 다섯 모델 모두에서 3 위 또는 4 위이고, 풀링 시간 초과율 7.18% 가 가장 낮으며 통과당 비용 $0.935 도 전체 최저다.
+            Claude Code 는 특화형이라 순위가 모델에 따라 2nd 에서 17th 로 움직인다.
+          pl: >
+            Codex CLI. Na każdym z pięciu modeli jest 3. albo 4., ma najniższy zbiorczy wskaźnik
+            przekroczenia czasu (7.18%) i najniższy koszt za zaliczenie ze wszystkich ($0.935).
+            Claude Code jest specjalistą, a jego miejsce przeskakuje z 2nd na 17th zależnie od
+            modelu.
+          pt-br: >
+            Codex CLI. Em cada um dos cinco modelos fica em 3º ou 4º, tem a menor taxa agrupada de
+            tempo esgotado (7.18%) e o menor custo por aprovação de todos ($0.935). Claude Code é um
+            especialista, e o lugar dele salta de 2nd para 17th conforme o modelo.
+          pt-pt: >
+            Codex CLI. Em cada um dos cinco modelos fica em 3.º ou 4.º, tem a menor taxa agregada de
+            tempo excedido (7.18%) e o menor custo por êxito de todos ($0.935). Claude Code é um
+            especialista, e o lugar dele salta de 2nd para 17th consoante o modelo.
+          ro: >
+            Codex CLI. Pe fiecare dintre cele cinci modele este pe 3 sau 4, are cea mai mică rată
+            agregată de depășire a timpului (7.18%) și cel mai mic cost pe trecere din toate
+            ($0.935). Claude Code este un specialist, iar locul lui sare de la 2nd la 17th în
+            funcție de model.
+          ru: >
+            Codex CLI. На каждой из пяти моделей он 3-й или 4-й, у него самая низкая объединённая
+            доля таймаутов (7.18%) и самая низкая стоимость за прохождение в целом ($0.935). Claude
+            Code наоборот специалист, и его место прыгает с 2nd на 17th в зависимости от модели.
+          th: >
+            Codex CLI. บนทั้งห้าโมเดลอยู่อันดับ 3 หรือ 4 มีอัตราหมดเวลารวมต่ำสุด (7.18%)
+            และต้นทุนต่อการผ่านต่ำสุดของทั้งหมด ($0.935). Claude Code เป็นผู้เชี่ยวชาญ
+            และอันดับกระโดดจาก 2nd ไป 17th ตามโมเดล.
+          tr: >
+            Codex CLI. Beş modelin her birinde 3. veya 4. sıradadır, en düşük birleşik zaman aşımı
+            oranına (7.18%) ve genel olarak en düşük geçme başına maliyete ($0.935) sahiptir. Claude
+            Code ise bir uzmandır ve sırası modele göre 2nd ile 17th arasında sıçrar.
+          uk: >
+            Codex CLI. На кожній із п'яти моделей він 3-й або 4-й, має найнижчу зведену частку
+            таймаутів (7.18%) і найнижчу вартість за проходження загалом ($0.935). Claude Code
+            натомість фахівець, і його місце стрибає з 2nd на 17th залежно від моделі.
+          vi: >
+            Codex CLI. Trên mỗi mô hình trong năm mô hình nó đứng thứ 3 hoặc thứ 4, có tỷ lệ hết
+            thời gian gộp thấp nhất (7.18%) và chi phí mỗi lần vượt thấp nhất toàn bảng ($0.935).
+            Claude Code là chuyên gia, và hạng của nó nhảy từ 2nd sang 17th tùy mô hình.
         confidence: 9
         reference:
           - docs/9-showcases/15-frontier-harness/en.md

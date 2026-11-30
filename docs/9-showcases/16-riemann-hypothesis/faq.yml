@@ -4,11 +4,45 @@ data:
   - name:
       en: Claude and the Riemann Hypothesis
       cn: Claude 与黎曼猜想
+      cs: 'Claude a Riemannova hypotéza'
+      de: 'Claude und die Riemannsche Vermutung'
+      es: 'Claude y la hipótesis de Riemann'
+      fr: 'Claude et l''hypothèse de Riemann'
+      id: 'Claude dan Hipotesis Riemann'
+      it: 'Claude e l''ipotesi di Riemann'
+      ja: 'Claude とリーマン予想'
+      ko: 'Claude와 리만 가설'
+      pl: 'Claude i hipoteza Riemanna'
+      pt-br: 'Claude e a hipótese de Riemann'
+      pt-pt: 'Claude diante da hipótese de Riemann'
+      ro: 'Claude și ipoteza lui Riemann'
+      ru: 'Claude и гипотеза Римана'
+      th: 'Claude กับสมมติฐานของรีมันน์'
+      tr: 'Claude ve Riemann hipotezi'
+      uk: 'Claude і гіпотеза Рімана'
+      vi: 'Claude và giả thuyết Riemann'
     qa:
       - id: what
         question:
           en: "What is the Riemann Hypothesis?"
           cn: "黎曼猜想到底在猜什么？"
+          cs: "Co je Riemannova hypotéza?"
+          de: "Was ist die Riemannsche Vermutung?"
+          es: "¿Qué es la hipótesis de Riemann?"
+          fr: "Qu'est-ce que l'hypothèse de Riemann ?"
+          id: "Apa itu Hipotesis Riemann?"
+          it: "Che cos'è l'ipotesi di Riemann?"
+          ja: "リーマン予想とは何ですか?"
+          ko: "리만 가설이란 무엇인가요?"
+          pl: "Czym jest hipoteza Riemanna?"
+          pt-br: "O que é a hipótese de Riemann?"
+          pt-pt: "O que é a hipótese de Riemann?"
+          ro: "Ce este ipoteza lui Riemann?"
+          ru: "Что такое гипотеза Римана?"
+          th: "สมมติฐานของรีมันน์คืออะไร?"
+          tr: "Riemann hipotezi nedir?"
+          uk: "Що таке гіпотеза Рімана?"
+          vi: "Giả thuyết Riemann là gì?"
         answer:
           en: >
             In 1859 Riemann converted the question of how big the error is when approximating
@@ -22,6 +56,40 @@ data:
             零点问题，并大胆猜想：它的非平凡零点应该全部落在一条特殊的直线（临界线）上。猜想
             若成立，数学家就能更精确地描述素数分布。它是克雷数学研究所七大千禧年难题之一，悬赏
             100 万美元，至今已困扰数学界 167 年。
+          cs: >
+            V roce 1859 Riemann převedl otázku, jak velká je chyba při aproximaci počtu prvočísel, na otázku o nulách zvláštní funkce (funkce zeta). Jeho domněnka: všechny její netriviální nuly leží na jedné zvláštní přímce, kritické přímce. Pokud je to pravda, rozložení prvočísel lze popsat mnohem přesněji. Je to jeden ze sedmi problémů tisíciletí Clayova institutu, s odměnou 1 milion dolarů, a byl otevřený 167 let.
+          de: >
+            1859 wandelte Riemann die Frage, wie groß der Fehler bei der Näherung der Primzahlanzahl ist, in eine Frage über die Nullstellen einer besonderen Funktion (der Zeta-Funktion) um. Seine Vermutung: alle ihre nichttrivialen Nullstellen liegen auf einer besonderen Geraden, der kritischen Geraden. Wenn das stimmt, lässt sich die Verteilung der Primzahlen viel genauer beschreiben. Sie ist eines der sieben Millennium-Probleme des Clay-Instituts, mit einer Belohnung von 1 Million Dollar, und war 167 Jahre offen.
+          es: >
+            En 1859 Riemann convirtió la pregunta de cuán grande es el error al aproximar el conteo de primos en una pregunta sobre los ceros de una función especial (la función zeta). Su conjetura: todos sus ceros no triviales están en una recta especial, la recta crítica. Si es cierto, la distribución de los primos se puede describir con mucha más precisión. Es uno de los siete problemas del milenio del Instituto Clay, con una recompensa de 1 millón de dólares, y llevaba 167 años abierto.
+          fr: >
+            En 1859, Riemann a converti la question de la taille de l'erreur quand on approche le compte des nombres premiers en une question sur les zéros d'une fonction spéciale (la fonction zêta). Sa conjecture : tous ses zéros non triviaux se trouvent sur une droite particulière, la droite critique. Si c'est vrai, la répartition des premiers se décrit bien plus précisément. C'est l'un des sept problèmes du millénaire de l'institut Clay, avec une récompense d'un million de dollars, et le problème était ouvert depuis 167 ans.
+          id: >
+            Pada 1859 Riemann mengubah pertanyaan seberapa besar galat saat menghampiri hitungan prima menjadi pertanyaan tentang nol suatu fungsi khusus (fungsi zeta). Konjekturinya: semua nol non-trivialnya terletak pada satu garis khusus, garis kritis. Jika benar, sebaran prima dapat digambarkan dengan jauh lebih tepat. Ia adalah salah satu dari tujuh Masalah Milenium institut Clay, dengan hadiah 1 juta dolar, dan telah terbuka selama 167 tahun.
+          it: >
+            Nel 1859 Riemann convertì la domanda su quanto è grande l'errore nell'approssimare il conteggio dei primi in una domanda sugli zeri di una funzione speciale (la funzione zeta). La sua congettura: tutti i suoi zeri non banali stanno su una retta speciale, la retta critica. Se è vero, la distribuzione dei primi si può descrivere con molta più precisione. È uno dei sette problemi del millennio dell'istituto Clay, con un premio di 1 milione di dollari, ed era aperto da 167 anni.
+          ja: >
+            1859 年、Riemann は素数の個数を近似するときの誤差がどれほど大きいかという問いを、特別な関数（ゼータ関数）の零点についての問いに変えました。予想はこうです。その非自明零点はすべて、一本の特別な直線、臨界線の上にある。もし本当なら、素数の分布はずっと精密に記述できます。クレイ研究所の七つのミレニアム懸賞問題の一つで、賞金は 100 万ドル、167 年にわたって未解決でした。
+          ko: >
+            1859년 Riemann은 소수 개수를 근사할 때 오차가 얼마나 큰가라는 질문을 특별한 함수(제타 함수)의 영점에 대한 질문으로 바꿨어요. 추측은 이거예요. 비자명 영점은 모두 하나의 특별한 직선, 임계선 위에 있다. 만약 참이라면 소수의 분포를 훨씬 정밀하게 적을 수 있어요. 클레이 연구소의 일곱 밀레니엄 문제 가운데 하나이고, 상금은 100만 달러이며, 167년 동안 열려 있었어요.
+          pl: >
+            W 1859 roku Riemann zamienił pytanie, jak duży jest błąd przy przybliżaniu liczby liczb pierwszych, na pytanie o zera szczególnej funkcji (funkcji zeta). Jego hipoteza: wszystkie jej nietrywialne zera leżą na jednej szczególnej prostej, prostej krytycznej. Jeśli to prawda, rozkład liczb pierwszych da się opisać znacznie dokładniej. To jeden z siedmiu problemów milenijnych instytutu Claya, z nagrodą 1 miliona dolarów, i był otwarty przez 167 lat.
+          pt-br: >
+            Em 1859 Riemann converteu a pergunta de quão grande é o erro ao aproximar a contagem de primos numa pergunta sobre os zeros de uma função especial (a função zeta). A conjectura dele: todos os zeros não triviais dela estão numa reta especial, a reta crítica. Se for verdade, a distribuição dos primos pode ser descrita com muito mais precisão. É um dos sete problemas do milênio do instituto Clay, com um prêmio de 1 milhão de dólares, e estava em aberto havia 167 anos.
+          pt-pt: >
+            Em 1859 Riemann converteu a pergunta de quão grande é o erro ao aproximar a contagem de primos numa pergunta sobre os zeros de uma função especial (a função zeta). A conjectura: todos os zeros não triviais estão numa recta especial, a recta crítica. Se for verdade, a distribuição dos primos descreve-se com muito mais precisão. É um dos sete problemas do milénio do instituto Clay, com um prémio de 1 milhão de dólares, e estava em aberto havia 167 anos.
+          ro: >
+            În 1859 Riemann a transformat întrebarea cât de mare este eroarea când se aproximează numărul primelor într-o întrebare despre zerourile unei funcții speciale (funcția zeta). Conjectura lui: toate zerourile ei nebanale stau pe o dreaptă specială, dreapta critică. Dacă este adevărat, distribuția primelor se poate descrie mult mai precis. Este una dintre cele șapte probleme ale mileniului ale institutului Clay, cu o recompensă de 1 milion de dolari, și era deschisă de 167 de ani.
+          ru: >
+            В 1859 году Riemann превратил вопрос о том, как велика ошибка при приближении числа простых, в вопрос о нулях особой функции (дзета-функции). Его гипотеза: все её нетривиальные нули лежат на одной особой прямой, критической прямой. Если это верно, распределение простых можно описать гораздо точнее. Это одна из семи задач тысячелетия института Клэя, с наградой в 1 миллион долларов, и она была открыта 167 лет.
+          th: >
+            ในปี 1859 Riemann เปลี่ยนคำถามว่าความคลาดเคลื่อนในการประมาณจำนวนของจำนวนเฉพาะใหญ่แค่ไหน ให้เป็นคำถามเกี่ยวกับศูนย์ของฟังก์ชันพิเศษ (ฟังก์ชันซีตา) ข้อคาดเดาของเขาคือ ศูนย์ที่ไม่สามัญทั้งหมดอยู่บนเส้นตรงพิเศษเส้นเดียว คือเส้นวิกฤต ถ้าเป็นจริง การกระจายของจำนวนเฉพาะจะบรรยายได้ละเอียดกว่ามาก มันเป็นหนึ่งในเจ็ดปัญหารางวัลสหัสวรรษของสถาบันเคลย์ มีเงินรางวัล 1 ล้านดอลลาร์ และเปิดค้างมา 167 ปี
+          tr: >
+            1859'da Riemann, asal sayısını yaklaşıklarken hatanın ne kadar büyük olduğu sorusunu özel bir fonksiyonun (zeta fonksiyonunun) sıfırları hakkında bir soruya çevirdi. Sanısı: aşikâr olmayan sıfırlarının hepsi özel bir doğru üzerinde, kritik doğru üzerinde durur. Doğruysa asalların dağılımı çok daha kesin betimlenir. Clay enstitüsünün yedi milenyum sorunundan biridir, ödülü 1 milyon dolardır ve 167 yıldır açıktı.
+          uk: >
+            1859 року Riemann перетворив питання про те, яка велика похибка при наближенні числа простих, на питання про нулі особливої функції (дзета-функції). Його гіпотеза: усі її нетривіальні нулі лежать на одній особливій прямій, критичній прямій. Якщо це правда, розподіл простих можна описати значно точніше. Це одна із семи задач тисячоліття інституту Клея, з винагородою в 1 мільйон доларів, і вона була відкрита 167 років.
+          vi: >
+            Năm 1859 Riemann đổi câu hỏi sai số khi xấp xỉ số các số nguyên tố lớn đến đâu thành câu hỏi về không điểm của một hàm đặc biệt (hàm zeta). Phỏng đoán của ông: mọi không điểm không tầm thường của nó nằm trên một đường thẳng đặc biệt, đường tới hạn. Nếu đúng, phân bố số nguyên tố mô tả được chính xác hơn nhiều. Đó là một trong bảy bài toán thiên niên kỷ của viện Clay, với giải thưởng 1 triệu đô la, và đã mở suốt 167 năm.
         confidence: 9
         reference:
           - docs/9-showcases/16-riemann-hypothesis/en.md
@@ -30,6 +98,23 @@ data:
         question:
           en: "What did Claude actually achieve in August 2026?"
           cn: "Claude 在 2026 年 8 月到底做成了什么？"
+          cs: "Čeho Claude v srpnu 2026 skutečně dosáhl?"
+          de: "Was hat Claude im August 2026 tatsächlich erreicht?"
+          es: "¿Qué logró Claude de verdad en agosto de 2026?"
+          fr: "Qu'a réellement accompli Claude en août 2026 ?"
+          id: "Apa yang benar-benar dicapai Claude pada Agustus 2026?"
+          it: "Che cosa ha ottenuto davvero Claude nell'agosto 2026?"
+          ja: "Claude は 2026 年 8 月に実際何を達成したのですか?"
+          ko: "Claude는 2026년 8월에 실제로 무엇을 이루었나요?"
+          pl: "Czego Claude naprawdę dokonał w sierpniu 2026?"
+          pt-br: "O que o Claude de fato conseguiu em agosto de 2026?"
+          pt-pt: "O que conseguiu o Claude, de facto, em agosto de 2026?"
+          ro: "Ce a realizat de fapt Claude în august 2026?"
+          ru: "Чего Claude на самом деле добился в августе 2026 года?"
+          th: "Claude ทำอะไรได้จริงในเดือนสิงหาคม 2026?"
+          tr: "Claude Ağustos 2026'da gerçekte ne başardı?"
+          uk: "Чого Claude насправді досяг у серпні 2026 року?"
+          vi: "Claude thực sự đạt được gì vào tháng 8 năm 2026?"
         answer:
           en: >
             It did not prove the hypothesis. It proved that at least 67.2% of non-trivial zeros
@@ -41,6 +126,40 @@ data:
             它并没有直接证明猜想，而是证明了至少有 67.2% 的非平凡零点位于临界线上，而且都是简单
             零点；此前数学家掌握的纪录只有约 41.6%，相当于一步把已知下限提高了约 25 个百分点。
             9 月，Lamzouri 又在 arXiv 上给出了同一结果的、概念上更简洁的证明。
+          cs: >
+            Hypotézu nedokázal. Dokázal, že alespoň 67,2 % netriviálních nul leží na kritické přímce a jsou to jednoduché nuly, oproti předchozímu rekordu matematiků asi 41,6 % — známou dolní mez tím zvedl zhruba o 25 procentních bodů v jednom kroku. V září publikoval Lamzouri na arXiv pojmově jednodušší důkaz téhož výsledku.
+          de: >
+            Er hat die Vermutung nicht bewiesen. Er bewies, dass mindestens 67,2 % der nichttrivialen Nullstellen auf der kritischen Geraden liegen und einfache Nullstellen sind, gegenüber dem bisherigen Rekord der Mathematiker von etwa 41,6 % — und hob die bekannte untere Schranke in einem Schritt um rund 25 Prozentpunkte. Im September veröffentlichte Lamzouri auf arXiv einen begrifflich einfacheren Beweis desselben Ergebnisses.
+          es: >
+            No demostró la hipótesis. Demostró que al menos el 67,2 % de los ceros no triviales está en la recta crítica y son ceros simples, por encima del récord anterior de los matemáticos, de alrededor del 41,6 %: subió la cota inferior conocida unos 25 puntos porcentuales de un solo paso. En septiembre, Lamzouri publicó en arXiv una prueba conceptualmente más simple del mismo resultado.
+          fr: >
+            Il n'a pas prouvé l'hypothèse. Il a prouvé qu'au moins 67,2 % des zéros non triviaux se trouvent sur la droite critique et sont des zéros simples, au-dessus du record précédent des mathématiciens, environ 41,6 % — relevant ainsi la borne inférieure connue d'environ 25 points de pourcentage en une étape. En septembre, Lamzouri a publié sur arXiv une preuve conceptuellement plus simple du même résultat.
+          id: >
+            Ia tidak membuktikan hipotesis itu. Ia membuktikan bahwa sekurang-kurangnya 67,2% nol non-trivial terletak pada garis kritis dan merupakan nol sederhana, naik dari rekor matematikawan sebelumnya sekitar 41,6% — menaikkan batas bawah yang diketahui kira-kira 25 poin persentase dalam satu langkah. Pada September, Lamzouri menerbitkan di arXiv bukti yang secara konsep lebih sederhana untuk hasil yang sama.
+          it: >
+            Non ha dimostrato l'ipotesi. Ha dimostrato che almeno il 67,2% degli zeri non banali sta sulla retta critica e sono zeri semplici, sopra il record precedente dei matematici di circa il 41,6% — alzando il limite inferiore noto di circa 25 punti percentuali in un solo passo. A settembre Lamzouri ha pubblicato su arXiv una prova concettualmente più semplice dello stesso risultato.
+          ja: >
+            予想そのものは証明していません。非自明零点の少なくとも 67.2% が臨界線上にあり、しかも単純零点であることを証明しました。それまでの数学者の記録は約 41.6% でした。既知の下界を一歩でおよそ 25 パーセントポイント上げたことになります。9 月、Lamzouri が同じ結果について、概念的により簡単な証明を arXiv に発表しました。
+          ko: >
+            가설을 증명한 것은 아니에요. 비자명 영점의 적어도 67.2%가 임계선 위에 있고 단순 영점임을 증명했어요. 이전 수학자의 기록은 약 41.6%였어요. 알려진 하한을 한 걸음에 대략 25퍼센트포인트 올린 거예요. 9월에 Lamzouri가 같은 결과에 대해 개념적으로 더 단순한 증명을 arXiv에 발표했어요.
+          pl: >
+            Nie udowodnił hipotezy. Udowodnił, że co najmniej 67,2% nietrywialnych zer leży na prostej krytycznej i są to zera proste, powyżej poprzedniego rekordu matematyków wynoszącego około 41,6% — podnosząc znane ograniczenie dolne o mniej więcej 25 punktów procentowych w jednym kroku. We wrześniu Lamzouri opublikował na arXiv pojęciowo prostszy dowód tego samego wyniku.
+          pt-br: >
+            Ele não provou a hipótese. Provou que pelo menos 67,2% dos zeros não triviais estão na reta crítica e são zeros simples, acima do recorde anterior dos matemáticos, de cerca de 41,6% — subindo a cota inferior conhecida em uns 25 pontos percentuais num único passo. Em setembro, Lamzouri publicou no arXiv uma prova conceitualmente mais simples do mesmo resultado.
+          pt-pt: >
+            Não provou a hipótese. Provou que pelo menos 67,2% dos zeros não triviais estão na recta crítica e são zeros simples, acima do recorde anterior dos matemáticos, de cerca de 41,6% — elevando o minorante conhecido em cerca de 25 pontos percentuais num único passo. Em setembro, Lamzouri publicou no arXiv uma prova conceptualmente mais simples do mesmo resultado.
+          ro: >
+            Nu a demonstrat ipoteza. A demonstrat că cel puțin 67,2% din zerourile nebanale stau pe dreapta critică și sunt zerouri simple, peste recordul anterior al matematicienilor, de aproximativ 41,6% — ridicând marginea inferioară cunoscută cu vreo 25 de puncte procentuale dintr-un singur pas. În septembrie, Lamzouri a publicat pe arXiv o demonstrație conceptual mai simplă a aceluiași rezultat.
+          ru: >
+            Гипотезу он не доказал. Он доказал, что по меньшей мере 67,2% нетривиальных нулей лежат на критической прямой и являются простыми нулями, выше прежнего рекорда математиков около 41,6% — подняв известную нижнюю оценку примерно на 25 процентных пунктов за один шаг. В сентябре Lamzouri опубликовал на arXiv идейно более простое доказательство того же результата.
+          th: >
+            มันไม่ได้พิสูจน์สมมติฐาน มันพิสูจน์ว่าศูนย์ที่ไม่สามัญอย่างน้อย 67.2% อยู่บนเส้นวิกฤตและเป็นศูนย์เชิงเดียว สูงกว่าสถิติเดิมของนักคณิตศาสตร์ที่ราว 41.6% คือยกขอบล่างที่รู้แล้วขึ้นประมาณ 25 จุดร้อยละในก้าวเดียว ในเดือนกันยายน Lamzouri เผยแพร่บทพิสูจน์ของผลเดียวกันที่เรียบง่ายกว่าในเชิงแนวคิดบน arXiv
+          tr: >
+            Hipotezi kanıtlamadı. Aşikâr olmayan sıfırların en az %67,2'sinin kritik doğru üzerinde olduğunu ve bunların basit sıfırlar olduğunu kanıtladı; matematikçilerin önceki rekoru yaklaşık %41,6 idi. Bilinen alt sınırı bir adımda kabaca 25 yüzde puanı yükseltti. Eylülde Lamzouri aynı sonucun kavramca daha yalın bir kanıtını arXiv'de yayımladı.
+          uk: >
+            Гіпотезу він не довів. Він довів, що щонайменше 67,2% нетривіальних нулів лежать на критичній прямій і є простими нулями, вище колишнього рекорду математиків близько 41,6% — піднявши відому нижню оцінку приблизно на 25 відсоткових пунктів за один крок. У вересні Lamzouri оприлюднив на arXiv ідейно простіше доведення того самого результату.
+          vi: >
+            Nó không chứng minh giả thuyết. Nó chứng minh rằng ít nhất 67,2% không điểm không tầm thường nằm trên đường tới hạn và là không điểm đơn, cao hơn kỷ lục trước của các nhà toán học khoảng 41,6% — nâng cận dưới đã biết chừng 25 điểm phần trăm trong một bước. Tháng 9, Lamzouri công bố trên arXiv một chứng minh đơn giản hơn về mặt khái niệm cho cùng kết quả.
         confidence: 9
         reference:
           - docs/9-showcases/16-riemann-hypothesis/en.md
@@ -49,6 +168,23 @@ data:
         question:
           en: "Has the Riemann Hypothesis actually been proven?"
           cn: "黎曼猜想真的被证明了吗？"
+          cs: "Byla Riemannova hypotéza skutečně dokázána?"
+          de: "Ist die Riemannsche Vermutung tatsächlich bewiesen?"
+          es: "¿La hipótesis de Riemann ha sido demostrada de verdad?"
+          fr: "L'hypothèse de Riemann a-t-elle vraiment été prouvée ?"
+          id: "Apakah Hipotesis Riemann benar-benar sudah terbukti?"
+          it: "L'ipotesi di Riemann è stata davvero dimostrata?"
+          ja: "リーマン予想は実際に証明されたのですか?"
+          ko: "리만 가설은 실제로 증명되었나요?"
+          pl: "Czy hipoteza Riemanna została naprawdę udowodniona?"
+          pt-br: "A hipótese de Riemann foi de fato provada?"
+          pt-pt: "A hipótese de Riemann foi, de facto, provada?"
+          ro: "Ipoteza lui Riemann a fost de fapt demonstrată?"
+          ru: "Гипотеза Римана действительно доказана?"
+          th: "สมมติฐานของรีมันน์ถูกพิสูจน์แล้วจริงหรือ?"
+          tr: "Riemann hipotezi gerçekten kanıtlandı mı?"
+          uk: "Гіпотезу Рімана справді доведено?"
+          vi: "Giả thuyết Riemann đã thực sự được chứng minh chưa?"
         answer:
           en: >
             Not yet in the eyes of the mathematics community. On November 20, 2026 Alpöge claimed
@@ -62,6 +198,40 @@ data:
             广义黎曼猜想，但发布物是 14 个 Lean 形式化证明压缩包，而不是可读论文——人类可读版本
             可能超过 25 万页。菲尔兹奖得主陶哲轩强调，这份证明仍需进一步验证和整理；目前既没有
             完成独立审查，也没有可读的正式论文，准确说法是「宣称已找到证明，正在验证中」。
+          cs: >
+            Podle matematické obce zatím ne. 20. listopadu 2026 Alpöge ohlásil úplný důkaz (s rozšířením na zobecněnou Riemannovu hypotézu), ale vydal ho jako 14 archivů formalizovaného důkazu v Lean, ne jako čitelný článek — lidsky čitelná verze by mohla přesáhnout 250 000 stran. Držitel Fieldsovy medaile Terence Tao zdůrazňuje, že práce ještě potřebuje ověření a strávení; nezávislá recenze ani čitelný formální článek neexistují, takže přesné rámování je tvrzení v ověřování.
+          de: >
+            Nach dem Maßstab der Mathematik noch nicht. Am 20. November 2026 beanspruchte Alpöge einen vollständigen Beweis (bis hin zur verallgemeinerten Riemannschen Vermutung), veröffentlichte ihn aber als 14 Archive formalisierter Lean-Beweise statt als lesbaren Aufsatz — eine für Menschen lesbare Fassung könnte 250.000 Seiten überschreiten. Fields-Medaillist Terence Tao betont, die Arbeit brauche noch Prüfung und Verarbeitung; eine unabhängige Begutachtung oder eine lesbare formale Arbeit gibt es nicht, die genaue Einordnung ist also eine Behauptung in Prüfung.
+          es: >
+            Todavía no, a ojos de la comunidad matemática. El 20 de noviembre de 2026 Alpöge anunció una prueba completa (que se extiende a la hipótesis de Riemann generalizada), pero la publicó como 14 archivos de prueba formalizada en Lean, no como un artículo legible: una versión que una persona pueda leer podría pasar de 250.000 páginas. El medallista Fields Terence Tao subraya que el trabajo aún necesita verificación y digestión; no hay revisión independiente ni un artículo formal legible, así que el marco ajustado es una afirmación en verificación.
+          fr: >
+            Pas encore aux yeux de la communauté mathématique. Le 20 novembre 2026, Alpöge a annoncé une preuve complète (étendant jusqu'à l'hypothèse de Riemann généralisée), mais l'a publiée comme 14 archives de preuve formalisée en Lean plutôt que comme un article lisible — une version lisible par un humain pourrait dépasser 250 000 pages. Le médaillé Fields Terence Tao souligne que le travail doit encore être vérifié et digéré ; il n'y a ni examen indépendant ni article formel lisible, donc le cadrage juste est une affirmation en cours de vérification.
+          id: >
+            Belum, di mata komunitas matematika. Pada 20 November 2026 Alpöge mengklaim bukti lengkap (yang meluas ke Hipotesis Riemann Tergeneralisasi), tetapi merilisnya sebagai 14 arsip bukti terformalisasi Lean, bukan makalah yang dapat dibaca — versi yang dapat dibaca manusia bisa melebihi 250.000 halaman. Penerima Medali Fields Terence Tao menekankan bahwa karya itu masih perlu verifikasi dan pencernaan; belum ada tinjauan sejawat yang independen maupun makalah formal yang dapat dibaca, jadi bingkai yang tepat adalah klaim yang sedang diverifikasi.
+          it: >
+            Non ancora, agli occhi della comunità matematica. Il 20 novembre 2026 Alpöge ha annunciato una prova completa (estesa all'ipotesi di Riemann generalizzata), ma l'ha pubblicata come 14 archivi di prova formalizzata in Lean anziché come un articolo leggibile — una versione leggibile da una persona potrebbe superare le 250.000 pagine. Il medagliere Fields Terence Tao sottolinea che il lavoro ha ancora bisogno di verifica e digestione; non esistono né una revisione indipendente né un articolo formale leggibile, quindi l'inquadramento accurato è un'affermazione in verifica.
+          ja: >
+            数学界の目から見れば、まだです。2026 年 11 月 20 日、Alpöge は完全な証明を主張し、一般リーマン予想にまで広げられるとしました。しかし公開したのは読める論文ではなく、Lean の形式化証明のアーカイブ 14 個です。人が読める版は 250,000 ページを超えうる、としています。フィールズ賞受賞者の Terence Tao は、この仕事にはなお検証と消化が必要だと強調しています。独立した査読も、読める正式論文もありません。正確な位置づけは、検証中の主張です。
+          ko: >
+            수학계의 눈에는 아직이에요. 2026년 11월 20일 Alpöge는 완전한 증명을 주장했고, 일반화 리만 가설까지 확장된다고 했어요. 그러나 읽을 수 있는 논문이 아니라 Lean 형식화 증명 아카이브 14개로 냈어요. 사람이 읽을 수 있는 판은 250,000쪽을 넘을 수 있어요. 필즈상 수상자 Terence Tao는 이 작업에 아직 검증과 소화가 필요하다고 강조해요. 독립된 심사도, 읽을 수 있는 정식 논문도 없으니, 정확한 틀은 검증 중인 주장이에요.
+          pl: >
+            W oczach społeczności matematycznej jeszcze nie. 20 listopada 2026 Alpöge ogłosił pełny dowód (z rozszerzeniem na uogólnioną hipotezę Riemanna), ale wydał go jako 14 archiwów sformalizowanego dowodu w Lean, a nie jako czytelny artykuł — wersja czytelna dla człowieka mogłaby przekroczyć 250 000 stron. Medalista Fieldsa Terence Tao podkreśla, że praca wciąż potrzebuje sprawdzenia i przetrawienia; nie ma niezależnej recenzji ani czytelnej pracy formalnej, więc dokładne ujęcie to twierdzenie w trakcie sprawdzania.
+          pt-br: >
+            Ainda não, aos olhos da comunidade matemática. Em 20 de novembro de 2026 Alpöge anunciou uma prova completa (que se estende à hipótese de Riemann generalizada), mas publicou isso como 14 arquivos de prova formalizada em Lean, não como um artigo legível — uma versão que uma pessoa leia poderia passar de 250.000 páginas. O medalhista Fields Terence Tao frisa que o trabalho ainda precisa de verificação e digestão; não há revisão independente nem artigo formal legível, então o enquadramento certo é uma afirmação em verificação.
+          pt-pt: >
+            Ainda não, aos olhos da comunidade matemática. A 20 de novembro de 2026 Alpöge anunciou uma prova completa (que se estende à hipótese de Riemann generalizada), mas publicou-a como 14 ficheiros de prova formalizada em Lean, e não como um artigo legível — uma versão legível por uma pessoa poderia ultrapassar 250.000 páginas. O medalhado Fields Terence Tao sublinha que o trabalho ainda carece de verificação e digestão; não há revisão independente nem artigo formal legível, pelo que o enquadramento justo é uma afirmação em verificação.
+          ro: >
+            Încă nu, în ochii comunității matematice. Pe 20 noiembrie 2026 Alpöge a anunțat o demonstrație completă (extinsă la ipoteza lui Riemann generalizată), dar a publicat-o ca 14 arhive de demonstrație formalizată în Lean, nu ca un articol lizibil — o versiune pe care un om să o citească ar putea trece de 250.000 de pagini. Medaliatul Fields Terence Tao subliniază că lucrarea mai are nevoie de verificare și de digerare; nu există nici o revizuire independentă, nici un articol formal lizibil, deci încadrarea exactă este o afirmație în curs de verificare.
+          ru: >
+            По меркам математического сообщества ещё нет. 20 ноября 2026 года Alpöge заявил о полном доказательстве (с распространением на обобщённую гипотезу Римана), но выпустил его как 14 архивов формализованного доказательства на Lean, а не как читаемую статью — версия, которую прочтёт человек, может превысить 250 000 страниц. Филдсовский медалист Terence Tao подчёркивает, что работе ещё нужны проверка и освоение; независимой рецензии и читаемой формальной статьи нет, так что точная рамка — утверждение на проверке.
+          th: >
+            ในสายตาของวงการคณิตศาสตร์ ยังไม่ วันที่ 20 พฤศจิกายน 2026 Alpöge อ้างบทพิสูจน์ที่สมบูรณ์ ซึ่งขยายถึงสมมติฐานของรีมันน์แบบวางนัยทั่วไป แต่เผยแพร่เป็นแฟ้มบทพิสูจน์รูปนัยใน Lean 14 ชุด ไม่ใช่บทความที่อ่านได้ ฉบับที่คนอ่านได้อาจเกิน 250,000 หน้า ผู้ได้รับเหรียญฟิลด์ส Terence Tao ย้ำว่างานนี้ยังต้องตรวจและย่อย ยังไม่มีการตรวจอิสระและยังไม่มีบทความทางการที่อ่านได้ ดังนั้นกรอบที่ตรงคือข้ออ้างที่กำลังถูกตรวจ
+          tr: >
+            Matematik camiasının gözünde henüz değil. 20 Kasım 2026'da Alpöge tam bir kanıt iddia etti (genelleştirilmiş Riemann hipotezine kadar uzanıyor), ama bunu okunabilir bir makale olarak değil, Lean'de biçimselleştirilmiş kanıtın 14 arşivi olarak yayımladı; insanın okuyacağı bir sürüm 250.000 sayfayı aşabilir. Fields madalyalı Terence Tao çalışmanın hâlâ doğrulama ve sindirmeye ihtiyacı olduğunu vurgular; bağımsız bir inceleme de okunabilir resmi bir makale de yoktur, doğru çerçeve doğrulanmakta olan bir iddiadır.
+          uk: >
+            За мірками математичної спільноти ще ні. 20 листопада 2026 року Alpöge заявив про повне доведення (з поширенням на узагальнену гіпотезу Рімана), але випустив його як 14 архівів формалізованого доведення на Lean, а не як читану статтю — версія, яку прочитає людина, може перевищити 250 000 сторінок. Філдсівський медаліст Terence Tao наголошує, що роботі ще потрібні перевірка й освоєння; незалежної рецензії і читаної формальної статті немає, тож точна рамка — твердження на перевірці.
+          vi: >
+            Theo mắt cộng đồng toán học thì chưa. Ngày 20 tháng 11 năm 2026 Alpöge tuyên bố một chứng minh đầy đủ (mở tới giả thuyết Riemann suy rộng), nhưng phát hành thành 14 kho chứng minh hình thức hóa trong Lean chứ không phải một bài báo đọc được — bản người đọc được có thể vượt 250.000 trang. Người được huy chương Fields Terence Tao nhấn mạnh công trình vẫn cần kiểm chứng và tiêu hóa; chưa có phản biện độc lập cũng chưa có bài báo chính thức đọc được, nên khung đúng là một tuyên bố đang được kiểm chứng.
         confidence: 9
         reference:
           - docs/9-showcases/16-riemann-hypothesis/en.md

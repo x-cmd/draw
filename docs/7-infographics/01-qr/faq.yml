@@ -4,16 +4,91 @@ data:
   - name:
       en: QR code
       cn: 二维码
+      cs: "QR kód"
+      de: "QR-Code"
+      es: "Código QR"
+      fr: "Code QR"
+      id: "Kode QR"
+      it: "Codice QR"
+      ja: "QR コード"
+      ko: "QR 코드"
+      pl: "Kod QR"
+      pt-br: "Código QR"
+      pt-pt: "Código QR"
+      ro: "Cod QR"
+      ru: "QR-код"
+      th: "คิวอาร์โค้ด"
+      tr: "QR kodu"
+      uk: "QR-код"
+      vi: "Mã QR"
     qa:
       - id: encode
         question:
           en: "How do I encode the content?"
           cn: "内容怎么编码?"
+          cs: "Jak se obsah kóduje?"
+          de: "Wie kodiere ich den Inhalt?"
+          es: "¿Cómo codifico el contenido?"
+          fr: "Comment encoder le contenu ?"
+          id: "Bagaimana isi dikodekan?"
+          it: "Come si codifica il contenuto?"
+          ja: "内容はどう符号化する?"
+          ko: "내용은 어떻게 부호화하나?"
+          pl: "Jak zakodować treść?"
+          pt-br: "Como codifico o conteúdo?"
+          pt-pt: "Como se codifica o conteúdo?"
+          ro: "Cum se codifică conținutul?"
+          ru: "Как закодировать содержимое?"
+          th: "เข้ารหัสเนื้อหาอย่างไร?"
+          tr: "İçerik nasıl kodlanır?"
+          uk: "Як закодувати вміст?"
+          vi: "Mã hóa nội dung thế nào?"
         answer:
           en: >
             Put it in data= and URL-encode it. Characters like : ; # % all have to be escaped.
           cn: >
             放进 data= 并做 URL 编码。: ; # % 这些字符都得转义。
+          cs: >
+            Dejte ho do data= a zakódujte do URL. Znaky jako : ; # % se musí ošetřit.
+          de: >
+            Er kommt in data= und wird URL-kodiert. Zeichen wie : ; # % müssen alle maskiert werden.
+          es: >
+            Se pone en data= y se codifica para la URL. Caracteres como : ; # % tienen que ir
+            codificados.
+          fr: >
+            On le met dans data= et on l'encode pour l'URL. Les caractères comme : ; # % doivent
+            tous être échappés.
+          id: >
+            Taruh di data= dan sandikan untuk URL. Karakter seperti : ; # % semuanya harus
+            diloloskan.
+          it: >
+            Si mette in data= e si codifica per l'URL. Caratteri come : ; # % vanno tutti protetti.
+          ja: >
+            data= に入れ、URL 符号化する。: ; # % のような文字はすべて変換する。
+          ko: >
+            data= 에 넣고 URL 부호화한다. : ; # % 같은 문자는 모두 변환해야 한다.
+          pl: >
+            Włóż ją do data= i zakoduj w URL. Znaki takie jak : ; # % trzeba wszystkie zabezpieczyć.
+          pt-br: >
+            Coloque em data= e codifique na URL. Caracteres como : ; # % têm de ser convertidos.
+          pt-pt: >
+            Coloca-se em data= e codifica-se no URL. Caracteres como : ; # % têm de ser convertidos.
+          ro: >
+            Se pune în data= și se codifică pentru URL. Caractere ca : ; # % trebuie toate
+            protejate.
+          ru: >
+            Положите его в data= и закодируйте для URL. Символы вроде : ; # % все нужно
+            экранировать.
+          th: >
+            ใส่ใน data= แล้วเข้ารหัส URL. อักขระอย่าง : ; # % ต้องแปลงทั้งหมด
+          tr: >
+            data= içine koyun ve URL olarak kodlayın. : ; # % gibi karakterlerin hepsi
+            kaçırılmalıdır.
+          uk: >
+            Покладіть його в data= і закодуйте для URL. Символи на кшталт : ; # % усі треба
+            екранувати.
+          vi: >
+            Đặt vào data= và mã hóa URL. Các ký tự như : ; # % đều phải được thoát.
         confidence: 9
         reference:
           - docs/7-infographics/01-qr/en.md
@@ -22,11 +97,77 @@ data:
         question:
           en: "How long can the content be?"
           cn: "内容能有多长?"
+          cs: "Jak dlouhý může obsah být?"
+          de: "Wie lang darf der Inhalt sein?"
+          es: "¿Qué longitud puede tener el contenido?"
+          fr: "Quelle longueur le contenu peut-il avoir ?"
+          id: "Seberapa panjang isi boleh?"
+          it: "Quanto può essere lungo il contenuto?"
+          ja: "内容はどのくらい長くできる?"
+          ko: "내용은 얼마나 길 수 있나?"
+          pl: "Jak długa może być treść?"
+          pt-br: "Qual o tamanho máximo do conteúdo?"
+          pt-pt: "Qual pode ser o comprimento do conteúdo?"
+          ro: "Cât de lung poate fi conținutul?"
+          ru: "Какой длины может быть содержимое?"
+          th: "เนื้อหายาวได้แค่ไหน?"
+          tr: "İçerik ne kadar uzun olabilir?"
+          uk: "Якої довжини може бути вміст?"
+          vi: "Nội dung dài được bao nhiêu?"
         answer:
           en: >
             About 2953 bytes at the lowest error-correction level. Chinese characters cost three bytes each after URL encoding, so keep it short.
           cn: >
             在最低纠错级别下大约 2953 字节。中文经 URL 编码后一个字算三字节,所以要短。
+          cs: >
+            Asi 2953 bajtů na nejnižším stupni opravy chyb. Čínské znaky po kódování URL stojí tři
+            bajty každý, takže to držte krátké.
+          de: >
+            Etwa 2953 Byte auf der niedrigsten Fehlerkorrekturstufe. Chinesische Zeichen kosten nach
+            der URL-Kodierung je drei Byte, also kurz halten.
+          es: >
+            Unos 2953 bytes en el nivel más bajo de corrección de errores. Los caracteres chinos
+            cuestan tres bytes cada uno tras la codificación de URL, así que conviene que sea corto.
+          fr: >
+            Environ 2953 octets au plus bas niveau de correction d'erreur. Les caractères chinois
+            coûtent trois octets chacun après l'encodage d'URL, donc gardez-le court.
+          id: >
+            Sekitar 2953 bita pada tingkat koreksi kesalahan terendah. Karakter Tionghoa memakan
+            tiga bita tiap satu setelah penyandian URL, jadi buatlah singkat.
+          it: >
+            Circa 2953 byte al livello più basso di correzione d'errore. I caratteri cinesi costano
+            tre byte l'uno dopo la codifica URL, quindi tenetelo corto.
+          ja: >
+            最も低い誤り訂正レベルで約 2953 バイト。中国語の文字は URL 符号化のあと一文字三バイトなので、短く保つ。
+          ko: >
+            가장 낮은 오류 정정 수준에서 약 2953 바이트. 중국어 글자는 URL 부호화 뒤 한 글자에 세 바이트라 짧게 둔다.
+          pl: >
+            Około 2953 bajtów na najniższym poziomie korekcji błędów. Znaki chińskie po zakodowaniu
+            URL kosztują po trzy bajty, więc trzymaj to krótko.
+          pt-br: >
+            Cerca de 2953 bytes no nível mais baixo de correção de erro. Caracteres chineses custam
+            três bytes cada depois da codificação de URL, então mantenha curto.
+          pt-pt: >
+            Cerca de 2953 bytes no nível mais baixo de correção de erros. Os caracteres chineses
+            custam três bytes cada um depois da codificação no URL, por isso mantenha-o curto.
+          ro: >
+            Cam 2953 de octeți la cel mai jos nivel de corectare a erorilor. Caracterele chinezești
+            costă trei octeți fiecare după codificarea URL, deci țineți-l scurt.
+          ru: >
+            Около 2953 байт на самом низком уровне коррекции ошибок. Китайские знаки после
+            кодирования URL стоят по три байта, так что держите коротко.
+          th: >
+            ประมาณ 2953 ไบต์ที่ระดับแก้ข้อผิดพลาดต่ำสุด. อักษรจีนหลังเข้ารหัส URL คิดอักขระละสามไบต์
+            จึงให้สั้นไว้
+          tr: >
+            En düşük hata düzeltme düzeyinde yaklaşık 2953 bayt. Çince karakterler URL kodlamasından
+            sonra her biri üç bayt tutar, o yüzden kısa tutun.
+          uk: >
+            Близько 2953 байтів на найнижчому рівні виправлення помилок. Китайські знаки після
+            кодування URL коштують по три байти, тож тримайте коротко.
+          vi: >
+            Khoảng 2953 byte ở mức sửa lỗi thấp nhất. Chữ Trung sau khi mã hóa URL tốn ba byte mỗi
+            chữ, nên giữ cho ngắn.
         confidence: 9
         reference:
           - docs/7-infographics/01-qr/en.md
@@ -35,11 +176,63 @@ data:
         question:
           en: "How do I make a QR code work on a dark background?"
           cn: "二维码放在深色背景上怎么办?"
+          cs: "Jak zařídit, aby QR kód fungoval na tmavém pozadí?"
+          de: "Wie funktioniert ein QR-Code auf dunklem Grund?"
+          es: "¿Cómo hago que un código QR funcione sobre un fondo oscuro?"
+          fr: "Comment faire marcher un code QR sur un fond sombre ?"
+          id: "Bagaimana kode QR bekerja di latar gelap?"
+          it: "Come faccio funzionare un codice QR su uno sfondo scuro?"
+          ja: "暗い背景で QR コードを使うには?"
+          ko: "어두운 배경에서 QR 코드가 되게 하려면?"
+          pl: "Jak sprawić, by kod QR działał na ciemnym tle?"
+          pt-br: "Como faço um código QR funcionar em fundo escuro?"
+          pt-pt: "Como faço um código QR funcionar num fundo escuro?"
+          ro: "Cum fac un cod QR să meargă pe un fundal închis?"
+          ru: "Как сделать, чтобы QR-код работал на тёмном фоне?"
+          th: "จะให้คิวอาร์โค้ดใช้บนพื้นมืดได้อย่างไร?"
+          tr: "QR kodu koyu bir zeminde nasıl çalışır?"
+          uk: "Як зробити, щоб QR-код працював на темному тлі?"
+          vi: "Làm sao để mã QR dùng được trên nền tối?"
         answer:
           en: >
             The default is dark code on a light background; invert=1 flips it for dark pages.
           cn: >
             默认是浅底深码;加 invert=1 就能反过来,适合深色页面。
+          cs: >
+            Výchozí je tmavý kód na světlém pozadí; invert=1 to pro tmavé stránky otočí.
+          de: >
+            Vorgabe ist dunkler Code auf hellem Grund; invert=1 dreht das für dunkle Seiten um.
+          es: >
+            Lo predeterminado es código oscuro sobre fondo claro; invert=1 lo invierte para páginas
+            oscuras.
+          fr: >
+            Le défaut est un code sombre sur fond clair ; invert=1 l'inverse pour les pages sombres.
+          id: >
+            Bawaan adalah kode gelap di latar terang; invert=1 membaliknya untuk halaman gelap.
+          it: >
+            Il predefinito è codice scuro su fondo chiaro; invert=1 lo ribalta per le pagine scure.
+          ja: >
+            既定は明るい地に暗い符号。invert=1 で暗いページ向けに反転する。
+          ko: >
+            기본은 밝은 바탕에 어두운 부호다. invert=1 이 어두운 페이지용으로 뒤집는다.
+          pl: >
+            Domyślnie jest ciemny kod na jasnym tle; invert=1 odwraca to dla ciemnych stron.
+          pt-br: >
+            O padrão é código escuro em fundo claro; invert=1 inverte para páginas escuras.
+          pt-pt: >
+            A predefinição é código escuro em fundo claro; invert=1 inverte para páginas escuras.
+          ro: >
+            Implicit e cod închis pe fundal deschis; invert=1 îl întoarce pentru paginile închise.
+          ru: >
+            По умолчанию тёмный код на светлом фоне; invert=1 переворачивает его для тёмных страниц.
+          th: >
+            ค่าเริ่มต้นคือรหัสเข้มบนพื้นสว่าง. invert=1 พลิกสำหรับหน้ามืด
+          tr: >
+            Varsayılan açık zeminde koyu koddur; invert=1 koyu sayfalar için tersine çevirir.
+          uk: >
+            Усталено темний код на світлому тлі; invert=1 перевертає його для темних сторінок.
+          vi: >
+            Mặc định là mã tối trên nền sáng; invert=1 lật lại cho trang tối.
         confidence: 9
         reference:
           - docs/7-infographics/01-qr/en.md

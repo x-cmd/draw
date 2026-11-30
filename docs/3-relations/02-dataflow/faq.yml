@@ -4,16 +4,99 @@ data:
   - name:
       en: Data flow
       cn: 数据流图
+      cs: "Datový tok"
+      de: "Datenfluss"
+      es: "Flujo de datos"
+      fr: "Flux de données"
+      id: "Alur data"
+      it: "Flusso dei dati"
+      ja: "データフロー"
+      ko: "데이터 흐름"
+      pl: "Przepływ danych"
+      pt-br: "Fluxo de dados"
+      pt-pt: "Fluxo de dados"
+      ro: "Flux de date"
+      ru: "Поток данных"
+      th: "กระแสข้อมูล"
+      tr: "Veri akışı"
+      uk: "Потік даних"
+      vi: "Luồng dữ liệu"
     qa:
       - id: types
         question:
           en: "What are the node types?"
           cn: "节点有哪几种?"
+          cs: "Jaké jsou typy uzlů?"
+          de: "Welche Knotentypen gibt es?"
+          es: "¿Cuáles son los tipos de nodo?"
+          fr: "Quels sont les types de nœuds ?"
+          id: "Apa saja tipe simpulnya?"
+          it: "Quali sono i tipi di nodo?"
+          ja: "ノードの型は何ですか?"
+          ko: "노드 형은 무엇입니까?"
+          pl: "Jakie są typy węzłów?"
+          pt-br: "Quais são os tipos de nó?"
+          pt-pt: "Que tipos de nó existem?"
+          ro: "Care sunt tipurile de noduri?"
+          ru: "Какие бывают типы узлов?"
+          th: "โหนดมีชนิดอะไรบ้าง?"
+          tr: "Düğüm türleri nelerdir?"
+          uk: "Які бувають типи вузлів?"
+          vi: "Các kiểu nút là gì?"
         answer:
           en: >
             `process` transforms, `store` holds, `source` feeds in, `sink` drains out — and each gets its own shape and colour.
           cn: >
             `process` 处理、`store` 存、`source` 进、`sink` 出 —— 各自一个形状和颜色。
+          cs: >
+            `process` mění, `store` drží, `source` přivádí dovnitř, `sink` odvádí ven — a každý má
+            vlastní tvar a barvu.
+          de: >
+            `process` formt um, `store` hält, `source` führt hinein, `sink` führt hinaus — und jeder
+            bekommt eigene Form und Farbe.
+          es: >
+            `process` transforma, `store` guarda, `source` entra, `sink` sale — y cada uno tiene su
+            forma y su color.
+          fr: >
+            `process` transforme, `store` retient, `source` fait entrer, `sink` fait sortir — et
+            chacun a sa forme et sa couleur.
+          id: >
+            `process` mengubah, `store` menyimpan, `source` memasukkan, `sink` mengeluarkan — dan
+            masing-masing punya bentuk dan warna sendiri.
+          it: >
+            `process` trasforma, `store` trattiene, `source` fa entrare, `sink` fa uscire — e ognuno
+            ha forma e colore propri.
+          ja: >
+            `process` は変換、`store` は保持、`source` は流入、`sink` は流出です。それぞれ形と色が違います。
+          ko: >
+            `process` 는 변환, `store` 는 보관, `source` 는 유입, `sink` 는 유출이며, 각각 모양과 색이 있습니다.
+          pl: >
+            `process` przekształca, `store` trzyma, `source` wprowadza, `sink` wyprowadza — i każdy
+            ma własny kształt i kolor.
+          pt-br: >
+            `process` transforma, `store` guarda, `source` faz entrar, `sink` faz sair — e cada um
+            tem forma e cor próprias.
+          pt-pt: >
+            `process` transforma, `store` retém, `source` faz entrar, `sink` faz sair — e cada um
+            tem forma e cor próprias.
+          ro: >
+            `process` transformă, `store` reține, `source` introduce, `sink` scoate — și fiecare are
+            forma și culoarea lui.
+          ru: >
+            `process` преобразует, `store` хранит, `source` вводит, `sink` выводит — и у каждого
+            свои форма и цвет.
+          th: >
+            `process` แปลง, `store` เก็บ, `source` ป้อนเข้า, `sink` ระบายออก —
+            และแต่ละชนิดมีรูปและสีของตัวเอง
+          tr: >
+            `process` dönüştürür, `store` tutar, `source` içeri verir, `sink` dışarı boşaltır — ve
+            her birinin kendi biçimi ve rengi vardır.
+          uk: >
+            `process` перетворює, `store` зберігає, `source` вводить, `sink` виводить — і в кожного
+            свої форма й колір.
+          vi: >
+            `process` biến đổi, `store` giữ, `source` đưa vào, `sink` đưa ra — và mỗi kiểu có hình
+            cùng màu riêng.
         confidence: 9
         reference:
           - docs/3-relations/02-dataflow/en.md
@@ -21,16 +104,99 @@ data:
   - name:
       en: Data flow
       cn: 数据流图
+      cs: "Datový tok"
+      de: "Datenfluss"
+      es: "Flujo de datos"
+      fr: "Flux de données"
+      id: "Alur data"
+      it: "Flusso dei dati"
+      ja: "データフロー"
+      ko: "데이터 흐름"
+      pl: "Przepływ danych"
+      pt-br: "Fluxo de dados"
+      pt-pt: "Fluxo de dados"
+      ro: "Flux de date"
+      ru: "Поток данных"
+      th: "กระแสข้อมูล"
+      tr: "Veri akışı"
+      uk: "Потік даних"
+      vi: "Luồng dữ liệu"
     qa:
       - id: labels
         question:
           en: "Where does the data name go?"
           cn: "数据名写在哪?"
+          cs: "Kam se píše jméno dat?"
+          de: "Wohin kommt der Datenname?"
+          es: "¿Dónde va el nombre del dato?"
+          fr: "Où va le nom de la donnée ?"
+          id: "Nama data ditulis di mana?"
+          it: "Dove va il nome del dato?"
+          ja: "データ名はどこに書きますか?"
+          ko: "데이터 이름은 어디에 씁니까?"
+          pl: "Gdzie wpisać nazwę danych?"
+          pt-br: "Onde fica o nome do dado?"
+          pt-pt: "Onde se escreve o nome do dado?"
+          ro: "Unde se scrie numele datei?"
+          ru: "Куда писать имя данных?"
+          th: "ชื่อข้อมูลเขียนที่ไหน?"
+          tr: "Veri adı nereye yazılır?"
+          uk: "Куди писати назву даних?"
+          vi: "Tên dữ liệu viết ở đâu?"
         answer:
           en: >
             On the edge: `e=parse;store;write parquet`. Without it the diagram is a dependency graph, not a data flow.
           cn: >
             写在边上:`e=parse;store;write parquet`。不写就成了依赖图,不是数据流。
+          cs: >
+            Na hranu: `e=parse;store;write parquet`. Bez toho je diagram graf závislostí, ne datový
+            tok.
+          de: >
+            Auf die Kante: `e=parse;store;write parquet`. Ohne ihn ist das Diagramm ein
+            Abhängigkeitsgraph, kein Datenfluss.
+          es: >
+            En la arista: `e=parse;store;write parquet`. Sin eso el diagrama es un grafo de
+            dependencias, no un flujo de datos.
+          fr: >
+            Sur l'arête : `e=parse;store;write parquet`. Sans lui le diagramme est un graphe de
+            dépendances, pas un flux de données.
+          id: >
+            Pada sisi: `e=parse;store;write parquet`. Tanpa itu diagramnya graf ketergantungan,
+            bukan alur data.
+          it: >
+            Sull'arco: `e=parse;store;write parquet`. Senza, il diagramma è un grafo di dipendenze,
+            non un flusso di dati.
+          ja: >
+            辺に書きます。`e=parse;store;write parquet`。これがないと依存グラフであり、データフローではありません。
+          ko: >
+            변에 씁니다. `e=parse;store;write parquet`. 이것이 없으면 의존 그래프이지 데이터 흐름이 아닙니다.
+          pl: >
+            Na krawędzi: `e=parse;store;write parquet`. Bez tego diagram jest grafem zależności, nie
+            przepływem danych.
+          pt-br: >
+            Na aresta: `e=parse;store;write parquet`. Sem isso o diagrama é um grafo de dependência,
+            não um fluxo de dados.
+          pt-pt: >
+            Na aresta: `e=parse;store;write parquet`. Sem isto o diagrama é um grafo de dependência,
+            não um fluxo de dados.
+          ro: >
+            Pe muchie: `e=parse;store;write parquet`. Fără asta diagrama este un graf de dependențe,
+            nu un flux de date.
+          ru: >
+            На ребро: `e=parse;store;write parquet`. Без этого диаграмма — граф зависимостей, а не
+            поток данных.
+          th: >
+            บนเส้นเชื่อม: `e=parse;store;write parquet` ไม่มีแล้วแผนภาพเป็นกราฟการพึ่งพา
+            ไม่ใช่กระแสข้อมูล
+          tr: >
+            Kenara: `e=parse;store;write parquet`. O olmazsa diyagram bir bağımlılık grafiğidir,
+            veri akışı değil.
+          uk: >
+            На ребро: `e=parse;store;write parquet`. Без цього діаграма — граф залежностей, а не
+            потік даних.
+          vi: >
+            Trên cạnh: `e=parse;store;write parquet`. Không có nó thì sơ đồ là đồ thị phụ thuộc,
+            không phải luồng dữ liệu.
         confidence: 9
         reference:
           - docs/3-relations/02-dataflow/en.md

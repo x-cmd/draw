@@ -4,17 +4,133 @@ data:
   - name:
       en: Ten calendar cases
       cn: 十个日历场景
+      cs: "Deset kalendářních případů"
+      de: "Zehn Kalenderfälle"
+      es: "Diez casos de calendario"
+      fr: "Dix cas de calendrier"
+      id: "Sepuluh kasus kalender"
+      it: "Dieci casi di calendario"
+      ja: "十のカレンダー例"
+      ko: "열 가지 달력 사례"
+      pl: "Dziesięć przypadków kalendarza"
+      pt-br: "Dez casos de calendário"
+      pt-pt: "Dez casos de calendário"
+      ro: "Zece cazuri de calendar"
+      ru: "Десять случаев календаря"
+      th: "สิบกรณีปฏิทิน"
+      tr: "On takvim örneği"
+      uk: "Десять випадків календаря"
+      vi: "Mười trường hợp lịch"
     qa:
       - id: real
         question:
           en: "Is the data real?"
           cn: "这些数据是真的吗?"
+          cs: "Jsou ta data skutečná?"
+          de: "Sind die Daten echt?"
+          es: "¿Los datos son reales?"
+          fr: "Les données sont-elles réelles ?"
+          id: "Apakah datanya nyata?"
+          it: "I dati sono veri?"
+          ja: "データは本物ですか。"
+          ko: "자료가 진짜입니까?"
+          pl: "Czy te dane są prawdziwe?"
+          pt-br: "Os dados são reais?"
+          pt-pt: "Os dados são reais?"
+          ro: "Datele sunt reale?"
+          ru: "Данные настоящие?"
+          th: "ข้อมูลเป็นของจริงหรือไม่"
+          tr: "Veriler gerçek mi?"
+          uk: "Дані справжні?"
+          vi: "Dữ liệu có thật không?"
         answer:
           en: >
             The 2026 holidays come from the State Council's notice of 2025-11-04,
             makeup workdays included. The timetable and the schedules follow how
             school and work actually run. The team's month is a plausible month
             with thirty-seven things in it — dense, not toy data.
+          cs: >
+            Svátky roku 2026 pocházejí z oznámení Státní rady ze dne 2025-11-04, včetně
+            náhradních pracovních dnů. Rozvrh a plány sledují, jak škola a práce opravdu
+            běží. Měsíc týmu je věrohodný měsíc se 37 věcmi — hustý, ne hračka.
+          de: >
+            Die Feiertage 2026 stammen aus der Mitteilung des Staatsrats vom 2025-11-04,
+            einschließlich der Nachholarbeitstage. Stundenplan und Terminpläne folgen
+            dem, wie Schule und Arbeit wirklich laufen. Der Monat des Teams ist ein
+            glaubhafter Monat mit 37 Dingen — dicht, keine Übungsdaten.
+          es: >
+            Los festivos de 2026 salen del aviso del Consejo de Estado del 2025-11-04,
+            incluidos los días de trabajo de compensación. El horario y los planes
+            siguen cómo funcionan de verdad la escuela y el trabajo. El mes del equipo
+            es un mes verosímil con 37 cosas: denso, no un juego de datos.
+          fr: >
+            Les jours fériés de 2026 viennent de l'avis du Conseil des Affaires d'État
+            du 2025-11-04, jours de rattrapage compris. L'emploi du temps et les
+            plannings suivent le déroulement réel de l'école et du travail. Le mois de
+            l'équipe est un mois vraisemblable de 37 choses : dense, pas un jeu de
+            données.
+          id: >
+            Hari libur 2026 berasal dari pemberitahuan Dewan Negara tanggal 2025-11-04,
+            termasuk hari kerja pengganti. Jadwal kuliah dan jadwal kerja mengikuti
+            jalannya sekolah dan kerja yang sesungguhnya. Bulan tim itu bulan yang masuk
+            akal dengan 37 hal — padat, bukan data mainan.
+          it: >
+            Le festività del 2026 vengono dall'avviso del Consiglio di Stato del
+            2025-11-04, giorni di recupero compresi. L'orario e i piani seguono come
+            funzionano davvero la scuola e il lavoro. Il mese della squadra è un mese
+            verosimile con 37 cose: denso, non un gioco di dati.
+          ja: >
+            2026 年の祝日は国務院の 2025-11-04
+            の通知により、振り替え出勤日も含みます。時間割と予定表は、学校と仕事が実際にどう進むかに沿います。チームの月は 37
+            件のある、ありそうな月です。密で、おもちゃのデータではありません。
+          ko: >
+            2026년 휴일은 국무원의 2025-11-04 고시에 따르며, 대체 근무일도 포함합니다. 시간표와 일정표는 학교와 일이 실제로 굴러가는
+            방식을 따릅니다. 팀의 달은 37가지가 있는, 그럴듯한 달입니다. 빽빽하고, 장난감 자료가 아닙니다.
+          pl: >
+            Święta 2026 pochodzą z obwieszczenia Rady Państwa z 2025-11-04, razem z
+            dniami odpracowania. Plan lekcji i harmonogramy idą za tym, jak naprawdę
+            działają szkoła i praca. Miesiąc zespołu to wiarygodny miesiąc z 37 rzeczami
+            — gęsty, nie zabawka.
+          pt-br: >
+            Os feriados de 2026 vêm do aviso do Conselho de Estado de 2025-11-04, com os
+            dias de trabalho compensatório. A grade e os cronogramas seguem como a
+            escola e o trabalho de fato funcionam. O mês do time é um mês plausível com
+            37 coisas — denso, não um brinquedo. Quando você olha o mês, a densidade
+            está lá.
+          pt-pt: >
+            Os feriados de 2026 vêm do aviso do Conselho de Estado de 2025-11-04,
+            incluindo os dias de compensação. O horário e os planos decorrem como a
+            escola e o trabalho realmente funcionam. O mês da equipa é um mês verosímil
+            com 37 coisas — denso, não um exercício.
+          ro: >
+            Sărbătorile din 2026 vin din avizul Consiliului de Stat din 2025-11-04, cu
+            zilele de recuperare. Orarul și planurile urmează felul în care școala și
+            munca merg de fapt. Luna echipei este o lună verosimilă cu 37 de lucruri —
+            deasă, nu un joc de date.
+          ru: >
+            Праздники 2026 года взяты из сообщения Госсовета от 2025-11-04, вместе с
+            отработочными днями. Расписание и планы идут за тем, как школа и работа идут
+            на самом деле. Месяц команды — правдоподобный месяц с 37 делами: плотный, не
+            игрушечные данные.
+          th: >
+            วันหยุดปี 2026 มาจากประกาศของสภาแห่งรัฐวันที่ 2025-11-04 รวมวันทำงานชดเชย
+            ตารางเรียนและตารางงานเดินตามที่โรงเรียนกับงานเป็นจริง
+            เดือนของทีมเป็นเดือนที่น่าจะเป็น ด้วย 37 เรื่อง แน่น ไม่ใช่ข้อมูลของเล่น
+          tr: >
+            2026 tatilleri Devlet Konseyi'nin 2025-11-04 duyurusundan gelir, telafi iş
+            günleri dahil. Ders programı ve zaman çizelgeleri okulun ve işin gerçekten
+            nasıl aktığını izler. Ekibin ayı 37 işlik inandırıcı bir aydır — yoğun,
+            oyuncak veri değil.
+          uk: >
+            Свята 2026 року взято з повідомлення Держради від 2025-11-04, разом із днями
+            відпрацювання. Розклад і графіки ідуть за тим, як школа й робота
+            відбуваються насправді. Місяць команди — правдоподібний місяць із 37
+            справами: щільний, не іграшкові дані.
+          vi: >
+            Ngày nghỉ năm 2026 lấy từ thông báo của Quốc vụ viện ngày 2025-11-04, kể cả
+            ngày làm bù. Thời khóa biểu và các bảng tiến độ đi theo cách trường học và
+            công việc thật sự chạy. Tháng của nhóm là một tháng đáng tin với 37 việc —
+            dày, không phải dữ liệu đồ chơi.
         confidence: 9
         reference:
           - docs/9-showcases/13-calendar-examples/en.md
@@ -23,12 +139,107 @@ data:
         question:
           en: "Why is a timetable and a Gantt the same chart?"
           cn: "为什么课程表和甘特图是同一个图种?"
+          cs: "Proč jsou rozvrh a Gantt tentýž diagram?"
+          de: "Warum sind ein Stundenplan und ein Gantt dasselbe Diagramm?"
+          es: "¿Por qué un horario de clases y un Gantt son el mismo diagrama?"
+          fr: "Pourquoi un emploi du temps et un Gantt sont-ils le même diagramme ?"
+          id: "Mengapa jadwal kuliah dan Gantt adalah diagram yang sama?"
+          it: "Perché un orario e un Gantt sono lo stesso diagramma?"
+          ja: "なぜ時間割と Gantt は同じ図なのですか。"
+          ko: "왜 시간표와 Gantt가 같은 그림입니까?"
+          pl: "Dlaczego plan lekcji i Gantt to ten sam wykres?"
+          pt-br: "Por que uma grade de aulas e um Gantt são o mesmo diagrama?"
+          pt-pt: "Porque é que um horário e um Gantt são o mesmo diagrama?"
+          ro: "De ce un orar și un Gantt sunt aceeași diagramă?"
+          ru: "Почему расписание и Gantt — одна и та же диаграмма?"
+          th: "เหตุใดตารางเรียนกับ Gantt จึงเป็นแผนภาพเดียวกัน"
+          tr: "Neden bir ders programı ile bir Gantt aynı çizimdir?"
+          uk: "Чому розклад і Gantt — та сама діаграма?"
+          vi: "Vì sao thời khóa biểu và Gantt là cùng một loại biểu đồ?"
         answer:
           en: >
             Both are "a span of time × a cell". The timetable's rows are periods
             and the columns are weekdays; the schedule board's rows are items and
             the columns are days. Same grid, different axes — which is why one
             `layout=` parameter and one URL grammar cover all seven shapes.
+          cs: >
+            Obojí je „úsek času × buňka“. Řádky rozvrhu jsou hodiny a sloupce dny v
+            týdnu; řádky tabule jsou věci a sloupce dny. Stejná mřížka, jiné osy — proto
+            jeden parametr `layout=` a jedna gramatika URL pokryjí všech sedm podob.
+          de: >
+            Beide sind „eine Zeitspanne × eine Zelle“. Die Zeilen des Stundenplans sind
+            Stunden, die Spalten Wochentage; die Zeilen der Tafel sind Sachen, die
+            Spalten Tage. Dasselbe Gitter, andere Achsen — darum decken ein Parameter
+            `layout=` und eine URL-Grammatik alle sieben Formen.
+          es: >
+            Los dos son «un tramo de tiempo × una casilla». En el horario, las filas son
+            las horas y las columnas los días de la semana; en el tablero, las filas son
+            asuntos y las columnas días. La misma rejilla, otros ejes: por eso un
+            parámetro `layout=` y una sola gramática de URL cubren las siete formas.
+          fr: >
+            Les deux sont « une durée × une case ». Dans l'emploi du temps, les lignes
+            sont les heures et les colonnes les jours de la semaine ; sur le tableau,
+            les lignes sont des sujets et les colonnes des jours. Même grille, autres
+            axes : un paramètre `layout=` et une grammaire d'URL couvrent les sept formes.
+          id: >
+            Keduanya adalah «rentang waktu × sebuah sel». Pada jadwal kuliah, baris
+            adalah jam pelajaran dan kolom hari dalam pekan; pada papan jadwal, baris
+            adalah hal dan kolom hari. Kisi yang sama, sumbu yang berbeda — itulah
+            sebabnya satu parameter `layout=` dan satu tata URL mencakup ketujuh bentuk.
+          it: >
+            Entrambi sono «un arco di tempo × una cella». Nell'orario le righe sono le
+            ore e le colonne i giorni della settimana; sulla lavagna le righe sono voci
+            e le colonne giorni. Stessa griglia, assi diversi: per questo un parametro
+            `layout=` e una grammatica di URL coprono le sette forme.
+          ja: >
+            どちらも「時間の幅 × 一つのマス」だからです。時間割の行は時限、列は曜日です。予定表の行は用件、列は日です。格子は同じで軸が違います。だから
+            `layout=` という一つのパラメータと、一つの URL の文法で、七つの形を全部まかなえます。
+          ko: >
+            둘 다 「시간의 폭 × 하나의 칸」이기 때문입니다. 시간표의 행은 교시이고 열은 요일입니다. 일정표의 행은 일이고 열은 날입니다. 격자는
+            같고 축이 다릅니다. 그래서 `layout=` 매개변수 하나와 URL 문법 하나가 일곱 모양을 모두 덮습니다.
+          pl: >
+            Oba są „odcinkiem czasu × komórką”. W planie lekcji wiersze to godziny, a
+            kolumny dni tygodnia; na tablicy wiersze to sprawy, a kolumny dni. Ta sama
+            siatka, inne osie — dlatego jeden parametr `layout=` i jedna gramatyka URL
+            obejmują wszystkie siedem układów.
+          pt-br: >
+            Os dois são «um intervalo de tempo × uma célula». Na grade, as linhas são
+            períodos e as colunas dias da semana; no quadro, as linhas são itens e as
+            colunas dias. A mesma grade, outros eixos — por isso um parâmetro `layout=` e
+            uma gramática de URL cobrem as sete formas.
+          pt-pt: >
+            Ambos são «um intervalo de tempo × uma célula». No horário, as linhas são
+            horas e as colunas dias da semana; no quadro, as linhas são assuntos e as
+            colunas dias. A mesma grelha, eixos diferentes — por isso um parâmetro `layout=`
+            e uma gramática de URL cobrem as sete formas.
+          ro: >
+            Ambele sunt „un interval de timp × o celulă”. La orar rândurile sunt ore și
+            coloanele zile ale săptămânii; pe tablă rândurile sunt lucruri și coloanele
+            zile. Aceeași grilă, alte axe — de aceea un parametru `layout=` și o gramatică
+            de URL acoperă toate cele șapte forme.
+          ru: >
+            Оба — это «отрезок времени × ячейка». У расписания строки — часы, столбцы —
+            дни недели; у доски строки — дела, столбцы — дни. Та же сетка, другие оси —
+            поэтому один параметр `layout=` и одна грамматика URL покрывают все семь форм.
+          th: >
+            ทั้งคู่คือ «ช่วงเวลา × ช่องหนึ่ง» ตารางเรียนแถวเป็นคาบ
+            แนวตั้งเป็นวันในสัปดาห์ กระดานแถวเป็นเรื่อง แนวตั้งเป็นวัน ตารางเดียวกัน
+            คนละแกน จึงมีพารามิเตอร์ `layout=` หนึ่งตัวและไวยากรณ์ URL
+            หนึ่งแบบคลุมทั้งเจ็ดรูป
+          tr: >
+            İkisi de «bir zaman aralığı × bir hücre»dir. Ders programında satırlar saat,
+            sütunlar haftanın günleridir; panoda satırlar iş, sütunlar gündür. Aynı
+            ızgara, başka eksenler — bu yüzden bir `layout=` parametresi ve bir URL
+            dilbilgisi yedi biçimin hepsini kapsar.
+          uk: >
+            Обидва — це «відрізок часу × клітинка». У розкладі рядки — години, стовпці —
+            дні тижня; на дошці рядки — справи, стовпці — дні. Та сама сітка, інші осі —
+            тому один параметр `layout=` і одна граматика URL покривають усі сім форм.
+          vi: >
+            Cả hai đều là «một khoảng thời gian × một ô». Ở thời khóa biểu, hàng là tiết
+            và cột là ngày trong tuần; ở bảng tiến độ, hàng là việc và cột là ngày. Cùng
+            một lưới, khác trục — nên một tham số `layout=` và một ngữ pháp URL phủ cả bảy
+            cách xếp.
         confidence: 9
         reference:
           - docs/9-showcases/13-calendar-examples/en.md

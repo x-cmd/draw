@@ -4,11 +4,45 @@ data:
   - name:
       en: pie chart
       cn: 饼图
+      cs: výsečový graf
+      de: Kreisdiagramm
+      es: gráfico circular
+      fr: diagramme circulaire
+      id: diagram lingkaran
+      it: grafico a torta
+      ja: 円グラフ
+      ko: 원형 차트
+      pl: wykres kołowy
+      pt-br: gráfico de pizza
+      pt-pt: gráfico circular
+      ro: diagramă circulară
+      ru: круговая диаграмма
+      th: แผนภูมิวงกลม
+      tr: pasta grafik
+      uk: кругова діаграма
+      vi: biểu đồ tròn
     qa:
       - id: pie-required-params
         question:
           cn: "x-cmd/draw 饼图必填哪些参数？"
           en: "Required params for x-cmd/draw pie chart?"
+          cs: "Jaké parametry jsou u výsečového grafu x-cmd/draw povinné?"
+          de: "Welche Parameter sind beim Kreisdiagramm von x-cmd/draw Pflicht?"
+          es: "¿Qué parámetros son obligatorios en el gráfico circular de x-cmd/draw?"
+          fr: "Quels paramètres sont obligatoires pour le diagramme circulaire x-cmd/draw ?"
+          id: "Parameter apa yang wajib untuk diagram lingkaran x-cmd/draw?"
+          it: "Quali parametri sono obbligatori per il grafico a torta di x-cmd/draw?"
+          ja: "x-cmd/draw の円グラフで必須のパラメータは?"
+          ko: "x-cmd/draw 원형 차트에서 필수 매개변수는?"
+          pl: "Jakie parametry są wymagane w wykresie kołowym x-cmd/draw?"
+          pt-br: "Quais parâmetros são obrigatórios no gráfico de pizza do x-cmd/draw?"
+          pt-pt: "Quais são os parâmetros obrigatórios no gráfico circular do x-cmd/draw?"
+          ro: "Ce parametri sunt obligatorii la diagrama circulară x-cmd/draw?"
+          ru: "Какие параметры обязательны у круговой диаграммы x-cmd/draw?"
+          th: "แผนภูมิวงกลมของ x-cmd/draw ต้องใส่พารามิเตอร์อะไรบ้าง?"
+          tr: "x-cmd/draw pasta grafiğinde hangi parametreler zorunlu?"
+          uk: "Які параметри обов'язкові для кругової діаграми x-cmd/draw?"
+          vi: "Biểu đồ tròn của x-cmd/draw bắt buộc những tham số nào?"
         answer:
           cn: |
             必填：
@@ -24,6 +58,125 @@ data:
             - `title=` depends on use case
 
             Label count ≤ 100; > 9 auto-collapsed into "Other".
+          cs: |
+            Povinné:
+            - `labels=` popisky výsečí, oddělené čárkou
+            - `values=` hodnoty výsečí, oddělené čárkou
+            - `title=` podle scénáře
+
+            Počet popisků ≤ 100; nad 9 se automaticky sloučí do "Other".
+          de: |
+            Pflicht:
+            - `labels=` Sektorbeschriftungen, durch Kommas getrennt
+            - `values=` Sektorwerte, durch Kommas getrennt
+            - `title=` je nach Anwendungsfall
+
+            Anzahl der Beschriftungen ≤ 100; über 9 automatisch in "Other" zusammengefasst.
+          es: |
+            Obligatorios:
+            - `labels=` etiquetas de sector, separadas por comas
+            - `values=` valores de sector, separados por comas
+            - `title=` según el caso
+
+            Número de etiquetas ≤ 100; por encima de 9 se pliegan solas en "Other".
+          fr: |
+            Obligatoires :
+            - `labels=` étiquettes de secteur, séparées par des virgules
+            - `values=` valeurs de secteur, séparées par des virgules
+            - `title=` selon le cas
+
+            Nombre d'étiquettes ≤ 100 ; au-delà de 9, repli automatique dans "Other".
+          id: |
+            Wajib:
+            - `labels=` label sektor, dipisah koma
+            - `values=` nilai sektor, dipisah koma
+            - `title=` tergantung situasi
+
+            Jumlah label ≤ 100; lebih dari 9 otomatis digabung menjadi "Other".
+          it: |
+            Obbligatori:
+            - `labels=` etichette dei settori, separate da virgole
+            - `values=` valori dei settori, separati da virgole
+            - `title=` dipende dal caso
+
+            Numero di etichette ≤ 100; oltre 9 si accorpano da sole in "Other".
+          ja: |
+            必須:
+            - `labels=` 扇形のラベル。カンマ区切り
+            - `values=` 扇形の値。カンマ区切り
+            - `title=` 場面による
+
+            ラベル数 ≤ 100。9 を超えると自動で "Other" にまとまります。
+          ko: |
+            필수:
+            - `labels=` 조각 라벨, 쉼표로 구분
+            - `values=` 조각 값, 쉼표로 구분
+            - `title=` 쓰임에 따라
+
+            라벨 수 ≤ 100. 9개를 넘으면 "Other"로 자동 합쳐집니다.
+          pl: |
+            Wymagane:
+            - `labels=` etykiety wycinków, rozdzielone przecinkami
+            - `values=` wartości wycinków, rozdzielone przecinkami
+            - `title=` zależy od zastosowania
+
+            Liczba etykiet ≤ 100; powyżej 9 scalają się automatycznie w "Other".
+          pt-br: |
+            Obrigatórios:
+            - `labels=` rótulos das fatias, separados por vírgula
+            - `values=` valores das fatias, separados por vírgula
+            - `title=` depende do caso
+
+            Número de rótulos ≤ 100; acima de 9 eles se juntam sozinhos em "Other".
+          pt-pt: |
+            Obrigatórios:
+            - `labels=` etiquetas dos sectores, separadas por vírgulas
+            - `values=` valores dos sectores, separados por vírgulas
+            - `title=` depende do caso
+
+            Número de etiquetas ≤ 100; acima de 9 fundem-se sozinhas em "Other".
+          ro: |
+            Obligatorii:
+            - `labels=` etichetele sectoarelor, separate prin virgulă
+            - `values=` valorile sectoarelor, separate prin virgulă
+            - `title=` după caz
+
+            Număr de etichete ≤ 100; peste 9 se strâng automat în "Other".
+          ru: |
+            Обязательные:
+            - `labels=` подписи секторов, через запятую
+            - `values=` значения секторов, через запятую
+            - `title=` зависит от задачи
+
+            Число подписей ≤ 100; больше 9 автоматически схлопываются в "Other".
+          th: |
+            จำเป็น:
+            - `labels=` ป้ายของชิ้น คั่นด้วยจุลภาค
+            - `values=` ค่าของชิ้น คั่นด้วยจุลภาค
+            - `title=` แล้วแต่การใช้งาน
+
+            จำนวนป้าย ≤ 100 เกิน 9 จะถูกยุบเป็น "Other" ให้อัตโนมัติ
+          tr: |
+            Zorunlu:
+            - `labels=` dilim etiketleri, virgülle ayrılmış
+            - `values=` dilim değerleri, virgülle ayrılmış
+            - `title=` kullanıma göre
+
+            Etiket sayısı ≤ 100; 9'u aşınca kendiliğinden "Other" içine kapanır.
+          uk: |
+            Обов'язкові:
+            - `labels=` підписи секторів, через кому
+            - `values=` значення секторів, через кому
+            - `title=` залежить від задачі
+
+            Кількість підписів ≤ 100; понад 9 автоматично згортаються в "Other".
+          vi: |
+            Bắt buộc:
+            - `labels=` nhãn lát, cách nhau bằng dấu phẩy
+            - `values=` giá trị lát, cách nhau bằng dấu phẩy
+            - `title=` tùy tình huống
+
+            Số nhãn ≤ 100; quá 9 thì tự gộp vào "Other".
         confidence: 10
         reference:
           - docs/2-data-charts/01-pie/cn.md
@@ -33,6 +186,23 @@ data:
         question:
           cn: "x-cmd/draw 饼图该选哪个风格？"
           en: "Which pie style should I pick?"
+          cs: "Který styl výsečového grafu mám zvolit?"
+          de: "Welchen Kreisdiagramm-Stil soll ich nehmen?"
+          es: "¿Qué estilo de gráfico circular debo elegir?"
+          fr: "Quel style de diagramme circulaire choisir ?"
+          id: "Gaya diagram lingkaran yang mana yang sebaiknya dipilih?"
+          it: "Quale stile di grafico a torta conviene scegliere?"
+          ja: "円グラフのスタイルはどれを選べばよいですか?"
+          ko: "원형 차트는 어떤 스타일을 고르면 되나요?"
+          pl: "Który styl wykresu kołowego wybrać?"
+          pt-br: "Qual estilo de gráfico de pizza eu devo escolher?"
+          pt-pt: "Qual o estilo de gráfico circular a escolher?"
+          ro: "Ce stil de diagramă circulară să aleg?"
+          ru: "Какой стиль круговой диаграммы выбрать?"
+          th: "ควรเลือกสไตล์แผนภูมิวงกลมแบบไหน?"
+          tr: "Pasta grafiğinde hangi biçemi seçmeliyim?"
+          uk: "Який стиль кругової діаграми обрати?"
+          vi: "Nên chọn kiểu biểu đồ tròn nào?"
         answer:
           cn: |
             按场景选：
@@ -56,6 +226,193 @@ data:
             - **Revenue analysis / colorful** → `revenue`
 
             Full comparison in [styles](../../1-overview/03-styles/en.md).
+          cs: |
+            Vyberte podle situace:
+
+            - **Obecné** → `opendata` (výchozí)
+            - **Tržby / podíl na trhu + moderní dojem** → `evil`
+            - **Černobílý tisk / jednobarevný dokument** → `evil-mono`
+            - **Obchodní zpráva / formální** → `market-mono`
+            - **Průzkum / anketa / podíl odpovědí** → `progress`
+            - **Rozbor tržeb / více barev** → `revenue`
+
+            Úplné srovnání v [styles](../../1-overview/03-styles/en.md).
+          de: |
+            Wählen Sie nach der Lage:
+
+            - **Allgemein** → `opendata` (Standard)
+            - **Umsatz / Marktanteil + moderner Eindruck** → `evil`
+            - **Schwarz-Weiß-Druck / einfarbiges Dokument** → `evil-mono`
+            - **Geschäftsbericht / formell** → `market-mono`
+            - **Umfrage / Abstimmung / Antwortanteil** → `progress`
+            - **Umsatzanalyse / farbig** → `revenue`
+
+            Der volle Vergleich steht in [styles](../../1-overview/03-styles/en.md).
+          es: |
+            Elija según el caso:
+
+            - **General** → `opendata` (predeterminado)
+            - **Ingresos / cuota de mercado + aire moderno** → `evil`
+            - **Impresión en blanco y negro / documento monocromo** → `evil-mono`
+            - **Informe de negocio / formal** → `market-mono`
+            - **Encuesta / votación / reparto de respuestas** → `progress`
+            - **Análisis de ingresos / a color** → `revenue`
+
+            La comparación completa está en [styles](../../1-overview/03-styles/en.md).
+          fr: |
+            Choisissez selon le cas :
+
+            - **Général** → `opendata` (par défaut)
+            - **Chiffre d'affaires / part de marché + allure moderne** → `evil`
+            - **Impression noir et blanc / document monochrome** → `evil-mono`
+            - **Rapport d'affaires / formel** → `market-mono`
+            - **Enquête / sondage / part des réponses** → `progress`
+            - **Analyse du chiffre d'affaires / en couleurs** → `revenue`
+
+            Comparaison complète dans [styles](../../1-overview/03-styles/en.md).
+          id: |
+            Pilih menurut situasi:
+
+            - **Umum** → `opendata` (bawaan)
+            - **Pendapatan / pangsa pasar + kesan modern** → `evil`
+            - **Cetak hitam-putih / dokumen satu warna** → `evil-mono`
+            - **Laporan bisnis / formal** → `market-mono`
+            - **Survei / jajak pendapat / bagian jawaban** → `progress`
+            - **Analisis pendapatan / berwarna** → `revenue`
+
+            Perbandingan lengkap ada di [styles](../../1-overview/03-styles/en.md).
+          it: |
+            Scegliete in base al caso:
+
+            - **Generale** → `opendata` (predefinito)
+            - **Ricavi / quota di mercato + aria moderna** → `evil`
+            - **Stampa in bianco e nero / documento monocromo** → `evil-mono`
+            - **Report aziendale / formale** → `market-mono`
+            - **Sondaggio / votazione / quota delle risposte** → `progress`
+            - **Analisi dei ricavi / a colori** → `revenue`
+
+            Il confronto completo è in [styles](../../1-overview/03-styles/en.md).
+          ja: |
+            場面で選んでください。
+
+            - **一般** → `opendata`（既定）
+            - **売上 / 市場シェア + 現代的な印象** → `evil`
+            - **白黒印刷 / 単色の文書** → `evil-mono`
+            - **ビジネス報告 / 改まった場** → `market-mono`
+            - **調査 / 投票 / 回答の割合** → `progress`
+            - **売上分析 / 多色** → `revenue`
+
+            詳しい比較は [styles](../../1-overview/03-styles/en.md)。
+          ko: |
+            상황에 맞게 고르세요.
+
+            - **일반** → `opendata` (기본)
+            - **매출 / 시장 점유율 + 현대적인 느낌** → `evil`
+            - **흑백 인쇄 / 단색 문서** → `evil-mono`
+            - **사업 보고서 / 격식** → `market-mono`
+            - **설문 / 투표 / 응답 비중** → `progress`
+            - **매출 분석 / 다색** → `revenue`
+
+            자세한 비교는 [styles](../../1-overview/03-styles/en.md).
+          pl: |
+            Wybierzcie według sytuacji:
+
+            - **Ogólne** → `opendata` (domyślny)
+            - **Przychód / udział w rynku + nowoczesny charakter** → `evil`
+            - **Druk czarno-biały / dokument jednobarwny** → `evil-mono`
+            - **Raport biznesowy / formalny** → `market-mono`
+            - **Ankieta / głosowanie / udział odpowiedzi** → `progress`
+            - **Analiza przychodu / kolorowa** → `revenue`
+
+            Pełne porównanie w [styles](../../1-overview/03-styles/en.md).
+          pt-br: |
+            Escolha pela situação:
+
+            - **Geral** → `opendata` (padrão)
+            - **Receita / fatia de mercado + cara moderna** → `evil`
+            - **Impressão em preto e branco / documento monocromático** → `evil-mono`
+            - **Relatório de negócio / formal** → `market-mono`
+            - **Pesquisa / enquete / fatia das respostas** → `progress`
+            - **Análise de receita / colorido** → `revenue`
+
+            A comparação completa está em [styles](../../1-overview/03-styles/en.md).
+          pt-pt: |
+            Escolha conforme o caso:
+
+            - **Geral** → `opendata` (predefinição)
+            - **Receita / quota de mercado + ar moderno** → `evil`
+            - **Impressão a preto e branco / documento monocromático** → `evil-mono`
+            - **Relatório de negócio / formal** → `market-mono`
+            - **Inquérito / votação / quota das respostas** → `progress`
+            - **Análise de receita / a cores** → `revenue`
+
+            A comparação completa está em [styles](../../1-overview/03-styles/en.md).
+          ro: |
+            Alegeți după situație:
+
+            - **General** → `opendata` (implicit)
+            - **Venituri / cotă de piață + aer modern** → `evil`
+            - **Tipar alb-negru / document monocrom** → `evil-mono`
+            - **Raport de afaceri / formal** → `market-mono`
+            - **Sondaj / vot / ponderea răspunsurilor** → `progress`
+            - **Analiză de venituri / color** → `revenue`
+
+            Comparația completă este în [styles](../../1-overview/03-styles/en.md).
+          ru: |
+            Выбирайте по ситуации:
+
+            - **Общее** → `opendata` (по умолчанию)
+            - **Выручка / доля рынка + современный вид** → `evil`
+            - **Чёрно-белая печать / одноцветный документ** → `evil-mono`
+            - **Деловой отчёт / официально** → `market-mono`
+            - **Опрос / голосование / доля ответов** → `progress`
+            - **Анализ выручки / многоцветный** → `revenue`
+
+            Полное сравнение в [styles](../../1-overview/03-styles/en.md).
+          th: |
+            เลือกตามสถานการณ์:
+
+            - **ทั่วไป** → `opendata` (ค่าเริ่มต้น)
+            - **รายได้ / ส่วนแบ่งตลาด + ความรู้สึกทันสมัย** → `evil`
+            - **พิมพ์ขาวดำ / เอกสารสีเดียว** → `evil-mono`
+            - **รายงานธุรกิจ / เป็นทางการ** → `market-mono`
+            - **แบบสำรวจ / การโหวต / สัดส่วนคำตอบ** → `progress`
+            - **วิเคราะห์รายได้ / หลายสี** → `revenue`
+
+            การเปรียบเทียบฉบับเต็มอยู่ใน [styles](../../1-overview/03-styles/en.md).
+          tr: |
+            Duruma göre seçin:
+
+            - **Genel** → `opendata` (varsayılan)
+            - **Gelir / pazar payı + modern hava** → `evil`
+            - **Siyah-beyaz baskı / tek renkli belge** → `evil-mono`
+            - **İş raporu / resmi** → `market-mono`
+            - **Anket / oylama / yanıt payı** → `progress`
+            - **Gelir analizi / renkli** → `revenue`
+
+            Tam karşılaştırma [styles](../../1-overview/03-styles/en.md) içindedir.
+          uk: |
+            Обирайте за ситуацією:
+
+            - **Загальне** → `opendata` (типово)
+            - **Виторг / частка ринку + сучасний вигляд** → `evil`
+            - **Чорно-білий друк / одноколірний документ** → `evil-mono`
+            - **Діловий звіт / офіційно** → `market-mono`
+            - **Опитування / голосування / частка відповідей** → `progress`
+            - **Аналіз виторгу / багатобарвний** → `revenue`
+
+            Повне порівняння в [styles](../../1-overview/03-styles/en.md).
+          vi: |
+            Chọn theo tình huống:
+
+            - **Chung** → `opendata` (mặc định)
+            - **Doanh thu / thị phần + vẻ hiện đại** → `evil`
+            - **In đen trắng / tài liệu đơn sắc** → `evil-mono`
+            - **Báo cáo kinh doanh / trang trọng** → `market-mono`
+            - **Khảo sát / bỏ phiếu / tỷ lệ câu trả lời** → `progress`
+            - **Phân tích doanh thu / nhiều màu** → `revenue`
+
+            So sánh đầy đủ ở [styles](../../1-overview/03-styles/en.md).
         confidence: 9
         reference:
           - docs/2-data-charts/01-pie/cn.md
@@ -64,6 +421,23 @@ data:
         question:
           cn: "x-cmd/draw 怎么画实心饼图（不要环心）？"
           en: "How to make a solid pie (no donut center)?"
+          cs: "Jak udělat plný výsečový graf (bez středu prstence)?"
+          de: "Wie macht man ein volles Kreisdiagramm (ohne Ringmitte)?"
+          es: "¿Cómo hago un gráfico circular sólido (sin centro de anillo)?"
+          fr: "Comment faire un camembert plein (sans centre d'anneau) ?"
+          id: "Bagaimana membuat diagram lingkaran penuh (tanpa pusat cincin)?"
+          it: "Come si fa una torta piena (senza centro ad anello)?"
+          ja: "実心の円グラフ（中空なし）はどう描きますか?"
+          ko: "고리 중심 없는 꽉 찬 원형은 어떻게 그리나요?"
+          pl: "Jak zrobić pełne koło (bez środka pierścienia)?"
+          pt-br: "Como faço uma pizza sólida (sem o centro da rosca)?"
+          pt-pt: "Como faço um círculo sólido (sem o centro do anel)?"
+          ro: "Cum fac o diagramă plină (fără centrul inelului)?"
+          ru: "Как сделать сплошную круговую диаграмму (без центра кольца)?"
+          th: "จะวาดวงกลมทึบ (ไม่มีช่องกลาง) อย่างไร?"
+          tr: "Dolu pasta (halka merkezi olmadan) nasıl çizilir?"
+          uk: "Як зробити суцільну кругову діаграму (без центра кільця)?"
+          vi: "Làm thế nào để vẽ biểu đồ tròn đặc (không lỗ giữa)?"
         answer:
           cn: |
             加 `donut=0`：
@@ -81,6 +455,142 @@ data:
             ```
 
             Other params and style unchanged.
+          cs: |
+            Přidejte `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Ostatní parametry a styl beze změny.
+          de: |
+            Fügen Sie `donut=0` hinzu:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Die übrigen Parameter und der Stil bleiben unverändert.
+          es: |
+            Añada `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Los demás parámetros y el estilo no cambian.
+          fr: |
+            Ajoutez `donut=0` :
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Les autres paramètres et le style ne changent pas.
+          id: |
+            Tambahkan `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Parameter lain dan gayanya tidak berubah.
+          it: |
+            Aggiungete `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Gli altri parametri e lo stile restano invariati.
+          ja: |
+            `donut=0` を足します:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            他のパラメータとスタイルはそのままです。
+          ko: |
+            `donut=0` 을 붙이세요:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            나머지 매개변수와 스타일은 그대로입니다.
+          pl: |
+            Dodajcie `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Pozostałe parametry i styl bez zmian.
+          pt-br: |
+            Acrescente `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Os outros parâmetros e o estilo ficam iguais.
+          pt-pt: |
+            Acrescente `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Os outros parâmetros e o estilo mantêm-se.
+          ro: |
+            Adăugați `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Ceilalți parametri și stilul nu se schimbă.
+          ru: |
+            Добавьте `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Остальные параметры и стиль не меняются.
+          th: |
+            เติม `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            พารามิเตอร์อื่นและสไตล์ไม่เปลี่ยน
+          tr: |
+            `donut=0` ekleyin:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Diğer parametreler ve biçem aynı kalır.
+          uk: |
+            Додайте `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Решта параметрів і стиль не змінюються.
+          vi: |
+            Thêm `donut=0`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&donut=0&title=Share&labels=TS,Py,Go&values=48,23,9"
+            ```
+
+            Tham số khác và kiểu giữ nguyên.
         confidence: 10
         reference:
           - docs/2-data-charts/01-pie/cn.md
@@ -89,6 +599,23 @@ data:
         question:
           cn: "x-cmd/draw 饼图类别很多（> 20）怎么办？"
           en: "Pie chart has too many categories (> 20) — what to do?"
+          cs: "Výsečový graf má příliš mnoho kategorií (> 20) — co s tím?"
+          de: "Das Kreisdiagramm hat zu viele Kategorien (> 20) — was tun?"
+          es: "El gráfico circular tiene demasiadas categorías (> 20) — ¿qué hacer?"
+          fr: "Le diagramme circulaire a trop de catégories (> 20) — que faire ?"
+          id: "Diagram lingkaran punya terlalu banyak kategori (> 20) — bagaimana?"
+          it: "Il grafico a torta ha troppe categorie (> 20) — che fare?"
+          ja: "円グラフの分類が多すぎる（> 20）ときは?"
+          ko: "원형 차트의 분류가 너무 많을 때(> 20)는?"
+          pl: "Wykres kołowy ma za dużo kategorii (> 20) — co robić?"
+          pt-br: "O gráfico de pizza tem categorias demais (> 20) — o que fazer?"
+          pt-pt: "O gráfico circular tem categorias a mais (> 20) — que fazer?"
+          ro: "Diagrama circulară are prea multe categorii (> 20) — ce fac?"
+          ru: "В круговой диаграмме слишком много категорий (> 20) — что делать?"
+          th: "แผนภูมิวงกลมมีหมวดหมู่มากเกินไป (> 20) — ทำอย่างไร?"
+          tr: "Pasta grafiğinde kategori çok fazla (> 20) — ne yapmalı?"
+          uk: "У круговій діаграмі забагато категорій (> 20) — що робити?"
+          vi: "Biểu đồ tròn có quá nhiều hạng mục (> 20) — làm gì?"
         answer:
           cn: |
             限制：标签 ≤ 100，> 9 自动合并为 "Other"。
@@ -98,6 +625,74 @@ data:
             Limit: labels ≤ 100, > 9 auto-collapsed into "Other".
 
             If you really have many categories, switch to [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — pie with > 7 categories gets hard to read.
+          cs: |
+            Limit: popisky ≤ 100, nad 9 se automaticky sloučí do "Other".
+
+            Pokud je kategorií opravdu mnoho, přejděte na [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — výsečový graf s více než 7 kategoriemi se špatně čte.
+          de: |
+            Grenze: Beschriftungen ≤ 100, über 9 automatisch in "Other" zusammengefasst.
+
+            Wenn es wirklich viele Kategorien sind, wechseln Sie zu [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — ein Kreisdiagramm mit mehr als 7 Kategorien wird schwer lesbar.
+          es: |
+            Límite: etiquetas ≤ 100; por encima de 9 se pliegan solas en "Other".
+
+            Si de verdad hay muchas categorías, pase a [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md): un gráfico circular con más de 7 categorías se vuelve difícil de leer.
+          fr: |
+            Limite : étiquettes ≤ 100, au-delà de 9 repli automatique dans "Other".
+
+            S'il y a vraiment beaucoup de catégories, passez à [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — un diagramme circulaire avec plus de 7 catégories devient difficile à lire.
+          id: |
+            Batas: label ≤ 100, lebih dari 9 otomatis digabung menjadi "Other".
+
+            Jika kategorinya memang banyak, beralih ke [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — diagram lingkaran dengan lebih dari 7 kategori menjadi sulit dibaca.
+          it: |
+            Limite: etichette ≤ 100, oltre 9 si accorpano da sole in "Other".
+
+            Se le categorie sono davvero tante, passate a [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md): un grafico a torta con più di 7 categorie diventa difficile da leggere.
+          ja: |
+            上限: ラベル ≤ 100。9 を超えると自動で "Other" にまとまります。
+
+            分類が本当に多いときは [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) に替えてください。円グラフは 7 分類を超えると読みにくくなります。
+          ko: |
+            한도: 라벨 ≤ 100, 9개를 넘으면 "Other"로 자동 합쳐집니다.
+
+            분류가 정말로 많으면 [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) 로 바꾸세요. 원형 차트는 분류가 7개를 넘으면 읽기 어렵습니다.
+          pl: |
+            Limit: etykiety ≤ 100, powyżej 9 scalają się automatycznie w "Other".
+
+            Jeśli kategorii jest naprawdę dużo, przejdźcie do [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — wykres kołowy z więcej niż 7 kategoriami robi się nieczytelny.
+          pt-br: |
+            Limite: rótulos ≤ 100; acima de 9 eles se juntam sozinhos em "Other".
+
+            Se houver mesmo muitas categorias, mude para [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — gráfico de pizza com mais de 7 categorias fica difícil de ler.
+          pt-pt: |
+            Limite: etiquetas ≤ 100; acima de 9 fundem-se sozinhas em "Other".
+
+            Se houver mesmo muitas categorias, mude para [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — um gráfico circular com mais de 7 categorias torna-se difícil de ler.
+          ro: |
+            Limită: etichete ≤ 100, peste 9 se strâng automat în "Other".
+
+            Dacă sunt într-adevăr multe categorii, treceți la [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — o diagramă circulară cu mai mult de 7 categorii se citește greu.
+          ru: |
+            Предел: подписи ≤ 100, больше 9 автоматически схлопываются в "Other".
+
+            Если категорий и правда много, переходите на [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — круговая диаграмма больше чем с 7 категориями плохо читается.
+          th: |
+            ขีดจำกัด: ป้าย ≤ 100 เกิน 9 จะถูกยุบเป็น "Other" ให้อัตโนมัติ
+
+            ถ้าหมวดหมู่เยอะจริง ๆ ให้เปลี่ยนไปใช้ [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — แผนภูมิวงกลมที่เกิน 7 หมวดจะอ่านยาก
+          tr: |
+            Sınır: etiketler ≤ 100, 9'u aşınca kendiliğinden "Other" içine kapanır.
+
+            Kategori gerçekten çoksa [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) geçin — 7 kategoriden fazla pasta grafik okunması zorlaşır.
+          uk: |
+            Межа: підписи ≤ 100, понад 9 автоматично згортаються в "Other".
+
+            Якщо категорій справді багато, переходьте на [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — кругова діаграма з більш ніж 7 категоріями погано читається.
+          vi: |
+            Giới hạn: nhãn ≤ 100, quá 9 thì tự gộp vào "Other".
+
+            Nếu hạng mục thực sự nhiều, chuyển sang [bar](../02-bar/en.md) / [hbar](../03-hbar/en.md) — biểu đồ tròn hơn 7 hạng mục sẽ khó đọc.
         confidence: 9
         reference:
           - docs/2-data-charts/01-pie/cn.md

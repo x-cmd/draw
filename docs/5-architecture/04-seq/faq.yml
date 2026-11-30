@@ -4,16 +4,99 @@ data:
   - name:
       en: Sequence diagram
       cn: 时序图
+      cs: sekvenční diagram
+      de: Sequenzdiagramm
+      es: diagrama de secuencia
+      fr: diagramme de séquence
+      id: diagram urutan
+      it: diagramma di sequenza
+      ja: シーケンス図
+      ko: 시퀀스 다이어그램
+      pl: diagram sekwencji
+      pt-br: diagrama de sequência
+      pt-pt: diagrama de sequência
+      ro: diagramă de secvență
+      ru: диаграмма последовательности
+      th: แผนภาพลำดับ
+      tr: sıra diyagramı
+      uk: діаграма послідовності
+      vi: biểu đồ trình tự
     qa:
       - id: order
         question:
           en: "How is the order of the messages decided?"
           cn: "消息的顺序谁定?"
+          cs: "Jak se určí pořadí zpráv?"
+          de: "Wie wird die Reihenfolge der Nachrichten festgelegt?"
+          es: "¿Cómo se decide el orden de los mensajes?"
+          fr: "Comment l'ordre des messages est-il décidé ?"
+          id: "Urutan pesan ditentukan bagaimana?"
+          it: "Come si decide l'ordine dei messaggi?"
+          ja: "メッセージの順はどう決まりますか?"
+          ko: "메시지 순서는 어떻게 정해지나요?"
+          pl: "Jak ustala się kolejność wiadomości?"
+          pt-br: "Como a ordem das mensagens é decidida?"
+          pt-pt: "Quem decide a ordem das mensagens?"
+          ro: "Cum se stabilește ordinea mesajelor?"
+          ru: "Как определяется порядок сообщений?"
+          th: "ลำดับของข้อความกำหนดอย่างไร?"
+          tr: "İletilerin sırası nasıl belirlenir?"
+          uk: "Як визначається порядок повідомлень?"
+          vi: "Thứ tự thông điệp được quyết định thế nào?"
         answer:
           en: >
             By the order of the `e=` parameters in the URL. The first one is drawn on the first line, the second on the second line — nothing is sorted for you.
           cn: >
             看 URL 里 `e=` 的先后。第一个画在第一行,第二个画在第二行 —— 引擎不替你排序。
+          cs: >
+            Podle pořadí parametrů `e=` v URL. První se kreslí na první řádek, druhý na druhý — nic
+            se za vás netřídí.
+          de: >
+            Nach der Reihenfolge der Parameter `e=` in der URL. Der erste wird in die erste Zeile
+            gezeichnet, der zweite in die zweite — es wird nichts für Sie sortiert.
+          es: >
+            Por el orden de los parámetros `e=` en la URL. El primero se dibuja en la primera línea,
+            el segundo en la segunda — nadie los ordena por usted.
+          fr: >
+            Par l'ordre des paramètres `e=` dans l'URL. Le premier est dessiné sur la première
+            ligne, le second sur la deuxième — rien n'est trié à votre place.
+          id: >
+            Menurut urutan parameter `e=` di URL. Yang pertama digambar di baris pertama, yang kedua
+            di baris kedua — tidak ada yang diurutkan untuk Anda.
+          it: >
+            Secondo l'ordine dei parametri `e=` nell'URL. Il primo è disegnato sulla prima riga, il
+            secondo sulla seconda — niente viene ordinato al posto vostro.
+          ja: >
+            URL のパラメータ `e=` の順です。最初のものが一行目に、次のものが二行目に描かれます。代わりに並べ替えることはありません。
+          ko: >
+            URL에서 매개변수 `e=`의 순서입니다. 첫 번째는 첫 줄에, 두 번째는 둘째 줄에 그려집니다. 대신 정렬해 주지 않습니다.
+          pl: >
+            Według kolejności parametrów `e=` w URL. Pierwsza jest rysowana w pierwszym wierszu,
+            druga w drugim — nic nie jest za ciebie sortowane.
+          pt-br: >
+            Pela ordem dos parâmetros `e=` na URL. O primeiro é desenhado na primeira linha, o
+            segundo na segunda — ninguém ordena isso por você.
+          pt-pt: >
+            Pela ordem dos parâmetros `e=` no URL. O primeiro desenha-se na primeira linha, o
+            segundo na segunda — nada é ordenado em seu lugar.
+          ro: >
+            După ordinea parametrilor `e=` din URL. Primul este desenat pe prima linie, al doilea pe
+            a doua — nimic nu este sortat în locul vostru.
+          ru: >
+            По порядку параметров `e=` в URL. Первый рисуется в первой строке, второй во второй — за
+            вас ничего не сортируют.
+          th: >
+            ตามลำดับของพารามิเตอร์ `e=` ใน URL อันแรกวาดที่บรรทัดแรก อันที่สองที่บรรทัดที่สอง
+            ไม่มีใครเรียงให้
+          tr: >
+            URL içindeki `e=` parametrelerinin sırasına göre. İlki ilk satıra, ikincisi ikinci
+            satıra çizilir — sizin yerinize hiçbir şey sıralanmaz.
+          uk: >
+            За порядком параметрів `e=` в URL. Перше малюється в першому рядку, друге в другому — за
+            вас нічого не сортують.
+          vi: >
+            Theo thứ tự các tham số `e=` trong URL. Cái đầu vẽ ở dòng đầu, cái sau ở dòng thứ hai —
+            không có gì được sắp xếp hộ bạn.
         confidence: 9
         reference:
           - docs/5-architecture/04-seq/en.md
@@ -21,16 +104,99 @@ data:
   - name:
       en: Sequence diagram
       cn: 时序图
+      cs: sekvenční diagram
+      de: Sequenzdiagramm
+      es: diagrama de secuencia
+      fr: diagramme de séquence
+      id: diagram urutan
+      it: diagramma di sequenza
+      ja: シーケンス図
+      ko: 시퀀스 다이어그램
+      pl: diagram sekwencji
+      pt-br: diagrama de sequência
+      pt-pt: diagrama de sequência
+      ro: diagramă de secvență
+      ru: диаграмма последовательности
+      th: แผนภาพลำดับ
+      tr: sıra diyagramı
+      uk: діаграма послідовності
+      vi: biểu đồ trình tự
     qa:
       - id: return
         question:
           en: "How do I draw a reply?"
           cn: "回信怎么画?"
+          cs: "Jak nakreslím odpověď?"
+          de: "Wie zeichne ich eine Antwort?"
+          es: "¿Cómo dibujo una respuesta?"
+          fr: "Comment dessiner une réponse ?"
+          id: "Bagaimana cara menggambar balasan?"
+          it: "Come si disegna una risposta?"
+          ja: "返事はどう描きますか?"
+          ko: "회신은 어떻게 그리나요?"
+          pl: "Jak narysować odpowiedź?"
+          pt-br: "Como desenho uma resposta?"
+          pt-pt: "Como se desenha uma resposta?"
+          ro: "Cum desenez un răspuns?"
+          ru: "Как нарисовать ответ?"
+          th: "วาดการตอบกลับอย่างไร?"
+          tr: "Bir yanıtı nasıl çizerim?"
+          uk: "Як намалювати відповідь?"
+          vi: "Vẽ lời trả lời thế nào?"
         answer:
           en: >
             Add `dash` as the last field of the message: `e=worker;app;200 with metadata;dash`. The arrow comes back dashed.
           cn: >
             在消息的最后一个字段写 `dash`:`e=worker;app;200 with metadata;dash`,回来的箭头就是虚线。
+          cs: >
+            Jako poslední pole zprávy přidejte `dash`: `e=worker;app;200 with metadata;dash`. Šipka
+            se vrátí čárkovaně.
+          de: >
+            Fügen Sie `dash` als letztes Feld der Nachricht hinzu: `e=worker;app;200 with
+            metadata;dash`. Der Pfeil kommt gestrichelt zurück.
+          es: >
+            Añada `dash` como último campo del mensaje: `e=worker;app;200 with metadata;dash`. La
+            flecha vuelve en trazo discontinuo.
+          fr: >
+            Ajoutez `dash` comme dernier champ du message : `e=worker;app;200 with metadata;dash`.
+            La flèche revient en tirets.
+          id: >
+            Tambahkan `dash` sebagai bidang terakhir pesan: `e=worker;app;200 with metadata;dash`.
+            Panahnya kembali putus-putus.
+          it: >
+            Aggiungete `dash` come ultimo campo del messaggio: `e=worker;app;200 with
+            metadata;dash`. La freccia torna tratteggiata.
+          ja: >
+            メッセージの最後のフィールドに `dash` を足します: `e=worker;app;200 with metadata;dash`。矢印は破線で戻ります。
+          ko: >
+            메시지의 마지막 필드에 `dash`를 붙이세요. `e=worker;app;200 with metadata;dash`. 화살표가 점선으로 돌아옵니다.
+          pl: >
+            Dopisz `dash` jako ostatnie pole wiadomości: `e=worker;app;200 with metadata;dash`.
+            Strzałka wraca kreskowana.
+          pt-br: >
+            Coloque `dash` no fim da mensagem: `e=worker;app;200 with metadata;dash`. A seta de
+            volta sai tracejada.
+          pt-pt: >
+            Junte `dash` como último campo da mensagem: `e=worker;app;200 with metadata;dash`. A
+            seta de regresso fica a tracejado.
+          ro: >
+            Adăugați `dash` ca ultim câmp al mesajului: `e=worker;app;200 with metadata;dash`.
+            Săgeata se întoarce cu linie întreruptă.
+          ru: >
+            Добавьте `dash` последним полем сообщения: `e=worker;app;200 with metadata;dash`.
+            Стрелка возвращается пунктиром.
+          th: >
+            เติม `dash` เป็นช่องสุดท้ายของข้อความ: `e=worker;app;200 with metadata;dash`
+            ลูกศรกลับมาเป็นเส้นประ
+          tr: >
+            İletinin son alanı olarak `dash` ekleyin: `e=worker;app;200 with metadata;dash`. Ok
+            kesikli olarak geri gelir.
+          uk: >
+            Додайте `dash` останнім полем повідомлення: `e=worker;app;200 with metadata;dash`.
+            Стрілка повертається пунктиром.
+          vi: >
+            Thêm `dash` làm trường cuối của thông điệp: `e=worker;app;200 with metadata;dash`. Mũi
+            tên quay về bằng nét đứt.
         confidence: 9
         reference:
           - docs/5-architecture/04-seq/en.md

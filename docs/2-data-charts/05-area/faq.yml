@@ -4,16 +4,67 @@ data:
   - name:
       en: area chart
       cn: 面积图
+      cs: plošný graf
+      de: Flächendiagramm
+      es: gráfico de áreas
+      fr: diagramme en aires
+      id: diagram area
+      it: grafico ad area
+      ja: 面グラフ
+      ko: 영역 차트
+      pl: wykres warstwowy
+      pt-br: gráfico de área
+      pt-pt: gráfico de área
+      ro: diagramă cu arie
+      ru: диаграмма с областями
+      th: แผนภูมิพื้นที่
+      tr: alan grafik
+      uk: діаграма з областями
+      vi: biểu đồ vùng
     qa:
       - id: area-vs-line
         question:
           en: "When should I use area instead of line?"
           cn: "什么时候用 area 而不是 line?"
+          cs: "Kdy mám použít area místo line?"
+          de: "Wann soll ich area statt line nehmen?"
+          es: "¿Cuándo debo usar area en vez de line?"
+          fr: "Quand utiliser area plutôt que line ?"
+          id: "Kapan sebaiknya memakai area, bukan line?"
+          it: "Quando conviene usare area invece di line?"
+          ja: "line ではなく area を使うのはいつですか?"
+          ko: "line 대신 area 는 언제 쓰나요?"
+          pl: "Kiedy użyć area zamiast line?"
+          pt-br: "Quando devo usar area em vez de line?"
+          pt-pt: "Quando devo usar area em vez de line?"
+          ro: "Când să folosesc area în loc de line?"
+          ru: "Когда брать area, а не line?"
+          th: "เมื่อใดควรใช้ area แทน line?"
+          tr: "line yerine area ne zaman kullanmalıyım?"
+          uk: "Коли брати area, а не line?"
+          vi: "Khi nào nên dùng area thay cho line?"
         answer:
           en: >
             line emphasises the value at each point; area emphasises accumulation and overall magnitude. If the total matters, use area.
           cn: >
             line 强调每个时点上的数值;area 强调累计和整体量级。如果“总量”是重点,就用 area。
+          cs: "line zdůrazňuje hodnotu v každém bodě; area zdůrazňuje nahromadění a celkovou velikost. Když záleží na součtu, použijte area."
+          de: "line betont den Wert an jedem Punkt; area betont die Anhäufung und die Gesamtgröße. Wenn die Summe zählt, nehmen Sie area."
+          es: "line destaca el valor en cada punto; area destaca la acumulación y la magnitud global. Si importa el total, use area."
+          fr: "line met l'accent sur la valeur en chaque point ; area met l'accent sur l'accumulation et la grandeur d'ensemble. Si le total compte, prenez area."
+          id: "line menonjolkan nilai di setiap titik; area menonjolkan penumpukan dan besaran keseluruhan. Jika yang penting adalah total, pakai area."
+          it: "line sottolinea il valore in ogni punto; area sottolinea l'accumulo e la grandezza complessiva. Se conta il totale, usate area."
+          ja: "line は各点の値を強調し、area は累積と全体の大きさを強調します。合計が大事なら area を使ってください。"
+          ko: "line 은 각 점의 값을 강조하고, area 는 누적과 전체 크기를 강조합니다. 합계가 중요하면 area 를 쓰세요."
+          pl: "line podkreśla wartość w każdym punkcie; area podkreśla nagromadzenie i wielkość ogólną. Gdy liczy się suma, użyjcie area."
+          pt-br: "line destaca o valor em cada ponto; area destaca o acúmulo e a grandeza geral. Se o total importa, use area."
+          pt-pt: "line destaca o valor em cada ponto; area destaca a acumulação e a grandeza global. Se o total importa, use area."
+          ro: "line scoate în evidență valoarea în fiecare punct; area scoate în evidență acumularea și mărimea de ansamblu. Dacă totalul contează, folosiți area."
+          ru: "line подчёркивает значение в каждой точке; area подчёркивает накопление и общий масштаб. Если важен итог, берите area."
+          th: "line เน้นค่าที่แต่ละจุด area เน้นการสะสมและขนาดโดยรวม ถ้ายอดรวมสำคัญ ให้ใช้ area"
+          tr: "line her noktadaki değeri öne çıkarır; area birikimi ve genel büyüklüğü öne çıkarır. Toplam önemliyse area kullanın."
+          uk: "line підкреслює значення в кожній точці; area підкреслює накопичення і загальний масштаб. Якщо важливий підсумок, беріть area."
+          vi: "line nhấn giá trị tại từng điểm; area nhấn tích lũy và độ lớn tổng thể. Nếu tổng mới quan trọng, hãy dùng area."
         confidence: 9
         reference:
           - docs/2-data-charts/05-area/en.md
@@ -22,11 +73,46 @@ data:
         question:
           en: "Can an area chart show several series?"
           cn: "area 能画多条 series 吗?"
+          cs: "Umí plošný graf několik řad?"
+          de: "Kann ein Flächendiagramm mehrere Reihen zeigen?"
+          es: "¿Un gráfico de áreas puede mostrar varias series?"
+          fr: "Un diagramme en aires peut-il montrer plusieurs séries ?"
+          id: "Bisakah diagram area menampilkan beberapa seri?"
+          it: "Un grafico ad area può mostrare più serie?"
+          ja: "面グラフは複数系列を描けますか?"
+          ko: "영역 차트는 여러 시리즈를 그릴 수 있나요?"
+          pl: "Czy wykres warstwowy pokaże kilka serii?"
+          pt-br: "Um gráfico de área mostra várias séries?"
+          pt-pt: "Um gráfico de área mostra várias séries?"
+          ro: "O diagramă cu arie poate arăta mai multe serii?"
+          ru: "Может ли диаграмма с областями показать несколько рядов?"
+          th: "แผนภูมิพื้นที่วาดหลายชุดได้ไหม?"
+          tr: "Alan grafik birkaç seri gösterebilir mi?"
+          uk: "Чи може діаграма з областями показати кілька рядів?"
+          vi: "Biểu đồ vùng vẽ được nhiều chuỗi không?"
         answer:
           en: >
             Yes — the default evil style draws two series as dashed areas with a gradient fill.
           cn: >
             能——默认的 evil 样式会把两条 series 画成带渐变填充的虚线面积。
+          cs: "Ano — výchozí styl evil kreslí dvě řady jako čárkované plochy s přechodovou výplní."
+          de: "Ja — der Standardstil evil zeichnet zwei Reihen als gestrichelte Flächen mit einem Verlauf."
+          es: >
+            Sí: el estilo evil predeterminado dibuja dos series como áreas discontinuas con un relleno en degradado.
+          fr: "Oui — le style evil par défaut trace deux séries en aires tiretées avec un remplissage en dégradé."
+          id: "Bisa — gaya evil bawaan menggambar dua seri sebagai area putus-putus dengan isian gradien."
+          it: "Sì — lo stile evil predefinito disegna due serie come aree tratteggiate con un riempimento in sfumatura."
+          ja: "描けます。既定の evil は二つの系列を、グラデーション塗りのある破線の面として描きます。"
+          ko: "됩니다. 기본 evil 스타일은 두 시리즈를 그라데이션 채움이 있는 파선 영역으로 그립니다."
+          pl: "Tak — domyślny styl evil rysuje dwie serie jako kreskowane warstwy z wypełnieniem gradientowym."
+          pt-br: "Sim — o estilo evil padrão desenha duas séries como áreas tracejadas com preenchimento em degradê."
+          pt-pt: "Sim — o estilo evil predefinido desenha duas séries como áreas tracejadas com preenchimento em gradiente."
+          ro: "Da — stilul evil implicit desenează două serii ca arii întrerupte cu umplere în gradient."
+          ru: "Да — стиль evil по умолчанию рисует два ряда пунктирными областями с градиентной заливкой."
+          th: "ได้ — สไตล์ evil ค่าเริ่มต้นวาดสองชุดเป็นพื้นที่เส้นประพร้อมเติมไล่สี"
+          tr: "Evet — varsayılan evil biçemi iki seriyi degrade dolgulu kesikli alanlar olarak çizer."
+          uk: "Так — типовий стиль evil малює два ряди пунктирними областями з градієнтною заливкою."
+          vi: "Được — kiểu evil mặc định vẽ hai chuỗi thành vùng nét đứt với phần tô chuyển sắc."
         confidence: 9
         reference:
           - docs/2-data-charts/05-area/en.md

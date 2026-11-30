@@ -2,35 +2,205 @@ id: x-draw-5-architecture-06-class
 
 data:
   - name:
-      en: Class diagram
-      cn: 类图
+      en: "Class diagram"
+      cn: "类图"
+      cs: "Diagram tříd"
+      de: "Klassendiagramm"
+      es: "Diagrama de clases"
+      fr: "Diagramme de classes"
+      id: "Diagram kelas"
+      it: "Diagramma delle classi"
+      ja: "クラス図"
+      ko: "클래스 다이어그램"
+      pl: "Diagram klas"
+      pt-br: "Diagrama de classes"
+      pt-pt: "Diagrama de classes"
+      ro: "Diagramă de clase"
+      ru: "Диаграмма классов"
+      th: "แผนภาพคลาส"
+      tr: "Sınıf diyagramı"
+      uk: "Діаграма класів"
+      vi: "Sơ đồ lớp"
     qa:
       - id: members
         question:
           en: "How do I write the members?"
           cn: "成员表怎么写?"
+          cs: "Jak se píšou členové?"
+          de: "Wie schreibt man die Mitglieder?"
+          es: "¿Cómo se escriben los miembros?"
+          fr: "Comment écrit-on les membres ?"
+          id: "Bagaimana anggota ditulis?"
+          it: "Come si scrivono i membri?"
+          ja: "メンバーはどう書きますか?"
+          ko: "멤버는 어떻게 적나요?"
+          pl: "Jak zapisuje się składowe?"
+          pt-br: "Como eu escrevo os membros?"
+          pt-pt: "Como se escrevem os membros?"
+          ro: "Cum se scriu membrii?"
+          ru: "Как записывают члены?"
+          th: "เขียนสมาชิกอย่างไร?"
+          tr: "Üyeler nasıl yazılır?"
+          uk: "Як записують члени?"
+          vi: "Thành viên viết thế nào?"
         answer:
           en: >
-            As the node's fourth field, one per line, separated by %0A: `spec: object%0Areturns: DrawResult`. Methods read like code — `greet(): void`.
+            As the node's fourth field, one per line, separated by %0A: `spec: object%0Areturns:
+            DrawResult`. Methods read like code — `greet(): void`.
           cn: >
             节点的第四个字段,一行一个,之间用 %0A:`spec: object%0Areturns: DrawResult`。方法就按代码写 —— `greet(): void`。
+          cs: >
+            Jako čtvrté pole uzlu, jeden na řádek, oddělené %0A: `spec: object%0Areturns:
+            DrawResult`. Metody se čtou jako kód — `greet(): void`.
+          de: >
+            Als viertes Feld des Knotens, eines je Zeile, getrennt durch %0A: `spec:
+            object%0Areturns: DrawResult`. Methoden lesen sich wie Code — `greet(): void`.
+          es: >
+            Como cuarto campo del nodo, uno por línea, separados por %0A: `spec: object%0Areturns:
+            DrawResult`. Los métodos se leen como código — `greet(): void`.
+          fr: >
+            Comme quatrième champ du nœud, un par ligne, séparés par %0A : `spec: object%0Areturns:
+            DrawResult`. Les méthodes se lisent comme du code — `greet(): void`.
+          id: >
+            Sebagai bidang keempat simpul, satu per baris, dipisah %0A: `spec: object%0Areturns:
+            DrawResult`. Metode dibaca seperti kode — `greet(): void`.
+          it: >
+            Come quarto campo del nodo, uno per riga, separati da %0A: `spec: object%0Areturns:
+            DrawResult`. I metodi si leggono come codice — `greet(): void`.
+          ja: >
+            ノードの 4 番目の欄に、1 行に 1 つ、区切りは %0A です。`spec: object%0Areturns: DrawResult`。メソッドはコードのように読みます
+            — `greet(): void`。
+          ko: >
+            노드의 네 번째 칸에, 한 줄에 하나, %0A로 나눕니다. `spec: object%0Areturns: DrawResult`. 메서드는 코드처럼 읽힙니다 —
+            `greet(): void`.
+          pl: >
+            Jako czwarte pole węzła, po jednej w wierszu, rozdzielone %0A: `spec: object%0Areturns:
+            DrawResult`. Metody czytają się jak kod — `greet(): void`.
+          pt-br: >
+            Como quarto campo do nó, um por linha, separados por %0A: `spec: object%0Areturns:
+            DrawResult`. Métodos se leem como código — `greet(): void`.
+          pt-pt: >
+            No quarto campo do nó, um por linha, separados por %0A: `spec: object%0Areturns:
+            DrawResult`. Os métodos leem-se como código — `greet(): void`.
+          ro: >
+            Ca al patrulea câmp al nodului, câte unul pe linie, separați prin %0A: `spec:
+            object%0Areturns: DrawResult`. Metodele se citesc ca codul — `greet(): void`.
+          ru: >
+            Как четвёртое поле узла, по одному в строке, через %0A: `spec: object%0Areturns:
+            DrawResult`. Методы читаются как код — `greet(): void`.
+          th: >
+            เป็นช่องที่สี่ของโหนด บรรทัดละหนึ่ง คั่นด้วย %0A: `spec: object%0Areturns: DrawResult`
+            เมธอดอ่านเหมือนโค้ด — `greet(): void`
+          tr: >
+            Düğümün dördüncü alanı olarak, satır başına bir tane, %0A ile ayrılmış: `spec:
+            object%0Areturns: DrawResult`. Metotlar kod gibi okunur — `greet(): void`.
+          uk: >
+            Як четверте поле вузла, по одному в рядку, через %0A: `spec: object%0Areturns:
+            DrawResult`. Методи читаються як код — `greet(): void`.
+          vi: >
+            Là trường thứ tư của nút, mỗi dòng một thành viên, ngăn bằng %0A: `spec:
+            object%0Areturns: DrawResult`. Phương thức đọc như mã — `greet(): void`.
         confidence: 9
         reference:
           - docs/5-architecture/06-class/en.md
           - docs/5-architecture/06-class/cn.md
   - name:
-      en: Class diagram
-      cn: 类图
+      en: "Class diagram"
+      cn: "类图"
+      cs: "Diagram tříd"
+      de: "Klassendiagramm"
+      es: "Diagrama de clases"
+      fr: "Diagramme de classes"
+      id: "Diagram kelas"
+      it: "Diagramma delle classi"
+      ja: "クラス図"
+      ko: "클래스 다이어그램"
+      pl: "Diagram klas"
+      pt-br: "Diagrama de classes"
+      pt-pt: "Diagrama de classes"
+      ro: "Diagramă de clase"
+      ru: "Диаграмма классов"
+      th: "แผนภาพคลาส"
+      tr: "Sınıf diyagramı"
+      uk: "Діаграма класів"
+      vi: "Sơ đồ lớp"
     qa:
       - id: relations
         question:
           en: "Which relations can I draw?"
           cn: "能画哪些关系?"
+          cs: "Které vztahy lze nakreslit?"
+          de: "Welche Beziehungen lassen sich zeichnen?"
+          es: "¿Qué relaciones se pueden dibujar?"
+          fr: "Quelles relations peut-on dessiner ?"
+          id: "Hubungan apa yang bisa digambar?"
+          it: "Quali relazioni si possono disegnare?"
+          ja: "どの関係を描けますか?"
+          ko: "어떤 관계를 그릴 수 있나요?"
+          pl: "Jakie relacje można narysować?"
+          pt-br: "Quais relações eu posso desenhar?"
+          pt-pt: "Que relações se podem desenhar?"
+          ro: "Ce relații se pot desena?"
+          ru: "Какие связи можно нарисовать?"
+          th: "วาดความสัมพันธ์แบบใดได้?"
+          tr: "Hangi ilişkiler çizilebilir?"
+          uk: "Які зв'язки можна намалювати?"
+          vi: "Vẽ được những quan hệ nào?"
         answer:
           en: >
-            Any edge you like — `e=user;repo;implements`, `e=a;b;extends`. The label is your text; draw draws the line.
+            Any edge you like — `e=user;repo;implements`, `e=a;b;extends`. The label is your text;
+            draw draws the line.
           cn: >
             随便哪种边 —— `e=user;repo;implements`、`e=a;b;extends`。文字你自己写,draw 负责画线。
+          cs: >
+            Libovolná hrana — `e=user;repo;implements`, `e=a;b;extends`. Popisek je vlastní text;
+            draw kreslí čáru.
+          de: >
+            Jede Kante, die man braucht — `e=user;repo;implements`, `e=a;b;extends`. Die
+            Beschriftung ist eigener Text; draw zeichnet die Linie.
+          es: >
+            Cualquier arista — `e=user;repo;implements`, `e=a;b;extends`. El texto de la etiqueta es
+            propio; draw traza la línea.
+          fr: >
+            N'importe quelle arête — `e=user;repo;implements`, `e=a;b;extends`. L'étiquette est le
+            texte fourni ; draw trace le trait.
+          id: >
+            Sisi apa pun — `e=user;repo;implements`, `e=a;b;extends`. Label adalah teks sendiri;
+            draw yang menggambar garisnya.
+          it: >
+            Qualsiasi arco — `e=user;repo;implements`, `e=a;b;extends`. L'etichetta è testo proprio;
+            draw traccia la linea.
+          ja: >
+            好きな辺です — `e=user;repo;implements`、`e=a;b;extends`。ラベルは自分の文、線は draw が引きます。
+          ko: >
+            원하는 변입니다 — `e=user;repo;implements`, `e=a;b;extends`. 글자는 직접 적은 문장이고, 선은 draw가 긋습니다.
+          pl: >
+            Dowolna krawędź — `e=user;repo;implements`, `e=a;b;extends`. Etykieta to własny tekst;
+            draw rysuje linię.
+          pt-br: >
+            Qualquer aresta — `e=user;repo;implements`, `e=a;b;extends`. O rótulo é o seu texto; o
+            draw traça a linha.
+          pt-pt: >
+            Qualquer aresta — `e=user;repo;implements`, `e=a;b;extends`. A etiqueta é texto próprio;
+            o draw traça a linha.
+          ro: >
+            Orice muchie — `e=user;repo;implements`, `e=a;b;extends`. Eticheta este text propriu;
+            draw trasează linia.
+          ru: >
+            Любое ребро — `e=user;repo;implements`, `e=a;b;extends`. Подпись — свой текст; линию
+            рисует draw.
+          th: >
+            เส้นใดก็ได้ — `e=user;repo;implements`, `e=a;b;extends` ป้ายเป็นข้อความของเรา draw
+            เป็นผู้ลากเส้น
+          tr: >
+            İstenen her kenar — `e=user;repo;implements`, `e=a;b;extends`. Etiket sizin metninizdir;
+            çizgiyi draw çizer.
+          uk: >
+            Будь-яке ребро — `e=user;repo;implements`, `e=a;b;extends`. Підпис — свій текст; лінію
+            веде draw.
+          vi: >
+            Cạnh nào cũng được — `e=user;repo;implements`, `e=a;b;extends`. Nhãn là chữ của bạn;
+            draw kẻ đường.
         confidence: 9
         reference:
           - docs/5-architecture/06-class/en.md

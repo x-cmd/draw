@@ -4,16 +4,84 @@ data:
   - name:
       en: Gantt chart
       cn: 甘特图
+      cs: 'Ganttův diagram'
+      de: 'Gantt-Diagramm'
+      es: 'Diagrama de Gantt'
+      fr: 'Diagramme de Gantt'
+      id: 'Bagan Gantt'
+      it: 'Diagramma di Gantt'
+      ja: 'ガントチャート'
+      ko: '간트 차트'
+      pl: 'Wykres Gantta'
+      pt-br: 'Gráfico de Gantt'
+      pt-pt: 'Diagrama de Gantt'
+      ro: 'Diagramă Gantt'
+      ru: 'Диаграмма Ганта'
+      th: 'แผนภูมิแกนต์'
+      tr: 'Gantt çizelgesi'
+      uk: 'Діаграма Ганта'
+      vi: 'Biểu đồ Gantt'
     qa:
       - id: how-to-write
         question:
           en: "How is the schedule written?"
           cn: "排期怎么写?"
+          cs: "Jak se harmonogram píše?"
+          de: "Wie schreibt man den Plan?"
+          es: "¿Cómo se escribe el calendario?"
+          fr: "Comment écrit-on le calendrier ?"
+          id: "Bagaimana jadwal ditulis?"
+          it: "Come si scrive il calendario?"
+          ja: "日程はどう書きますか?"
+          ko: "일정은 어떻게 적나요?"
+          pl: "Jak zapisuje się harmonogram?"
+          pt-br: "Como o cronograma é escrito?"
+          pt-pt: "Como se escreve o calendário?"
+          ro: "Cum se scrie calendarul?"
+          ru: "Как записывается план?"
+          th: "กำหนดการเขียนอย่างไร?"
+          tr: "Takvim nasıl yazılır?"
+          uk: "Як записується розклад?"
+          vi: "Lịch được viết thế nào?"
         answer:
           en: >
             As text: `dateFormat YYYY-MM-DD`, then `section Dev` and one line per task — `Design :done, a1, 2026-11-01, 3d`. A task can start `after` another task's id.
           cn: >
             用文本写:`dateFormat YYYY-MM-DD`,然后 `section Dev`,一行一个任务 —— `Design :done, a1, 2026-11-01, 3d`。任务可以 `after` 另一个任务的 id 开始。
+          cs: >
+            Jako text: `dateFormat YYYY-MM-DD`, pak `section Dev` a jeden řádek na úkol — `Design :done, a1, 2026-11-01, 3d`. Úkol může začít `after` identifikátorem jiného úkolu.
+          de: >
+            Als Text: `dateFormat YYYY-MM-DD`, dann `section Dev` und eine Zeile je Aufgabe — `Design :done, a1, 2026-11-01, 3d`. Eine Aufgabe kann `after` der Kennung einer anderen Aufgabe starten.
+          es: >
+            Como texto: `dateFormat YYYY-MM-DD`, luego `section Dev` y una línea por tarea — `Design :done, a1, 2026-11-01, 3d`. Una tarea puede empezar `after` el identificador de otra.
+          fr: >
+            En texte : `dateFormat YYYY-MM-DD`, puis `section Dev` et une ligne par tâche — `Design :done, a1, 2026-11-01, 3d`. Une tâche peut commencer `after` l'identifiant d'une autre.
+          id: >
+            Sebagai teks: `dateFormat YYYY-MM-DD`, lalu `section Dev` dan satu baris per tugas — `Design :done, a1, 2026-11-01, 3d`. Sebuah tugas dapat mulai `after` pengenal tugas lain.
+          it: >
+            Come testo: `dateFormat YYYY-MM-DD`, poi `section Dev` e una riga per attività — `Design :done, a1, 2026-11-01, 3d`. Un'attività può iniziare `after` l'identificatore di un'altra.
+          ja: >
+            テキストです。`dateFormat YYYY-MM-DD`、続いて `section Dev`、タスクは一行ずつ — `Design :done, a1, 2026-11-01, 3d`。タスクは別のタスクの識別子の `after` から始められます。
+          ko: >
+            텍스트로 적어요. `dateFormat YYYY-MM-DD`, 이어서 `section Dev`, 작업은 한 줄에 하나 — `Design :done, a1, 2026-11-01, 3d`. 작업은 다른 작업 식별자의 `after` 로 시작할 수 있어요.
+          pl: >
+            Jako tekst: `dateFormat YYYY-MM-DD`, potem `section Dev` i jeden wiersz na zadanie — `Design :done, a1, 2026-11-01, 3d`. Zadanie może zacząć się `after` identyfikatorem innego zadania.
+          pt-br: >
+            Como texto: `dateFormat YYYY-MM-DD`, depois `section Dev` e uma linha por tarefa — `Design :done, a1, 2026-11-01, 3d`. Uma tarefa pode começar `after` o identificador de outra.
+          pt-pt: >
+            Em texto: `dateFormat YYYY-MM-DD`, depois `section Dev` e uma linha por tarefa — `Design :done, a1, 2026-11-01, 3d`. Uma tarefa pode começar `after` o identificador de outra.
+          ro: >
+            Ca text: `dateFormat YYYY-MM-DD`, apoi `section Dev` și un rând pe sarcină — `Design :done, a1, 2026-11-01, 3d`. O sarcină poate începe `after` identificatorul alteia.
+          ru: >
+            Текстом: `dateFormat YYYY-MM-DD`, затем `section Dev` и одна строка на задачу — `Design :done, a1, 2026-11-01, 3d`. Задача может начаться `after` идентификатора другой задачи.
+          th: >
+            เป็นข้อความ: `dateFormat YYYY-MM-DD` ตามด้วย `section Dev` และหนึ่งบรรทัดต่องาน — `Design :done, a1, 2026-11-01, 3d` งานเริ่ม `after` ตัวระบุของงานอื่นได้
+          tr: >
+            Metin olarak: `dateFormat YYYY-MM-DD`, ardından `section Dev` ve görev başına bir satır — `Design :done, a1, 2026-11-01, 3d`. Bir görev, başka bir görevin tanımlayıcısının `after` ile başlayabilir.
+          uk: >
+            Текстом: `dateFormat YYYY-MM-DD`, потім `section Dev` і один рядок на завдання — `Design :done, a1, 2026-11-01, 3d`. Завдання може початися `after` ідентифікатора іншого завдання.
+          vi: >
+            Bằng văn bản: `dateFormat YYYY-MM-DD`, rồi `section Dev` và một dòng mỗi việc — `Design :done, a1, 2026-11-01, 3d`. Một việc có thể bắt đầu `after` định danh của việc khác.
         confidence: 9
         reference:
           - docs/6-schedule/01-gantt/en.md
@@ -21,16 +89,82 @@ data:
   - name:
       en: Encoding
       cn: 编码
+      cs: 'Kódování'
+      de: 'Kodierung'
+      es: 'Codificación'
+      fr: 'Encodage'
+      id: 'Pengodean'
+      it: 'Codifica'
+      ja: 'エンコード'
+      ko: '인코딩'
+      pl: 'Kodowanie'
+      pt-br: 'Codificação'
+      pt-pt: 'Codificação do URL'
+      ro: 'Codificare'
+      ru: 'Кодирование'
+      th: 'การเข้ารหัส'
+      tr: 'Kodlama'
+      uk: 'Кодування'
+      vi: 'Mã hóa'
     qa:
       - id: encoding
         question:
           en: "Does the source need escaping?"
           cn: "源码要转义吗?"
+          cs: "Musí se zdroj escapovat?"
+          de: "Muss die Quelle escapet werden?"
+          es: "¿Hay que escapar la fuente?"
+          fr: "Faut-il échapper la source ?"
+          id: "Apakah sumber perlu diloloskan?"
+          it: "La sorgente va protetta con escape?"
+          ja: "ソースのエスケープは必要ですか?"
+          ko: "원문을 이스케이프해야 하나요?"
+          pl: "Czy źródło trzeba eskejpowąć?"
+          pt-br: "A fonte precisa de escape?"
+          pt-pt: "A fonte precisa de escape?"
+          ro: "Trebuie escapată sursa?"
+          ru: "Нужно ли экранировать источник?"
+          th: "ต้นฉบับต้องหลีกอักขระหรือไม่?"
+          tr: "Kaynağın kaçışlanması gerekir mi?"
+          uk: "Чи треба екранувати джерело?"
+          vi: "Nguồn có cần thoát ký tự không?"
         answer:
           en: >
             Yes — it goes into `m=` URL-encoded: newlines become `%0A` and spaces `%20`. A raw `&` or `,` inside a task name breaks the parse.
           cn: >
             要 —— 源码要 URL 编码后放进 `m=`:换行变 `%0A`、空格变 `%20`。任务名里没编码的 `&` 或 `,` 会让解析断掉。
+          cs: >
+            Ano — jde do `m=` v URL kódování: nové řádky se stanou `%0A` a mezery `%20`. Holé `&` nebo `,` uvnitř názvu úkolu rozbije rozbor.
+          de: >
+            Ja — sie kommt URL-kodiert in `m=`: Zeilenumbrüche werden zu `%0A` und Leerzeichen zu `%20`. Ein rohes `&` oder `,` im Aufgabennamen bricht das Einlesen.
+          es: >
+            Sí — entra en `m=` con codificación URL: los saltos de línea pasan a `%0A` y los espacios a `%20`. Un `&` o una `,` crudos dentro del nombre de la tarea rompen el análisis.
+          fr: >
+            Oui — elle entre dans `m=` encodée pour l'URL : les sauts de ligne deviennent `%0A` et les espaces `%20`. Un `&` ou une `,` bruts dans le nom de tâche cassent l'analyse.
+          id: >
+            Ya — sumber masuk ke `m=` dalam pengodean URL: baris baru menjadi `%0A` dan spasi menjadi `%20`. `&` atau `,` mentah di dalam nama tugas memutus urai.
+          it: >
+            Sì — entra in `m=` codificata per l'URL: gli a capo diventano `%0A` e gli spazi `%20`. Una `&` o una `,` crude dentro il nome dell'attività rompono l'analisi.
+          ja: "必要です。URL エンコードして `m=` に入れます。改行は `%0A`、空白は `%20` になります。タスク名の中の生の `&` や `,` は解析を壊します。"
+          ko: "필요해요. URL 인코딩해서 `m=` 에 넣어요. 줄바꿈은 `%0A`, 공백은 `%20` 이 돼요. 작업 이름 안의 날것의 `&` 나 `,` 는 해석을 끊어요."
+          pl: >
+            Tak — trafia do `m=` zakodowane w URL: nowe wiersze stają się `%0A`, a spacje `%20`. Surowe `&` albo `,` w nazwie zadania psuje rozbiór.
+          pt-br: >
+            Sim — ela entra em `m=` com codificação de URL: quebras de linha viram `%0A` e espaços viram `%20`. Um `&` ou uma `,` crus dentro do nome da tarefa quebram a análise.
+          pt-pt: >
+            Sim — entra em `m=` com codificação de URL: as mudanças de linha passam a `%0A` e os espaços a `%20`. Um `&` ou uma `,` em bruto dentro do nome da tarefa partem a análise.
+          ro: >
+            Da — intră în `m=` codificată pentru URL: rândurile noi devin `%0A` și spațiile `%20`. Un `&` sau o `,` crude în numele sarcinii rup analiza.
+          ru: >
+            Да — он попадает в `m=` в URL-кодировке: переводы строк становятся `%0A`, пробелы — `%20`. Сырые `&` или `,` внутри имени задачи ломают разбор.
+          th: >
+            ต้อง — มันเข้า `m=` แบบเข้ารหัส URL: ขึ้นบรรทัดใหม่กลายเป็น `%0A` และช่องว่างเป็น `%20` `&` หรือ `,` ดิบในชื่องานทำให้การแปลเสีย
+          tr: >
+            Evet — `m=` içine URL kodlu girer: satır sonları `%0A`, boşluklar `%20` olur. Görev adının içindeki ham `&` ya da `,` ayrıştırmayı bozar.
+          uk: >
+            Так — воно потрапляє в `m=` у URL-кодуванні: переноси рядка стають `%0A`, пробіли — `%20`. Сирі `&` або `,` всередині імені завдання ламають розбір.
+          vi: >
+            Có — nó vào `m=` đã mã hóa URL: xuống dòng thành `%0A` và dấu cách thành `%20`. `&` hoặc `,` thô bên trong tên việc làm hỏng phân tích.
         confidence: 9
         reference:
           - docs/6-schedule/01-gantt/en.md

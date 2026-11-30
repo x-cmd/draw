@@ -4,16 +4,112 @@ data:
   - name:
       en: Marketing showcase
       cn: 营销场景
+      cs: Marketingová ukázka
+      de: Marketing-Showcase
+      es: Escaparate de marketing
+      fr: Vitrine marketing
+      id: Contoh pemasaran
+      it: Vetrina marketing
+      ja: マーケティングの実例
+      ko: 마케팅 사례
+      pl: Pokaz marketingu
+      pt-br: Vitrine de marketing
+      pt-pt: Montra de marketing
+      ro: Vitrina de marketing
+      ru: Маркетинговая витрина
+      th: ตัวอย่างการตลาด
+      tr: Pazarlama vitrini
+      uk: Маркетингова вітрина
+      vi: Tủ trưng bày tiếp thị
     qa:
       - id: which-chart
         question:
           en: "Funnel or chart for channels?"
           cn: "漏斗和渠道图,该用哪个?"
+          cs: "Trychtýř, nebo graf kanálů?"
+          de: "Trichter oder Diagramm für die Kanäle?"
+          es: "¿Embudo o gráfico para los canales?"
+          fr: "Entonnoir ou graphique pour les canaux ?"
+          id: "Corong atau grafik untuk kanal?"
+          it: "Imbuto o grafico per i canali?"
+          ja: "チャネルにはファネルとグラフのどちらですか?"
+          ko: "채널에는 퍼널과 차트 중 무엇을 쓰나요?"
+          pl: "Lejek czy wykres dla kanałów?"
+          pt-br: "Funil ou gráfico para os canais?"
+          pt-pt: "Funil, ou antes um gráfico dos canais?"
+          ro: "Pâlnie sau grafic pentru canale?"
+          ru: "Воронка или график для каналов?"
+          th: "ใช้กรวยหรือแผนภูมิสำหรับช่องทาง?"
+          tr: "Kanallar için huni mi, grafik mi?"
+          uk: "Лійка чи графік для каналів?"
+          vi: "Phễu hay biểu đồ cho các kênh?"
         answer:
           en: >
             The Sankey when the channels feed each other (ads, web, newsletter into signups, then purchases). The bar chart when you just compare channels side by side, this year against last.
           cn: >
             渠道之间有进有出时用桑基图(广告、站内、邮件汇入注册,再流向付费);只是要横向比一比渠道、或者比今年和去年,用条形图。
+          cs: >
+            Sankeyův diagram, když se kanály navzájem napájejí (reklama, web a newsletter do
+            registrací, pak nákupy). Pruhový graf, když kanály jen srovnáváte vedle sebe, letos
+            proti loňsku.
+          de: >
+            Das Sankey-Diagramm, wenn die Kanäle einander speisen (Anzeigen, Web, Newsletter in
+            Anmeldungen, dann Käufe). Das Balkendiagramm, wenn Sie Kanäle nur nebeneinander
+            vergleichen, dieses Jahr gegen das letzte.
+          es: >
+            El Sankey cuando los canales se alimentan entre sí (anuncios, web y boletín hacia los
+            registros, luego las compras). El gráfico de barras cuando solo compara canales uno al
+            lado del otro, este año frente al anterior.
+          fr: >
+            Le Sankey quand les canaux s'alimentent entre eux (publicités, site, lettre
+            d'information vers les inscriptions, puis les achats). Le graphique en barres quand vous
+            comparez seulement les canaux côte à côte, cette année contre la précédente.
+          id: >
+            Sankey saat kanal saling mengisi (iklan, web, nawala masuk ke pendaftaran, lalu
+            pembelian). Grafik batang saat Anda hanya membandingkan kanal berdampingan, tahun ini
+            terhadap tahun lalu.
+          it: >
+            Il Sankey quando i canali si alimentano a vicenda (annunci, web, newsletter verso le
+            iscrizioni, poi gli acquisti). Il grafico a barre quando confrontate solo i canali
+            affiancati, quest'anno contro lo scorso.
+          ja: >
+            チャネルが互いに流れ込むとき（広告、ウェブ、メールマガジンが登録へ、それから購入へ）はサンキー図。チャネルを横に並べて今年と昨年を比べるだけなら棒グラフ。
+          ko: >
+            채널이 서로 흘러들 때(광고, 웹, 뉴스레터가 가입으로, 이어서 구매로)는 생키 그림. 채널을 나란히 놓고 올해와 지난해만 비교하면 막대 그래프.
+          pl: >
+            Sankey, gdy kanały zasilają się nawzajem (reklamy, strona, newsletter do rejestracji,
+            potem zakupy). Wykres słupkowy, gdy tylko zestawiasz kanały obok siebie, ten rok wobec
+            zeszłego.
+          pt-br: >
+            O Sankey quando os canais alimentam uns aos outros (anúncios, site e newsletter entram
+            nos cadastros e depois nas compras). O gráfico de barras quando você só compara os
+            canais lado a lado, este ano contra o anterior.
+          pt-pt: >
+            O Sankey quando os canais se alimentam entre si (anúncios, sítio e boletim entram nas
+            inscrições e depois nas compras). O gráfico de barras quando apenas se comparam os
+            canais lado a lado, este ano face ao anterior.
+          ro: >
+            Sankey când canalele se alimentează între ele (reclame, site, newsletter spre înscrieri,
+            apoi cumpărături). Graficul cu bare când doar comparați canalele unul lângă altul, anul
+            acesta față de anul trecut.
+          ru: >
+            Санкей, когда каналы питают друг друга (реклама, сайт, рассылка в регистрации, затем
+            покупки). Столбчатый график, когда каналы просто сравнивают рядом, этот год против
+            прошлого.
+          th: >
+            ใช้แซงกีเมื่อช่องทางไหลเข้าหากัน (โฆษณา เว็บ จดหมายข่าว เข้าสู่การสมัคร แล้วไปการซื้อ)
+            ใช้แท่งเมื่อแค่เทียบช่องทางเคียงกัน ปีนี้กับปีก่อน
+          tr: >
+            Kanallar birbirini besliyorsa (reklamlar, site, bülten kayıtlara, sonra satın almalara)
+            Sankey. Kanalları yalnızca yan yana, bu yıl ile geçen yılı karşılaştırıyorsanız çubuk
+            grafik.
+          uk: >
+            Санкей, коли канали живлять одне одного (реклама, сайт, розсилка в реєстрації, далі
+            покупки). Стовпчиковий графік, коли канали просто порівнюють поруч, цей рік проти
+            минулого.
+          vi: >
+            Sankey khi các kênh đổ vào nhau (quảng cáo, web, bản tin vào đăng ký, rồi mua hàng).
+            Biểu đồ cột khi chỉ so kênh cạnh nhau, năm nay đối với năm trước.
         confidence: 9
         reference:
           - docs/9-showcases/04-marketing/en.md

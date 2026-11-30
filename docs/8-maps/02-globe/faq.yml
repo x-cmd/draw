@@ -4,11 +4,45 @@ data:
   - name:
       en: Globe and sphere
       cn: 地球仪与球面图
+      cs: "Glóbus a koule"
+      de: "Globus und Kugel"
+      es: "Globo y esfera"
+      fr: "Globe et sphère"
+      id: "Bola dunia dan bola"
+      it: "Globo e sfera"
+      ja: "地球儀と球面"
+      ko: "지구본과 공"
+      pl: "Globus i kula"
+      pt-br: "Globo e esfera"
+      pt-pt: "Globo e esfera"
+      ro: "Glob și sferă"
+      ru: "Глобус и шар"
+      th: "ลูกโลกกับทรงกลม"
+      tr: "Küre ve top"
+      uk: "Глобус і куля"
+      vi: "Quả địa cầu và quả cầu"
     qa:
       - id: globe-vs-sphere
         question:
           en: "What is the difference between /draw/globe and /draw/sphere?"
           cn: "/draw/globe 和 /draw/sphere 有什么区别?"
+          cs: "Čím se liší /draw/globe a /draw/sphere?"
+          de: "Worin unterscheiden sich /draw/globe und /draw/sphere?"
+          es: "¿En qué se distinguen /draw/globe y /draw/sphere?"
+          fr: "Quelle différence entre /draw/globe et /draw/sphere ?"
+          id: "Apa beda /draw/globe dan /draw/sphere?"
+          it: "Che differenza c'è tra /draw/globe e /draw/sphere?"
+          ja: "/draw/globe と /draw/sphere はどう違いますか。"
+          ko: "/draw/globe 와 /draw/sphere 는 어떻게 다릅니까?"
+          pl: "Czym różnią się /draw/globe i /draw/sphere?"
+          pt-br: "Qual é a diferença entre /draw/globe e /draw/sphere?"
+          pt-pt: "Qual é a diferença entre /draw/globe e /draw/sphere?"
+          ro: "Care este diferența dintre /draw/globe și /draw/sphere?"
+          ru: "Чем отличаются /draw/globe и /draw/sphere?"
+          th: "/draw/globe กับ /draw/sphere ต่างกันอย่างไร"
+          tr: "/draw/globe ile /draw/sphere arasındaki fark nedir?"
+          uk: "Чим відрізняються /draw/globe і /draw/sphere?"
+          vi: "/draw/globe và /draw/sphere khác nhau thế nào?"
         answer:
           en: >
             The globe is a map plus cities: continents ship with the service, nodes pin
@@ -21,6 +55,112 @@ data:
             `hl=` 给点名的节点画圈 —— 适合全球流量、数据中心这类图。球面图是
             「球上的关系图」:没有大陆、不看位置,力导向把图铺到球面上,
             固定 seed,同样的图每次摆得一模一样。
+          cs: >
+            Glóbus je mapa a města: pevniny přicházejí se službou, uzly se přibíjejí v
+            `p<lat>,<lon>` a `hl=` zakroužkuje pojmenované uzly — pro světový provoz a
+            obrázky datových center. Koule je vztahový graf na kouli: bez pevnin, místa
+            se přecházejí, rozložení silami rozprostře graf po povrchu s pevným zrnem,
+            takže týž graf vyjde pokaždé stejně.
+          de: >
+            Der Globus ist eine Karte plus Städte: die Kontinente kommen mit dem Dienst,
+            Knoten heften sich bei `p<lat>,<lon>` fest, und `hl=` umringt die genannten
+            Knoten — für weltweiten Verkehr und Bilder von Rechenzentren. Die Kugel ist
+            ein Beziehungsgraph auf einer Kugel: keine Kontinente, Orte werden
+            übergangen, eine Kräfteanordnung breitet den Graphen mit fester Saat über
+            die Oberfläche aus, sodass derselbe Graph jedes Mal gleich herauskommt.
+          es: >
+            El globo es un mapa más ciudades: los continentes viajan con el servicio,
+            los nodos se clavan en `p<lat>,<lon>` y `hl=` anilla los nodos nombrados —
+            para el tráfico mundial y las figuras de centros de datos. La esfera es un
+            grafo de relaciones sobre una bola: sin continentes, los sitios se ignoran,
+            un reparto por fuerzas extiende el grafo por la superficie con semilla fija,
+            así el mismo grafo sale idéntico cada vez.
+          fr: >
+            Le globe est une carte plus des villes : les continents voyagent avec le
+            service, les nœuds s'épinglent en `p<lat>,<lon>`, et `hl=` cercle les nœuds
+            nommés — pour le trafic mondial et les images de centres de données. La
+            sphère est un graphe de relations sur une boule : pas de continents, les
+            lieux sont ignorés, un étalement par forces répartit le graphe sur la
+            surface avec une graine fixe, si bien que le même graphe sort identique à
+            chaque fois.
+          id: >
+            Bola dunia adalah peta plus kota: benua ikut bersama layanan, simpul
+            tertancap pada `p<lat>,<lon>`, dan `hl=` melingkari simpul yang disebut —
+            untuk lalu lintas dunia dan gambar pusat data. Bola adalah graf hubungan di
+            atas bola: tanpa benua, tempat diabaikan, hamparan gaya menyebarkan graf di
+            permukaan dengan benih tetap, sehingga graf yang sama keluar identik setiap
+            kali.
+          it: >
+            Il globo è una mappa più città: i continenti viaggiano col servizio, i nodi
+            si inchiodano in `p<lat>,<lon>` e `hl=` inanella i nodi nominati — per il
+            traffico mondiale e le figure dei centri dati. La sfera è un grafo di
+            relazioni su una palla: niente continenti, i posti si ignorano, una
+            disposizione per forze stende il grafo sulla superficie con seme fisso, così
+            lo stesso grafo esce identico ogni volta.
+          ja: >
+            地球儀は地図に都市を足したものです。大陸はサービスに同梱され、節点は `p<lat>,<lon>` で留まり、`hl=`
+            は名を挙げた節点に輪を付けます。世界規模の通信やデータセンターの絵に向きます。球面は球の上の関係グラフです。大陸はなく、位置は無視され、力で敷くやり方が固定した種でグラフを表面へ広げます。同じグラフは毎回同じ形になります。
+          ko: >
+            지구본은 지도에 도시를 더한 것입니다. 대륙은 서비스에 함께 실리고, 마디는 `p<lat>,<lon>` 에 고정되며, `hl=` 은
+            이름을 적은 마디에 고리를 칩니다. 세계 규모 통신과 데이터 센터 그림에 맞습니다. 공은 공 위의 관계 그래프입니다. 대륙은 없고 자리는
+            무시되며, 힘으로 펼치는 방식이 고정된 씨앗으로 그래프를 표면 위에 폅니다. 같은 그래프는 매번 같은 모양이 됩니다.
+          pl: >
+            Globus to mapa i miasta: kontynenty jadą z usługą, węzły przybijają się w
+            `p<lat>,<lon>`, a `hl=` obrączkuje nazwane węzły — dla ruchu światowego i
+            obrazów centrów danych. Kula to graf relacji na kuli: bez kontynentów,
+            miejsca są pomijane, układ sił rozkłada graf po powierzchni ze stałym
+            ziarnem, więc ten sam graf wychodzi za każdym razem tak samo.
+          pt-br: >
+            O globo é um mapa mais cidades: os continentes vêm com o serviço, os nós se
+            cravam em `p<lat>,<lon>` e `hl=` põe anel nos nós nomeados — para tráfego
+            mundial e figuras de centros de dados. A esfera é um grafo de relações numa
+            bola: sem continentes, os lugares são ignorados, um arranjo por forças
+            espalha o grafo na superfície com semente fixa, de modo que o mesmo grafo
+            sai idêntico toda vez.
+          pt-pt: >
+            O globo é um mapa mais cidades: os continentes seguem com o serviço, os nós
+            cravam-se em `p<lat>,<lon>` e `hl=` anela os nós nomeados — para o tráfego
+            mundial e as figuras de centros de dados. A esfera é um grafo de relações
+            numa bola: sem continentes, os lugares ignoram-se, uma disposição por forças
+            estende o grafo pela superfície com semente fixa, de modo que o mesmo grafo
+            sai idêntico de cada vez.
+          ro: >
+            Globul este o hartă plus orașe: continentele vin cu serviciul, nodurile se
+            pironesc la `p<lat>,<lon>`, iar `hl=` încercuiește nodurile numite — pentru
+            traficul mondial și imaginile de centre de date. Sfera este un graf de
+            relații pe o minge: fără continente, locurile sunt ignorate, o așezare prin
+            forțe întinde graful pe suprafață cu sămânță fixă, astfel că același graf
+            iese identic de fiecare dată.
+          ru: >
+            Глобус — это карта плюс города: материки едут вместе со службой, узлы
+            прибиваются в `p<lat>,<lon>`, а `hl=` обводит названные узлы кольцом — для
+            мирового трафика и картин центров обработки данных. Шар — это граф связей на
+            шаре: без материков, места игнорируются, раскладка силами расстилает граф по
+            поверхности с постоянным зерном, так что тот же граф каждый раз выходит
+            одинаково.
+          th: >
+            ลูกโลกคือแผนที่บวกเมือง แผ่นดินมาพร้อมบริการ จุดถูกปักที่ `p<lat>,<lon>` และ
+            `hl=` วงรอบจุดที่เอ่ยชื่อ เหมาะกับภาพการจราจรทั่วโลกและศูนย์ข้อมูล
+            ทรงกลมคือกราฟความสัมพันธ์บนลูกบอล ไม่มีทวีป ไม่สนใจตำแหน่ง
+            การจัดด้วยแรงแผ่กราฟบนผิวด้วยเมล็ดคงที่ กราฟเดิมจึงออกมาเหมือนกันทุกครั้ง
+          tr: >
+            Küre, harita artı kentlerdir: kıtalar hizmetle gelir, düğümler
+            `p<lat>,<lon>` ile çakılır ve `hl=` adlı düğümleri halkalar — dünya trafiği
+            ve veri merkezi resimleri için. Top, bir topun üstündeki ilişki çizgesidir:
+            kıta yoktur, yerler yok sayılır, kuvvet yerleşimi çizgeyi sabit tohumla
+            yüzeye yayar, böylece aynı çizge her seferinde birebir çıkar.
+          uk: >
+            Глобус — це мапа плюс міста: материки їдуть разом зі службою, вузли
+            прибиваються в `p<lat>,<lon>`, а `hl=` обводить названі вузли кільцем — для
+            світового трафіку і картин центрів обробки даних. Куля — це граф зв'язків на
+            кулі: без материків, місця ігноруються, розкладка силами розстеляє граф
+            поверхнею зі сталим зерном, тож той самий граф щоразу виходить однаково.
+          vi: >
+            Quả địa cầu là bản đồ cộng thành phố: châu lục đi cùng dịch vụ, nút đóng
+            đinh tại `p<lat>,<lon>`, và `hl=` khoanh nút được nêu tên — cho lưu lượng
+            toàn cầu và hình trung tâm dữ liệu. Quả cầu là đồ thị quan hệ trên một quả
+            cầu: không châu lục, chỗ bị bỏ qua, cách trải bằng lực trải đồ thị trên mặt
+            với hạt giống cố định, nên cùng một đồ thị lần nào cũng ra y hệt.
         confidence: 9
         reference:
           - docs/8-maps/02-globe/en.md
@@ -29,6 +169,23 @@ data:
         question:
           en: "How do I place a city at its real coordinates?"
           cn: "怎么把城市落在真实的经纬度上?"
+          cs: "Jak se město položí na své skutečné souřadnice?"
+          de: "Wie setzt man eine Stadt auf ihre echten Koordinaten?"
+          es: "¿Cómo se coloca una ciudad en sus coordenadas reales?"
+          fr: "Comment placer une ville à ses vraies coordonnées ?"
+          id: "Bagaimana kota diletakkan pada koordinat yang sebenarnya?"
+          it: "Come si mette una città alle sue coordinate vere?"
+          ja: "都市を本当の座標に置くにはどうしますか。"
+          ko: "도시를 실제 좌표에 놓으려면 어떻게 합니까?"
+          pl: "Jak położyć miasto na jego prawdziwych współrzędnych?"
+          pt-br: "Como eu coloco uma cidade nas coordenadas reais?"
+          pt-pt: "Como se coloca uma cidade nas coordenadas reais?"
+          ro: "Cum se așază un oraș la coordonatele lui reale?"
+          ru: "Как поставить город на его настоящие координаты?"
+          th: "จะวางเมืองบนพิกัดจริงได้อย่างไร"
+          tr: "Bir kent gerçek koordinatlarına nasıl konur?"
+          uk: "Як поставити місто на його справжні координати?"
+          vi: "Đặt một thành phố đúng tọa độ thật thế nào?"
         answer:
           en: >
             Put `p<lat>,<lon>` in the node: `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`.
@@ -39,6 +196,88 @@ data:
             在节点里写 `p<纬度>,<经度>`:`n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`。
             纬度要在 ±90、经度 ±180 之内,超出的会被忽略、退回力导向摆位。
             写了 `p` 的节点被钉住,不会动。
+          cs: >
+            Do uzlu se napíše `p<lat>,<lon>`: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. Šířka musí být v ±90 a délka v ±180; co je mimo, se
+            přejde a uzel spadne zpět do rozložení silami. Uzly s `p` jsou přibité a
+            nehýbou se.
+          de: >
+            Man setzt `p<lat>,<lon>` in den Knoten: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. Die Breite muss innerhalb von ±90 liegen und die
+            Länge innerhalb von ±180; was außerhalb liegt, wird übergangen, und der
+            Knoten fällt auf die Kräfteanordnung zurück. Knoten mit einem `p` sind
+            festgeheftet und bewegen sich nicht.
+          es: >
+            Se pone `p<lat>,<lon>` en el nodo: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. La latitud tiene que estar dentro de ±90 y la
+            longitud dentro de ±180; lo que se sale se ignora y el nodo vuelve al
+            reparto por fuerzas. Los nodos con un `p` quedan clavados y no se mueven.
+          fr: >
+            On met `p<lat>,<lon>` dans le nœud : `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. La latitude doit rester dans ±90 et la longitude
+            dans ±180 ; ce qui sort de là est ignoré et le nœud retombe sur l'étalement
+            par forces. Les nœuds qui ont un `p` sont épinglés et ne bougent pas.
+          id: >
+            Tulis `p<lat>,<lon>` pada simpul: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. Lintang harus di dalam ±90 dan bujur di dalam ±180;
+            yang di luar diabaikan dan simpul kembali ke hamparan gaya. Simpul yang
+            punya `p` tertancap dan tidak bergerak.
+          it: >
+            Si mette `p<lat>,<lon>` nel nodo: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. La latitudine deve stare entro ±90 e la longitudine
+            entro ±180; ciò che esce viene ignorato e il nodo ricade sulla disposizione
+            per forze. I nodi con un `p` sono inchiodati e non si muovono.
+          ja: >
+            節点に `p<lat>,<lon>` を書きます。例は `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`
+            です。緯度は ±90 以内、経度は ±180 以内です。範囲外は無視され、節点は力で敷く側へ戻ります。`p` を持つ節点は留められ、動きません。
+          ko: >
+            마디에 `p<lat>,<lon>` 을 적습니다. 예는 `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`
+            입니다. 위도는 ±90 안, 경도는 ±180 안이어야 합니다. 범위를 벗어나면 무시되고, 마디는 힘으로 펼치는 쪽으로 돌아갑니다. `p`
+            가 있는 마디는 고정되어 움직이지 않습니다.
+          pl: >
+            W węźle pisze się `p<lat>,<lon>`: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. Szerokość musi mieścić się w ±90, a długość w ±180;
+            to, co wychodzi poza, jest pomijane i węzeł wraca do układu sił. Węzły z `p`
+            są przybite i nie ruszają się.
+          pt-br: >
+            Escreve-se `p<lat>,<lon>` no nó: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. A latitude tem de ficar dentro de ±90 e a longitude
+            dentro de ±180; o que sai da faixa é ignorado e o nó volta para o arranjo
+            por forças. Nós com um `p` ficam cravados e não se mexem.
+          pt-pt: >
+            Escreve-se `p<lat>,<lon>` no nó: `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45`. A latitude tem de ficar dentro de ±90 e a longitude
+            dentro de ±180; o que sai do intervalo é ignorado e o nó recua para a
+            disposição por forças. Os nós com um `p` ficam cravados e não se mexem.
+          ro: >
+            Se pune `p<lat>,<lon>` în nod: `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`.
+            Latitudinea trebuie să fie în ±90, iar longitudinea în ±180; ce iese din
+            interval este ignorat, iar nodul cade înapoi la așezarea prin forțe.
+            Nodurile cu un `p` sunt pironite și nu se mișcă.
+          ru: >
+            В узел пишут `p<lat>,<lon>`: `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`.
+            Широта должна быть в пределах ±90, долгота — в пределах ±180; то, что вне,
+            отбрасывается, и узел возвращается к раскладке силами. Узлы с `p` прибиты и
+            не двигаются.
+          th: >
+            ใส่ `p<lat>,<lon>` ในจุด ตัวอย่างคือ `n=ash;db;us-east-1 ·
+            Ashburn;p38.95,-77.45` ละติจูดต้องอยู่ใน ±90 และลองจิจูดอยู่ใน ±180
+            ค่าที่เกินถูกข้าม และจุดถอยไปการจัดด้วยแรง จุดที่มี `p` ถูกปักไว้และไม่ขยับ
+          tr: >
+            Düğüme `p<lat>,<lon>` yazılır: `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`.
+            Enlem ±90 içinde, boylam ±180 içinde olmalıdır; dışarı taşan yok sayılır ve
+            düğüm kuvvet yerleşimine döner. `p` taşıyan düğümler çakılıdır ve
+            kıpırdamaz.
+          uk: >
+            У вузол пишуть `p<lat>,<lon>`: `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`.
+            Широта має бути в межах ±90, довгота — в межах ±180; те, що поза ними,
+            відкидається, і вузол повертається до розкладки силами. Вузли з `p` прибиті
+            й не рухаються.
+          vi: >
+            Viết `p<lat>,<lon>` vào nút: `n=ash;db;us-east-1 · Ashburn;p38.95,-77.45`.
+            Vĩ độ phải nằm trong ±90 và kinh độ trong ±180; cái nào ra ngoài thì bị bỏ
+            qua và nút rơi về cách trải bằng lực. Nút có `p` bị đóng đinh và không nhúc
+            nhích.
         confidence: 9
         reference:
           - docs/8-maps/02-globe/en.md
@@ -47,6 +286,23 @@ data:
         question:
           en: "How do I emphasise the origin nodes on a globe?"
           cn: "地球仪上怎么突出源站那几个点?"
+          cs: "Jak se na glóbu zvýrazní uzly původu?"
+          de: "Wie hebt man die Ursprungsknoten auf einem Globus hervor?"
+          es: "¿Cómo se destacan los nodos de origen en un globo?"
+          fr: "Comment faire ressortir les nœuds d'origine sur un globe ?"
+          id: "Bagaimana simpul asal ditonjolkan pada bola dunia?"
+          it: "Come si fanno risaltare i nodi di origine su un globo?"
+          ja: "地球儀で起点の節点を目立たせるにはどうしますか。"
+          ko: "지구본에서 출발점 마디를 두드러지게 하려면 어떻게 합니까?"
+          pl: "Jak wyróżnić węzły źródła na globusie?"
+          pt-br: "Como eu destaco os nós de origem num globo?"
+          pt-pt: "Como se realçam os nós de origem num globo?"
+          ro: "Cum se scot în față nodurile de origine pe un glob?"
+          ru: "Как выделить узлы истока на глобусе?"
+          th: "จะเน้นจุดต้นทางบนลูกโลกได้อย่างไร"
+          tr: "Bir kürede kaynak düğümler nasıl öne çıkarılır?"
+          uk: "Як виділити вузли витоку на глобусі?"
+          vi: "Làm nổi các nút nguồn trên quả địa cầu thế nào?"
         answer:
           en: >
             Use `hl=<id,id>`: the named nodes get a bigger dot and a ring around it —
@@ -55,6 +311,71 @@ data:
           cn: >
             用 `hl=<id,id>`:点名的节点画大一点、外面再套一圈 —— 「被点名」的样子。
             只有地球仪有;球面图上每个点生而平等。
+          cs: >
+            Přes `hl=<id,id>`: pojmenované uzly dostanou větší bod a kroužek kolem —
+            vzhled vyvolaného. Má to jen glóbus; na variantě koule je každý uzel roven
+            záměrně.
+          de: >
+            Mit `hl=<id,id>`: die genannten Knoten bekommen einen größeren Punkt und
+            einen Ring darum — der hervorgehobene Blick. Nur der Globus hat das; auf der
+            Kugelart ist jeder Knoten von Anlage her gleich.
+          es: >
+            Con `hl=<id,id>`: los nodos nombrados reciben un punto mayor y un anillo
+            alrededor — el aspecto de señalado. Solo lo tiene el globo; en la variante
+            esfera cada nodo es igual por diseño.
+          fr: >
+            Avec `hl=<id,id>` : les nœuds nommés reçoivent un point plus gros et un
+            anneau autour — l'aspect désigné. Le globe seul l'a ; sur la variante sphère
+            chaque nœud est égal par construction.
+          id: >
+            Dengan `hl=<id,id>`: simpul yang disebut mendapat titik lebih besar dan
+            cincin di sekelilingnya — rupa yang dipanggil. Hanya bola dunia yang punya;
+            pada varian bola setiap simpul setara sejak semula.
+          it: >
+            Con `hl=<id,id>`: i nodi nominati ricevono un punto più grande e un anello
+            intorno — l'aspetto di chiamato. Lo ha solo il globo; nella variante sfera
+            ogni nodo è uguale per costruzione.
+          ja: >
+            `hl=<id,id>`
+            を使います。名を挙げた節点は点が大きくなり、そのまわりに輪が付きます。指し示された見え方です。地球儀だけにあり、球面の種類ではどの節点も作りとして同等です。
+          ko: >
+            `hl=<id,id>` 를 씁니다. 이름을 적은 마디는 점이 커지고 그 둘레에 고리가 붙습니다. 지목된 모습입니다. 지구본에만 있고, 공
+            종류에서는 어느 마디나 만들어질 때부터 같습니다.
+          pl: >
+            Przez `hl=<id,id>`: nazwane węzły dostają większy punkt i pierścień wokół —
+            wygląd wywołanego. Ma to tylko globus; w wariancie kuli każdy węzeł jest
+            równy z założenia.
+          pt-br: >
+            Com `hl=<id,id>`: os nós nomeados ganham um ponto maior e um anel em volta —
+            o visual de chamado. Só o globo tem isso; na variante esfera cada nó nasce
+            igual.
+          pt-pt: >
+            Com `hl=<id,id>`: os nós nomeados recebem um ponto maior e um anel à volta —
+            o aspeto de assinalado. Só o globo o tem; na variante esfera cada nó é igual
+            por conceção.
+          ro: >
+            Cu `hl=<id,id>`: nodurile numite primesc un punct mai mare și un inel în jur
+            — aspectul de chemat. Doar globul îl are; pe varianta sferă fiecare nod este
+            egal din construcție.
+          ru: >
+            Через `hl=<id,id>`: названные узлы получают точку крупнее и кольцо вокруг —
+            вид вызванного. Это есть только у глобуса; на виде шара каждый узел равен по
+            замыслу.
+          th: >
+            ใช้ `hl=<id,id>` จุดที่เอ่ยชื่อได้จุดใหญ่ขึ้นและมีวงรอบ เป็นท่าที่ถูกชี้ชื่อ
+            มีเฉพาะลูกโลก บนชนิดทรงกลมทุกจุดเท่ากันตั้งแต่ถูกสร้าง
+          tr: >
+            `hl=<id,id>` ile: adı geçen düğümler daha büyük bir nokta ve çevresinde bir
+            halka alır — çağrılmış görünüş. Bunu yalnızca küre bilir; top türünde her
+            düğüm tasarım gereği eşittir.
+          uk: >
+            Через `hl=<id,id>`: названі вузли отримують більшу точку й кільце навколо —
+            вигляд викликаного. Це є лише в глобуса; на виді кулі кожен вузол рівний за
+            задумом.
+          vi: >
+            Dùng `hl=<id,id>`: nút được nêu tên nhận một chấm to hơn và một vòng quanh —
+            vẻ được gọi tên. Chỉ quả địa cầu có; ở biến thể quả cầu mọi nút sinh ra
+            ngang nhau.
         confidence: 8
         reference:
           - docs/8-maps/02-globe/en.md
@@ -63,6 +384,23 @@ data:
         question:
           en: "Can I rotate the globe?"
           cn: "地球仪能转吗?"
+          cs: "Dá se glóbus otáčet?"
+          de: "Lässt sich der Globus drehen?"
+          es: "¿Se puede girar el globo?"
+          fr: "Peut-on faire tourner le globe ?"
+          id: "Apakah bola dunia bisa diputar?"
+          it: "Si può far ruotare il globo?"
+          ja: "地球儀は回せますか。"
+          ko: "지구본을 돌릴 수 있습니까?"
+          pl: "Czy globus da się obracać?"
+          pt-br: "Dá para girar o globo?"
+          pt-pt: "Pode rodar-se o globo?"
+          ro: "Se poate învârti globul?"
+          ru: "Глобус можно покрутить?"
+          th: "หมุนลูกโลกได้หรือไม่"
+          tr: "Küre döndürülebilir mi?"
+          uk: "Глобус можна покрутити?"
+          vi: "Quả địa cầu xoay được không?"
         answer:
           en: >
             Yes — on the explore page (/draw/explore/globe?… or /draw/explore/sphere?…).
@@ -72,6 +410,82 @@ data:
             能 —— 在 explore 页(/draw/explore/globe?… 或 /draw/explore/sphere?…)。
             静态 SVG 永远是固定相机那一眼(yaw 20°、pitch -18°);explore 拿同一份
             场景,拖拽时重新投影。
+          cs: >
+            Ano — na stránce prohlížení (/draw/explore/globe?… nebo
+            /draw/explore/sphere?…). SVG je pořád týž pevný pohled kamery (bočení 20°,
+            klopení −18°); prohlížení načte tutéž scénu a při tažení ji znovu promítne.
+          de: >
+            Ja — auf der Erkundungsseite (/draw/explore/globe?… oder
+            /draw/explore/sphere?…). Das SVG ist immer dieselbe feste Kamera (Gier 20°,
+            Nick −18°); die Erkundung lädt dieselbe Szene und wirft sie beim Ziehen neu.
+          es: >
+            Sí — en la página de exploración (/draw/explore/globe?… o
+            /draw/explore/sphere?…). El SVG es siempre la misma cámara fija (guiñada
+            20°, cabeceo −18°); la exploración carga la misma escena y la vuelve a
+            proyectar al arrastrar.
+          fr: >
+            Oui — sur la page d'exploration (/draw/explore/globe?… ou
+            /draw/explore/sphere?…). Le SVG est toujours la même caméra fixe (lacet 20°,
+            tangage −18°) ; l'exploration charge la même scène et la reprojette quand on
+            la tire.
+          id: >
+            Bisa — di halaman jelajah (/draw/explore/globe?… atau
+            /draw/explore/sphere?…). SVG selalu kamera tetap yang sama (belok 20°,
+            angguk −18°); jelajah memuat adegan yang sama dan memproyeksikannya ulang
+            saat diseret.
+          it: >
+            Sì — sulla pagina di esplorazione (/draw/explore/globe?… o
+            /draw/explore/sphere?…). L'SVG è sempre la stessa camera fissa (imbardata
+            20°, beccheggio −18°); l'esplorazione carica la stessa scena e la riproietta
+            mentre si trascina.
+          ja: >
+            回せます。閲覧ページです（/draw/explore/globe?… または /draw/explore/sphere?…）。SVG
+            はいつも同じ固定した視点です（首振り 20°、俯角 −18°）。閲覧は同じ場面を読み込み、引いているあいだ投影し直します。
+          ko: >
+            돌릴 수 있습니다. 살펴보기 화면에서입니다(/draw/explore/globe?… 또는 /draw/explore/sphere?…).
+            SVG 는 언제나 같은 고정된 시점입니다(빗놀이 20°, 끄덕임 −18°). 살펴보기는 같은 장면을 읽고, 끌어 옮길 때 다시
+            투영합니다.
+          pl: >
+            Tak — na stronie oglądania (/draw/explore/globe?… albo
+            /draw/explore/sphere?…). SVG to zawsze ta sama stała kamera (odchylenie 20°,
+            pochylenie −18°); oglądanie wczytuje tę samą scenę i rzutuje ją na nowo przy
+            ciągnięciu.
+          pt-br: >
+            Dá — na página de exploração (/draw/explore/globe?… ou
+            /draw/explore/sphere?…). O SVG é sempre a mesma câmera fixa (guinada 20°,
+            arfagem −18°); a exploração carrega a mesma cena e a projeta de novo quando
+            você arrasta.
+          pt-pt: >
+            Pode — na página de exploração (/draw/explore/globe?… ou
+            /draw/explore/sphere?…). O SVG é sempre a mesma câmara fixa (guinada 20°,
+            cabeceio −18°); a exploração carrega a mesma cena e volta a projetá-la ao
+            arrastar.
+          ro: >
+            Da — pe pagina de explorare (/draw/explore/globe?… sau
+            /draw/explore/sphere?…). SVG-ul este mereu aceeași cameră fixă (girație 20°,
+            tangaj −18°); explorarea încarcă aceeași scenă și o reproiectează la
+            tragere.
+          ru: >
+            Да — на странице осмотра (/draw/explore/globe?… или /draw/explore/sphere?…).
+            SVG всегда одна и та же закреплённая камера (рыскание 20°, тангаж −18°);
+            осмотр грузит ту же сцену и заново её проецирует, когда тянут.
+          th: >
+            ได้ บนหน้าสำรวจ (/draw/explore/globe?… หรือ /draw/explore/sphere?…) SVG
+            เป็นกล้องตัวเดียวที่ตรึงมุมไว้เสมอ (หัน 20° ก้ม −18°)
+            หน้าสำรวจเปิดฉากเดียวกัน แล้วฉายใหม่เมื่อลาก
+          tr: >
+            Evet — keşif sayfasında (/draw/explore/globe?… ya da
+            /draw/explore/sphere?…). SVG her zaman aynı sabit kameradır (sapma 20°,
+            yunuslama −18°); keşif aynı sahneyi yükler ve sürüklenirken yeniden
+            izdüşürür.
+          uk: >
+            Так — на сторінці огляду (/draw/explore/globe?… або /draw/explore/sphere?…).
+            SVG завжди одна й та сама закріплена камера (рискання 20°, тангаж −18°);
+            огляд вантажить ту саму сцену і наново її проєктує, коли тягнуть.
+          vi: >
+            Được — trên trang khám phá (/draw/explore/globe?… hoặc
+            /draw/explore/sphere?…). SVG luôn là cùng một máy ảnh cố định (liếc 20°,
+            ngẩng −18°); trang khám phá tải cùng một cảnh và chiếu lại khi kéo.
         confidence: 8
         reference:
           - docs/8-maps/02-globe/en.md

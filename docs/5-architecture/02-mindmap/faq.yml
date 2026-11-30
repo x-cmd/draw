@@ -4,16 +4,102 @@ data:
   - name:
       en: Mind map
       cn: 思维导图
+      cs: "Myšlenková mapa"
+      de: "Gedankenkarte"
+      es: "Mapa mental"
+      fr: "Carte mentale"
+      id: "Peta pikiran"
+      it: "Mappa mentale"
+      ja: "マインドマップ"
+      ko: "마인드맵"
+      pl: "Mapa myśli"
+      pt-br: "Mapa mental"
+      pt-pt: "Mapa mental"
+      ro: "Hartă mentală"
+      ru: "Карта мыслей"
+      th: "แผนที่ความคิด"
+      tr: "Zihin haritası"
+      uk: "Карта думок"
+      vi: "Sơ đồ tư duy"
     qa:
       - id: how-to-write
         question:
           en: "How do I write the tree?"
           cn: "树怎么写?"
+          cs: "Jak se píše strom?"
+          de: "Wie schreibt man den Baum?"
+          es: "¿Cómo se escribe el árbol?"
+          fr: "Comment écrit-on l'arbre ?"
+          id: "Bagaimana pohon ditulis?"
+          it: "Come si scrive l'albero?"
+          ja: "木はどう書く?"
+          ko: "나무는 어떻게 쓰나?"
+          pl: "Jak zapisuje się drzewo?"
+          pt-br: "Como a árvore se escreve?"
+          pt-pt: "Como se escreve a árvore?"
+          ro: "Cum se scrie arborele?"
+          ru: "Как записывают дерево?"
+          th: "เขียนต้นไม้อย่างไร?"
+          tr: "Ağaç nasıl yazılır?"
+          uk: "Як записують дерево?"
+          vi: "Cây được viết thế nào?"
         answer:
           en: >
             One `n=` per leaf, slash-separated: `Launch/Eng/Tests`. Paths that share a prefix share a parent — the parents are inferred, you never write them.
           cn: >
             每个叶子一条 `n=`,用斜杠分层:`Launch/Eng/Tests`。有公共前缀的路径就是同一个父节点,父节点由引擎推断,不用你写。
+          cs: >
+            Na každý list jedno `n=`, oddělené lomítkem: `Launch/Eng/Tests`. Cesty se společnou
+            předponou sdílejí rodiče — rodiče se dopočítají, nepíšou se.
+          de: >
+            Ein `n=` je Blatt, durch Schrägstrich getrennt: `Launch/Eng/Tests`. Pfade mit
+            gemeinsamem Präfix teilen sich einen Elternknoten — die Eltern werden erschlossen, man
+            schreibt sie nicht.
+          es: >
+            Un `n=` por hoja, separado por barra: `Launch/Eng/Tests`. Los caminos que comparten un
+            prefijo comparten un padre — los padres se infieren, no se escriben.
+          fr: >
+            Un `n=` par feuille, séparé par une barre : `Launch/Eng/Tests`. Les chemins qui
+            partagent un préfixe partagent un parent — les parents sont déduits, on ne les écrit
+            pas.
+          id: >
+            Satu `n=` tiap daun, dipisah garis miring: `Launch/Eng/Tests`. Jalur yang berbagi awalan
+            berbagi induk — induk disimpulkan, tidak ditulis.
+          it: >
+            Un `n=` per foglia, separato da una barra: `Launch/Eng/Tests`. I percorsi che
+            condividono un prefisso condividono un genitore — i genitori si inferiscono, non si
+            scrivono.
+          ja: >
+            葉ごとに `n=` を一つ、スラッシュ区切りで書く: `Launch/Eng/Tests`。接頭辞を共有する経路は親を共有する。親は推論され、書かない。
+          ko: >
+            잎마다 `n=` 하나, 슬래시로 나눈다: `Launch/Eng/Tests`. 앞부분을 공유하는 경로는 부모를 공유한다. 부모는 추론되며 쓰지 않는다.
+          pl: >
+            Jedno `n=` na liść, rozdzielone ukośnikiem: `Launch/Eng/Tests`. Ścieżki ze wspólnym
+            przedrostkiem dzielą rodzica — rodzice są wnioskowani, nie zapisuje się ich.
+          pt-br: >
+            Um `n=` por folha, separado por barra: `Launch/Eng/Tests`. Caminhos que compartilham um
+            prefixo compartilham um pai — os pais são inferidos, não se escrevem.
+          pt-pt: >
+            Um `n=` por folha, separado por barra: `Launch/Eng/Tests`. Percursos que partilham um
+            prefixo partilham um pai — os pais são inferidos, não se escrevem.
+          ro: >
+            Un `n=` pe frunză, separat prin bară: `Launch/Eng/Tests`. Căile care împart un prefix
+            împart un părinte — părinții sunt deduși, nu se scriu.
+          ru: >
+            Одно `n=` на лист, через косую черту: `Launch/Eng/Tests`. Пути с общим префиксом делят
+            родителя — родители выводятся, их не записывают.
+          th: >
+            หนึ่ง `n=` ต่อใบ แยกด้วยทับ: `Launch/Eng/Tests`. เส้นทางที่ส่วนนำร่วมกันใช้พ่อแม่ร่วมกัน
+            — พ่อแม่ถูกอนุมาน ไม่ต้องเขียน
+          tr: >
+            Yaprak başına bir `n=`, eğik çizgiyle ayrılır: `Launch/Eng/Tests`. Öneki paylaşan yollar
+            bir ebeveyni paylaşır — ebeveynler çıkarılır, yazılmaz.
+          uk: >
+            Одне `n=` на листок, через скісну риску: `Launch/Eng/Tests`. Шляхи зі спільним префіксом
+            ділять батька — батьків виводять, їх не записують.
+          vi: >
+            Một `n=` cho mỗi lá, tách bằng gạch chéo: `Launch/Eng/Tests`. Đường đi chung tiền tố thì
+            chung cha — cha được suy ra, không viết.
         confidence: 9
         reference:
           - docs/5-architecture/02-mindmap/en.md
@@ -21,16 +107,100 @@ data:
   - name:
       en: Style
       cn: 形态
+      cs: "Tvar"
+      de: "Form"
+      es: "Forma"
+      fr: "Forme"
+      id: "Bentuk"
+      it: "Forma"
+      ja: "形"
+      ko: "형태"
+      pl: "Kształt"
+      pt-br: "Forma"
+      pt-pt: "Forma"
+      ro: "Formă"
+      ru: "Форма"
+      th: "รูปทรง"
+      tr: "Biçim"
+      uk: "Форма"
+      vi: "Hình dạng"
     qa:
       - id: style-vs-theme
         question:
           en: "What is the difference between `style=` and `t=`?"
           cn: "`style=` 和 `t=` 有什么区别?"
+          cs: "Jaký je rozdíl mezi `style=` a `t=`?"
+          de: "Was ist der Unterschied zwischen `style=` und `t=`?"
+          es: "¿Qué diferencia hay entre `style=` y `t=`?"
+          fr: "Quelle est la différence entre `style=` et `t=` ?"
+          id: "Apa beda `style=` dan `t=`?"
+          it: "Qual è la differenza tra `style=` e `t=`?"
+          ja: "`style=` と `t=` の違いは?"
+          ko: "`style=` 과 `t=` 의 차이는?"
+          pl: "Czym różni się `style=` od `t=`?"
+          pt-br: "Qual a diferença entre `style=` e `t=`?"
+          pt-pt: "Em que difere `style=` de `t=`?"
+          ro: "Care este diferența dintre `style=` și `t=`?"
+          ru: "Чем отличаются `style=` и `t=`?"
+          th: "`style=` กับ `t=` ต่างกันอย่างไร?"
+          tr: "`style=` ile `t=` arasındaki fark nedir?"
+          uk: "Чим відрізняються `style=` і `t=`?"
+          vi: "`style=` và `t=` khác nhau thế nào?"
         answer:
           en: >
             `style=` picks the shape — organic, tree, radial or bubble. `t=` picks the colours. Setting `t=` never changes the layout.
           cn: >
             `style=` 定形态 —— organic、tree、radial、bubble;`t=` 定颜色。改 `t=` 不会动布局。
+          cs: >
+            `style=` volí tvar — organic, tree, radial nebo bubble. `t=` volí barvy. Nastavení `t=`
+            nikdy nemění rozložení.
+          de: >
+            `style=` wählt die Form — organic, tree, radial oder bubble. `t=` wählt die Farben. `t=`
+            zu setzen ändert nie das Layout.
+          es: >
+            `style=` elige la forma — organic, tree, radial o bubble. `t=` elige los colores. Fijar
+            `t=` no cambia nunca la disposición.
+          fr: >
+            `style=` choisit la forme — organic, tree, radial ou bubble. `t=` choisit les couleurs.
+            Régler `t=` ne change jamais la disposition.
+          id: >
+            `style=` memilih bentuk — organic, tree, radial atau bubble. `t=` memilih warna.
+            Mengatur `t=` tidak pernah mengubah tata letak.
+          it: >
+            `style=` sceglie la forma — organic, tree, radial o bubble. `t=` sceglie i colori.
+            Impostare `t=` non cambia mai la disposizione.
+          ja: >
+            `style=` は形を選ぶ — organic, tree, radial または bubble。`t=` は色を選ぶ。`t=` を変えても配置は変わらない。
+          ko: >
+            `style=` 은 형태를 고른다 — organic, tree, radial 또는 bubble. `t=` 은 색을 고른다. `t=` 을 바꿔도 배치는 바뀌지
+            않는다.
+          pl: >
+            `style=` wybiera kształt — organic, tree, radial lub bubble. `t=` wybiera kolory.
+            Ustawienie `t=` nigdy nie zmienia układu.
+          pt-br: >
+            `style=` escolhe a forma — organic, tree, radial ou bubble. `t=` escolhe as cores.
+            Definir `t=` nunca muda o arranjo.
+          pt-pt: >
+            `style=` escolhe a forma — organic, tree, radial ou bubble. `t=` escolhe as cores. Fixar
+            `t=` nunca altera a disposição.
+          ro: >
+            `style=` alege forma — organic, tree, radial sau bubble. `t=` alege culorile. Setarea
+            lui `t=` nu schimbă niciodată așezarea.
+          ru: >
+            `style=` выбирает форму — organic, tree, radial или bubble. `t=` выбирает цвета. Задание
+            `t=` никогда не меняет раскладку.
+          th: >
+            `style=` เลือกรูป — organic, tree, radial หรือ bubble. `t=` เลือกสี. การตั้ง `t=`
+            ไม่เปลี่ยนผัง
+          tr: >
+            `style=` biçimi seçer — organic, tree, radial ya da bubble. `t=` renkleri seçer. `t=`
+            ayarı yerleşimi hiç değiştirmez.
+          uk: >
+            `style=` обирає форму — organic, tree, radial чи bubble. `t=` обирає кольори. Задання
+            `t=` ніколи не змінює розклад.
+          vi: >
+            `style=` chọn hình — organic, tree, radial hoặc bubble. `t=` chọn màu. Đặt `t=` không
+            bao giờ đổi bố cục.
         confidence: 9
         reference:
           - docs/5-architecture/02-mindmap/en.md

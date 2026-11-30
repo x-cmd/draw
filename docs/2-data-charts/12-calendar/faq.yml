@@ -4,16 +4,114 @@ data:
   - name:
       en: The calendar
       cn: 日历
+      cs: Kalendář
+      de: Der Kalender
+      es: El calendario
+      fr: Le calendrier
+      id: Kalender
+      it: Il calendario
+      ja: カレンダー
+      ko: 달력
+      pl: Kalendarz
+      pt-br: O calendário
+      pt-pt: O calendário
+      ro: Calendarul
+      ru: Календарь
+      th: ปฏิทิน
+      tr: Takvim
+      uk: Календар
+      vi: Lịch
     qa:
       - id: layouts
         question:
           en: "What shapes can it draw?"
           cn: "能画哪几种?"
+          cs: "Jaké podoby umí nakreslit?"
+          de: "Welche Formen kann es zeichnen?"
+          es: "¿Qué formas puede dibujar?"
+          fr: "Quelles formes sait-il dessiner ?"
+          id: "Bentuk apa saja yang bisa digambar?"
+          it: "Quali forme sa disegnare?"
+          ja: "どんな形が描けますか?"
+          ko: "어떤 형태를 그릴 수 있나요?"
+          pl: "Jakie kształty umie narysować?"
+          pt-br: "Quais formatos ele desenha?"
+          pt-pt: "Que formas consegue desenhar?"
+          ro: "Ce forme poate desena?"
+          ru: "Какие формы он умеет рисовать?"
+          th: "วาดได้กี่รูปแบบ?"
+          tr: "Hangi biçimleri çizebilir?"
+          uk: "Які форми він уміє малювати?"
+          vi: "Vẽ được những dạng nào?"
         answer:
           en: >
             Seven: month, week, year, two months, three months, a course timetable and a schedule
             board. The first five are "date × date" grids, the last two are "period × day"
             grids — the same machinery, different axes.
+          cs: >
+            Sedm: měsíc, týden, rok, dva měsíce, tři měsíce, rozvrh hodin a plánovací tabule.
+            Prvních pět jsou mřížky „datum × datum“, poslední dvě jsou mřížky „hodina × den“ —
+            stejný mechanismus, jiné osy.
+          de: >
+            Sieben: Monat, Woche, Jahr, zwei Monate, drei Monate, ein Stundenplan und ein
+            Planungsboard. Die ersten fünf sind Gitter „Datum × Datum“, die letzten zwei Gitter
+            „Zeitfenster × Tag“ — dieselbe Mechanik, andere Achsen.
+          es: >
+            Siete: mes, semana, año, dos meses, tres meses, un horario de clases y un tablero de
+            planificación. Las cinco primeras son cuadrículas «fecha × fecha», las dos últimas
+            cuadrículas «franja × día»: el mismo mecanismo, otros ejes.
+          fr: >
+            Sept : mois, semaine, année, deux mois, trois mois, un emploi du temps et un tableau de
+            planning. Les cinq premières sont des grilles « date × date », les deux dernières des
+            grilles « créneau × jour » — la même mécanique, d'autres axes.
+          id: >
+            Tujuh: bulan, minggu, tahun, dua bulan, tiga bulan, jadwal kuliah, dan papan jadwal.
+            Lima yang pertama adalah kisi "tanggal × tanggal", dua yang terakhir kisi "jam × hari" —
+            mesin yang sama, sumbu yang berbeda.
+          it: >
+            Sette: mese, settimana, anno, due mesi, tre mesi, un orario delle lezioni e un tabellone
+            di pianificazione. Le prime cinque sono griglie «data × data», le ultime due griglie
+            «fascia × giorno»: la stessa meccanica, assi diversi.
+          ja: >
+            七つです。月、週、年、二か月、三か月、時間割、予定表。前の五つは「日付 × 日付」の格子、後ろの二つは「時限 × 曜日」の格子です。仕組みは同じで、軸が違います。
+          ko: >
+            일곱입니다. 월, 주, 연, 두 달, 세 달, 수업 시간표, 일정판. 앞의 다섯은 「날짜 × 날짜」 격자이고, 뒤의 둘은 「교시 × 요일」 격자입니다. 같은
+            기계, 다른 축입니다.
+          pl: >
+            Siedem: miesiąc, tydzień, rok, dwa miesiące, trzy miesiące, plan zajęć i tablica
+            harmonogramu. Pierwsze pięć to siatki „data × data”, ostatnie dwie to siatki „godzina ×
+            dzień” — ten sam mechanizm, inne osie.
+          pt-br: >
+            Sete: mês, semana, ano, dois meses, três meses, um horário de aulas e um quadro de
+            cronograma. Os cinco primeiros são grades "data × data", os dois últimos grades "período
+            × dia" — o mesmo mecanismo, eixos diferentes.
+          pt-pt: >
+            Sete: mês, semana, ano, dois meses, três meses, um horário de aulas e um quadro de
+            planeamento. As cinco primeiras são grelhas "data × data", as duas últimas grelhas
+            "tempo × dia" — o mesmo mecanismo, eixos diferentes.
+          ro: >
+            Șapte: lună, săptămână, an, două luni, trei luni, un orar de cursuri și un tablou de
+            planificare. Primele cinci sunt grile „dată × dată”, ultimele două grile „interval × zi”
+            — aceeași mecanică, alte axe.
+          ru: >
+            Семь: месяц, неделя, год, два месяца, три месяца, расписание занятий и доска плана.
+            Первые пять — сетки «дата × дата», последние две — сетки «пара × день». Та же механика,
+            другие оси.
+          th: >
+            เจ็ดแบบ: เดือน สัปดาห์ ปี สองเดือน สามเดือน ตารางเรียน และกระดานแผน ห้าแบบแรกเป็นตาราง
+            "วันที่ × วันที่" สองแบบหลังเป็นตาราง "คาบ × วัน" กลไกเดียวกัน แกนต่างกัน
+          tr: >
+            Yedi: ay, hafta, yıl, iki ay, üç ay, bir ders programı ve bir plan panosu. İlk beşi
+            "tarih × tarih" ızgarasıdır, son ikisi "dilim × gün" ızgarasıdır. Aynı düzenek, başka
+            eksenler.
+          uk: >
+            Сім: місяць, тиждень, рік, два місяці, три місяці, розклад занять і дошка плану. Перші
+            п'ять — сітки «дата × дата», останні дві — сітки «пара × день». Та сама механіка, інші
+            осі.
+          vi: >
+            Bảy dạng: tháng, tuần, năm, hai tháng, ba tháng, thời khóa biểu và bảng kế hoạch. Năm
+            dạng đầu là lưới "ngày × ngày", hai dạng sau là lưới "tiết × ngày" — cùng một bộ máy,
+            khác trục.
         confidence: 9
         reference:
           - docs/2-data-charts/12-calendar/en.md
@@ -22,12 +120,103 @@ data:
         question:
           en: "How do holidays and events get in?"
           cn: "节假日和事件怎么进去?"
+          cs: "Jak se dovnitř dostanou svátky a události?"
+          de: "Wie kommen Feiertage und Ereignisse hinein?"
+          es: "¿Cómo entran los festivos y los eventos?"
+          fr: "Comment les jours fériés et les événements entrent-ils ?"
+          id: "Hari libur dan acara masuk lewat mana?"
+          it: "Come entrano festività ed eventi?"
+          ja: "祝日と予定はどう入れますか?"
+          ko: "공휴일과 일정은 어떻게 넣나요?"
+          pl: "Jak wchodzą święta i zdarzenia?"
+          pt-br: "Como feriados e eventos entram?"
+          pt-pt: "Como é que feriados e eventos entram?"
+          ro: "Cum intră sărbătorile și evenimentele?"
+          ru: "Как внутрь попадают праздники и события?"
+          th: "วันหยุดและรายการเข้าไปได้อย่างไร?"
+          tr: "Tatiller ve olaylar içeri nasıl girer?"
+          uk: "Як усередину потрапляють свята й події?"
+          vi: "Ngày lễ và sự kiện vào bằng cách nào?"
         answer:
           en: >
             Through the URL, like the diagram kinds. `ev=` carries one event
             (`date;kind;label[;time]`), `day=` marks a day as a workday, a rest day
             or a holiday, `note=` pins a note to a day or a month. Change the link,
             change the calendar.
+          cs: >
+            Přes URL, stejně jako druhy diagramů. `ev=` nese jednu událost
+            (`date;kind;label[;time]`), `day=` označí den jako pracovní, volný nebo svátek,
+            `note=` připne poznámku ke dni nebo k měsíci. Změníte odkaz, změníte kalendář.
+          de: >
+            Über die URL, wie die Diagrammarten. `ev=` trägt ein Ereignis
+            (`date;kind;label[;time]`), `day=` markiert einen Tag als Arbeitstag, Ruhetag
+            oder Feiertag, `note=` heftet eine Notiz an einen Tag oder einen Monat. Den Link ändern,
+            den Kalender ändern.
+          es: >
+            Por la URL, igual que los tipos de diagrama. `ev=` lleva un evento
+            (`date;kind;label[;time]`), `day=` marca un día como laborable, de descanso o
+            festivo, `note=` fija una nota a un día o a un mes. Cambia el enlace, cambia el
+            calendario.
+          fr: >
+            Par l'URL, comme les types de diagramme. `ev=` porte un événement
+            (`date;kind;label[;time]`), `day=` marque un jour comme ouvré, chômé ou férié,
+            `note=` épingle une note sur un jour ou un mois. On change le lien, on change le
+            calendrier.
+          id: >
+            Lewat URL, sama seperti jenis diagram. `ev=` membawa satu acara
+            (`date;kind;label[;time]`), `day=` menandai hari sebagai hari kerja, hari istirahat,
+            atau hari libur, `note=` menempelkan catatan pada satu hari atau satu bulan. Ubah
+            tautan, berubah pula kalendernya.
+          it: >
+            Attraverso l'URL, come i tipi di diagramma. `ev=` porta un evento
+            (`date;kind;label[;time]`), `day=` segna un giorno come lavorativo, di riposo o
+            festivo, `note=` fissa una nota a un giorno o a un mese. Cambia il link, cambia il
+            calendario.
+          ja: >
+            図種と同じく URL からです。`ev=` が予定を一つ持ちます（`date;kind;label[;time]`）。`day=` はその日を出勤日、休み、祝日のどれかにします。`note=`
+            は日または月に注記を留めます。リンクを変えれば、カレンダーが変わります。
+          ko: >
+            그림 종류와 같이 URL 로 들어갑니다. `ev=` 가 일정 하나를 담습니다 (`date;kind;label[;time]`). `day=` 는 그 날을 근무일, 휴일, 공휴일
+            중 하나로 표시합니다. `note=` 는 하루 또는 한 달에 메모를 붙입니다. 링크를 바꾸면 달력이 바뀝니다.
+          pl: >
+            Przez URL, tak jak rodzaje diagramów. `ev=` niesie jedno zdarzenie
+            (`date;kind;label[;time]`), `day=` oznacza dzień jako roboczy, wolny albo
+            święto, `note=` przypina uwagę do dnia albo miesiąca. Zmieniasz odnośnik, zmieniasz
+            kalendarz.
+          pt-br: >
+            Pela URL, como os tipos de diagrama. `ev=` carrega um evento
+            (`date;kind;label[;time]`), `day=` marca um dia como dia útil, de folga ou feriado,
+            `note=` prende uma nota a um dia ou a um mês. Muda o link, muda o calendário.
+          pt-pt: >
+            Pelo URL, como os tipos de diagrama. `ev=` transporta um evento
+            (`date;kind;label[;time]`), `day=` marca um dia como dia útil, de descanso ou
+            feriado, `note=` prende uma nota a um dia ou a um mês. Muda-se a ligação, muda-se o
+            calendário.
+          ro: >
+            Prin URL, ca tipurile de diagramă. `ev=` poartă un eveniment
+            (`date;kind;label[;time]`), `day=` marchează o zi ca zi de lucru, de odihnă sau
+            sărbătoare, `note=` prinde o notă de o zi sau de o lună. Schimbi legătura, schimbi
+            calendarul.
+          ru: >
+            Через URL, как и виды диаграмм. `ev=` несёт одно событие (`date;kind;label[;time]`),
+            `day=` помечает день как рабочий, выходной или праздник, `note=` крепит заметку к дню
+            или к месяцу. Меняете ссылку — меняете календарь.
+          th: >
+            ผ่าน URL เหมือนชนิดของแผนภูมิ `ev=` ถือหนึ่งรายการ (`date;kind;label[;time]`) `day=`
+            ทำเครื่องหมายวันนั้นว่าเป็นวันทำงาน วันหยุด หรือวันนักขัตฤกษ์ `note=`
+            ปักโน้ตไว้ที่วันหรือเดือน เปลี่ยนลิงก์ ก็เปลี่ยนปฏิทิน
+          tr: >
+            URL üzerinden, diyagram türleri gibi. `ev=` bir olay taşır (`date;kind;label[;time]`),
+            `day=` bir günü iş günü, dinlenme günü ya da tatil diye işaretler, `note=` bir güne ya
+            da bir aya not iliştirir. Bağlantıyı değiştir, takvim değişsin.
+          uk: >
+            Через URL, як і види діаграм. `ev=` несе одну подію (`date;kind;label[;time]`), `day=`
+            позначає день як робочий, вихідний або свято, `note=` чіпляє примітку до дня чи до
+            місяця. Міняєте посилання — міняєте календар.
+          vi: >
+            Qua URL, giống các loại biểu đồ. `ev=` mang một sự kiện (`date;kind;label[;time]`), `day=`
+            đánh dấu một ngày là ngày làm, ngày nghỉ hoặc ngày lễ, `note=` ghim ghi chú vào một ngày
+            hoặc một tháng. Đổi liên kết là đổi lịch.
         confidence: 9
         reference:
           - docs/2-data-charts/12-calendar/en.md
@@ -36,11 +225,91 @@ data:
         question:
           en: "Why do the two- and three-month views only show dots?"
           cn: "双月历、三月历为什么只有小圆点?"
+          cs: "Proč pohled na dva a tři měsíce ukazuje jen tečky?"
+          de: "Warum zeigen die Zwei- und Dreimonatsansicht nur Punkte?"
+          es: "¿Por qué las vistas de dos y tres meses solo muestran puntos?"
+          fr: "Pourquoi les vues sur deux et trois mois ne montrent-elles que des points ?"
+          id: "Mengapa tampilan dua bulan dan tiga bulan hanya berupa titik?"
+          it: "Perché le viste di due e tre mesi mostrano solo punti?"
+          ja: "二か月と三か月の表示は、なぜ点だけですか?"
+          ko: "두 달·세 달 보기는 왜 점만 나오나요?"
+          pl: "Dlaczego widok dwóch i trzech miesięcy pokazuje tylko kropki?"
+          pt-br: "Por que as visões de dois e três meses só mostram pontos?"
+          pt-pt: "Porque é que as vistas de dois e três meses só mostram pontos?"
+          ro: "De ce vederile de două și trei luni arată doar puncte?"
+          ru: "Почему виды на два и три месяца показывают только точки?"
+          th: "ทำไมมุมมองสองเดือนและสามเดือนถึงมีแต่จุด?"
+          tr: "İki ve üç aylık görünüm neden yalnız nokta gösterir?"
+          uk: "Чому вигляди на два й три місяці показують лише крапки?"
+          vi: "Vì sao khung hai tháng và ba tháng chỉ có chấm?"
         answer:
           en: >
             Because a cell in those views is about fifty pixels wide — a name would
             not fit and would spill into the neighbouring cell. The dots say which
             days have something; the names live in the week view and in the notes.
+          cs: >
+            Protože buňka v těchto pohledech má na šířku asi padesát pixelů — název by se nevešel a
+            přetekl by do sousední buňky. Tečky říkají, které dny něco mají; názvy žijí v týdenním
+            pohledu a v poznámkách.
+          de: >
+            Weil eine Zelle in diesen Ansichten etwa fünfzig Pixel breit ist — ein Name passt nicht
+            hinein und läuft in die Nachbarzelle. Die Punkte sagen, welche Tage etwas haben; die
+            Namen leben in der Wochenansicht und in den Notizen.
+          es: >
+            Porque una celda en esas vistas mide unos cincuenta píxeles de ancho: un nombre no
+            cabría y se saldría a la celda vecina. Los puntos dicen qué días tienen algo; los
+            nombres viven en la vista semanal y en las notas.
+          fr: >
+            Parce qu'une cellule dans ces vues fait environ cinquante pixels de large — un nom ne
+            tiendrait pas et déborderait dans la cellule voisine. Les points disent quels jours ont
+            quelque chose ; les noms vivent dans la vue de la semaine et dans les notes.
+          id: >
+            Karena satu sel pada tampilan itu lebarnya sekitar lima puluh piksel — nama tidak muat
+            dan akan tumpah ke sel sebelah. Titik memberitahu hari mana yang ada isinya; nama
+            tinggal di tampilan minggu dan di catatan.
+          it: >
+            Perché una cella in quelle viste è larga circa cinquanta pixel: un nome non ci starebbe
+            e finirebbe nella cella vicina. I punti dicono quali giorni hanno qualcosa; i nomi
+            stanno nella vista della settimana e nelle note.
+          ja: >
+            それらの表示では、一マスの幅が五十ピクセルほどしかないからです。名前は収まらず、隣のマスにはみ出します。点は、何かがある日を示します。名前は週表示と注記にあります。
+          ko: >
+            그 보기에서 한 칸의 너비가 오십 픽셀쯤이기 때문입니다. 이름은 들어가지 않고 옆 칸으로 넘칩니다. 점은 무언가 있는 날을 알리고, 이름은 주간 보기와 메모에
+            있습니다.
+          pl: >
+            Bo komórka w tych widokach ma około pięćdziesięciu pikseli szerokości — nazwa by się nie
+            zmieściła i wylałaby się do sąsiedniej komórki. Kropki mówią, które dni coś mają; nazwy
+            żyją w widoku tygodnia i w uwagach.
+          pt-br: >
+            Porque uma célula nessas visões tem uns cinquenta pixels de largura — um nome não
+            caberia e vazaria para a célula vizinha. Os pontos dizem quais dias têm algo; os nomes
+            ficam na visão da semana e nas notas.
+          pt-pt: >
+            Porque uma célula nessas vistas tem cerca de cinquenta píxeis de largura — um nome não
+            caberia e transbordaria para a célula vizinha. Os pontos dizem que dias têm alguma
+            coisa; os nomes ficam na vista da semana e nas notas.
+          ro: >
+            Pentru că o celulă în acele vederi este lată de vreo cincizeci de pixeli — un nume nu ar
+            încăpea și s-ar vărsa în celula vecină. Punctele spun care zile au ceva; numele trăiesc
+            în vederea de săptămână și în note.
+          ru: >
+            Потому что ячейка в этих видах шириной около пятидесяти пикселей — имя не влезло бы и
+            вылилось бы в соседнюю ячейку. Точки говорят, у каких дней что-то есть; имена живут в
+            виде недели и в заметках.
+          th: >
+            เพราะช่องในมุมมองเหล่านั้นกว้างราวห้าสิบพิกเซล ชื่อใส่ไม่ลงและจะล้นไปช่องข้างๆ
+            จุดบอกว่าวันไหนมีอะไร ชื่ออยู่ที่มุมมองรายสัปดาห์และในโน้ต
+          tr: >
+            Çünkü bu görünümlerde bir hücre yaklaşık elli piksel genişliğindedir. Bir ad sığmaz ve
+            komşu hücreye taşardı. Noktalar hangi günlerde bir şey olduğunu söyler; adlar hafta
+            görünümünde ve notlarda durur.
+          uk: >
+            Бо комірка в цих виглядах завширшки близько п'ятдесяти пікселів — назва не вмістилася б
+            і вилилася б у сусідню комірку. Крапки кажуть, у яких днів щось є; назви живуть у
+            вигляді тижня й у примітках.
+          vi: >
+            Vì một ô ở những khung đó rộng khoảng năm mươi pixel — tên không vừa và sẽ tràn sang ô
+            bên cạnh. Chấm cho biết ngày nào có việc; tên nằm ở khung tuần và trong ghi chú.
         confidence: 8
         reference:
           - docs/2-data-charts/12-calendar/en.md

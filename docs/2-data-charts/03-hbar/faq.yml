@@ -4,16 +4,74 @@ data:
   - name:
       en: hbar chart
       cn: 条形图
+      cs: pruhový graf
+      de: Balkendiagramm
+      es: gráfico de barras horizontales
+      fr: diagramme à barres horizontales
+      id: diagram batang mendatar
+      it: grafico a barre orizzontali
+      ja: 横棒グラフ
+      ko: 가로 막대 차트
+      pl: wykres słupkowy
+      pt-br: gráfico de barras horizontais
+      pt-pt: gráfico de barras horizontais
+      ro: diagramă cu bare orizontale
+      ru: линейчатая диаграмма
+      th: แผนภูมิแท่งแนวนอน
+      tr: yatay çubuk grafik
+      uk: лінійчата діаграма
+      vi: biểu đồ thanh ngang
     qa:
       - id: hbar-vs-bar
         question:
           en: "When should I use hbar instead of bar?"
           cn: "什么时候用 hbar 而不是 bar?"
+          cs: "Kdy mám použít hbar místo bar?"
+          de: "Wann soll ich hbar statt bar nehmen?"
+          es: "¿Cuándo debo usar hbar en vez de bar?"
+          fr: "Quand utiliser hbar plutôt que bar ?"
+          id: "Kapan sebaiknya memakai hbar, bukan bar?"
+          it: "Quando conviene usare hbar invece di bar?"
+          ja: "bar ではなく hbar を使うのはいつですか?"
+          ko: "bar 대신 hbar 는 언제 쓰나요?"
+          pl: "Kiedy użyć hbar zamiast bar?"
+          pt-br: "Quando devo usar hbar em vez de bar?"
+          pt-pt: "Quando devo usar hbar em vez de bar?"
+          ro: "Când să folosesc hbar în loc de bar?"
+          ru: "Когда брать hbar, а не bar?"
+          th: "เมื่อใดควรใช้ hbar แทน bar?"
+          tr: "bar yerine hbar ne zaman kullanmalıyım?"
+          uk: "Коли брати hbar, а не bar?"
+          vi: "Khi nào nên dùng hbar thay cho bar?"
         answer:
           en: >
             bar is for time series (the X axis reads left to right like time); hbar is for category comparison, especially when the labels are long text.
           cn: >
             bar 适合时间序列(X 轴从左到右读起来像时间);hbar 适合类别对比,尤其是标签很长的时候。
+          cs: "bar je pro časové řady (osa X se čte zleva doprava jako čas); hbar je pro srovnání kategorií, zvlášť když jsou popisky dlouhý text."
+          de: >
+            bar ist für Zeitreihen (die X-Achse liest sich von links nach rechts wie die Zeit); hbar ist für den Kategorienvergleich, vor allem wenn die Beschriftungen langer Text sind.
+          es: >
+            bar es para series temporales (el eje X se lee de izquierda a derecha como el tiempo); hbar es para comparar categorías, sobre todo cuando las etiquetas son texto largo.
+          fr: >
+            bar sert aux séries temporelles (l'axe X se lit de gauche à droite comme le temps) ; hbar sert à comparer des catégories, surtout quand les étiquettes sont un long texte.
+          id: "bar untuk deret waktu (sumbu X dibaca kiri ke kanan seperti waktu); hbar untuk perbandingan kategori, terutama saat labelnya teks panjang."
+          it: >
+            bar è per le serie temporali (l'asse X si legge da sinistra a destra come il tempo); hbar è per il confronto di categorie, soprattutto quando le etichette sono testo lungo.
+          ja: "bar は時系列向きです（X 軸を左から右へ時間のように読みます）。hbar は分類の比較向きで、ラベルが長い文字のときに特に向きます。"
+          ko: "bar 는 시계열용입니다 (X축을 왼쪽에서 오른쪽으로 시간처럼 읽습니다). hbar 는 분류 비교용이며, 라벨이 긴 글자일 때 특히 맞습니다."
+          pl: "bar jest do szeregów czasowych (oś X czyta się od lewej do prawej jak czas); hbar jest do porównania kategorii, zwłaszcza gdy etykiety to długi tekst."
+          pt-br: >
+            bar serve para série temporal (o eixo X se lê da esquerda para a direita como o tempo); hbar serve para comparar categorias, sobretudo quando os rótulos são texto longo.
+          pt-pt: >
+            bar serve para série temporal (o eixo X lê-se da esquerda para a direita como o tempo); hbar serve para comparar categorias, sobretudo quando as etiquetas são texto longo.
+          ro: >
+            bar este pentru serii de timp (axa X se citește de la stânga la dreapta ca timpul); hbar este pentru compararea categoriilor, mai ales când etichetele sunt text lung.
+          ru: "bar для временных рядов (ось X читается слева направо, как время); hbar для сравнения категорий, особенно когда подписи — длинный текст."
+          th: "bar ใช้กับอนุกรมเวลา (แกน X อ่านจากซ้ายไปขวาเหมือนเวลา) hbar ใช้เปรียบเทียบหมวด โดยเฉพาะเมื่อป้ายเป็นข้อความยาว"
+          tr: "bar zaman serisi içindir (X ekseni soldan sağa zaman gibi okunur); hbar kategori karşılaştırması içindir, etiketler uzun metinse özellikle."
+          uk: "bar для часових рядів (вісь X читається зліва направо, як час); hbar для порівняння категорій, особливо коли підписи — довгий текст."
+          vi: "bar dùng cho chuỗi thời gian (trục X đọc từ trái sang phải như thời gian); hbar dùng để so hạng mục, nhất là khi nhãn là chữ dài."
         confidence: 9
         reference:
           - docs/2-data-charts/03-hbar/en.md
@@ -22,11 +80,45 @@ data:
         question:
           en: "What is the butterfly style?"
           cn: "蝴蝶图是什么?"
+          cs: "Co je styl motýl?"
+          de: "Was ist der Schmetterlingsstil?"
+          es: "¿Qué es el estilo mariposa?"
+          fr: "Qu'est-ce que le style papillon ?"
+          id: "Apa itu gaya kupu-kupu?"
+          it: "Che cos'è lo stile farfalla?"
+          ja: "バタフライのスタイルとは何ですか?"
+          ko: "나비 스타일이란 무엇인가요?"
+          pl: "Czym jest styl motyla?"
+          pt-br: "O que é o estilo borboleta?"
+          pt-pt: "O que é o estilo borboleta?"
+          ro: "Ce este stilul fluture?"
+          ru: "Что такое стиль «бабочка»?"
+          th: "สไตล์ผีเสื้อคืออะไร?"
+          tr: "Kelebek biçemi nedir?"
+          uk: "Що таке стиль «метелик»?"
+          vi: "Kiểu cánh bướm là gì?"
         answer:
           en: >
             t=xcmd-issue draws two series back to back from the same baseline, so you can compare open against closed for each category.
           cn: >
             t=xcmd-issue 把两条 series 从同一条基线往两侧画,于是每个类别的 open 和 closed 可以直接对比。
+          cs: "t=xcmd-issue kreslí dvě řady zády k sobě od stejné základny, takže u každé kategorie srovnáte open proti closed."
+          de: "t=xcmd-issue zeichnet zwei Reihen Rücken an Rücken von derselben Grundlinie, sodass Sie je Kategorie open gegen closed vergleichen."
+          es: "t=xcmd-issue dibuja dos series espalda con espalda desde la misma base, así compara open contra closed en cada categoría."
+          fr: "t=xcmd-issue trace deux séries dos à dos depuis la même base, pour comparer open et closed dans chaque catégorie."
+          id: "t=xcmd-issue menggambar dua seri punggung memunggung dari garis dasar yang sama, jadi open bisa dibandingkan dengan closed pada tiap kategori."
+          it: "t=xcmd-issue disegna due serie schiena contro schiena dalla stessa base, così confrontate open con closed per ogni categoria."
+          ja: "t=xcmd-issue は二つの系列を同じ基線から背中合わせに描くので、各分類の open と closed を直接比べられます。"
+          ko: "t=xcmd-issue 는 두 시리즈를 같은 기준선에서 등지게 그리므로, 분류마다 open 과 closed 를 바로 비교합니다."
+          pl: "t=xcmd-issue rysuje dwie serie plecami do siebie od tej samej podstawy, więc w każdej kategorii porównacie open z closed."
+          pt-br: "t=xcmd-issue desenha duas séries costas com costas a partir da mesma base, para comparar open com closed em cada categoria."
+          pt-pt: "t=xcmd-issue desenha duas séries costas com costas a partir da mesma base, para comparar open com closed em cada categoria."
+          ro: "t=xcmd-issue desenează două serii spate în spate din aceeași bază, ca să comparați open cu closed la fiecare categorie."
+          ru: "t=xcmd-issue рисует два ряда спина к спине от одной базы, так что по каждой категории можно сравнить open и closed."
+          th: "t=xcmd-issue วาดสองชุดออกจากเส้นฐานเดียวกันคนละทาง จึงเทียบ open กับ closed ของแต่ละหมวดได้"
+          tr: "t=xcmd-issue iki seriyi aynı taban çizgisinden sırt sırta çizer, böylece her kategoride open ile closed karşılaştırılır."
+          uk: "t=xcmd-issue малює два ряди спина до спини від однієї бази, тож у кожній категорії можна порівняти open і closed."
+          vi: "t=xcmd-issue vẽ hai chuỗi lưng đối lưng từ cùng một đường gốc, nên so được open với closed ở từng hạng mục."
         confidence: 9
         reference:
           - docs/2-data-charts/03-hbar/en.md
