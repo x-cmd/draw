@@ -339,13 +339,21 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
 export function applyGraphLabelGap(option: Obj): void {
   const series = Array.isArray(option.series) ? option.series : isObj(option.series) ? [option.series] : [];
   for (const s of series) {
-    if (!isObj(s) || s.type !== 'graph') continue;
+    // 关系图(graph)与树(tree)一个毛病:标签压在节点圆点上 ✗
+    if (!isObj(s) || (s.type !== 'graph' && s.type !== 'tree')) continue;
     const label = isObj(s.label) ? s.label : undefined;
     if (!label || label.show === false) continue;
     if (label.distance !== undefined) continue;         // 用户写了 ⇒ 不动
     const pos = typeof label.position === 'string' ? label.position : 'left';
     if (pos !== 'left' && pos !== 'right' && pos !== 'top' && pos !== 'bottom') continue;
     s.label = { ...label, distance: 8 };
+    // 树的叶子另有一份标签(leaves.label)⇒ 同样给间距
+    if (s.type === 'tree' && isObj(s.leaves) && isObj(s.leaves.label) && s.leaves.label.distance === undefined) {
+      const lp = typeof s.leaves.label.position === 'string' ? s.leaves.label.position : 'left';
+      if (lp === 'left' || lp === 'right' || lp === 'top' || lp === 'bottom') {
+        s.leaves = { ...s.leaves, label: { ...s.leaves.label, distance: 8 } };
+      }
+    }
   }
 }
 
