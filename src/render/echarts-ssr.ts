@@ -321,7 +321,71 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
       }));
     }
   }
+  // 力导向图:起点得是**确定的**(见 applyForceStart)
+  applyForceStart(option, width, height);
+  // 关系图:名字离点远一点(echarts 的缺省是**压在点边上**的 ⇒ 大点的名字盖住点 ✗)
+  applyGraphLabelGap(option);
   return option as EChartsOption;
+}
+
+/**
+ * 关系图(graph)的标签:离点留一点空隙。
+ *
+ * echarts 的缺省是**贴着点的边缘**(还往里压了几像素)⇒
+ * 那个大的中心点(半径大)⇒ 它的名字有一半压在自己身上 ✗(#188)。
+ *
+ * ⇒ 缺省给 8px 的间距(用户自己写了 distance ⇒ 不动 ✓)。
+ */
+export function applyGraphLabelGap(option: Obj): void {
+  const series = Array.isArray(option.series) ? option.series : isObj(option.series) ? [option.series] : [];
+  for (const s of series) {
+    if (!isObj(s) || s.type !== 'graph') continue;
+    const label = isObj(s.label) ? s.label : undefined;
+    if (!label || label.show === false) continue;
+    if (label.distance !== undefined) continue;         // 用户写了 ⇒ 不动
+    const pos = typeof label.position === 'string' ? label.position : 'left';
+    if (pos !== 'left' && pos !== 'right' && pos !== 'top' && pos !== 'bottom') continue;
+    s.label = { ...label, distance: 8 };
+  }
+}
+
+/**
+ * 力导向图:起点得是**确定的**。
+ *
+ * echarts 给力导向图的初始位置是**随机**的(内部 Math.random ✗)
+ * ⇒ 同一条 URL 每次画出来都不一样 ⇒「URL 即图」这条命断了 ✗
+ * (缓存也白存:每次回源都是新的一版)
+ *
+ * ⇒ 给它一个确定的起点:节点按数据顺序摆一条**螺线**(黄金角)
+ *   —— 摊得开、不叠着,力导再从这儿松出来 ✓
+ *
+ * 用户自己写了坐标(x/y)或 force.initLayout ⇒ **不动** ✓
+ */
+export function applyForceStart(option: Obj, width: number, height: number): void {
+  const series = Array.isArray(option.series) ? option.series : isObj(option.series) ? [option.series] : [];
+  for (const s of series) {
+    if (!isObj(s) || s.type !== 'graph') continue;
+    const layout = s.layout;
+    const isForce = layout === 'force' || (isObj(layout) && layout.type === 'force');
+    if (!isForce) continue;
+    if (!Array.isArray(s.data) || s.data.length < 2) continue;
+    if (isObj(s.force) && s.force.initLayout !== undefined) continue;   // 用户定了起点 ⇒ 不动
+    const data = s.data as Obj[];
+    if (data.some((it) => isObj(it) && (typeof it.x === 'number' || typeof it.y === 'number'))) continue;
+    const cx = width / 2;
+    const cy = height / 2;
+    // 摊开的方向跟画布一个样(宽的画布摊成扁的椭圆 ⇒ 不会挤成一团 ✓)
+    const rx = width * 0.42;
+    const ry = height * 0.42;
+    const n = data.length;
+    data.forEach((it, i) => {
+      if (!isObj(it)) return;
+      const a = i * 2.399963229728653;         // 黄金角
+      const r = Math.sqrt((i + 0.5) / n);      // 半径按序号开方 ⇒ 均匀摊开
+      it.x = Math.round(cx + rx * r * Math.cos(a));
+      it.y = Math.round(cy + ry * r * Math.sin(a));
+    });
+  }
 }
 
 /**
