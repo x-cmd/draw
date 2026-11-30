@@ -4,16 +4,67 @@ data:
   - name:
       en: self-hosting
       cn: 自托管
+      cs: "vlastní hosting"
+      de: "Selbst-Hosting"
+      es: "autoalojamiento"
+      fr: "auto-hébergement"
+      id: "hosting sendiri"
+      it: "self-hosting"
+      ja: "セルフホスティング"
+      ko: "자체 호스팅"
+      pl: "hosting własny"
+      pt-br: "hospedagem própria"
+      pt-pt: "alojamento próprio"
+      ro: "găzduire proprie"
+      ru: "свой хостинг"
+      th: "โฮสต์เอง"
+      tr: "kendi sunucunda barındırma"
+      uk: "власний хостинг"
+      vi: "tự lưu trữ"
     qa:
       - id: which-one
         question:
           en: "Which deployment should I pick?"
           cn: "我该选哪种部署?"
+          cs: "Které nasazení mám zvolit?"
+          de: "Welches Deployment soll ich nehmen?"
+          es: "¿Qué despliegue elijo?"
+          fr: "Quel déploiement choisir ?"
+          id: "Deployment mana yang sebaiknya saya pilih?"
+          it: "Quale deployment scelgo?"
+          ja: "どのデプロイを選べばよいですか？"
+          ko: "어떤 배포를 고르면 되나요?"
+          pl: "Które wdrożenie wybrać?"
+          pt-br: "Qual deploy eu escolho?"
+          pt-pt: "Qual implementação devo escolher?"
+          ro: "Ce implementare aleg?"
+          ru: "Какой вариант развёртывания выбрать?"
+          th: "ควรเลือกการดีพลอยแบบไหน?"
+          tr: "Hangi dağıtımı seçmeliyim?"
+          uk: "Яке розгортання обрати?"
+          vi: "Nên chọn cách triển khai nào?"
         answer:
           en: >
             Cloudflare Workers is the recommended one and the free tier is enough; run the Node server locally if you want to own the process; use the npm library if you do not want a service at all.
           cn: >
             推荐 Cloudflare Workers,免费额度就够;想自己掌控进程就在本地跑 Node 服务器;完全不想有服务,那就用 npm 库。
+          cs: "Doporučené jsou Cloudflare Workers a stačí bezplatná úroveň; Node server spusťte lokálně, když chcete proces vlastnit; npm knihovnu použijte, když žádnou službu nechcete."
+          de: "Cloudflare Workers sind die Empfehlung, und die kostenlose Stufe reicht; den Node-Server lokal, wenn Sie den Prozess selbst besitzen wollen; die npm-Bibliothek, wenn Sie gar keinen Dienst wollen."
+          es: "Lo recomendado es Cloudflare Workers y el plan gratuito basta; ejecute el servidor Node en local si quiere ser dueño del proceso; use la biblioteca npm si no quiere ningún servicio."
+          fr: "Cloudflare Workers est le choix recommandé et l'offre gratuite suffit ; lancez le serveur Node en local si vous voulez posséder le processus ; prenez la bibliothèque npm si vous ne voulez aucun service."
+          id: "Cloudflare Workers adalah yang disarankan dan paket gratisnya cukup; jalankan server Node di mesin sendiri jika Anda ingin memegang prosesnya; pakai pustaka npm jika Anda tidak ingin layanan sama sekali."
+          it: "Cloudflare Workers è la scelta consigliata e il piano gratuito basta; esegui il server Node in locale se vuoi possedere il processo; usa la libreria npm se non vuoi alcun servizio."
+          ja: "推奨は Cloudflare Workers で、無料枠で足ります。プロセスを自分で持ちたいなら Node サーバをローカルで動かします。サービス自体が要らないなら npm ライブラリを使います。"
+          ko: "권장은 Cloudflare Workers이고 무료 한도면 충분합니다. 프로세스를 직접 쥐고 싶으면 Node 서버를 로컬에서 실행하세요. 서비스 자체가 필요 없으면 npm 라이브러리를 씁니다."
+          pl: "Zalecane są Cloudflare Workers i wystarczy darmowy poziom; serwer Node uruchom lokalnie, jeśli chcesz mieć proces u siebie; bibliotekę npm weź, gdy nie chcesz żadnej usługi."
+          pt-br: "O recomendado é o Cloudflare Workers, e o plano gratuito basta; rode o servidor Node na sua máquina se quiser ser dono do processo; use a biblioteca npm se não quiser serviço nenhum."
+          pt-pt: "O recomendado é o Cloudflare Workers, e o escalão gratuito chega; execute o servidor Node localmente se quiser ficar com o processo; use a biblioteca npm se não quiser serviço nenhum."
+          ro: "Recomandarea este Cloudflare Workers, iar nivelul gratuit ajunge; rulați serverul Node local dacă vreți să dețineți procesul; folosiți biblioteca npm dacă nu vreți niciun serviciu."
+          ru: "Рекомендуются Cloudflare Workers, бесплатного уровня хватает; Node-сервер запускайте локально, если хотите владеть процессом; библиотеку npm — если служба не нужна вовсе."
+          th: "แนะนำ Cloudflare Workers และระดับฟรีก็พอ ถ้าอยากถือโพรเซสเองให้รันเซิร์ฟเวอร์ Node ในเครื่อง ถ้าไม่ต้องการบริการเลยให้ใช้ไลบรารี npm"
+          tr: "Önerilen Cloudflare Workers'tır ve ücretsiz katman yeter; süreci kendiniz tutmak istiyorsanız Node sunucusunu yerelde çalıştırın; hiç hizmet istemiyorsanız npm kitaplığını kullanın."
+          uk: "Рекомендовано Cloudflare Workers, безплатного рівня досить; Node-сервер запускайте локально, якщо хочете володіти процесом; бібліотеку npm — якщо служба не потрібна зовсім."
+          vi: "Nên dùng Cloudflare Workers và mức miễn phí là đủ; chạy máy chủ Node tại chỗ nếu bạn muốn nắm tiến trình; dùng thư viện npm nếu không muốn dịch vụ nào."
         confidence: 9
         reference:
           - docs/1-overview/05-self-hosting/en.md
@@ -22,11 +73,45 @@ data:
         question:
           en: "How do I enable short links?"
           cn: "短链接怎么开?"
+          cs: "Jak zapnu krátké odkazy?"
+          de: "Wie schalte ich Kurzlinks ein?"
+          es: "¿Cómo activo los enlaces cortos?"
+          fr: "Comment activer les liens courts ?"
+          id: "Bagaimana cara mengaktifkan tautan pendek?"
+          it: "Come attivo i link brevi?"
+          ja: "短縮リンクはどう有効にしますか？"
+          ko: "짧은 링크는 어떻게 켜나요?"
+          pl: "Jak włączyć krótkie linki?"
+          pt-br: "Como eu ligo os links curtos?"
+          pt-pt: "Como ativo as ligações curtas?"
+          ro: "Cum activez linkurile scurte?"
+          ru: "Как включить короткие ссылки?"
+          th: "จะเปิดลิงก์สั้นได้อย่างไร?"
+          tr: "Kısa bağlantıları nasıl açarım?"
+          uk: "Як увімкнути короткі посилання?"
+          vi: "Bật liên kết ngắn bằng cách nào?"
         answer:
           en: >
             POST to /draw with the same params; the response returns a hash and an immutable URL you can share.
           cn: >
             用同样的参数 POST 到 /draw,返回里会给出 hash 和一个不可变的分享链接。
+          cs: "POST na /draw se stejnými parametry; odpověď vrátí hash a neměnnou URL, kterou lze sdílet."
+          de: "POST an /draw mit denselben Parametern; die Antwort liefert einen Hash und eine unveränderliche URL zum Teilen."
+          es: "Haga POST a /draw con los mismos parámetros; la respuesta devuelve un hash y una URL inmutable para compartir."
+          fr: "POST vers /draw avec les mêmes paramètres ; la réponse renvoie un hash et une URL immuable à partager."
+          id: "POST ke /draw dengan parameter yang sama; respons mengembalikan hash dan URL tetap yang bisa dibagikan."
+          it: "Fai POST su /draw con gli stessi parametri; la risposta restituisce un hash e un URL immutabile da condividere."
+          ja: "同じパラメータで /draw に POST します。応答にハッシュと、共有できる不変の URL が返ります。"
+          ko: "같은 파라미터로 /draw에 POST합니다. 응답에 해시와 공유할 수 있는 불변 URL이 돌아옵니다."
+          pl: "POST na /draw z tymi samymi parametrami; odpowiedź zwraca hash i niezmienny URL do udostępnienia."
+          pt-br: "Faça POST em /draw com os mesmos parâmetros; a resposta devolve um hash e uma URL imutável para compartilhar."
+          pt-pt: "Faça POST para /draw com os mesmos parâmetros; a resposta devolve um hash e um URL imutável para partilhar."
+          ro: "POST către /draw cu aceiași parametri; răspunsul întoarce un hash și un URL imuabil de partajat."
+          ru: "POST на /draw с теми же параметрами; в ответе будут хеш и неизменяемый URL, которым можно поделиться."
+          th: "POST ไปที่ /draw ด้วยพารามิเตอร์ชุดเดียวกัน การตอบกลับให้แฮชและ URL ที่เปลี่ยนไม่ได้สำหรับแชร์"
+          tr: "Aynı parametrelerle /draw adresine POST edin; yanıt bir hash ve paylaşılacak değişmez bir URL döndürür."
+          uk: "POST на /draw з тими самими параметрами; у відповіді будуть хеш і незмінний URL, яким можна поділитися."
+          vi: "POST tới /draw với cùng tham số; phản hồi trả về một hash và URL bất biến để chia sẻ."
         confidence: 9
         reference:
           - docs/1-overview/05-self-hosting/en.md
@@ -35,11 +120,45 @@ data:
         question:
           en: "Can I use draw without running any service?"
           cn: "能不起服务就用 draw 吗?"
+          cs: "Jde draw použít bez jakékoli služby?"
+          de: "Kann ich draw nutzen, ohne einen Dienst zu betreiben?"
+          es: "¿Puedo usar draw sin levantar ningún servicio?"
+          fr: "Puis-je utiliser draw sans faire tourner de service ?"
+          id: "Bisakah saya memakai draw tanpa menjalankan layanan apa pun?"
+          it: "Posso usare draw senza eseguire alcun servizio?"
+          ja: "サービスを立てずに draw を使えますか？"
+          ko: "서비스를 띄우지 않고 draw를 쓸 수 있나요?"
+          pl: "Czy da się używać draw bez uruchamiania jakiejkolwiek usługi?"
+          pt-br: "Dá para usar o draw sem subir serviço nenhum?"
+          pt-pt: "Posso usar o draw sem correr serviço nenhum?"
+          ro: "Pot folosi draw fără să pornesc vreun serviciu?"
+          ru: "Можно ли пользоваться draw, не поднимая никакой службы?"
+          th: "ใช้ draw โดยไม่ต้องรันบริการได้ไหม?"
+          tr: "Hiçbir hizmet çalıştırmadan draw kullanabilir miyim?"
+          uk: "Чи можна користуватися draw, не піднімаючи жодної служби?"
+          vi: "Dùng draw mà không chạy dịch vụ nào được không?"
         answer:
           en: >
             Yes: npm install @x-cmd/draw (or jsr:@x-cmd/draw) and call draw(params) — it renders synchronously in your own process.
           cn: >
             能:npm install @x-cmd/draw(或 jsr:@x-cmd/draw),然后调用 draw(params),在你自己的进程里同步渲染。
+          cs: "Ano: npm install @x-cmd/draw (nebo jsr:@x-cmd/draw) a zavolejte draw(params) — vykreslí synchronně ve vašem vlastním procesu."
+          de: "Ja: npm install @x-cmd/draw (oder jsr:@x-cmd/draw) und draw(params) aufrufen — es rendert synchron im eigenen Prozess."
+          es: "Sí: npm install @x-cmd/draw (o jsr:@x-cmd/draw) y llame a draw(params) — renderiza de forma síncrona en su propio proceso."
+          fr: "Oui : npm install @x-cmd/draw (ou jsr:@x-cmd/draw), puis appelez draw(params) — le rendu est synchrone dans votre propre processus."
+          id: "Ya: npm install @x-cmd/draw (atau jsr:@x-cmd/draw) lalu panggil draw(params) — render berjalan sinkron di proses Anda sendiri."
+          it: "Sì: npm install @x-cmd/draw (oppure jsr:@x-cmd/draw) e chiama draw(params) — il rendering è sincrono nel tuo processo."
+          ja: "はい。npm install @x-cmd/draw（または jsr:@x-cmd/draw）して draw(params) を呼びます。自分のプロセスの中で同期的に描きます。"
+          ko: "됩니다. npm install @x-cmd/draw(또는 jsr:@x-cmd/draw) 한 뒤 draw(params)를 호출하세요. 자기 프로세스 안에서 동기로 그립니다."
+          pl: "Tak: npm install @x-cmd/draw (albo jsr:@x-cmd/draw) i wywołaj draw(params) — rysuje synchronicznie we własnym procesie."
+          pt-br: "Dá: npm install @x-cmd/draw (ou jsr:@x-cmd/draw) e chame draw(params) — ele renderiza de forma síncrona no seu próprio processo."
+          pt-pt: "Sim: npm install @x-cmd/draw (ou jsr:@x-cmd/draw) e chame draw(params) — renderiza de forma síncrona no próprio processo."
+          ro: "Da: npm install @x-cmd/draw (sau jsr:@x-cmd/draw) și apelați draw(params) — randează sincron în propriul proces."
+          ru: "Да: npm install @x-cmd/draw (или jsr:@x-cmd/draw) и вызов draw(params) — рисует синхронно в вашем собственном процессе."
+          th: "ได้: npm install @x-cmd/draw (หรือ jsr:@x-cmd/draw) แล้วเรียก draw(params) — มันวาดแบบซิงโครนัสในโพรเซสของคุณเอง"
+          tr: "Evet: npm install @x-cmd/draw (veya jsr:@x-cmd/draw) deyip draw(params) çağırın — kendi sürecinizde eşzamanlı çizer."
+          uk: "Так: npm install @x-cmd/draw (або jsr:@x-cmd/draw) і виклик draw(params) — малює синхронно у вашому власному процесі."
+          vi: "Được: npm install @x-cmd/draw (hoặc jsr:@x-cmd/draw) rồi gọi draw(params) — nó vẽ đồng bộ trong chính tiến trình của bạn."
         confidence: 9
         reference:
           - docs/1-overview/05-self-hosting/en.md

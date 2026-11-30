@@ -4,17 +4,134 @@ data:
   - name:
       en: Parameters
       cn: 参数
+      cs: Parametry
+      de: Parameter
+      es: Parámetros
+      fr: Paramètres
+      id: Parameter
+      it: Parametri
+      ja: パラメータ
+      ko: 매개변수
+      pl: Parametry
+      pt-br: Parâmetros
+      pt-pt: Parâmetros
+      ro: Parametri
+      ru: Параметры
+      th: พารามิเตอร์
+      tr: Parametreler
+      uk: Параметри
+      vi: Tham số
     qa:
       - id: three-entries
         question:
           en: "URL, CLI or npm — are the parameters different?"
           cn: "URL、CLI、npm —— 参数一样吗?"
+          cs: "URL, CLI nebo npm — liší se parametry?"
+          de: "URL, CLI oder npm — unterscheiden sich die Parameter?"
+          es: "URL, CLI o npm — ¿los parámetros son distintos?"
+          fr: "URL, CLI ou npm — les paramètres diffèrent-ils ?"
+          id: "URL, CLI, atau npm — apakah parameternya berbeda?"
+          it: "URL, CLI o npm — i parametri sono diversi?"
+          ja: "URL、CLI、npm —— パラメータは違いますか?"
+          ko: "URL, CLI, npm — 매개변수가 다른가요?"
+          pl: "URL, CLI czy npm — czy parametry się różnią?"
+          pt-br: "URL, CLI ou npm — os parâmetros mudam?"
+          pt-pt: "URL, CLI ou npm — os parâmetros diferem?"
+          ro: "URL, CLI sau npm — parametrii diferă?"
+          ru: "URL, CLI или npm — параметры различаются?"
+          th: "URL, CLI หรือ npm — พารามิเตอร์ต่างกันไหม?"
+          tr: "URL, CLI veya npm — parametreler farklı mı?"
+          uk: "URL, CLI чи npm — параметри відрізняються?"
+          vi: "URL, CLI hay npm — tham số có khác nhau không?"
         answer:
           en: >
             Yes, identical: the same names, the same semantics, the same output.
             The CLI's long flags are the query parameter names (`--theme` is `t=`,
             `--width` is `w=`), and the npm `draw()` takes the query parameters as
             an object. Switching entry point costs no translation.
+          cs: >
+            Ano, jsou totožné: stejná jména, stejná sémantika, stejný výstup. Dlouhé
+            přepínače CLI jsou názvy parametrů dotazu (`--theme` je `t=`, `--width` je
+            `w=`) a npm `draw()` bere parametry dotazu jako objekt. Přepnutí vstupu
+            nevyžaduje žádný převod.
+          de: >
+            Ja, identisch: dieselben Namen, dieselbe Semantik, dieselbe Ausgabe. Die
+            langen Flags der CLI sind die Namen der Query-Parameter (`--theme` ist `t=`,
+            `--width` ist `w=`), und das npm-`draw()` nimmt die Query-Parameter als
+            Objekt. Der Wechsel des Einstiegs kostet keine Übersetzung.
+          es: >
+            Sí, idénticos: los mismos nombres, la misma semántica, la misma salida. Las
+            opciones largas de la CLI son los nombres de los parámetros de consulta
+            (`--theme` es `t=`, `--width` es `w=`), y el `draw()` de npm toma los
+            parámetros de consulta como un objeto. Cambiar de entrada no exige
+            traducción.
+          fr: >
+            Oui, identiques : les mêmes noms, la même sémantique, la même sortie. Les
+            indicateurs longs de la CLI sont les noms des paramètres de requête
+            (`--theme` est `t=`, `--width` est `w=`), et le `draw()` npm prend les
+            paramètres de requête comme un objet. Changer d'entrée ne coûte aucune
+            traduction.
+          id: >
+            Ya, identik: nama sama, semantik sama, hasil sama. Flag panjang CLI adalah
+            nama parameter kueri (`--theme` ialah `t=`, `--width` ialah `w=`), dan
+            `draw()` npm menerima parameter kueri sebagai objek. Berganti pintu masuk
+            tidak perlu terjemahan.
+          it: >
+            Sì, identici: gli stessi nomi, la stessa semantica, lo stesso risultato. I
+            flag lunghi della CLI sono i nomi dei parametri di query (`--theme` è `t=`,
+            `--width` è `w=`), e `draw()` di npm prende i parametri di query come
+            oggetto. Cambiare ingresso non costa alcuna traduzione.
+          ja: >
+            はい、同一です。名前も意味も出力も同じです。CLI の長いフラグはクエリパラメータ名です（`--theme` は `t=`、`--width` は
+            `w=`）。npm の `draw()` はクエリパラメータをオブジェクトとして受け取ります。入口を替えても翻訳は要りません。
+          ko: >
+            예, 동일합니다. 이름, 의미, 출력이 같습니다. CLI 긴 플래그는 쿼리 매개변수 이름입니다 (`--theme` 는 `t=`,
+            `--width` 는 `w=`). npm `draw()` 는 쿼리 매개변수를 객체로 받습니다. 진입점을 바꿔도 번역할 것이 없습니다.
+          pl: >
+            Tak, identyczne: te same nazwy, ta sama semantyka, ten sam wynik. Długie
+            flagi CLI są nazwami parametrów zapytania (`--theme` to `t=`, `--width` to
+            `w=`), a npm-owe `draw()` przyjmuje parametry zapytania jako obiekt. Zmiana
+            wejścia nie wymaga tłumaczenia.
+          pt-br: >
+            Sim, idênticos: os mesmos nomes, a mesma semântica, a mesma saída. As flags
+            longas da CLI são os nomes dos parâmetros de consulta (`--theme` é `t=`,
+            `--width` é `w=`), e o `draw()` do npm recebe os parâmetros de consulta como
+            objeto. Trocar de entrada não custa tradução.
+          pt-pt: >
+            Sim, são idênticos: os mesmos nomes, a mesma semântica, o mesmo resultado.
+            As opções longas da CLI são os nomes dos parâmetros de consulta (`--theme` é
+            `t=`, `--width` é `w=`), e o `draw()` do npm recebe os parâmetros de
+            consulta como objeto. Mudar de entrada não exige tradução.
+          ro: >
+            Da, identice: aceleași nume, aceeași semantică, aceeași ieșire. Flagurile
+            lungi ale CLI sunt numele parametrilor de interogare (`--theme` este `t=`,
+            `--width` este `w=`), iar `draw()` din npm primește parametrii de interogare
+            ca obiect. Schimbarea intrării nu costă nicio traducere.
+          ru: >
+            Да, одинаковые: те же имена, та же семантика, тот же результат. Длинные
+            флаги CLI — это имена параметров запроса (`--theme` это `t=`, `--width` это
+            `w=`), а npm-`draw()` принимает параметры запроса объектом. Смена входа не
+            требует перевода.
+          th: >
+            ใช่ เหมือนกันทุกอย่าง ชื่อเดียวกัน ความหมายเดียวกัน ผลลัพธ์เดียวกัน
+            แฟล็กยาวของ CLI คือชื่อพารามิเตอร์คิวรี (`--theme` คือ `t=`, `--width` คือ
+            `w=`) และ `draw()` ของ npm รับพารามิเตอร์คิวรีเป็นอ็อบเจกต์
+            การสลับทางเข้าไม่ต้องแปลอะไร
+          tr: >
+            Evet, aynıdır: aynı adlar, aynı anlam, aynı çıktı. CLI uzun bayrakları sorgu
+            parametresinin adıdır (`--theme` `t=` eder, `--width` `w=` eder) ve npm
+            `draw()` sorgu parametrelerini nesne olarak alır. Giriş değiştirmek çeviri
+            gerektirmez.
+          uk: >
+            Так, однакові: ті самі імена, та сама семантика, той самий результат. Довгі
+            прапорці CLI — це імена параметрів запиту (`--theme` це `t=`, `--width` це
+            `w=`), а npm-`draw()` приймає параметри запиту об'єктом. Зміна входу не
+            потребує перекладу.
+          vi: >
+            Đúng, giống hệt: cùng tên, cùng ngữ nghĩa, cùng kết quả. Cờ dài của CLI là
+            tên tham số truy vấn (`--theme` là `t=`, `--width` là `w=`), và `draw()` của
+            npm nhận tham số truy vấn dưới dạng đối tượng. Đổi lối vào không cần dịch
+            gì.
         confidence: 9
         reference:
           - docs/1-overview/07-params/en.md
@@ -23,12 +140,112 @@ data:
         question:
           en: "When do I have to percent-encode?"
           cn: "什么时候要百分号编码?"
+          cs: "Kdy musím kódovat procenty?"
+          de: "Wann muss ich prozentkodieren?"
+          es: "¿Cuándo tengo que codificar con porcentaje?"
+          fr: "Quand dois-je encoder en pourcent ?"
+          id: "Kapan saya harus melakukan pengodean persen?"
+          it: "Quando devo fare la codifica percentuale?"
+          ja: "いつパーセントエンコードが要りますか?"
+          ko: "언제 퍼센트 인코딩을 해야 하나요?"
+          pl: "Kiedy muszę kodować procentowo?"
+          pt-br: "Quando preciso fazer codificação percentual?"
+          pt-pt: "Quando tenho de codificar por percentagem?"
+          ro: "Când trebuie să codific cu procent?"
+          ru: "Когда нужно процентное кодирование?"
+          th: "เมื่อไรต้องเข้ารหัสเปอร์เซ็นต์?"
+          tr: "Ne zaman yüzde kodlaması gerekir?"
+          uk: "Коли потрібне відсоткове кодування?"
+          vi: "Khi nào phải mã hóa phần trăm?"
         answer:
           en: >
             A space is `%20` — never `+`, because a `+` in a query string reads as a
             space. A real plus sign is `%2B`. `&`, `=`, `#`, `<` and `>` must be
             escaped inside a value. `;` `=` `,` `:` `/` `@` never need it — the
             architecture syntax depends on them.
+          cs: >
+            Mezera je `%20` — nikdy `+`, protože `+` v řetězci dotazu se čte jako
+            mezera. Skutečné plus je `%2B`. `&`, `=`, `#`, `<` a `>` se uvnitř hodnoty
+            musí escapovat. `;` `=` `,` `:` `/` `@` to nikdy nepotřebují — syntaxe
+            architektury na nich stojí.
+          de: >
+            Ein Leerzeichen ist `%20` — niemals `+`, denn ein `+` in einer
+            Query-Zeichenfolge gilt als Leerzeichen. Ein echtes Plus ist `%2B`. `&`,
+            `=`, `#`, `<` und `>` müssen innerhalb eines Werts escapet werden. `;` `=`
+            `,` `:` `/` `@` brauchen es nie — die Architektur-Syntax hängt von ihnen ab.
+          es: >
+            Un espacio es `%20`, nunca `+`, porque un `+` en una cadena de consulta se
+            lee como espacio. Un más real es `%2B`. `&`, `=`, `#`, `<` y `>` deben
+            escaparse dentro de un valor. `;` `=` `,` `:` `/` `@` nunca lo necesitan: la
+            sintaxis de arquitectura depende de ellos.
+          fr: >
+            Une espace est `%20` — jamais `+`, car un `+` dans une chaîne de requête se
+            lit comme une espace. Un vrai plus est `%2B`. `&`, `=`, `#`, `<` et `>`
+            doivent être échappés dans une valeur. `;` `=` `,` `:` `/` `@` n'en ont
+            jamais besoin — la syntaxe d'architecture en dépend.
+          id: >
+            Spasi adalah `%20` — jangan pernah `+`, karena `+` di string kueri dibaca
+            sebagai spasi. Plus sungguhan adalah `%2B`. `&`, `=`, `#`, `<`, dan `>`
+            wajib di-escape di dalam nilai. `;` `=` `,` `:` `/` `@` tidak pernah perlu —
+            sintaks arsitektur bergantung pada mereka.
+          it: >
+            Uno spazio è `%20` — mai `+`, perché un `+` in una query string si legge
+            come spazio. Un più vero è `%2B`. `&`, `=`, `#`, `<` e `>` vanno escapati
+            dentro un valore. `;` `=` `,` `:` `/` `@` non ne hanno mai bisogno: la
+            sintassi di architettura dipende da loro.
+          ja: >
+            空白は `%20` です。`+` にしてはいけません。クエリ文字列の `+` は空白として読まれるからです。本当のプラスは `%2B` です。値の中の
+            `&`、`=`、`#`、`<`、`>` はエスケープが必要です。`;` `=` `,` `:` `/` `@`
+            は不要です。アーキテクチャ構文がこれらに依存します。
+          ko: >
+            공백은 `%20` 입니다. `+` 는 안 됩니다. 쿼리 문자열의 `+` 는 공백으로 읽히기 때문입니다. 진짜 더하기는 `%2B` 입니다.
+            값 안의 `&`, `=`, `#`, `<`, `>` 는 이스케이프해야 합니다. `;` `=` `,` `:` `/` `@` 는 절대 필요
+            없습니다. 아키텍처 문법이 이 문자에 의존합니다.
+          pl: >
+            Spacja to `%20` — nigdy `+`, bo `+` w ciągu zapytania czyta się jako spację.
+            Prawdziwy plus to `%2B`. `&`, `=`, `#`, `<` i `>` trzeba zescapować wewnątrz
+            wartości. `;` `=` `,` `:` `/` `@` nigdy tego nie potrzebują — składnia
+            architektury na nich polega.
+          pt-br: >
+            Espaço é `%20` — nunca `+`, porque um `+` na query string é lido como
+            espaço. Um mais de verdade é `%2B`. `&`, `=`, `#`, `<` e `>` precisam de
+            escape dentro de um valor. `;` `=` `,` `:` `/` `@` nunca precisam — a
+            sintaxe de arquitetura depende deles.
+          pt-pt: >
+            Um espaço é `%20` — nunca `+`, porque um `+` numa cadeia de consulta lê-se
+            como espaço. Um mais verdadeiro é `%2B`. `&`, `=`, `#`, `<` e `>` têm de ser
+            escapados dentro de um valor. `;` `=` `,` `:` `/` `@` nunca precisam — a
+            sintaxe de arquitetura depende deles.
+          ro: >
+            Un spațiu este `%20` — niciodată `+`, pentru că un `+` într-un șir de
+            interogare se citește ca spațiu. Un plus real este `%2B`. `&`, `=`, `#`, `<`
+            și `>` trebuie escapate în interiorul unei valori. `;` `=` `,` `:` `/` `@`
+            nu au nevoie niciodată — sintaxa de arhitectură depinde de ele.
+          ru: >
+            Пробел — это `%20`, и никогда `+`, потому что `+` в строке запроса читается
+            как пробел. Настоящий плюс — `%2B`. `&`, `=`, `#`, `<` и `>` внутри значения
+            нужно экранировать. `;` `=` `,` `:` `/` `@` этого никогда не требуют —
+            синтаксис архитектуры на них опирается.
+          th: >
+            ช่องว่างคือ `%20` ห้ามใช้ `+` เพราะ `+` ในสตริงคิวรีถูกอ่านเป็นช่องว่าง
+            เครื่องหมายบวกจริงคือ `%2B` ต้อง escape `&`, `=`, `#`, `<` และ `>`
+            ที่อยู่ภายในค่า `;` `=` `,` `:` `/` `@` ไม่ต้องทำเลย
+            ไวยากรณ์สถาปัตยกรรมอาศัยพวกนี้
+          tr: >
+            Boşluk `%20` olur, asla `+` değil, çünkü sorgu dizisindeki `+` boşluk
+            sayılır. Gerçek artı `%2B` olur. Bir değerin içindeki `&`, `=`, `#`, `<` ve
+            `>` kaçırılmalıdır. `;` `=` `,` `:` `/` `@` buna hiç gerek duymaz — mimari
+            sözdizimi onlara bağlıdır.
+          uk: >
+            Пробіл — це `%20`, і ніколи `+`, бо `+` у рядку запиту читається як пробіл.
+            Справжній плюс — `%2B`. `&`, `=`, `#`, `<` і `>` всередині значення треба
+            екранувати. `;` `=` `,` `:` `/` `@` цього ніколи не потребують — синтаксис
+            архітектури на них спирається.
+          vi: >
+            Dấu cách là `%20` — không bao giờ là `+`, vì `+` trong chuỗi truy vấn được
+            đọc thành dấu cách. Dấu cộng thật là `%2B`. `&`, `=`, `#`, `<` và `>` phải
+            được thoát bên trong một giá trị. `;` `=` `,` `:` `/` `@` không bao giờ cần
+            — cú pháp kiến trúc phụ thuộc vào chúng.
         confidence: 9
         reference:
           - docs/1-overview/07-params/en.md
@@ -37,12 +254,115 @@ data:
         question:
           en: "/draw or /draw/explore?"
           cn: "该用 /draw 还是 /draw/explore?"
+          cs: "/draw, nebo /draw/explore?"
+          de: "/draw oder /draw/explore?"
+          es: "¿/draw o /draw/explore?"
+          fr: "/draw ou /draw/explore ?"
+          id: "/draw atau /draw/explore?"
+          it: "/draw oppure /draw/explore?"
+          ja: "/draw と /draw/explore のどちら?"
+          ko: "/draw 와 /draw/explore 중 어느 쪽인가요?"
+          pl: "/draw czy /draw/explore?"
+          pt-br: "Uso /draw ou /draw/explore?"
+          pt-pt: "Devo usar /draw ou /draw/explore?"
+          ro: "/draw sau /draw/explore?"
+          ru: "/draw или /draw/explore?"
+          th: "/draw หรือ /draw/explore?"
+          tr: "/draw mu, /draw/explore mu?"
+          uk: "/draw чи /draw/explore?"
+          vi: "/draw hay /draw/explore?"
         answer:
           en: >
             `/draw?…` is the image — paste it into a README or a PR. `/draw/explore?…`
             is the editor — the chart beside a table, change a cell and it
             redraws, then copy the image URL from there. Every card on the demo page
             has a "Copy image URL" button that copies the first one.
+          cs: >
+            `/draw?…` je obrázek — vložte ho do README nebo PR. `/draw/explore?…` je
+            editor — graf vedle tabulky, změňte buňku a překreslí se, pak odtud
+            zkopírujte URL obrázku. Každá karta na stránce ukázky má tlačítko „Kopírovat
+            URL obrázku”, které kopíruje ten první.
+          de: >
+            `/draw?…` ist das Bild — fügen Sie es in ein README oder eine PR ein.
+            `/draw/explore?…` ist der Editor — das Diagramm neben einer Tabelle; ändern
+            Sie eine Zelle, und es wird neu gezeichnet, dann kopieren Sie von dort die
+            Bild-URL. Jede Karte auf der Demo-Seite hat eine Schaltfläche „Bild-URL
+            kopieren“, die die erste kopiert.
+          es: >
+            `/draw?…` es la imagen: péguela en un README o una PR. `/draw/explore?…` es
+            el editor: el gráfico junto a una tabla, cambie una celda y se redibuja,
+            luego copie desde ahí la URL de la imagen. Cada tarjeta de la página de
+            demostración tiene un botón «Copiar URL de la imagen» que copia la primera.
+          fr: >
+            `/draw?…` est l'image — collez-la dans un README ou une PR.
+            `/draw/explore?…` est l'éditeur — le graphique à côté d'un tableau, changez
+            une cellule et il se redessine, puis copiez l'URL de l'image depuis là.
+            Chaque carte de la page de démo a un bouton « Copier l'URL de l'image » qui
+            copie la première.
+          id: >
+            `/draw?…` adalah gambar — tempelkan ke README atau PR. `/draw/explore?…`
+            adalah editor — diagram di samping tabel, ubah satu sel dan diagram digambar
+            ulang, lalu salin URL gambar dari sana. Setiap kartu di halaman demo punya
+            tombol "Salin URL gambar" yang menyalin yang pertama.
+          it: >
+            `/draw?…` è l'immagine — incollatela in un README o in una PR.
+            `/draw/explore?…` è l'editor — il grafico accanto a una tabella, cambiate
+            una cella e si ridisegna, poi copiate da lì l'URL dell'immagine. Ogni scheda
+            della pagina demo ha un pulsante «Copia URL immagine» che copia il primo.
+          ja: >
+            `/draw?…` は画像です。README や PR に貼ります。`/draw/explore?…`
+            はエディタです。表の横に図があり、セルを変えると描き直すので、そこから画像 URL をコピーします。デモページの各カードには「画像 URL
+            をコピー」ボタンがあり、コピーするのは一つ目です。
+          ko: >
+            `/draw?…` 는 이미지입니다. README 나 PR 에 붙입니다. `/draw/explore?…` 는 편집기입니다. 표 옆의
+            차트이고, 칸을 고치면 다시 그린 뒤 거기서 이미지 URL 을 복사합니다. 데모 페이지의 카드마다 "이미지 URL 복사" 버튼이 있고,
+            그 버튼은 첫 번째를 복사합니다.
+          pl: >
+            `/draw?…` to obraz — wklejacie go do README albo PR. `/draw/explore?…` to
+            edytor — wykres obok tabeli, zmiana komórki przerysowuje go, a potem
+            kopiujecie stamtąd URL obrazu. Każda karta na stronie demonstracyjnej ma
+            przycisk „Kopiuj URL obrazu”, który kopiuje ten pierwszy.
+          pt-br: >
+            `/draw?…` é a imagem — cole num README ou numa PR. `/draw/explore?…` é o
+            editor — o gráfico ao lado de uma tabela; mude uma célula e ele redesenha,
+            depois copie de lá a URL da imagem. Cada cartão na página de demonstração
+            tem um botão "Copiar URL da imagem" que copia o primeiro.
+          pt-pt: >
+            `/draw?…` é a imagem — cole-a num README ou numa PR. `/draw/explore?…` é o
+            editor — o gráfico ao lado de uma tabela; altere uma célula e ele volta a
+            desenhar, depois copie dali o URL da imagem. Cada ficha na página de
+            demonstração tem um botão "Copiar URL da imagem" que copia a primeira.
+          ro: >
+            `/draw?…` este imaginea — lipiți-o într-un README sau într-un PR.
+            `/draw/explore?…` este editorul — graficul lângă un tabel, schimbați o
+            celulă și se redesenează, apoi copiați de acolo URL-ul imaginii. Fiecare
+            card de pe pagina demo are un buton „Copiază URL-ul imaginii” care copiază
+            primul.
+          ru: >
+            `/draw?…` — это изображение: вставьте его в README или PR. `/draw/explore?…`
+            — это редактор: диаграмма рядом с таблицей, измените ячейку, и она
+            перерисуется, затем скопируйте оттуда URL изображения. У каждой карточки на
+            демо-странице есть кнопка «Копировать URL изображения», и она копирует
+            первую ссылку.
+          th: >
+            `/draw?…` คือภาพ วางใน README หรือ PR `/draw/explore?…` คือตัวแก้ไข
+            แผนภูมิอยู่ข้างตาราง แก้ช่องแล้ววาดใหม่ จากนั้นคัดลอก URL ของภาพจากตรงนั้น
+            การ์ดทุกใบในหน้าเดโมมีปุ่ม "คัดลอก URL ภาพ" ซึ่งคัดลอกลิงก์แรก
+          tr: >
+            `/draw?…` görseldir — bir README veya PR içine yapıştırın. `/draw/explore?…`
+            düzenleyicidir — tablonun yanındaki grafik; bir hücreyi değiştirince yeniden
+            çizer, sonra oradan görsel URL'sini kopyalayın. Demo sayfasındaki her kartta
+            ilkini kopyalayan bir "Görsel URL'sini kopyala" düğmesi vardır.
+          uk: >
+            `/draw?…` — це зображення: вставте його в README чи PR. `/draw/explore?…` —
+            це редактор: діаграма поруч із таблицею, змініть комірку, і вона
+            перемалюється, потім скопіюйте звідти URL зображення. У кожної картки на
+            демо-сторінці є кнопка «Копіювати URL зображення», і вона копіює перше
+            посилання.
+          vi: >
+            `/draw?…` là ảnh — dán vào README hoặc PR. `/draw/explore?…` là trình sửa —
+            biểu đồ cạnh bảng, sửa một ô là vẽ lại, rồi chép URL ảnh từ đó. Mỗi thẻ trên
+            trang demo có nút "Chép URL ảnh" và nút đó chép liên kết thứ nhất.
         confidence: 9
         reference:
           - docs/1-overview/07-params/en.md

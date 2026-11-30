@@ -4,11 +4,45 @@ data:
   - name:
       en: styles themes
       cn: 风格主题
+      cs: "styly a motivy"
+      de: "Stile und Themes"
+      es: "estilos y temas"
+      fr: "styles et thèmes"
+      id: "gaya dan tema"
+      it: "stili e temi"
+      ja: "スタイルとテーマ"
+      ko: "스타일과 테마"
+      pl: "style i motywy"
+      pt-br: "temas de estilo"
+      pt-pt: "estilos e temas"
+      ro: "stiluri și teme"
+      ru: "стили и темы"
+      th: "สไตล์และธีม"
+      tr: "stiller ve temalar"
+      uk: "стилі й теми"
+      vi: "kiểu và chủ đề"
     qa:
       - id: styles-cross-chart
         question:
           cn: "x-cmd/draw 各图表有哪些风格（t=）？"
           en: "What styles (t=) does each x-cmd/draw chart support?"
+          cs: "Jaké styly (t=) podporuje každý graf x-cmd/draw?"
+          de: "Welche Stile (t=) unterstützt jedes Diagramm in x-cmd/draw?"
+          es: "¿Qué estilos (t=) admite cada gráfico de x-cmd/draw?"
+          fr: "Quels styles (t=) chaque graphique x-cmd/draw prend-il en charge ?"
+          id: "Gaya (t=) apa yang didukung setiap diagram x-cmd/draw?"
+          it: "Quali stili (t=) supporta ogni grafico di x-cmd/draw?"
+          ja: "x-cmd/draw の各グラフはどのスタイル（t=）に対応していますか？"
+          ko: "x-cmd/draw의 각 차트는 어떤 스타일(t=)을 지원하나요?"
+          pl: "Jakie style (t=) obsługuje każdy wykres x-cmd/draw?"
+          pt-br: "Quais estilos (t=) cada gráfico do x-cmd/draw aceita?"
+          pt-pt: "Que estilos (t=) suporta cada gráfico do x-cmd/draw?"
+          ro: "Ce stiluri (t=) acceptă fiecare grafic x-cmd/draw?"
+          ru: "Какие стили (t=) поддерживает каждая диаграмма x-cmd/draw?"
+          th: "แผนภูมิแต่ละแบบของ x-cmd/draw รองรับสไตล์ (t=) อะไรบ้าง?"
+          tr: "x-cmd/draw'da her grafik hangi stilleri (t=) destekler?"
+          uk: "Які стилі (t=) підтримує кожна діаграма x-cmd/draw?"
+          vi: "Mỗi biểu đồ x-cmd/draw hỗ trợ những kiểu (t=) nào?"
         answer:
           cn: |
             完整跨图表索引见 [styles](en.md) §一。每种图表有自己的默认风格和支持的 `t=`：
@@ -28,6 +62,159 @@ data:
             - **qr**: default black-on-white, `invert=1` flips
 
             Same `t=` renders differently per chart (e.g., `evil` is rounded sectors in pie, thick line in line).
+          cs: |
+            Úplný rejstřík napříč grafy je v [styles](en.md) §1. Každý graf má vlastní výchozí styl a podporované `t=`:
+
+            - **pie**: výchozí `opendata`, dále `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: výchozí `evil`
+            - **gauge**: výchozí má změnu barvy
+            - **qr**: výchozí černá na bílé, `invert=1` barvy otočí
+
+            Stejné `t=` se na různých grafech vykreslí jinak (např. `evil` jsou na pie zaoblené výseče, na line tlustá čára).
+          de: |
+            Der vollständige Index über alle Diagramme steht in [styles](en.md) §1. Jedes Diagramm hat einen eigenen Standardstil und unterstützte `t=`:
+
+            - **pie**: Standard `opendata`, außerdem `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: Standard `evil`
+            - **gauge**: Standard mit Farbwechsel
+            - **qr**: Standard schwarz auf weiß, `invert=1` kehrt die Farben um
+
+            Dasselbe `t=` sieht je Diagramm anders aus (z. B. ist `evil` bei pie abgerundete Sektoren, bei line eine dicke Linie).
+          es: |
+            El índice completo entre gráficos está en [styles](en.md) §1. Cada gráfico tiene su estilo predeterminado y los `t=` que admite:
+
+            - **pie**: predeterminado `opendata`, además `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: predeterminado `evil`
+            - **gauge**: el predeterminado cambia de color
+            - **qr**: predeterminado negro sobre blanco; `invert=1` invierte
+
+            El mismo `t=` se dibuja distinto en cada gráfico (p. ej., `evil` son sectores redondeados en pie y una línea gruesa en line).
+          fr: |
+            L'index complet d'un graphique à l'autre est dans [styles](en.md) §1. Chaque graphique a son style par défaut et les `t=` pris en charge :
+
+            - **pie**: défaut `opendata`, aussi `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: défaut `evil`
+            - **gauge**: le défaut change de couleur
+            - **qr**: défaut noir sur blanc, `invert=1` inverse
+
+            Le même `t=` ne se dessine pas pareil selon le graphique (p. ex. `evil` donne des secteurs arrondis sur pie, un trait épais sur line).
+          id: |
+            Indeks lintas diagram lengkap ada di [styles](en.md) §1. Setiap diagram punya gaya bawaan dan `t=` yang didukung:
+
+            - **pie**: bawaan `opendata`, juga `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: bawaan `evil`
+            - **gauge**: bawaan punya perubahan warna
+            - **qr**: bawaan hitam di atas putih, `invert=1` membalik
+
+            `t=` yang sama tampil berbeda di tiap diagram (mis. `evil` adalah sektor membulat di pie, garis tebal di line).
+          it: |
+            L'indice completo fra i grafici è in [styles](en.md) §1. Ogni grafico ha il proprio stile predefinito e i `t=` supportati:
+
+            - **pie**: predefinito `opendata`, inoltre `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: predefinito `evil`
+            - **gauge**: il predefinito ha un cambio di colore
+            - **qr**: predefinito nero su bianco, `invert=1` inverte
+
+            Lo stesso `t=` si disegna in modo diverso per grafico (ad es. `evil` sono settori arrotondati nel pie, una linea spessa nel line).
+          ja: |
+            グラフ横断の一覧は [styles](en.md) §1 にあります。グラフごとに既定のスタイルと対応する `t=` が違います。
+
+            - **pie**: 既定は `opendata`。ほかに `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: 既定は `evil`
+            - **gauge**: 既定は色の変化あり
+            - **qr**: 既定は白地に黒、`invert=1` で反転
+
+            同じ `t=` でもグラフによって見た目が変わります（例: `evil` は pie では角丸の扇形、line では太い線）。
+          ko: |
+            차트 사이를 가로지르는 전체 색인은 [styles](en.md) §1에 있습니다. 차트마다 기본 스타일과 지원하는 `t=`가 있습니다.
+
+            - **pie**: 기본 `opendata`, 그 밖에 `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: 기본 `evil`
+            - **gauge**: 기본은 색이 바뀜
+            - **qr**: 기본은 흰 바탕에 검정, `invert=1`이면 반전
+
+            같은 `t=`도 차트마다 다르게 그려집니다 (예: `evil`은 pie에서 둥근 조각, line에서 굵은 선).
+          pl: |
+            Pełny indeks między wykresami jest w [styles](en.md) §1. Każdy wykres ma własny styl domyślny i obsługiwane `t=`:
+
+            - **pie**: domyślnie `opendata`, także `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: domyślnie `evil`
+            - **gauge**: domyślny zmienia kolor
+            - **qr**: domyślnie czerń na bieli, `invert=1` odwraca
+
+            To samo `t=` rysuje się inaczej na każdym wykresie (np. `evil` to zaokrąglone wycinki na pie i gruba linia na line).
+          pt-br: |
+            O índice completo entre gráficos está em [styles](en.md) §1. Cada gráfico tem o estilo padrão e os `t=` aceitos:
+
+            - **pie**: padrão `opendata`, e também `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: padrão `evil`
+            - **gauge**: o padrão muda de cor
+            - **qr**: padrão preto no branco; `invert=1` inverte
+
+            O mesmo `t=` não se desenha igual em cada gráfico (por exemplo, `evil` são fatias arredondadas no pie e uma linha grossa no line).
+          pt-pt: |
+            O índice completo entre gráficos está em [styles](en.md) §1. Cada gráfico tem o estilo predefinido e os `t=` suportados:
+
+            - **pie**: predefinição `opendata`, e ainda `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: predefinição `evil`
+            - **gauge**: a predefinição muda de cor
+            - **qr**: predefinição a preto sobre branco; `invert=1` inverte
+
+            O mesmo `t=` não fica igual em cada gráfico (por exemplo, `evil` são sectores arredondados no pie e um traço grosso no line).
+          ro: |
+            Indexul complet între grafice este în [styles](en.md) §1. Fiecare grafic are stilul implicit și `t=` acceptate:
+
+            - **pie**: implicit `opendata`, de asemenea `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: implicit `evil`
+            - **gauge**: implicitul are schimbare de culoare
+            - **qr**: implicit negru pe alb, `invert=1` inversează
+
+            Același `t=` se desenează diferit pe fiecare grafic (de ex. `evil` înseamnă sectoare rotunjite la pie și o linie groasă la line).
+          ru: |
+            Полный указатель по всем диаграммам — в [styles](en.md) §1. У каждой диаграммы свой стиль по умолчанию и свой набор `t=`:
+
+            - **pie**: по умолчанию `opendata`, также `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: по умолчанию `evil`
+            - **gauge**: у варианта по умолчанию цвет меняется
+            - **qr**: по умолчанию чёрное на белом, `invert=1` меняет цвета местами
+
+            Одно и то же `t=` рисуется по-разному (например, `evil` на pie — скруглённые секторы, на line — толстая линия).
+          th: |
+            ดัชนีข้ามแผนภูมิฉบับเต็มอยู่ที่ [styles](en.md) §1 แต่ละแผนภูมิมีสไตล์เริ่มต้นและ `t=` ที่รองรับของตัวเอง:
+
+            - **pie**: ค่าเริ่มต้น `opendata` และยังมี `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: ค่าเริ่มต้น `evil`
+            - **gauge**: ค่าเริ่มต้นมีการเปลี่ยนสี
+            - **qr**: ค่าเริ่มต้นคือดำบนขาว `invert=1` จะสลับสี
+
+            `t=` เดียวกันวาดออกมาไม่เหมือนกันในแต่ละแผนภูมิ (เช่น `evil` บน pie เป็นชิ้นมน บน line เป็นเส้นหนา)
+          tr: |
+            Grafikler arası tam dizin [styles](en.md) §1 içindedir. Her grafiğin kendi varsayılan stili ve desteklenen `t=` değerleri vardır:
+
+            - **pie**: varsayılan `opendata`, ayrıca `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: varsayılan `evil`
+            - **gauge**: varsayılanda renk değişir
+            - **qr**: varsayılan beyaz üstüne siyah, `invert=1` tersine çevirir
+
+            Aynı `t=` her grafikte farklı çizilir (ör. `evil` pie'da yuvarlatılmış dilimler, line'da kalın çizgidir).
+          uk: |
+            Повний покажчик між діаграмами є в [styles](en.md) §1. Кожна діаграма має власний стиль за замовчуванням і підтримувані `t=`:
+
+            - **pie**: за замовчуванням `opendata`, також `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: за замовчуванням `evil`
+            - **gauge**: типовий варіант змінює колір
+            - **qr**: за замовчуванням чорне на білому, `invert=1` інвертує
+
+            Те саме `t=` малюється по-різному (наприклад, `evil` на pie — заокруглені сектори, на line — товста лінія).
+          vi: |
+            Mục lục đầy đủ giữa các biểu đồ nằm ở [styles](en.md) §1. Mỗi biểu đồ có kiểu mặc định và các `t=` được hỗ trợ:
+
+            - **pie**: mặc định `opendata`, thêm `evil` / `evil-mono` / `market-mono` / `progress` / `revenue`
+            - **bar / hbar / line / area / radar / scatter / combo / sankey**: mặc định `evil`
+            - **gauge**: mặc định có đổi màu
+            - **qr**: mặc định đen trên trắng, `invert=1` đảo màu
+
+            Cùng một `t=` vẽ ra khác nhau tùy biểu đồ (ví dụ `evil` là các miếng bo tròn ở pie, đường đậm ở line).
         confidence: 10
         reference:
           - docs/1-overview/03-styles/cn.md
@@ -37,6 +224,23 @@ data:
         question:
           cn: "每个图表的默认风格是什么？"
           en: "What's the default style for each chart?"
+          cs: "Jaký je výchozí styl každého grafu?"
+          de: "Was ist der Standardstil jedes Diagramms?"
+          es: "¿Cuál es el estilo predeterminado de cada gráfico?"
+          fr: "Quel est le style par défaut de chaque graphique ?"
+          id: "Apa gaya bawaan setiap diagram?"
+          it: "Qual è lo stile predefinito di ogni grafico?"
+          ja: "各グラフの既定スタイルは何ですか？"
+          ko: "각 차트의 기본 스타일은 무엇인가요?"
+          pl: "Jaki jest domyślny styl każdego wykresu?"
+          pt-br: "Qual é o estilo padrão de cada gráfico?"
+          pt-pt: "Qual é o estilo predefinido de cada gráfico?"
+          ro: "Care este stilul implicit al fiecărui grafic?"
+          ru: "Какой стиль по умолчанию у каждой диаграммы?"
+          th: "สไตล์เริ่มต้นของแต่ละแผนภูมิคืออะไร?"
+          tr: "Her grafiğin varsayılan stili nedir?"
+          uk: "Який стиль за замовчуванням у кожної діаграми?"
+          vi: "Kiểu mặc định của mỗi biểu đồ là gì?"
         answer:
           cn: |
             | 图表 | 默认 `t=` |
@@ -52,6 +256,125 @@ data:
             | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
             | gauge | (with color change) |
             | qr | (black-on-white) |
+          cs: |
+            | graf | výchozí `t=` |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (se změnou barvy) |
+            | qr | (černá na bílé) |
+          de: |
+            | Diagramm | Standard-`t=` |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (mit Farbwechsel) |
+            | qr | (schwarz auf weiß) |
+          es: |
+            | gráfico | `t=` predeterminado |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (con cambio de color) |
+            | qr | (negro sobre blanco) |
+          fr: |
+            | graphique | `t=` par défaut |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (avec changement de couleur) |
+            | qr | (noir sur blanc) |
+          id: |
+            | diagram | `t=` bawaan |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (dengan perubahan warna) |
+            | qr | (hitam di atas putih) |
+          it: |
+            | grafico | `t=` predefinito |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (con cambio di colore) |
+            | qr | (nero su bianco) |
+          ja: |
+            | グラフ | 既定の `t=` |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | （色の変化あり） |
+            | qr | （白地に黒） |
+          ko: |
+            | 차트 | 기본 `t=` |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (색이 바뀜) |
+            | qr | (흰 바탕에 검정) |
+          pl: |
+            | wykres | domyślne `t=` |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (ze zmianą koloru) |
+            | qr | (czerń na bieli) |
+          pt-br: |
+            | gráfico | `t=` padrão |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (com mudança de cor) |
+            | qr | (preto no branco) |
+          pt-pt: |
+            | gráfico | `t=` predefinido |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (com mudança de cor) |
+            | qr | (preto sobre branco) |
+          ro: |
+            | grafic | `t=` implicit |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (cu schimbare de culoare) |
+            | qr | (negru pe alb) |
+          ru: |
+            | диаграмма | `t=` по умолчанию |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (с изменением цвета) |
+            | qr | (чёрное на белом) |
+          th: |
+            | แผนภูมิ | `t=` เริ่มต้น |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (มีการเปลี่ยนสี) |
+            | qr | (ดำบนขาว) |
+          tr: |
+            | grafik | varsayılan `t=` |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (renk değişimli) |
+            | qr | (beyaz üstüne siyah) |
+          uk: |
+            | діаграма | `t=` за замовчуванням |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (зі зміною кольору) |
+            | qr | (чорне на білому) |
+          vi: |
+            | biểu đồ | `t=` mặc định |
+            | --- | --- |
+            | pie | `opendata` |
+            | bar / hbar / line / area / radar / scatter / combo / sankey | `evil` |
+            | gauge | (có đổi màu) |
+            | qr | (đen trên trắng) |
         confidence: 10
         reference:
           - docs/1-overview/03-styles/cn.md
@@ -60,6 +383,23 @@ data:
         question:
           cn: "x-cmd/draw 怎么画暗色图表？"
           en: "How to make dark-theme charts in x-cmd/draw?"
+          cs: "Jak v x-cmd/draw udělat grafy v tmavém motivu?"
+          de: "Wie zeichnet man in x-cmd/draw Diagramme im dunklen Thema?"
+          es: "¿Cómo hacer gráficos en tema oscuro con x-cmd/draw?"
+          fr: "Comment faire des graphiques en thème sombre avec x-cmd/draw ?"
+          id: "Bagaimana membuat diagram bertema gelap di x-cmd/draw?"
+          it: "Come si fanno grafici in tema scuro con x-cmd/draw?"
+          ja: "x-cmd/draw で暗いテーマのグラフを描くには？"
+          ko: "x-cmd/draw에서 어두운 테마 차트는 어떻게 그리나요?"
+          pl: "Jak zrobić wykresy w ciemnym motywie w x-cmd/draw?"
+          pt-br: "Como fazer gráficos em tema escuro no x-cmd/draw?"
+          pt-pt: "Como se fazem gráficos em tema escuro no x-cmd/draw?"
+          ro: "Cum fac grafice cu temă întunecată în x-cmd/draw?"
+          ru: "Как рисовать тёмные диаграммы в x-cmd/draw?"
+          th: "จะวาดแผนภูมิธีมมืดใน x-cmd/draw ได้อย่างไร?"
+          tr: "x-cmd/draw'da koyu temalı grafikler nasıl çizilir?"
+          uk: "Як намалювати діаграми в темній темі в x-cmd/draw?"
+          vi: "Làm thế nào để vẽ biểu đồ giao diện tối trong x-cmd/draw?"
         answer:
           cn: |
             加 `scheme=dark`：
@@ -87,6 +427,227 @@ data:
             - Background darkens
             - Text inverts
             - Some styles (evil, revenue) auto-adjust color saturation
+          cs: |
+            Přidejte `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Když to neuvedete, řídí se systém (tmavý režim prohlížeče / OS).
+
+            V tmavém režimu:
+            - Pozadí ztmavne
+            - Text se invertuje
+            - Některé styly (evil, revenue) samy upraví sytost barev
+          de: |
+            `scheme=dark` ergänzen:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Ohne Angabe folgt das System (Dunkelmodus von Browser / OS).
+
+            Im Dunkelmodus:
+            - Der Hintergrund wird dunkler
+            - Der Text wird invertiert
+            - Manche Stile (evil, revenue) passen die Farbsättigung von selbst an
+          es: |
+            Añada `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Si no se indica, sigue al sistema (modo oscuro del navegador / SO).
+
+            En modo oscuro:
+            - El fondo se oscurece
+            - El texto se invierte
+            - Algunos estilos (evil, revenue) ajustan solos la saturación
+          fr: |
+            Ajoutez `scheme=dark` :
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Sans précision, cela suit le système (mode sombre du navigateur / de l'OS).
+
+            En mode sombre :
+            - Le fond s'assombrit
+            - Le texte s'inverse
+            - Certains styles (evil, revenue) règlent eux-mêmes la saturation
+          id: |
+            Tambahkan `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Jika tidak diisi, mengikuti sistem (mode gelap peramban / OS).
+
+            Dalam mode gelap:
+            - Latar menjadi gelap
+            - Teks terbalik
+            - Beberapa gaya (evil, revenue) menyesuaikan saturasi warna sendiri
+          it: |
+            Aggiungi `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Se non lo indichi, segue il sistema (modalità scura del browser / OS).
+
+            In modalità scura:
+            - Lo sfondo si scurisce
+            - Il testo si inverte
+            - Alcuni stili (evil, revenue) regolano da soli la saturazione
+          ja: |
+            `scheme=dark` を足します。
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            指定しなければシステムに従います（ブラウザ / OS のダークモード）。
+
+            ダークモードでは:
+            - 背景が暗くなる
+            - 文字色が反転する
+            - 一部のスタイル（evil、revenue）は彩度を自動で調整する
+          ko: |
+            `scheme=dark`를 붙입니다.
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            지정하지 않으면 시스템을 따릅니다 (브라우저 / OS 다크 모드).
+
+            다크 모드에서는:
+            - 배경이 어두워진다
+            - 글자색이 반전된다
+            - 일부 스타일(evil, revenue)은 채도를 스스로 맞춘다
+          pl: |
+            Dodaj `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Bez podania podąża za systemem (tryb ciemny przeglądarki / OS).
+
+            W trybie ciemnym:
+            - Tło ciemnieje
+            - Tekst się odwraca
+            - Niektóre style (evil, revenue) same korygują nasycenie
+          pt-br: |
+            Acrescente `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Se você não informar, segue o sistema (modo escuro do navegador / do SO).
+
+            No modo escuro:
+            - O fundo escurece
+            - O texto inverte
+            - Alguns estilos (evil, revenue) ajustam sozinhos a saturação
+          pt-pt: |
+            Acrescente `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Se não for indicado, segue o sistema (modo escuro do navegador / do SO).
+
+            No modo escuro:
+            - O fundo escurece
+            - O texto inverte-se
+            - Alguns estilos (evil, revenue) ajustam por si a saturação
+          ro: |
+            Adăugați `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Dacă nu e dat, urmează sistemul (modul întunecat al browserului / OS).
+
+            În modul întunecat:
+            - Fundalul se întunecă
+            - Textul se inversează
+            - Unele stiluri (evil, revenue) ajustează singure saturația
+          ru: |
+            Добавьте `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Если не указать, берётся система (тёмный режим браузера / ОС).
+
+            В тёмном режиме:
+            - Фон темнеет
+            - Текст инвертируется
+            - Некоторые стили (evil, revenue) сами подстраивают насыщенность
+          th: |
+            เติม `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            ถ้าไม่ระบุ จะตามระบบ (โหมดมืดของเบราว์เซอร์ / OS)
+
+            ในโหมดมืด:
+            - พื้นหลังเข้มขึ้น
+            - ตัวอักษรกลับสี
+            - บางสไตล์ (evil, revenue) ปรับความอิ่มตัวของสีให้เอง
+          tr: |
+            `scheme=dark` ekleyin:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Belirtmezseniz sisteme uyar (tarayıcı / OS koyu modu).
+
+            Koyu modda:
+            - Arka plan kararır
+            - Metin tersine döner
+            - Bazı stiller (evil, revenue) doygunluğu kendileri ayarlar
+          uk: |
+            Додайте `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Якщо не вказати, береться система (темний режим браузера / ОС).
+
+            У темному режимі:
+            - Тло темніє
+            - Текст інвертується
+            - Деякі стилі (evil, revenue) самі підлаштовують насиченість
+          vi: |
+            Thêm `scheme=dark`:
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&scheme=dark&labels=A,B,C&values=10,20,30"
+            ```
+
+            Không chỉ định thì theo hệ thống (chế độ tối của trình duyệt / OS).
+
+            Ở chế độ tối:
+            - Nền tối đi
+            - Chữ đảo màu
+            - Một số kiểu (evil, revenue) tự chỉnh độ bão hòa
         confidence: 10
         reference:
           - docs/1-overview/03-styles/cn.md

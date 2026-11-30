@@ -4,11 +4,45 @@ data:
   - name:
       en: The grammar
       cn: 语法
+      cs: "Gramatika"
+      de: "Die Grammatik"
+      es: "La gramática"
+      fr: "La grammaire"
+      id: "Tata bahasa"
+      it: "La grammatica"
+      ja: "文法"
+      ko: "문법"
+      pl: "Gramatyka"
+      pt-br: "A gramática"
+      pt-pt: "Gramática dos diagramas"
+      ro: "Gramatica"
+      ru: "Грамматика"
+      th: "ไวยากรณ์"
+      tr: "Dilbilgisi"
+      uk: "Граматика"
+      vi: "Ngữ pháp"
     qa:
       - id: one-grammar
         question:
           en: "Do all the diagram kinds take the same parameters?"
           cn: "所有图种的参数都一样吗?"
+          cs: "Berou všechny druhy diagramů stejné parametry?"
+          de: "Nehmen alle Diagrammarten dieselben Parameter?"
+          es: "¿Todos los tipos de diagrama toman los mismos parámetros?"
+          fr: "Tous les types de diagramme prennent-ils les mêmes paramètres ?"
+          id: "Apakah semua jenis diagram memakai parameter yang sama?"
+          it: "Tutti i tipi di diagramma accettano gli stessi parametri?"
+          ja: "図の種類はすべて同じパラメーターを取りますか?"
+          ko: "모든 다이어그램 종류가 같은 매개변수를 받나요?"
+          pl: "Czy wszystkie rodzaje diagramów przyjmują te same parametry?"
+          pt-br: "Todos os tipos de diagrama aceitam os mesmos parâmetros?"
+          pt-pt: "Todos os tipos de diagrama recebem os mesmos parâmetros?"
+          ro: "Toate tipurile de diagrame primesc aceiași parametri?"
+          ru: "Все виды диаграмм принимают одни и те же параметры?"
+          th: "ไดอะแกรมทุกชนิดรับพารามิเตอร์ชุดเดียวกันหรือไม่?"
+          tr: "Tüm diyagram türleri aynı parametreleri mi alır?"
+          uk: "Чи всі види діаграм приймають однакові параметри?"
+          vi: "Mọi loại sơ đồ có nhận cùng một bộ tham số không?"
         answer:
           en: >
             Yes — every diagram kind reads the same three lines: `n=id;type;label[;sub][;pos]` for nodes,
@@ -17,6 +51,40 @@ data:
           cn: >
             是的 —— 每种图都读同样三行:`n=id;type;label[;sub][;pos]` 是节点、`e=from;to[;label][;variant]`
             是边、`b=label;id id …` 是分组。变的只有每种图各认的节点类型。
+          cs: >
+            Ano — každý druh diagramu čte stejné tři řádky: `n=id;type;label[;sub][;pos]` pro uzly, `e=from;to[;label][;variant]` pro hrany a `b=label;id id …` pro skupiny. Mění se jen slovník typů uzlů, druh od druhu.
+          de: >
+            Ja — jede Diagrammart liest dieselben drei Zeilen: `n=id;type;label[;sub][;pos]` für Knoten, `e=from;to[;label][;variant]` für Kanten und `b=label;id id …` für Gruppen. Nur das Vokabular der Knotentypen wechselt von einer Art zur nächsten.
+          es: >
+            Sí — cada tipo de diagrama lee las mismas tres líneas: `n=id;type;label[;sub][;pos]` para los nodos, `e=from;to[;label][;variant]` para las aristas y `b=label;id id …` para los grupos. Solo cambia el vocabulario de tipos de nodo de un tipo al siguiente.
+          fr: >
+            Oui — chaque type de diagramme lit les mêmes trois lignes : `n=id;type;label[;sub][;pos]` pour les nœuds, `e=from;to[;label][;variant]` pour les arêtes et `b=label;id id …` pour les groupes. Seul le vocabulaire des types de nœud change d'un type à l'autre.
+          id: >
+            Ya — setiap jenis diagram membaca tiga baris yang sama: `n=id;type;label[;sub][;pos]` untuk simpul, `e=from;to[;label][;variant]` untuk sisi, dan `b=label;id id …` untuk grup. Yang berubah hanya kosakata tipe simpul dari satu jenis ke jenis berikutnya.
+          it: >
+            Sì — ogni tipo di diagramma legge le stesse tre righe: `n=id;type;label[;sub][;pos]` per i nodi, `e=from;to[;label][;variant]` per gli archi e `b=label;id id …` per i gruppi. Cambia solo il vocabolario dei tipi di nodo, da un tipo all'altro.
+          ja: >
+            はい —— どの種類の図も同じ三行を読む。ノードは `n=id;type;label[;sub][;pos]`、エッジは `e=from;to[;label][;variant]`、グループは `b=label;id id …`。変わるのは、種類ごとに受け付けるノード型の語彙だけである。
+          ko: >
+            예 — 모든 다이어그램 종류가 같은 세 줄을 읽는다. 노드는 `n=id;type;label[;sub][;pos]`, 간선은 `e=from;to[;label][;variant]`, 그룹은 `b=label;id id …`이다. 바뀌는 것은 종류마다 알아보는 노드 타입의 어휘뿐이다.
+          pl: >
+            Tak — każdy rodzaj diagramu czyta te same trzy wiersze: `n=id;type;label[;sub][;pos]` dla węzłów, `e=from;to[;label][;variant]` dla krawędzi i `b=label;id id …` dla grup. Zmienia się tylko słownik typów węzłów, z rodzaju na rodzaj.
+          pt-br: >
+            Sim — todo tipo de diagrama lê as mesmas três linhas: `n=id;type;label[;sub][;pos]` para os nós, `e=from;to[;label][;variant]` para as arestas e `b=label;id id …` para os grupos. O que muda de um tipo para o outro é só o vocabulário dos tipos de nó.
+          pt-pt: >
+            Sim — qualquer tipo de diagrama lê as mesmas três linhas: `n=id;type;label[;sub][;pos]` para os nós, `e=from;to[;label][;variant]` para as arestas e `b=label;id id …` para os grupos. De tipo para tipo, altera-se somente o vocabulário dos tipos de nó.
+          ro: >
+            Da — fiecare tip de diagramă citește aceleași trei linii: `n=id;type;label[;sub][;pos]` pentru noduri, `e=from;to[;label][;variant]` pentru muchii și `b=label;id id …` pentru grupuri. Se schimbă doar vocabularul tipurilor de nod, de la un tip la altul.
+          ru: >
+            Да — каждый вид диаграммы читает одни и те же три строки: `n=id;type;label[;sub][;pos]` для узлов, `e=from;to[;label][;variant]` для рёбер и `b=label;id id …` для групп. Меняется только словарь типов узлов, от вида к виду.
+          th: >
+            ใช่ — ไดอะแกรมทุกชนิดอ่านสามบรรทัดเดียวกัน: `n=id;type;label[;sub][;pos]` สำหรับโหนด, `e=from;to[;label][;variant]` สำหรับเส้นเชื่อม และ `b=label;id id …` สำหรับกลุ่ม สิ่งที่เปลี่ยนมีเพียงคำศัพท์ของชนิดโหนด จากชนิดหนึ่งไปอีกชนิด
+          tr: >
+            Evet — her diyagram türü aynı üç satırı okur: düğümler için `n=id;type;label[;sub][;pos]`, kenarlar için `e=from;to[;label][;variant]` ve gruplar için `b=label;id id …`. Türden türe değişen tek şey düğüm tiplerinin sözlüğüdür.
+          uk: >
+            Так — кожен вид діаграми читає ті самі три рядки: `n=id;type;label[;sub][;pos]` для вузлів, `e=from;to[;label][;variant]` для ребер і `b=label;id id …` для груп. Змінюється лише словник типів вузлів, від виду до виду.
+          vi: >
+            Đúng — mọi loại sơ đồ đều đọc cùng ba dòng: `n=id;type;label[;sub][;pos]` cho nút, `e=from;to[;label][;variant]` cho cạnh và `b=label;id id …` cho nhóm. Chỉ từ vựng kiểu nút là đổi từ loại này sang loại kia.
         confidence: 9
         reference:
           - docs/1-overview/06-diagram-urls/en.md
@@ -25,6 +93,23 @@ data:
         question:
           en: "How do I place a node?"
           cn: "节点怎么摆?"
+          cs: "Jak umístím uzel?"
+          de: "Wie platziere ich einen Knoten?"
+          es: "¿Cómo coloco un nodo?"
+          fr: "Comment placer un nœud ?"
+          id: "Bagaimana cara menempatkan simpul?"
+          it: "Come piazzo un nodo?"
+          ja: "ノードはどう置きますか?"
+          ko: "노드는 어떻게 놓나요?"
+          pl: "Jak umieścić węzeł?"
+          pt-br: "Como eu posiciono um nó?"
+          pt-pt: "Como se posiciona um nó?"
+          ro: "Cum plasez un nod?"
+          ru: "Как разместить узел?"
+          th: "วางโหนดอย่างไร?"
+          tr: "Bir düğümü nasıl yerleştiririm?"
+          uk: "Як розмістити вузол?"
+          vi: "Đặt nút thế nào?"
         answer:
           en: >
             With the optional last field of `n=`: a grid cell `r0c1`, a span `r0c1w2` or `r1c0h2`,
@@ -35,6 +120,40 @@ data:
             写在 `n=` 的最后一段(可省):格子 `r0c1`、跨格 `r0c1w2` 或 `r1c0h2`,或者精确像素
             `p40,80` / `p40,80,120x48`。不写就由引擎分层排 —— 按依赖分层、层内少交叉、节点跟
             邻居对齐。`dir=tb` 让层往下叠,默认是往右排。
+          cs: >
+            Volitelným posledním polem `n=`: buňka mřížky `r0c1`, rozsah `r0c1w2` nebo `r1c0h2`, nebo přesné pixely `p40,80` / `p40,80,120x48`. Vynecháš-li je, engine rozloží graf do vrstev — seřazených podle závislosti, s méně kříženími, uzly zarovnané se sousedy. `dir=tb` vrstvy skládá, místo aby je kladl vedle sebe.
+          de: >
+            Mit dem optionalen letzten Feld von `n=`: eine Gitterzelle `r0c1`, eine Spanne `r0c1w2` oder `r1c0h2`, oder genaue Pixel `p40,80` / `p40,80,120x48`. Weglassen, und die Engine legt den Graphen in Schichten aus — nach Abhängigkeit gereiht, Kreuzungen reduziert, Knoten an ihren Nachbarn ausgerichtet. `dir=tb` stapelt die Schichten, statt sie nebeneinander zu legen.
+          es: >
+            Con el último campo opcional de `n=`: una celda `r0c1`, un tramo `r0c1w2` o `r1c0h2`, o píxeles exactos `p40,80` / `p40,80,120x48`. Si lo omites, el motor dispone el grafo en capas — ordenadas por dependencia, con menos cruces, nodos alineados con sus vecinos. `dir=tb` apila las capas en vez de ponerlas lado a lado.
+          fr: >
+            Avec le dernier champ facultatif de `n=` : une cellule `r0c1`, une étendue `r0c1w2` ou `r1c0h2`, ou des pixels exacts `p40,80` / `p40,80,120x48`. Si on l'omet, le moteur dispose le graphe en couches — rangées par dépendance, croisements réduits, nœuds alignés sur leurs voisins. `dir=tb` empile les couches au lieu de les mettre côte à côte.
+          id: >
+            Dengan bidang terakhir `n=` yang opsional: sel kisi `r0c1`, rentang `r0c1w2` atau `r1c0h2`, atau piksel pasti `p40,80` / `p40,80,120x48`. Jika dikosongkan, mesin menata graf berlapis — diurut menurut ketergantungan, persilangan dikurangi, simpul disejajarkan dengan tetangga. `dir=tb` menumpuk lapisan, bukan menaruhnya berdampingan.
+          it: >
+            Con l'ultimo campo facoltativo di `n=`: una cella `r0c1`, un'estensione `r0c1w2` o `r1c0h2`, o pixel esatti `p40,80` / `p40,80,120x48`. Se lo ometti, il motore dispone il grafo a strati — ordinati per dipendenza, incroci ridotti, nodi allineati ai vicini. `dir=tb` impila gli strati invece di metterli affiancati.
+          ja: >
+            `n=` の最後の任意フィールドで置く。格子 `r0c1`、またぎ `r0c1w2` または `r1c0h2`、あるいは正確なピクセル `p40,80` / `p40,80,120x48`。省くとエンジンがグラフを層で並べる —— 依存で順位を付け、交差を減らし、ノードを隣に揃える。`dir=tb` は層を横並びではなく縦に積む。
+          ko: >
+            `n=`의 마지막 선택 필드로 놓는다. 격자 칸 `r0c1`, 범위 `r0c1w2` 또는 `r1c0h2`, 또는 정확한 픽셀 `p40,80` / `p40,80,120x48`. 빼면 엔진이 그래프를 층으로 배치한다 — 의존으로 순위를 매기고, 교차를 줄이고, 노드를 이웃에 맞춘다. `dir=tb`는 층을 나란히 두지 않고 쌓는다.
+          pl: >
+            Ostatnim, opcjonalnym polem `n=`: komórka siatki `r0c1`, rozpiętość `r0c1w2` albo `r1c0h2`, albo dokładne piksele `p40,80` / `p40,80,120x48`. Jeśli je pominiesz, silnik ułoży graf warstwami — uporządkowany według zależności, z mniejszą liczbą skrzyżowań, węzły wyrównane do sąsiadów. `dir=tb` układa warstwy jedna na drugiej, zamiast obok siebie.
+          pt-br: >
+            Com o último campo opcional de `n=`: uma célula `r0c1`, um vão `r0c1w2` ou `r1c0h2`, ou pixels exatos `p40,80` / `p40,80,120x48`. Se você omitir, o motor dispõe o grafo em camadas — ordenadas pela dependência, com menos cruzamentos, nós alinhados aos vizinhos. `dir=tb` empilha as camadas em vez de colocá-las lado a lado.
+          pt-pt: >
+            Com o último campo facultativo de `n=`: uma célula `r0c1`, um vão `r0c1w2` ou `r1c0h2`, ou pixéis exactos `p40,80` / `p40,80,120x48`. Se o omitires, o motor dispõe o grafo em camadas — ordenadas pela dependência, com menos cruzamentos, nós alinhados com os vizinhos. `dir=tb` empilha as camadas em vez de as pôr lado a lado.
+          ro: >
+            Cu ultimul câmp opțional al lui `n=`: o celulă `r0c1`, o întindere `r0c1w2` sau `r1c0h2`, ori pixeli exacți `p40,80` / `p40,80,120x48`. Dacă îl lași gol, motorul așază graful în straturi — ordonate după dependență, cu mai puține încrucișări, noduri aliniate cu vecinii. `dir=tb` stivuiește straturile în loc să le pună unul lângă altul.
+          ru: >
+            Необязательным последним полем `n=`: ячейка сетки `r0c1`, пролёт `r0c1w2` или `r1c0h2`, либо точные пиксели `p40,80` / `p40,80,120x48`. Если его не писать, движок раскладывает граф слоями — по зависимости, с меньшим числом пересечений, узлы выровнены по соседям. `dir=tb` складывает слои стопкой, а не ставит их рядом.
+          th: >
+            ใช้ฟิลด์สุดท้ายของ `n=` ซึ่งไม่บังคับ: ช่องตาราง `r0c1`, ช่วง `r0c1w2` หรือ `r1c0h2`, หรือพิกเซลตรง `p40,80` / `p40,80,120x48` ถ้าไม่ใส่ เอนจินจะจัดกราฟเป็นชั้น — เรียงตามการพึ่งพา ลดการตัดกัน จัดโหนดให้ชิดเพื่อนบ้าน `dir=tb` วางชั้นซ้อนกัน แทนที่จะวางเรียงข้างกัน
+          tr: >
+            `n=` öğesinin isteğe bağlı son alanıyla: bir ızgara hücresi `r0c1`, bir açıklık `r0c1w2` veya `r1c0h2`, ya da kesin pikseller `p40,80` / `p40,80,120x48`. Boş bırakırsan motor grafı katmanlara dizer — bağımlılığa göre sıralı, kesişmeler azaltılmış, düğümler komşularıyla hizalı. `dir=tb` katmanları yan yana koymak yerine üst üste yığar.
+          uk: >
+            Необов'язковим останнім полем `n=`: комірка сітки `r0c1`, прогін `r0c1w2` або `r1c0h2`, чи точні пікселі `p40,80` / `p40,80,120x48`. Якщо його не писати, рушій розкладає граф шарами — за залежністю, з меншою кількістю перетинів, вузли вирівняні з сусідами. `dir=tb` складає шари стосом, а не ставить їх поряд.
+          vi: >
+            Bằng trường cuối, không bắt buộc, của `n=`: một ô lưới `r0c1`, một khoảng `r0c1w2` hoặc `r1c0h2`, hay pixel chính xác `p40,80` / `p40,80,120x48`. Bỏ trống thì bộ máy xếp đồ thị theo lớp — xếp theo phụ thuộc, bớt chỗ cắt nhau, nút thẳng hàng với nút kề. `dir=tb` xếp các lớp chồng lên nhau thay vì đặt cạnh nhau.
         confidence: 9
         reference:
           - docs/1-overview/06-diagram-urls/en.md
@@ -43,6 +162,23 @@ data:
         question:
           en: "What are the node types for each kind?"
           cn: "每种图的节点类型有哪些?"
+          cs: "Jaké jsou typy uzlů pro každý druh?"
+          de: "Welche Knotentypen hat jede Art?"
+          es: "¿Cuáles son los tipos de nodo de cada tipo?"
+          fr: "Quels sont les types de nœud de chaque type ?"
+          id: "Apa saja tipe simpul untuk tiap jenis?"
+          it: "Quali sono i tipi di nodo per ogni tipo?"
+          ja: "種類ごとのノード型は何ですか?"
+          ko: "종류마다 노드 타입은 무엇인가요?"
+          pl: "Jakie są typy węzłów dla każdego rodzaju?"
+          pt-br: "Quais são os tipos de nó de cada tipo?"
+          pt-pt: "Quais são os tipos de nó de cada espécie de diagrama?"
+          ro: "Care sunt tipurile de nod pentru fiecare fel?"
+          ru: "Какие типы узлов у каждого вида?"
+          th: "ชนิดของโหนดในแต่ละชนิดไดอะแกรมมีอะไรบ้าง?"
+          tr: "Her tür için düğüm tipleri nelerdir?"
+          uk: "Які типи вузлів у кожного виду?"
+          vi: "Mỗi loại có những kiểu nút nào?"
         answer:
           en: >
             Architecture, sequence: `fe be db cloud sec bus svc ext`. Use case: `actor uc`.
@@ -52,6 +188,40 @@ data:
             架构图、时序图:`fe be db cloud sec bus svc ext`。用例图:`actor uc`。数据流:
             `process store source sink`。生命周期:`state decision terminal`。ERD:`table view`。
             类图:`class iface enum`。
+          cs: >
+            Architektura, sekvence: `fe be db cloud sec bus svc ext`. Případ užití: `actor uc`. Datový tok: `process store source sink`. Životní cyklus: `state decision terminal`. ERD: `table view`. Třída: `class iface enum`.
+          de: >
+            Architektur, Sequenz: `fe be db cloud sec bus svc ext`. Anwendungsfall: `actor uc`. Datenfluss: `process store source sink`. Lebenszyklus: `state decision terminal`. ERD: `table view`. Klasse: `class iface enum`.
+          es: >
+            Arquitectura, secuencia: `fe be db cloud sec bus svc ext`. Caso de uso: `actor uc`. Flujo de datos: `process store source sink`. Ciclo de vida: `state decision terminal`. ERD: `table view`. Clase: `class iface enum`.
+          fr: >
+            Architecture, séquence : `fe be db cloud sec bus svc ext`. Cas d'utilisation : `actor uc`. Flux de données : `process store source sink`. Cycle de vie : `state decision terminal`. ERD : `table view`. Classe : `class iface enum`.
+          id: >
+            Arsitektur, sekuens: `fe be db cloud sec bus svc ext`. Kasus penggunaan: `actor uc`. Aliran data: `process store source sink`. Siklus hidup: `state decision terminal`. ERD: `table view`. Kelas: `class iface enum`.
+          it: >
+            Architettura, sequenza: `fe be db cloud sec bus svc ext`. Caso d'uso: `actor uc`. Flusso di dati: `process store source sink`. Ciclo di vita: `state decision terminal`. ERD: `table view`. Classe: `class iface enum`.
+          ja: >
+            アーキテクチャ、シーケンス: `fe be db cloud sec bus svc ext`。ユースケース: `actor uc`。データフロー: `process store source sink`。ライフサイクル: `state decision terminal`。ERD: `table view`。クラス: `class iface enum`。
+          ko: >
+            아키텍처, 시퀀스: `fe be db cloud sec bus svc ext`. 유스케이스: `actor uc`. 데이터 흐름: `process store source sink`. 생명 주기: `state decision terminal`. ERD: `table view`. 클래스: `class iface enum`.
+          pl: >
+            Architektura, sekwencja: `fe be db cloud sec bus svc ext`. Przypadek użycia: `actor uc`. Przepływ danych: `process store source sink`. Cykl życia: `state decision terminal`. ERD: `table view`. Klasa: `class iface enum`.
+          pt-br: >
+            Arquitetura, sequência: `fe be db cloud sec bus svc ext`. Caso de uso: `actor uc`. Fluxo de dados: `process store source sink`. Ciclo de vida: `state decision terminal`. ERD: `table view`. Classe: `class iface enum`.
+          pt-pt: >
+            Arquitectura, sequência: `fe be db cloud sec bus svc ext`. Caso de utilização: `actor uc`. Fluxo de dados: `process store source sink`. Ciclo de vida: `state decision terminal`. ERD: `table view`. Classe: `class iface enum`.
+          ro: >
+            Arhitectură, secvență: `fe be db cloud sec bus svc ext`. Caz de utilizare: `actor uc`. Flux de date: `process store source sink`. Ciclu de viață: `state decision terminal`. ERD: `table view`. Clasă: `class iface enum`.
+          ru: >
+            Архитектура, последовательность: `fe be db cloud sec bus svc ext`. Вариант использования: `actor uc`. Поток данных: `process store source sink`. Жизненный цикл: `state decision terminal`. ERD: `table view`. Класс: `class iface enum`.
+          th: >
+            สถาปัตยกรรม, ซีเควนซ์: `fe be db cloud sec bus svc ext`. ยูสเคส: `actor uc`. กระแสข้อมูล: `process store source sink`. วงจรชีวิต: `state decision terminal`. ERD: `table view`. คลาส: `class iface enum`.
+          tr: >
+            Mimari, sekans: `fe be db cloud sec bus svc ext`. Kullanım senaryosu: `actor uc`. Veri akışı: `process store source sink`. Yaşam döngüsü: `state decision terminal`. ERD: `table view`. Sınıf: `class iface enum`.
+          uk: >
+            Архітектура, послідовність: `fe be db cloud sec bus svc ext`. Варіант використання: `actor uc`. Потік даних: `process store source sink`. Життєвий цикл: `state decision terminal`. ERD: `table view`. Клас: `class iface enum`.
+          vi: >
+            Kiến trúc, tuần tự: `fe be db cloud sec bus svc ext`. Ca sử dụng: `actor uc`. Luồng dữ liệu: `process store source sink`. Vòng đời: `state decision terminal`. ERD: `table view`. Lớp: `class iface enum`.
         confidence: 9
         reference:
           - docs/1-overview/06-diagram-urls/en.md
@@ -59,11 +229,45 @@ data:
   - name:
       en: Getting it right
       cn: 写对
+      cs: "Správný zápis"
+      de: "Richtig schreiben"
+      es: "Escribirlo bien"
+      fr: "L'écrire juste"
+      id: "Menulisnya dengan benar"
+      it: "Scriverlo bene"
+      ja: "正しく書く"
+      ko: "바르게 쓰기"
+      pl: "Zapis bez błędów"
+      pt-br: "Acertar o texto"
+      pt-pt: "Escrever sem falhas"
+      ro: "Scrierea corectă"
+      ru: "Как написать верно"
+      th: "เขียนให้ถูก"
+      tr: "Doğru yazmak"
+      uk: "Як написати правильно"
+      vi: "Viết cho đúng"
     qa:
       - id: encoding
         question:
           en: "Which characters have to be escaped?"
           cn: "哪些字符要转义?"
+          cs: "Které znaky se musí escapovat?"
+          de: "Welche Zeichen müssen escaped werden?"
+          es: "¿Qué caracteres hay que escapar?"
+          fr: "Quels caractères faut-il échapper ?"
+          id: "Karakter mana yang harus diloloskan?"
+          it: "Quali caratteri vanno sottoposti a escape?"
+          ja: "どの文字をエスケープしますか?"
+          ko: "어떤 문자를 이스케이프해야 하나요?"
+          pl: "Które znaki trzeba zescapować?"
+          pt-br: "Quais caracteres precisam de escape?"
+          pt-pt: "Que caracteres têm de ser escapados?"
+          ro: "Ce caractere trebuie escapate?"
+          ru: "Какие символы нужно экранировать?"
+          th: "อักขระใดต้องเอสเคป?"
+          tr: "Hangi karakterlerin escape edilmesi gerekir?"
+          uk: "Які символи треба екранувати?"
+          vi: "Ký tự nào phải escape?"
         answer:
           en: >
             Space becomes `%20` (a raw `+` would be read as a space), a literal plus becomes `%2B`,
@@ -72,6 +276,40 @@ data:
           cn: >
             空格写成 `%20`(裸的 `+` 会被当成空格),真的加号写成 `%2B`,`&` 写成 `%26`,`#` 写成
             `%23`,`<` `>` 写成 `%3C` `%3E`,换行写成 `%0A`。分隔符 `;` `=` `,` `:` `/` `@` 保持原样。
+          cs: >
+            Mezera se píše jako `%20` (holé `+` by se četlo jako mezera), doslovné plus jako `%2B`, `&` jako `%26`, `#` jako `%23`, `<` a `>` jako `%3C` a `%3E` a nový řádek jako `%0A`. Oddělovače `;` `=` `,` `:` `/` `@` zůstávají, jak jsou.
+          de: >
+            Aus dem Leerzeichen wird `%20` (ein rohes `+` würde als Leerzeichen gelesen), aus einem literalen Plus wird `%2B`, aus `&` wird `%26`, aus `#` wird `%23`, aus `<` und `>` werden `%3C` und `%3E`, und aus einem Zeilenumbruch wird `%0A`. Die Trennzeichen `;` `=` `,` `:` `/` `@` bleiben, wie sie sind.
+          es: >
+            El espacio se vuelve `%20` (un `+` crudo se leería como espacio), un signo más literal se vuelve `%2B`, `&` se vuelve `%26`, `#` se vuelve `%23`, `<` y `>` se vuelven `%3C` y `%3E`, y un salto de línea se vuelve `%0A`. Los separadores `;` `=` `,` `:` `/` `@` se quedan como están.
+          fr: >
+            L'espace devient `%20` (un `+` brut serait lu comme un espace), un plus littéral devient `%2B`, `&` devient `%26`, `#` devient `%23`, `<` et `>` deviennent `%3C` et `%3E`, et un saut de ligne devient `%0A`. Les séparateurs `;` `=` `,` `:` `/` `@` restent tels quels.
+          id: >
+            Spasi menjadi `%20` (`+` mentah akan dibaca sebagai spasi), tanda plus harfiah menjadi `%2B`, `&` menjadi `%26`, `#` menjadi `%23`, `<` dan `>` menjadi `%3C` dan `%3E`, dan baris baru menjadi `%0A`. Pemisah `;` `=` `,` `:` `/` `@` tetap apa adanya.
+          it: >
+            Lo spazio diventa `%20` (un `+` grezzo verrebbe letto come spazio), un più letterale diventa `%2B`, `&` diventa `%26`, `#` diventa `%23`, `<` e `>` diventano `%3C` e `%3E`, e un a capo diventa `%0A`. I separatori `;` `=` `,` `:` `/` `@` restano come sono.
+          ja: >
+            空白は `%20` になる(生の `+` は空白として読まれる)。文字としてのプラスは `%2B`、`&` は `%26`、`#` は `%23`、`<` と `>` は `%3C` と `%3E`、改行は `%0A` になる。区切り `;` `=` `,` `:` `/` `@` はそのまま残る。
+          ko: >
+            공백은 `%20`이 된다(날것의 `+`는 공백으로 읽힌다). 리터럴 더하기는 `%2B`, `&`는 `%26`, `#`는 `%23`, `<`와 `>`는 `%3C`와 `%3E`, 줄바꿈은 `%0A`가 된다. 구분자 `;` `=` `,` `:` `/` `@`는 그대로 둔다.
+          pl: >
+            Spacja staje się `%20` (surowe `+` zostałoby odczytane jako spacja), dosłowny plus staje się `%2B`, `&` staje się `%26`, `#` staje się `%23`, `<` i `>` stają się `%3C` i `%3E`, a nowa linia staje się `%0A`. Separatory `;` `=` `,` `:` `/` `@` zostają, jak są.
+          pt-br: >
+            O espaço vira `%20` (um `+` cru seria lido como espaço), um mais literal vira `%2B`, `&` vira `%26`, `#` vira `%23`, `<` e `>` viram `%3C` e `%3E`, e uma quebra de linha vira `%0A`. Os separadores `;` `=` `,` `:` `/` `@` ficam como estão.
+          pt-pt: >
+            O espaço passa a `%20` (um `+` em bruto seria lido como espaço), um mais literal passa a `%2B`, `&` passa a `%26`, `#` passa a `%23`, `<` e `>` passam a `%3C` e `%3E`, e uma mudança de linha passa a `%0A`. Os separadores `;` `=` `,` `:` `/` `@` mantêm-se como estão.
+          ro: >
+            Spațiul devine `%20` (un `+` brut ar fi citit ca spațiu), un plus literal devine `%2B`, `&` devine `%26`, `#` devine `%23`, `<` și `>` devin `%3C` și `%3E`, iar un rând nou devine `%0A`. Separatorii `;` `=` `,` `:` `/` `@` rămân așa cum sunt.
+          ru: >
+            Пробел становится `%20` (голое `+` прочиталось бы как пробел), буквальный плюс становится `%2B`, `&` становится `%26`, `#` становится `%23`, `<` и `>` становятся `%3C` и `%3E`, а перевод строки становится `%0A`. Разделители `;` `=` `,` `:` `/` `@` остаются как есть.
+          th: >
+            ช่องว่างกลายเป็น `%20` (`+` ดิบจะถูกอ่านเป็นช่องว่าง) เครื่องหมายบวกตามตัวอักษรกลายเป็น `%2B`, `&` เป็น `%26`, `#` เป็น `%23`, `<` กับ `>` เป็น `%3C` กับ `%3E` และขึ้นบรรทัดใหม่เป็น `%0A` ตัวคั่น `;` `=` `,` `:` `/` `@` คงเดิม
+          tr: >
+            Boşluk `%20` olur (çıplak bir `+` boşluk diye okunur), harfi harfine artı `%2B` olur, `&` `%26` olur, `#` `%23` olur, `<` ve `>` `%3C` ve `%3E` olur, satır sonu `%0A` olur. Ayırıcılar `;` `=` `,` `:` `/` `@` oldukları gibi kalır.
+          uk: >
+            Пробіл стає `%20` (голий `+` прочитався б як пробіл), буквальний плюс стає `%2B`, `&` стає `%26`, `#` стає `%23`, `<` і `>` стають `%3C` і `%3E`, а новий рядок стає `%0A`. Роздільники `;` `=` `,` `:` `/` `@` лишаються як є.
+          vi: >
+            Dấu cách thành `%20` (`+` thô sẽ bị đọc là dấu cách), dấu cộng đúng nghĩa thành `%2B`, `&` thành `%26`, `#` thành `%23`, `<` và `>` thành `%3C` và `%3E`, còn xuống dòng thành `%0A`. Dấu tách `;` `=` `,` `:` `/` `@` giữ nguyên.
         confidence: 9
         reference:
           - docs/1-overview/06-diagram-urls/en.md
@@ -80,6 +318,23 @@ data:
         question:
           en: "What happens if I get an id wrong?"
           cn: "id 写错了会怎样?"
+          cs: "Co se stane, když spletu id?"
+          de: "Was passiert, wenn ich eine Id falsch schreibe?"
+          es: "¿Qué pasa si escribo mal un id?"
+          fr: "Que se passe-t-il si je me trompe d'id ?"
+          id: "Apa yang terjadi jika id salah?"
+          it: "Che cosa succede se sbaglio un id?"
+          ja: "id を間違えるとどうなりますか?"
+          ko: "id를 잘못 쓰면 어떻게 되나요?"
+          pl: "Co się stanie, jeśli pomylę id?"
+          pt-br: "O que acontece se eu errar um id?"
+          pt-pt: "O que acontece se um id estiver errado?"
+          ro: "Ce se întâmplă dacă greșesc un id?"
+          ru: "Что будет, если ошибиться в id?"
+          th: "ถ้าเขียน id ผิดจะเกิดอะไรขึ้น?"
+          tr: "Bir id'yi yanlış yazarsam ne olur?"
+          uk: "Що буде, якщо помилитися в id?"
+          vi: "Viết sai id thì sao?"
         answer:
           en: >
             You get a 400 with a corrected example — an edge pointing at a node that does not exist is
@@ -88,6 +343,40 @@ data:
           cn: >
             会得到 400 和一个改好的示例 —— 边指向不存在的节点是报错,不会悄悄少画一条线。
             两个节点占同一格、或者 id 写重了,也是报错。
+          cs: >
+            Dostaneš 400 a opravený příklad — hrana mířící na uzel, který neexistuje, je chyba, nikdy tiše zahozená čára. Dva uzly v jedné buňce mřížky, nebo totéž id dvakrát, jsou taky chyby.
+          de: >
+            Du bekommst ein 400 mit einem korrigierten Beispiel — eine Kante, die auf einen Knoten zeigt, den es nicht gibt, ist ein Fehler, nie eine stillschweigend weggelassene Linie. Zwei Knoten in einer Gitterzelle oder dieselbe Id zweimal sind ebenfalls Fehler.
+          es: >
+            Obtienes un 400 con un ejemplo corregido — una arista que apunta a un nodo que no existe es un error, nunca una línea descartada en silencio. Dos nodos en la misma celda, o el mismo id dos veces, también son errores.
+          fr: >
+            On obtient un 400 avec un exemple corrigé — une arête qui pointe vers un nœud qui n'existe pas est une erreur, jamais une ligne abandonnée en silence. Deux nœuds dans la même cellule, ou le même id deux fois, sont des erreurs aussi.
+          id: >
+            Anda mendapat 400 beserta contoh yang sudah diperbaiki — sisi yang menunjuk ke simpul yang tidak ada adalah kesalahan, bukan garis yang dibuang diam-diam. Dua simpul dalam satu sel kisi, atau id yang sama dua kali, juga kesalahan.
+          it: >
+            Ottieni un 400 con un esempio corretto — un arco che punta a un nodo che non esiste è un errore, mai una linea scartata in silenzio. Due nodi nella stessa cella, o lo stesso id due volte, sono errori anche quelli.
+          ja: >
+            400 と、直した例が返る —— 存在しないノードを指すエッジはエラーであり、線が黙って捨てられることはない。一つのマスにノードが二つ、あるいは同じ id が二度も、やはりエラーである。
+          ko: >
+            400과 고쳐진 예시가 온다 — 없는 노드를 가리키는 간선은 오류이고, 선이 조용히 버려지지 않는다. 한 칸에 노드가 둘, 또는 같은 id가 두 번도 오류이다.
+          pl: >
+            Dostajesz 400 z poprawionym przykładem — krawędź wskazująca węzeł, którego nie ma, jest błędem, nigdy cicho porzuconą linią. Dwa węzły w jednej komórce albo to samo id dwa razy to też błędy.
+          pt-br: >
+            Você recebe um 400 com um exemplo já corrigido — uma aresta apontando para um nó inexistente é erro, e a linha nunca é descartada em silêncio. Dois nós na mesma célula, ou o mesmo id repetido, também são erros.
+          pt-pt: >
+            Obtém-se um 400 acompanhado de um exemplo corrigido — uma aresta que aponta para um nó inexistente constitui um erro, e a linha não é descartada em silêncio. Dois nós na mesma célula, ou o mesmo id escrito duas vezes, são igualmente erros.
+          ro: >
+            Primești un 400 cu un exemplu corectat — o muchie care arată spre un nod care nu există este o eroare, niciodată o linie aruncată în tăcere. Două noduri în aceeași celulă, sau același id de două ori, sunt și ele erori.
+          ru: >
+            Приходит 400 с исправленным примером — ребро на узел, которого нет, это ошибка, а не молча отброшенная линия. Два узла в одной ячейке или один и тот же id дважды — тоже ошибки.
+          th: >
+            ได้ 400 พร้อมตัวอย่างที่แก้แล้ว — เส้นที่ชี้ไปยังโหนดที่ไม่มีอยู่เป็นข้อผิดพลาด ไม่ใช่เส้นที่ถูกทิ้งเงียบๆ โหนดสองตัวในช่องเดียวกัน หรือ id เดียวกันสองครั้ง ก็เป็นข้อผิดพลาดเช่นกัน
+          tr: >
+            Düzeltilmiş bir örnekle birlikte 400 alırsın — var olmayan bir düğümü gösteren kenar bir hatadır, sessizce düşen bir çizgi değildir. Aynı hücrede iki düğüm ya da aynı id'nin iki kez yazılması da hatadır.
+          uk: >
+            Приходить 400 з виправленим прикладом — ребро на вузол, якого немає, це помилка, а не мовчки відкинута лінія. Два вузли в одній комірці або той самий id двічі — теж помилки.
+          vi: >
+            Bạn nhận 400 kèm một ví dụ đã sửa — cạnh trỏ tới nút không tồn tại là lỗi, không bao giờ là một đường bị bỏ im lặng. Hai nút trong một ô, hoặc cùng một id hai lần, cũng là lỗi.
         confidence: 9
         reference:
           - docs/1-overview/06-diagram-urls/en.md
@@ -96,12 +385,63 @@ data:
         question:
           en: "How do I put several lines in one node?"
           cn: "一个节点里怎么写好几行?"
+          cs: "Jak dám do jednoho uzlu několik řádků?"
+          de: "Wie schreibe ich mehrere Zeilen in einen Knoten?"
+          es: "¿Cómo pongo varias líneas en un nodo?"
+          fr: "Comment mettre plusieurs lignes dans un nœud ?"
+          id: "Bagaimana menulis beberapa baris dalam satu simpul?"
+          it: "Come metto più righe in un nodo?"
+          ja: "一つのノードに複数行を書くには?"
+          ko: "노드 하나에 여러 줄을 어떻게 쓰나요?"
+          pl: "Jak umieścić kilka wierszy w jednym węźle?"
+          pt-br: "Como coloco várias linhas em um nó?"
+          pt-pt: "Como se põem várias linhas num nó?"
+          ro: "Cum pun mai multe linii într-un nod?"
+          ru: "Как записать несколько строк в одном узле?"
+          th: "จะใส่หลายบรรทัดในโหนดเดียวได้อย่างไร?"
+          tr: "Bir düğüme birkaç satırı nasıl yazarım?"
+          uk: "Як записати кілька рядків в одному вузлі?"
+          vi: "Làm sao viết nhiều dòng trong một nút?"
         answer:
           en: >
             Put `%0A` inside the `sub` field — that is how an ERD table lists its fields and a class
             lists its members.
           cn: >
             在 `sub` 那一段里写 `%0A` —— ERD 的字段表、类图的成员表就是这么来的。
+          cs: >
+            Do pole `sub` napiš `%0A` — tak ERD tabulka vypisuje pole a třída své členy.
+          de: >
+            Schreibe `%0A` in das Feld `sub` — so listet eine ERD-Tabelle ihre Felder und eine Klasse ihre Mitglieder.
+          es: >
+            Pon `%0A` dentro del campo `sub` — así una tabla ERD lista sus campos y una clase lista sus miembros.
+          fr: >
+            Mettez `%0A` dans le champ `sub` — c'est ainsi qu'une table ERD liste ses champs et qu'une classe liste ses membres.
+          id: >
+            Tulis `%0A` di dalam bidang `sub` — begitulah tabel ERD mencantumkan bidangnya dan kelas mencantumkan anggotanya.
+          it: >
+            Metti `%0A` nel campo `sub` — così una tabella ERD elenca i campi e una classe elenca i membri.
+          ja: >
+            `sub` の中に `%0A` を書く —— ERD の表がフィールドを並べ、クラスがメンバーを並べるのはこれである。
+          ko: >
+            `sub` 필드 안에 `%0A`를 쓴다 — ERD 표가 필드를 나열하고 클래스가 멤버를 나열하는 방식이다.
+          pl: >
+            Wpisz `%0A` w polu `sub` — tak tabela ERD wypisuje pola, a klasa swoich członków.
+          pt-br: >
+            Coloque `%0A` dentro do campo `sub` — é desse jeito que uma tabela ERD lista os campos e que uma classe lista os membros.
+          pt-pt: >
+            Escreva `%0A` no campo `sub` — é desta forma que uma tabela ERD enumera os campos e uma classe enumera os membros.
+          ro: >
+            Pune `%0A` în câmpul `sub` — așa își listează o tabelă ERD câmpurile și o clasă membrii.
+          ru: >
+            Впишите `%0A` в поле `sub` — так таблица ERD перечисляет поля, а класс — членов.
+          th: >
+            ใส่ `%0A` ในฟิลด์ `sub` — ตาราง ERD ใช้วิธีนี้ไล่ฟิลด์ และคลาสใช้ไล่สมาชิก
+          tr: >
+            `%0A` işaretini `sub` alanının içine yaz — bir ERD tablosu alanlarını, bir sınıf da üyelerini böyle listeler.
+          uk: >
+            Впишіть `%0A` у поле `sub` — так таблиця ERD перелічує поля, а клас — членів.
+          vi: >
+            Đặt `%0A` trong trường `sub` — bảng ERD liệt kê trường và lớp liệt kê thành viên theo cách đó.
         confidence: 9
         reference:
           - docs/1-overview/06-diagram-urls/en.md

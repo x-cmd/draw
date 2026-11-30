@@ -4,11 +4,45 @@ data:
   - name:
       en: data formats
       cn: 数据格式
+      cs: datové formáty
+      de: Datenformate
+      es: formatos de datos
+      fr: formats de données
+      id: format data
+      it: formati dei dati
+      ja: データ形式
+      ko: 데이터 형식
+      pl: formaty danych
+      pt-br: formatos de dados
+      pt-pt: formatos de dados
+      ro: formate de date
+      ru: форматы данных
+      th: รูปแบบข้อมูล
+      tr: veri biçimleri
+      uk: формати даних
+      vi: định dạng dữ liệu
     qa:
       - id: flat-vs-json-choose
         question:
           cn: "扁平参数 vs ?d= JSON——选哪种？"
           en: "Flat params vs ?d= JSON — which?"
+          cs: "Ploché parametry, nebo ?d= JSON — co zvolit?"
+          de: "Flache Parameter oder ?d= JSON — was nehmen?"
+          es: "Parámetros planos o ?d= JSON — ¿cuál?"
+          fr: "Paramètres à plat ou ?d= JSON — lequel ?"
+          id: "Parameter datar atau ?d= JSON — yang mana?"
+          it: "Parametri piatti o ?d= JSON — quale?"
+          ja: "フラットパラメータと ?d= JSON、どちら?"
+          ko: "평면 매개변수와 ?d= JSON, 어느 쪽?"
+          pl: "Płaskie parametry czy ?d= JSON — które?"
+          pt-br: "Parâmetros planos ou ?d= JSON — qual usar?"
+          pt-pt: "Parâmetros planos ou ?d= JSON — qual escolher?"
+          ro: "Parametri plați sau ?d= JSON — pe care?"
+          ru: "Плоские параметры или ?d= JSON — что выбрать?"
+          th: "พารามิเตอร์แบน หรือ ?d= JSON — ใช้อันไหน?"
+          tr: "Düz parametreler mi, ?d= JSON mu?"
+          uk: "Плоскі параметри чи ?d= JSON — що обрати?"
+          vi: "Tham số phẳng hay ?d= JSON — chọn cái nào?"
         answer:
           cn: |
             两种写法结果完全一样，按场景选：
@@ -24,6 +58,125 @@ data:
             - **> 5 items or nested** → `?d=` JSON. Cleaner
 
             Full comparison in [data formats](en.md) §4.
+          cs: |
+            Oba formáty dávají totožný výstup — vyberte podle situace:
+
+            - **≤ 5 položek, bez vnoření** → ploché parametry. URL je krátké a jde sdílet
+            - **> 5 položek nebo vnořené** → `?d=` JSON. Přehlednější
+
+            Úplné srovnání v [data formats](en.md) §4.
+          de: |
+            Beide Formate liefern dieselbe Ausgabe — wählen Sie nach der Lage:
+
+            - **≤ 5 Einträge, ohne Schachtelung** → flache Parameter. Die URL ist kurz und teilbar
+            - **> 5 Einträge oder geschachtelt** → `?d=` JSON. Übersichtlicher
+
+            Der volle Vergleich steht in [data formats](en.md) §4.
+          es: |
+            Los dos formatos producen la misma salida — elija según el caso:
+
+            - **≤ 5 elementos, sin anidación** → parámetros planos. URL corta y compartible
+            - **> 5 elementos o anidados** → `?d=` JSON. Más limpio
+
+            La comparación completa está en [data formats](en.md) §4.
+          fr: |
+            Les deux formats produisent la même sortie — choisissez selon le cas :
+
+            - **≤ 5 éléments, sans imbrication** → paramètres à plat. URL courte et partageable
+            - **> 5 éléments ou imbriqués** → `?d=` JSON. Plus net
+
+            Comparaison complète dans [data formats](en.md) §4.
+          id: |
+            Kedua format menghasilkan keluaran yang sama — pilih menurut situasi:
+
+            - **≤ 5 item, tidak bersarang** → parameter datar. URL pendek dan mudah dibagikan
+            - **> 5 item atau bersarang** → `?d=` JSON. Lebih rapi
+
+            Perbandingan lengkap ada di [data formats](en.md) §4.
+          it: |
+            I due formati producono lo stesso risultato — scegliete in base al caso:
+
+            - **≤ 5 elementi, senza annidamento** → parametri piatti. URL corto e condivisibile
+            - **> 5 elementi o annidati** → `?d=` JSON. Più pulito
+
+            Il confronto completo è in [data formats](en.md) §4.
+          ja: |
+            どちらの形式も出力は同じです。場面で選んでください。
+
+            - **≤ 5 件、入れ子なし** → フラットパラメータ。URL は短く、共有しやすい
+            - **> 5 件、または入れ子** → `?d=` JSON。すっきりする
+
+            詳しい比較は [data formats](en.md) §4.
+          ko: |
+            두 형식의 출력은 같습니다. 상황에 맞게 고르세요.
+
+            - **≤ 5개, 중첩 없음** → 평면 매개변수. URL 이 짧고 공유하기 쉽다
+            - **> 5개 또는 중첩** → `?d=` JSON. 더 깔끔하다
+
+            자세한 비교는 [data formats](en.md) §4.
+          pl: |
+            Oba formaty dają ten sam wynik — wybierzcie według sytuacji:
+
+            - **≤ 5 pozycji, bez zagnieżdżenia** → płaskie parametry. URL krótki i do udostępnienia
+            - **> 5 pozycji albo zagnieżdżone** → `?d=` JSON. Czytelniej
+
+            Pełne porównanie w [data formats](en.md) §4.
+          pt-br: |
+            Os dois formatos produzem a mesma saída — escolha pela situação:
+
+            - **≤ 5 itens, sem aninhamento** → parâmetros planos. URL curta e fácil de compartilhar
+            - **> 5 itens ou aninhados** → `?d=` JSON. Mais limpo
+
+            A comparação completa está em [data formats](en.md) §4.
+          pt-pt: |
+            Os dois formatos produzem o mesmo resultado — escolha conforme o caso:
+
+            - **≤ 5 itens, sem aninhamento** → parâmetros planos. O URL fica curto e é fácil de partilhar
+            - **> 5 itens ou aninhados** → `?d=` JSON. Mais arrumado
+
+            A comparação completa está em [data formats](en.md) §4.
+          ro: |
+            Ambele formate dau aceeași ieșire — alegeți după situație:
+
+            - **≤ 5 elemente, fără imbricare** → parametri plați. URL scurt, ușor de distribuit
+            - **> 5 elemente sau imbricate** → `?d=` JSON. Mai curat
+
+            Comparația completă este în [data formats](en.md) §4.
+          ru: |
+            Оба формата дают одинаковый результат — выбирайте по ситуации:
+
+            - **≤ 5 элементов, без вложенности** → плоские параметры. URL короткий, им можно делиться
+            - **> 5 элементов или с вложенностью** → `?d=` JSON. Чище
+
+            Полное сравнение в [data formats](en.md) §4.
+          th: |
+            ทั้งสองรูปแบบให้ผลเหมือนกัน — เลือกตามสถานการณ์:
+
+            - **≤ 5 รายการ ไม่ซ้อนชั้น** → พารามิเตอร์แบน URL สั้นและแชร์ได้
+            - **> 5 รายการ หรือซ้อนชั้น** → `?d=` JSON. สะอาดกว่า
+
+            การเปรียบเทียบฉบับเต็มอยู่ที่ [data formats](en.md) §4.
+          tr: |
+            İki biçim de aynı çıktıyı verir — duruma göre seçin:
+
+            - **≤ 5 öğe, iç içe yok** → düz parametreler. URL kısa ve paylaşılır
+            - **> 5 öğe veya iç içe** → `?d=` JSON. Daha temiz
+
+            Tam karşılaştırma şurada: [data formats](en.md) §4.
+          uk: |
+            Обидва формати дають однаковий результат — обирайте за ситуацією:
+
+            - **≤ 5 елементів, без вкладеності** → плоскі параметри. URL короткий, ним можна ділитися
+            - **> 5 елементів або з вкладеністю** → `?d=` JSON. Чистіше
+
+            Повне порівняння в [data formats](en.md) §4.
+          vi: |
+            Hai định dạng cho kết quả giống hệt — chọn theo tình huống:
+
+            - **≤ 5 mục, không lồng nhau** → tham số phẳng. URL ngắn và chia sẻ được
+            - **> 5 mục hoặc có lồng nhau** → `?d=` JSON. Gọn hơn
+
+            Bản so sánh đầy đủ nằm ở [data formats](en.md) §4.
         confidence: 10
         reference:
           - docs/1-overview/04-data-and-api/cn.md
@@ -33,6 +186,23 @@ data:
         question:
           cn: "?d= JSON 怎么 URL-encode？"
           en: "How to URL-encode ?d= JSON?"
+          cs: "Jak URL-enkódovat ?d= JSON?"
+          de: "Wie URL-kodiert man ?d= JSON?"
+          es: "¿Cómo se codifica en la URL el JSON de ?d=?"
+          fr: "Comment encoder en URL le JSON de ?d= ?"
+          id: "Bagaimana cara URL-encode untuk JSON ?d=?"
+          it: "Come si codifica in URL il JSON di ?d=?"
+          ja: "?d= の JSON を URL エンコードするには?"
+          ko: "?d= JSON 을 URL 인코딩하려면?"
+          pl: "Jak zakodować URL-owo JSON z ?d=?"
+          pt-br: "Como fazer o URL-encode do JSON em ?d=?"
+          pt-pt: "Como se codifica em URL o JSON de ?d=?"
+          ro: "Cum se face URL-encode pentru JSON-ul din ?d=?"
+          ru: "Как URL-кодировать JSON в ?d=?"
+          th: "จะ URL-encode JSON ของ ?d= อย่างไร?"
+          tr: "?d= JSON nasıl URL-encode edilir?"
+          uk: "Як URL-кодувати JSON у ?d=?"
+          vi: "URL-encode JSON của ?d= như thế nào?"
         answer:
           cn: |
             `&d={"..."}` 在 URL 里 `&` 会切分参数。必须用 URL-encode：
@@ -64,6 +234,261 @@ data:
             ```
 
             Programmatic generation: use `encodeURIComponent()` or a URL library.
+          cs: |
+            `&d={"..."}` v URL — `&` by rozsekl parametr. Je nutné URL-enkódovat:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - mezera → `%20` nebo `+`
+            - nový řádek → `%0A` (pro vCard)
+
+            Příklad:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Programově použijte `encodeURIComponent()` nebo knihovnu pro URL.
+          de: |
+            `&d={"..."}` in der URL — `&` würde den Parameter zerschneiden. URL-Kodierung ist Pflicht:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - Leerzeichen → `%20` oder `+`
+            - Zeilenumbruch → `%0A` (für vCard)
+
+            Beispiel:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Programmatisch `encodeURIComponent()` oder eine URL-Bibliothek verwenden.
+          es: |
+            `&d={"..."}` en la URL — `&` partiría el parámetro. Hay que codificar la URL:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - espacio → `%20` o `+`
+            - salto de línea → `%0A` (para vCard)
+
+            Ejemplo:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Para generarlo en código, use `encodeURIComponent()` o una biblioteca de URL.
+          fr: |
+            `&d={"..."}` dans l’URL — `&` couperait le paramètre. Il faut encoder l’URL :
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - espace → `%20` ou `+`
+            - saut de ligne → `%0A` (pour une vCard)
+
+            Exemple:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            En programme, utilisez `encodeURIComponent()` ou une bibliothèque d’URL.
+          id: |
+            `&d={"..."}` di URL — `&` akan memotong parameter. Wajib URL-encode:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - spasi → `%20` atau `+`
+            - baris baru → `%0A` (untuk vCard)
+
+            Contoh:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Dari program, pakai `encodeURIComponent()` atau pustaka URL.
+          it: |
+            `&d={"..."}` nell’URL — `&` spezzerebbe il parametro. Va fatto l’URL-encode:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - spazio → `%20` oppure `+`
+            - a capo → `%0A` (per la vCard)
+
+            Esempio:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Da programma usate `encodeURIComponent()` o una libreria per gli URL.
+          ja: |
+            URL 中の `&d={"..."}` では `&` がパラメータを切ってしまう。URL エンコードが必要です。
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - 空白 → `%20` または `+`
+            - 改行 → `%0A` (vCard 用)
+
+            例:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            プログラムでは `encodeURIComponent()` か URL ライブラリを使います。
+          ko: |
+            URL 안의 `&d={"..."}` 에서는 `&` 가 매개변수를 잘라 버립니다. URL 인코딩이 필요합니다.
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - 공백 → `%20` 또는 `+`
+            - 줄바꿈 → `%0A` (vCard 용)
+
+            예:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            프로그램에서는 `encodeURIComponent()` 나 URL 라이브러리를 씁니다.
+          pl: |
+            `&d={"..."}` w URL — `&` pociąłby parametr. Trzeba zakodować URL:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - spacja → `%20` albo `+`
+            - nowy wiersz → `%0A` (dla vCard)
+
+            Przykład:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            W kodzie użyjcie `encodeURIComponent()` albo biblioteki URL.
+          pt-br: |
+            `&d={"..."}` na URL — o `&` cortaria o parâmetro. É obrigatório fazer URL-encode:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - espaço → `%20` ou `+`
+            - quebra de linha → `%0A` (para vCard)
+
+            Exemplo:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            No código, use `encodeURIComponent()` ou uma biblioteca de URL.
+          pt-pt: |
+            `&d={"..."}` no URL — o `&` partiria o parâmetro. É obrigatório codificar o URL:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - espaço → `%20` ou `+`
+            - mudança de linha → `%0A` (para vCard)
+
+            Exemplo:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Em programa, use `encodeURIComponent()` ou uma biblioteca de URL.
+          ro: |
+            `&d={"..."}` în URL — `&` ar tăia parametrul. Trebuie făcut URL-encode:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - spațiu → `%20` sau `+`
+            - linie nouă → `%0A` (pentru vCard)
+
+            Exemplu:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Din program folosiți `encodeURIComponent()` sau o bibliotecă de URL.
+          ru: |
+            `&d={"..."}` в URL — `&` разрежет параметр. Нужно URL-кодирование:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - пробел → `%20` или `+`
+            - перевод строки → `%0A` (для vCard)
+
+            Пример:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            В программе используйте `encodeURIComponent()` или библиотеку для URL.
+          th: |
+            `&d={"..."}` ใน URL — `&` จะตัดพารามิเตอร์ ต้อง URL-encode:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - ช่องว่าง → `%20` หรือ `+`
+            - ขึ้นบรรทัดใหม่ → `%0A` (สำหรับ vCard)
+
+            ตัวอย่าง:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            ในโปรแกรมใช้ `encodeURIComponent()` หรือไลบรารี URL
+          tr: |
+            URL içindeki `&d={"..."}` — `&` parametreyi böler. URL-encode zorunludur:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - boşluk → `%20` veya `+`
+            - satır sonu → `%0A` (vCard için)
+
+            Örnek:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Kodda `encodeURIComponent()` veya bir URL kitaplığı kullanın.
+          uk: |
+            `&d={"..."}` в URL — `&` розріже параметр. Потрібне URL-кодування:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - пробіл → `%20` або `+`
+            - переведення рядка → `%0A` (для vCard)
+
+            Приклад:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            У програмі вживайте `encodeURIComponent()` або бібліотеку для URL.
+          vi: |
+            `&d={"..."}` trong URL — `&` sẽ cắt tham số. Phải URL-encode:
+
+            - `{` → `%7B`
+            - `}` → `%7D`
+            - `"` → `%22`
+            - dấu cách → `%20` hoặc `+`
+            - xuống dòng → `%0A` (cho vCard)
+
+            Ví dụ:
+            ```
+            /draw?type=pie&d=%7B%22title%22:%22Chrome%22,%22data%22:[%7B%22label%22:%22Chrome%22,%22value%22:65%7D]%7D
+            ```
+
+            Trong mã hãy dùng `encodeURIComponent()` hoặc một thư viện URL.
         confidence: 10
         reference:
           - docs/1-overview/04-data-and-api/cn.md
@@ -72,6 +497,23 @@ data:
         question:
           cn: "JSON 格式的 schema 是什么样？"
           en: "What's the JSON schema for each chart type?"
+          cs: "Jaké je JSON schema pro každý typ grafu?"
+          de: "Wie sieht das JSON-Schema je Diagrammtyp aus?"
+          es: "¿Cuál es el schema JSON de cada tipo de gráfico?"
+          fr: "Quel est le schéma JSON de chaque type de graphique ?"
+          id: "Seperti apa schema JSON tiap jenis diagram?"
+          it: "Qual è lo schema JSON di ogni tipo di grafico?"
+          ja: "図種ごとの JSON schema は?"
+          ko: "차트 종류마다 JSON schema 는 어떤가요?"
+          pl: "Jaki jest schemat JSON każdego typu wykresu?"
+          pt-br: "Qual é o schema JSON de cada tipo de gráfico?"
+          pt-pt: "Qual é o esquema JSON de cada tipo de gráfico?"
+          ro: "Care este schema JSON pentru fiecare tip de grafic?"
+          ru: "Какая JSON-схема у каждого типа диаграммы?"
+          th: "JSON schema ของแผนภูมิแต่ละชนิดเป็นอย่างไร?"
+          tr: "Her grafik türünün JSON şeması nedir?"
+          uk: "Яка JSON-схема в кожного типу діаграми?"
+          vi: "JSON schema của mỗi loại biểu đồ là gì?"
         answer:
           cn: |
             每种图表有自己的 JSON schema。常用：
@@ -111,6 +553,329 @@ data:
             ```
 
             Full schema in [data formats](en.md) §3.
+          cs: |
+            Každý graf má vlastní JSON schema. Běžná:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Úplné schema v [data formats](en.md) §3.
+          de: |
+            Jedes Diagramm hat ein eigenes JSON-Schema. Die üblichen:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Das volle Schema steht in [data formats](en.md) §3.
+          es: |
+            Cada gráfico tiene su propio schema JSON. Los habituales:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            El schema completo está en [data formats](en.md) §3.
+          fr: |
+            Chaque graphique a son propre schéma JSON. Les plus courants :
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Schéma complet dans [data formats](en.md) §3.
+          id: |
+            Setiap diagram punya schema JSON sendiri. Yang umum:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Schema lengkap ada di [data formats](en.md) §3.
+          it: |
+            Ogni grafico ha il proprio schema JSON. Quelli comuni:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Lo schema completo è in [data formats](en.md) §3.
+          ja: |
+            図種ごとに JSON schema があります。よく使うもの:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            完全な schema は [data formats](en.md) §3.
+          ko: |
+            차트 종류마다 JSON schema 가 있습니다. 흔한 것:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            전체 schema 는 [data formats](en.md) §3.
+          pl: |
+            Każdy wykres ma własny schemat JSON. Typowe:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Pełny schemat w [data formats](en.md) §3.
+          pt-br: |
+            Cada gráfico tem o próprio schema JSON. Os mais comuns:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            O schema completo está em [data formats](en.md) §3.
+          pt-pt: |
+            Cada gráfico tem o seu esquema JSON. Os mais comuns:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            O esquema completo está em [data formats](en.md) §3.
+          ro: |
+            Fiecare grafic are propria schemă JSON. Cele obișnuite:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Schema completă este în [data formats](en.md) §3.
+          ru: |
+            У каждой диаграммы своя JSON-схема. Обычные:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Полная схема в [data formats](en.md) §3.
+          th: |
+            แผนภูมิแต่ละชนิดมี JSON schema ของตัวเอง ที่พบบ่อย:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            schema ฉบับเต็มอยู่ที่ [data formats](en.md) §3.
+          tr: |
+            Her grafiğin kendi JSON şeması vardır. Sık görülenler:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Tam şema şurada: [data formats](en.md) §3.
+          uk: |
+            У кожної діаграми своя JSON-схема. Звичайні:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Повна схема в [data formats](en.md) §3.
+          vi: |
+            Mỗi biểu đồ có JSON schema riêng. Những schema hay gặp:
+
+            **pie / hbar / gauge / sankey:**
+            ```json
+            {"title": "...", "data": [{"label": "...", "value": ...}]}
+            ```
+
+            **bar / line / area / radar:**
+            ```json
+            {"title": "...", "labels": [...], "series": {"A": [...], "B": [...]}}
+            ```
+
+            **scatter:**
+            ```json
+            {"title": "...", "xlabel": "...", "ylabel": "...", "data": [{"x": ..., "y": ...}]}
+            ```
+
+            Schema đầy đủ nằm ở [data formats](en.md) §3.
         confidence: 9
         reference:
           - docs/1-overview/04-data-and-api/cn.md
@@ -119,6 +884,23 @@ data:
         question:
           cn: "扁平参数和 JSON 能混着用吗？"
           en: "Can I mix flat params and JSON in one URL?"
+          cs: "Lze v jednom URL míchat ploché parametry a JSON?"
+          de: "Kann ich flache Parameter und JSON in einer URL mischen?"
+          es: "¿Puedo mezclar parámetros planos y JSON en una misma URL?"
+          fr: "Puis-je mélanger paramètres à plat et JSON dans une même URL ?"
+          id: "Bolehkah mencampur parameter datar dan JSON dalam satu URL?"
+          it: "Posso mescolare parametri piatti e JSON in un solo URL?"
+          ja: "一つの URL でフラットパラメータと JSON を混ぜてよい?"
+          ko: "한 URL 에 평면 매개변수와 JSON 을 섞어도 되나요?"
+          pl: "Czy w jednym URL wolno mieszać płaskie parametry i JSON?"
+          pt-br: "Posso misturar parâmetros planos e JSON na mesma URL?"
+          pt-pt: "Posso misturar parâmetros planos e JSON no mesmo URL?"
+          ro: "Pot amesteca parametri plați și JSON în același URL?"
+          ru: "Можно ли смешать плоские параметры и JSON в одном URL?"
+          th: "ผสมพารามิเตอร์แบนกับ JSON ใน URL เดียวได้ไหม?"
+          tr: "Düz parametrelerle JSON'u aynı URL'de karıştırabilir miyim?"
+          uk: "Чи можна змішати плоскі параметри й JSON в одному URL?"
+          vi: "Trộn tham số phẳng và JSON trong cùng một URL được không?"
         answer:
           cn: |
             技术上可以（不同参数独立解析），但**强烈不建议**：
@@ -136,6 +918,142 @@ data:
             - Confusing for teammates reviewing URLs
 
             Pick one and stick with it.
+          cs: |
+            Technicky ano (parametry se parsují nezávisle), ale **důrazně nedoporučeno**:
+
+            - Smíšené URL se špatně čte („počkat, labels= je ploché, nebo d= je JSON?”)
+            - Test pak rozbije všechno
+            - Kolegům, kteří URL revidují, to mate
+
+            Vyberte jedno a držte se ho.
+          de: |
+            Technisch ja (verschiedene Parameter werden unabhängig gelesen), aber **stark abgeraten**:
+
+            - Gemischte URLs sind schwer zu lesen („Moment, ist labels= flach oder d= JSON?“)
+            - Beim Testen zerbricht alles
+            - Für Kolleginnen und Kollegen, die die URL prüfen, ist es verwirrend
+
+            Nehmen Sie eines und bleiben Sie dabei.
+          es: |
+            Técnicamente sí (cada parámetro se analiza por su cuenta), pero **se desaconseja con firmeza**:
+
+            - Una URL mezclada se lee mal («un momento, ¿labels= es plano o d= es JSON?»)
+            - Al probar, se rompe todo
+            - Confunde a quien revisa la URL
+
+            Elija uno y no lo suelte.
+          fr: |
+            Techniquement oui (les paramètres se lisent chacun de leur côté), mais **fortement déconseillé** :
+
+            - Une URL mélangée se lit mal (« attendez, labels= est à plat ou d= est du JSON ? »)
+            - Les tests cassent tout
+            - C’est confus pour qui relit l’URL
+
+            Choisissez-en un et tenez-vous-y.
+          id: |
+            Secara teknis boleh (parameter diurai masing-masing), tetapi **sangat tidak dianjurkan**:
+
+            - URL campuran sulit dibaca ("tunggu, labels= yang datar atau d= yang JSON?")
+            - Pengujian merusak semuanya
+            - Membingungkan rekan yang meninjau URL
+
+            Pilih satu dan pegang itu.
+          it: |
+            Tecnicamente sì (i parametri si analizzano da soli), ma è **fortemente sconsigliato**:
+
+            - Un URL misto si legge male («aspetta, labels= è piatto o d= è JSON?»)
+            - I test rompono tutto
+            - Confonde chi revisiona l’URL
+
+            Sceglietene uno e restate lì.
+          ja: |
+            技術的にはできます（パラメータは別々に解釈されます）。ただし**強く非推奨**です。
+
+            - 混在した URL は読みにくい（「labels= がフラットで、d= が JSON だっけ？」）
+            - テストのたびに全体が崩れる
+            - URL をレビューする同僚が迷う
+
+            どちらかに決めて、それを守ってください。
+          ko: |
+            기술적으로는 됩니다 (매개변수는 따로 파싱됩니다). 다만 **강하게 말립니다**.
+
+            - 섞인 URL 은 읽기 어렵습니다 ("잠깐, labels= 이 평면인가, d= 이 JSON 인가?")
+            - 시험하면 전부 깨집니다
+            - URL 을 리뷰하는 동료가 헷갈립니다
+
+            하나를 고르고 그것으로 밀고 가세요.
+          pl: |
+            Technicznie tak (parametry parsują się niezależnie), ale **zdecydowanie odradzamy**:
+
+            - Mieszany URL źle się czyta („chwila, labels= jest płaskie czy d= to JSON?”)
+            - Testy rozwalają wszystko
+            - Myli to osoby, które przeglądają URL
+
+            Wybierzcie jedno i trzymajcie się go.
+          pt-br: |
+            Tecnicamente sim (cada parâmetro é lido por conta própria), mas é **fortemente desaconselhado**:
+
+            - Uma URL misturada é difícil de ler ("peraí, labels= é o plano ou d= é o JSON?")
+            - O teste quebra tudo
+            - Confunde quem revisa a URL
+
+            Escolha um e fique nele.
+          pt-pt: |
+            Tecnicamente sim (cada parâmetro é lido à parte), mas é **vivamente desaconselhado**:
+
+            - Um URL misturado lê-se mal ("espere, labels= é o plano ou d= é o JSON?")
+            - Os testes estragam tudo
+            - Confunde quem revê o URL
+
+            Escolha um e mantenha-o.
+          ro: |
+            Tehnic da (parametrii se analizează separat), dar este **puternic descurajat**:
+
+            - Un URL amestecat se citește greu („stai, labels= e plat sau d= e JSON?”)
+            - Testele strică tot
+            - Îi încurcă pe cei care revizuiesc URL-ul
+
+            Alegeți unul și rămâneți la el.
+          ru: |
+            Технически да (параметры разбираются по отдельности), но это **категорически не рекомендуется**:
+
+            - Смешанный URL трудно читать («подождите, labels= плоский или d= это JSON?»)
+            - При проверке ломается всё
+            - Путает тех, кто рецензирует URL
+
+            Выберите одно и держитесь его.
+          th: |
+            ในทางเทคนิคได้ (แต่ละพารามิเตอร์ถูกแยกอ่าน) แต่**ไม่แนะนำอย่างยิ่ง**:
+
+            - URL ที่ปนกันอ่านยาก ("เดี๋ยว labels= คือแบบแบน หรือ d= คือ JSON?")
+            - เวลาทดสอบ พังทั้งหมด
+            - เพื่อนร่วมงานที่ตรวจ URL สับสน
+
+            เลือกอย่างใดอย่างหนึ่งแล้วใช้ให้ตลอด
+          tr: |
+            Teknik olarak evet (parametreler ayrı ayrı ayrıştırılır), ama **kesinlikle önerilmez**:
+
+            - Karışık URL okunmaz ("durun, labels= düz mü, d= JSON mu?")
+            - Deneme her şeyi bozar
+            - URL'yi gözden geçiren ekip arkadaşını şaşırtır
+
+            Birini seçin ve onda kalın.
+          uk: |
+            Технічно так (параметри розбираються окремо), але це **категорично не радиться**:
+
+            - Змішаний URL важко читати («зачекайте, labels= плаский чи d= це JSON?»)
+            - Під час перевірки ламається все
+            - Плутає тих, хто рецензує URL
+
+            Оберіть одне й тримайтеся його.
+          vi: |
+            Về kỹ thuật thì được (mỗi tham số được phân tích riêng), nhưng **rất không nên**:
+
+            - URL trộn lẫn khó đọc ("khoan, labels= là dạng phẳng hay d= là JSON?")
+            - Lúc thử thì hỏng hết
+            - Người rà URL dễ rối
+
+            Chọn một cách và giữ cách đó.
         confidence: 9
         reference:
           - docs/1-overview/04-data-and-api/cn.md

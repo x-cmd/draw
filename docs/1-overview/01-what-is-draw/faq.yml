@@ -4,11 +4,45 @@ data:
   - name:
       en: overview
       cn: 总览
+      cs: Přehled
+      de: Übersicht
+      es: Descripción general
+      fr: Vue d'ensemble
+      id: Ikhtisar
+      it: Panoramica
+      ja: 概要
+      ko: 개요
+      pl: Przegląd
+      pt-br: Visão geral
+      pt-pt: Vista de conjunto
+      ro: Prezentare generală
+      ru: Обзор
+      th: ภาพรวม
+      tr: Genel bakış
+      uk: Огляд
+      vi: Tổng quan
     qa:
       - id: draw-endpoint-what
         question:
           cn: "x-cmd/draw 是什么？怎么用？"
           en: "What is x-cmd/draw and how to use it?"
+          cs: "Co je x-cmd/draw a jak se používá?"
+          de: "Was ist x-cmd/draw und wie benutzt man es?"
+          es: "¿Qué es x-cmd/draw y cómo se usa?"
+          fr: "Qu'est-ce que x-cmd/draw et comment l'utiliser ?"
+          id: "Apa itu x-cmd/draw dan bagaimana cara memakainya?"
+          it: "Che cos'è x-cmd/draw e come si usa?"
+          ja: "x-cmd/draw とは何で、どう使いますか？"
+          ko: "x-cmd/draw란 무엇이며 어떻게 쓰나요?"
+          pl: "Czym jest x-cmd/draw i jak z niego korzystać?"
+          pt-br: "O que é o x-cmd/draw e como se usa?"
+          pt-pt: "O que é o x-cmd/draw e como se utiliza?"
+          ro: "Ce este x-cmd/draw și cum se folosește?"
+          ru: "Что такое x-cmd/draw и как им пользоваться?"
+          th: "x-cmd/draw คืออะไร และใช้ยังไง?"
+          tr: "x-cmd/draw nedir ve nasıl kullanılır?"
+          uk: "Що таке x-cmd/draw і як ним користуватися?"
+          vi: "x-cmd/draw là gì và dùng thế nào?"
         answer:
           cn: |
             `x-cmd/draw` 是单端点 SVG 图表服务。`GET /draw?type=<chart>&...` 直接返 SVG（纯文本，可 grep / diff）。
@@ -26,6 +60,142 @@ data:
             ```
 
             Detail: [overview](en.md) §6.
+          cs: |
+            `x-cmd/draw` je služba SVG grafů s jedním endpointem. `GET /draw?type=<chart>&...` vrací SVG (čistý text, vhodný pro grep i diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Podrobnosti: [overview](en.md) §6.
+          de: |
+            `x-cmd/draw` ist ein SVG-Diagrammdienst mit einem einzigen Endpunkt. `GET /draw?type=<chart>&...` liefert SVG (reiner Text, tauglich für grep und diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Einzelheiten: [overview](en.md) §6.
+          es: |
+            `x-cmd/draw` es un servicio de gráficos SVG de un solo endpoint. `GET /draw?type=<chart>&...` devuelve SVG (texto puro, cómodo para grep y diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Detalle: [overview](en.md) §6.
+          fr: |
+            `x-cmd/draw` est un service de graphiques SVG à endpoint unique. `GET /draw?type=<chart>&...` renvoie du SVG (texte pur, adapté à grep et à diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Détail : [overview](en.md) §6.
+          id: |
+            `x-cmd/draw` adalah layanan grafik SVG dengan satu endpoint. `GET /draw?type=<chart>&...` mengembalikan SVG (teks murni, nyaman untuk grep dan diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Detail: [overview](en.md) §6.
+          it: |
+            `x-cmd/draw` è un servizio di grafici SVG a endpoint singolo. `GET /draw?type=<chart>&...` restituisce SVG (testo puro, adatto a grep e diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Dettaglio: [overview](en.md) §6.
+          ja: |
+            `x-cmd/draw` は単一エンドポイントの SVG チャートサービスです。`GET /draw?type=<chart>&...` は SVG を返します（プレーンテキストなので grep も diff もできます）。
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            詳細: [overview](en.md) §6.
+          ko: |
+            `x-cmd/draw`는 단일 엔드포인트 SVG 차트 서비스입니다. `GET /draw?type=<chart>&...` 는 SVG를 반환합니다(순수 텍스트라 grep과 diff에 맞습니다).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            자세히: [overview](en.md) §6.
+          pl: |
+            `x-cmd/draw` to usługa wykresów SVG z jednym endpointem. `GET /draw?type=<chart>&...` zwraca SVG (czysty tekst, wygodny dla grep i diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Szczegóły: [overview](en.md) §6.
+          pt-br: |
+            `x-cmd/draw` é um serviço de gráficos SVG de um único endpoint. `GET /draw?type=<chart>&...` retorna SVG (texto puro, fácil de passar no grep e no diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Detalhe: [overview](en.md) §6.
+          pt-pt: |
+            O `x-cmd/draw` é um serviço de gráficos SVG com um só endpoint. `GET /draw?type=<chart>&...` devolve SVG (texto puro, próprio para grep e para diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Pormenor: [overview](en.md) §6.
+          ro: |
+            `x-cmd/draw` este un serviciu de grafice SVG cu un singur endpoint. `GET /draw?type=<chart>&...` întoarce SVG (text pur, potrivit pentru grep și diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Detaliu: [overview](en.md) §6.
+          ru: |
+            `x-cmd/draw` — сервис SVG-графиков с одной конечной точкой. `GET /draw?type=<chart>&...` возвращает SVG (чистый текст, удобный для grep и diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Подробнее: [overview](en.md) §6.
+          th: |
+            `x-cmd/draw` เป็นบริการกราฟ SVG แบบเอนด์พอยต์เดียว `GET /draw?type=<chart>&...` คืนค่าเป็น SVG (ข้อความล้วน ใช้ grep และ diff ได้)
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            รายละเอียด: [overview](en.md) §6.
+          tr: |
+            `x-cmd/draw` tek uç noktalı bir SVG grafik hizmetidir. `GET /draw?type=<chart>&...` SVG döndürür (düz metin, grep ve diff için elverişli).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Ayrıntı: [overview](en.md) §6.
+          uk: |
+            `x-cmd/draw` — це сервіс SVG-графіків з однією кінцевою точкою. `GET /draw?type=<chart>&...` повертає SVG (чистий текст, зручний для grep і diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Докладніше: [overview](en.md) §6.
+          vi: |
+            `x-cmd/draw` là dịch vụ biểu đồ SVG một endpoint. `GET /draw?type=<chart>&...` trả về SVG (văn bản thuần, tiện cho grep và diff).
+
+            ```sh
+            curl "https://x-cmd.com/draw?type=pie&labels=A,B,C&values=10,20,30"
+            ```
+
+            Chi tiết: [overview](en.md) §6.
         confidence: 10
         reference:
           - docs/1-overview/01-what-is-draw/cn.md
@@ -35,6 +205,23 @@ data:
         question:
           cn: "x-cmd/draw 支持哪些图表？"
           en: "What chart types does x-cmd/draw support?"
+          cs: "Jaké typy grafů x-cmd/draw podporuje?"
+          de: "Welche Diagrammtypen unterstützt x-cmd/draw?"
+          es: "¿Qué tipos de gráfico admite x-cmd/draw?"
+          fr: "Quels types de graphiques x-cmd/draw prend-il en charge ?"
+          id: "Jenis grafik apa yang didukung x-cmd/draw?"
+          it: "Quali tipi di grafico supporta x-cmd/draw?"
+          ja: "x-cmd/draw はどのチャート種別をサポートしますか？"
+          ko: "x-cmd/draw는 어떤 차트 유형을 지원하나요?"
+          pl: "Jakie typy wykresów obsługuje x-cmd/draw?"
+          pt-br: "Quais tipos de gráfico o x-cmd/draw aceita?"
+          pt-pt: "Que tipos de gráfico suporta o x-cmd/draw?"
+          ro: "Ce tipuri de grafice acceptă x-cmd/draw?"
+          ru: "Какие типы диаграмм поддерживает x-cmd/draw?"
+          th: "x-cmd/draw รองรับกราฟชนิดใดบ้าง?"
+          tr: "x-cmd/draw hangi grafik türlerini destekler?"
+          uk: "Які типи діаграм підтримує x-cmd/draw?"
+          vi: "x-cmd/draw hỗ trợ những loại biểu đồ nào?"
         answer:
           cn: |
             13 种：`pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr`（二维码）/ `quadrant`（四象限）/ `compass`（四向箭头）。
@@ -46,6 +233,91 @@ data:
 
             Each chart's specifics in its dedicated article:
             [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          cs: |
+            13 typů: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (QR kód) / `quadrant` (matice 2×2) / `compass` (čtyři šipky).
+
+            Specifika každého grafu v samostatném článku:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          de: |
+            13 Typen: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (QR-Code) / `quadrant` (2×2-Matrix) / `compass` (vier Pfeile).
+
+            Die Einzelheiten jedes Diagramms stehen im eigenen Artikel:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          es: |
+            13 tipos: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (código QR) / `quadrant` (matriz 2×2) / `compass` (cuatro flechas).
+
+            Lo propio de cada gráfico, en su artículo:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          fr: |
+            13 types : `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (code QR) / `quadrant` (matrice 2×2) / `compass` (quatre flèches).
+
+            Le détail de chaque graphique est dans son article :
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          id: |
+            13 jenis: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (kode QR) / `quadrant` (matriks 2×2) / `compass` (empat panah).
+
+            Rincian tiap grafik ada di artikelnya:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          it: |
+            13 tipi: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (codice QR) / `quadrant` (matrice 2×2) / `compass` (quattro frecce).
+
+            I dettagli di ogni grafico stanno nel suo articolo:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          ja: |
+            13 種類: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr`（QR コード）/ `quadrant`（2×2 のマトリクス）/ `compass`（四方向の矢印）。
+
+            各種別の詳細は専用の記事にあります:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          ko: |
+            13종: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr`(QR 코드) / `quadrant`(2×2 행렬) / `compass`(네 방향 화살표).
+
+            각 차트의 세부 내용은 전용 글에 있습니다:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          pl: |
+            13 typów: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (kod QR) / `quadrant` (macierz 2×2) / `compass` (cztery strzałki).
+
+            Szczegóły każdego wykresu w osobnym artykule:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          pt-br: |
+            São 13 tipos: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (código QR) / `quadrant` (matriz 2×2) / `compass` (quatro setas).
+
+            O passo a passo de cada gráfico fica no artigo dedicado:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          pt-pt: |
+            Há 13 tipos: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (código QR) / `quadrant` (matriz 2×2) / `compass` (quatro setas).
+
+            A especificação de cada gráfico está no artigo que lhe corresponde:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          ro: |
+            13 tipuri: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (cod QR) / `quadrant` (matrice 2×2) / `compass` (patru săgeți).
+
+            Specificul fiecărui grafic, în articolul lui:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          ru: |
+            13 типов: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (QR-код) / `quadrant` (матрица 2×2) / `compass` (четыре стрелки).
+
+            Подробности каждой диаграммы — в отдельной статье:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          th: |
+            13 ชนิด: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (คิวอาร์โค้ด) / `quadrant` (ตาราง 2×2) / `compass` (ลูกศรสี่ทิศ).
+
+            รายละเอียดของกราฟแต่ละชนิดอยู่ในบทความของมัน:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          tr: |
+            13 tür: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (QR kodu) / `quadrant` (2×2 matris) / `compass` (dört ok).
+
+            Her grafiğin ayrıntısı kendi makalesindedir:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          uk: |
+            13 типів: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (QR-код) / `quadrant` (матриця 2×2) / `compass` (чотири стрілки).
+
+            Подробиці кожної діаграми — в окремій статті:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
+          vi: |
+            13 loại: `pie` / `bar` / `hbar` / `line` / `area` / `radar` / `gauge` / `scatter` / `combo` / `sankey` / `qr` (mã QR) / `quadrant` (ma trận 2×2) / `compass` (bốn mũi tên).
+
+            Chi tiết từng biểu đồ nằm ở bài viết riêng:
+            [pie](../../2-data-charts/01-pie/en.md) / [bar](../../2-data-charts/02-bar/en.md) / [hbar](../../2-data-charts/03-hbar/en.md) / [line](../../2-data-charts/04-line/en.md) / [area](../../2-data-charts/05-area/en.md) / [radar](../../2-data-charts/06-radar/en.md) / [gauge](../../2-data-charts/07-gauge/en.md) / [scatter](../../2-data-charts/08-scatter/en.md) / [combo](../../2-data-charts/09-combo/en.md) / [sankey](../../3-relations/01-sankey/en.md) / [qr](../../7-infographics/01-qr/en.md) / [quadrant](../../4-strategy/01-quadrant/en.md) / [compass](../../4-strategy/02-compass/en.md).
         confidence: 10
         reference:
           - docs/1-overview/01-what-is-draw/cn.md
@@ -54,6 +326,23 @@ data:
         question:
           cn: "x-cmd/draw 通用参数有哪些？"
           en: "What are x-cmd/draw's common parameters?"
+          cs: "Jaké jsou společné parametry x-cmd/draw?"
+          de: "Welche gemeinsamen Parameter hat x-cmd/draw?"
+          es: "¿Cuáles son los parámetros comunes de x-cmd/draw?"
+          fr: "Quels sont les paramètres communs de x-cmd/draw ?"
+          id: "Apa saja parameter umum x-cmd/draw?"
+          it: "Quali sono i parametri comuni di x-cmd/draw?"
+          ja: "x-cmd/draw の共通パラメータは何ですか？"
+          ko: "x-cmd/draw의 공통 매개변수는 무엇인가요?"
+          pl: "Jakie są wspólne parametry x-cmd/draw?"
+          pt-br: "Quais parâmetros todo gráfico do x-cmd/draw compartilha?"
+          pt-pt: "Que parâmetros partilham todos os gráficos do x-cmd/draw?"
+          ro: "Care sunt parametrii comuni ai x-cmd/draw?"
+          ru: "Какие общие параметры есть у x-cmd/draw?"
+          th: "พารามิเตอร์ร่วมของ x-cmd/draw มีอะไรบ้าง?"
+          tr: "x-cmd/draw ürününün ortak parametreleri nelerdir?"
+          uk: "Які спільні параметри є в x-cmd/draw?"
+          vi: "Các tham số dùng chung của x-cmd/draw là gì?"
         answer:
           cn: |
             所有图表共享的参数：
@@ -79,6 +368,210 @@ data:
             - `unit=` numeric unit (e.g., `B`, `responses`, `%`)
 
             Each chart's own params in its dedicated article. Full style catalog in [styles](../03-styles/en.md).
+          cs: |
+            Parametry společné všem grafům:
+
+            - `t=` styl / téma (např. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` barevné schéma, výchozí sleduje systém
+            - `num=all\|peak\|none` hustota číselných popisků
+            - `v=1` zmrazit odpověď (pro cache / ladění)
+            - `w=` / `h=` šířka / výška SVG
+            - `title=` titulek grafu
+            - `unit=` jednotka čísla (např. `B`, `responses`, `%`)
+
+            Vlastní parametry každého grafu v jeho článku. Úplný katalog stylů v [styles](../03-styles/en.md).
+          de: |
+            Parameter, die alle Diagramme teilen:
+
+            - `t=` Stil / Thema (z. B. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` Farbschema, Vorgabe folgt dem System
+            - `num=all\|peak\|none` Dichte der Zahlenbeschriftung
+            - `v=1` Antwort einfrieren (für Cache / Fehlersuche)
+            - `w=` / `h=` SVG-Breite / -Höhe
+            - `title=` Diagrammtitel
+            - `unit=` Zahleneinheit (z. B. `B`, `responses`, `%`)
+
+            Die eigenen Parameter jedes Diagramms stehen in seinem Artikel. Der volle Stilkatalog in [styles](../03-styles/en.md).
+          es: |
+            Parámetros que comparten todos los gráficos:
+
+            - `t=` estilo / tema (p. ej., `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` esquema de color; por defecto sigue al sistema
+            - `num=all\|peak\|none` densidad de las etiquetas numéricas
+            - `v=1` congelar la respuesta (para caché / depuración)
+            - `w=` / `h=` ancho / alto del SVG
+            - `title=` título del gráfico
+            - `unit=` unidad numérica (p. ej., `B`, `responses`, `%`)
+
+            Los parámetros propios de cada gráfico están en su artículo. El catálogo completo de estilos, en [styles](../03-styles/en.md).
+          fr: |
+            Paramètres partagés par tous les graphiques :
+
+            - `t=` style / thème (p. ex. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` jeu de couleurs, la valeur par défaut suit le système
+            - `num=all\|peak\|none` densité des étiquettes numériques
+            - `v=1` figer la réponse (pour le cache / le débogage)
+            - `w=` / `h=` largeur / hauteur du SVG
+            - `title=` titre du graphique
+            - `unit=` unité numérique (p. ex. `B`, `responses`, `%`)
+
+            Les paramètres propres à chaque graphique sont dans son article. Le catalogue complet des styles est dans [styles](../03-styles/en.md).
+          id: |
+            Parameter yang dipakai semua grafik:
+
+            - `t=` gaya / tema (mis. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` skema warna, bawaan mengikuti sistem
+            - `num=all\|peak\|none` kerapatan label angka
+            - `v=1` bekukan respons (untuk cache / debug)
+            - `w=` / `h=` lebar / tinggi SVG
+            - `title=` judul grafik
+            - `unit=` satuan angka (mis. `B`, `responses`, `%`)
+
+            Parameter khas tiap grafik ada di artikelnya. Katalog gaya selengkapnya di [styles](../03-styles/en.md).
+          it: |
+            Parametri condivisi da tutti i grafici:
+
+            - `t=` stile / tema (per es. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` schema di colore, il predefinito segue il sistema
+            - `num=all\|peak\|none` densità delle etichette numeriche
+            - `v=1` congela la risposta (per cache / debug)
+            - `w=` / `h=` larghezza / altezza dell'SVG
+            - `title=` titolo del grafico
+            - `unit=` unità numerica (per es. `B`, `responses`, `%`)
+
+            I parametri propri di ogni grafico stanno nel suo articolo. Il catalogo completo degli stili è in [styles](../03-styles/en.md).
+          ja: |
+            すべてのチャートが共有するパラメータ:
+
+            - `t=` スタイル / テーマ（例: `evil`, `market-mono`, `progress`, `revenue`）
+            - `scheme=dark\|light` 配色。既定はシステムに従う
+            - `num=all\|peak\|none` 数値ラベルの密度
+            - `v=1` 応答を固定する（キャッシュ / デバッグ用）
+            - `w=` / `h=` SVG の幅 / 高さ
+            - `title=` チャートのタイトル
+            - `unit=` 数値の単位（例: `B`, `responses`, `%`）
+
+            各チャート固有のパラメータは専用の記事にあります。スタイル一覧は [styles](../03-styles/en.md).
+          ko: |
+            모든 차트가 공유하는 매개변수:
+
+            - `t=` 스타일 / 테마(예: `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` 색 구성. 기본값은 시스템을 따름
+            - `num=all\|peak\|none` 숫자 라벨 밀도
+            - `v=1` 응답을 고정(캐시 / 디버그용)
+            - `w=` / `h=` SVG 너비 / 높이
+            - `title=` 차트 제목
+            - `unit=` 숫자 단위(예: `B`, `responses`, `%`)
+
+            차트마다의 매개변수는 전용 글에 있습니다. 스타일 전체 목록은 [styles](../03-styles/en.md).
+          pl: |
+            Parametry wspólne dla wszystkich wykresów:
+
+            - `t=` styl / motyw (np. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` schemat kolorów, domyślnie podąża za systemem
+            - `num=all\|peak\|none` gęstość etykiet liczbowych
+            - `v=1` zamrożenie odpowiedzi (cache / debug)
+            - `w=` / `h=` szerokość / wysokość SVG
+            - `title=` tytuł wykresu
+            - `unit=` jednostka liczby (np. `B`, `responses`, `%`)
+
+            Własne parametry każdego wykresu są w jego artykule. Pełny katalog stylów w [styles](../03-styles/en.md).
+          pt-br: |
+            Parâmetros que todos os gráficos compartilham:
+
+            - `t=` estilo / tema (por exemplo, `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` esquema de cor; o padrão segue o sistema
+            - `num=all\|peak\|none` densidade dos rótulos numéricos
+            - `v=1` congela a resposta (para cache / depuração)
+            - `w=` / `h=` largura / altura do SVG
+            - `title=` título do gráfico
+            - `unit=` unidade numérica (por exemplo, `B`, `responses`, `%`)
+
+            Os parâmetros de cada gráfico ficam no artigo dedicado. O catálogo completo de estilos está em [styles](../03-styles/en.md).
+          pt-pt: |
+            Parâmetros partilhados por todos os gráficos:
+
+            - `t=` estilo / tema (por exemplo, `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` esquema de cor; a predefinição segue o sistema
+            - `num=all\|peak\|none` densidade das etiquetas numéricas
+            - `v=1` fixa a resposta (para cache / depuração)
+            - `w=` / `h=` largura / altura do SVG
+            - `title=` título do gráfico
+            - `unit=` unidade numérica (por exemplo, `B`, `responses`, `%`)
+
+            Os parâmetros próprios de cada gráfico estão no artigo respectivo. O catálogo completo de estilos fica em [styles](../03-styles/en.md).
+          ro: |
+            Parametri comuni tuturor graficelor:
+
+            - `t=` stil / temă (de ex. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` schemă de culoare, implicit urmează sistemul
+            - `num=all\|peak\|none` densitatea etichetelor numerice
+            - `v=1` îngheață răspunsul (pentru cache / depanare)
+            - `w=` / `h=` lățime / înălțime SVG
+            - `title=` titlul graficului
+            - `unit=` unitate numerică (de ex. `B`, `responses`, `%`)
+
+            Parametrii proprii ai fiecărui grafic sunt în articolul lui. Catalogul complet de stiluri este în [styles](../03-styles/en.md).
+          ru: |
+            Параметры, общие для всех диаграмм:
+
+            - `t=` стиль / тема (например, `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` цветовая схема, по умолчанию следует системе
+            - `num=all\|peak\|none` плотность числовых подписей
+            - `v=1` заморозить ответ (для кэша / отладки)
+            - `w=` / `h=` ширина / высота SVG
+            - `title=` заголовок диаграммы
+            - `unit=` единица числа (например, `B`, `responses`, `%`)
+
+            Собственные параметры каждой диаграммы — в её статье. Полный каталог стилей в [styles](../03-styles/en.md).
+          th: |
+            พารามิเตอร์ที่กราฟทุกชนิดใช้ร่วมกัน:
+
+            - `t=` สไตล์ / ธีม (เช่น `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` ชุดสี ค่าเริ่มต้นตามระบบ
+            - `num=all\|peak\|none` ความถี่ของป้ายตัวเลข
+            - `v=1` ตรึงคำตอบ (สำหรับแคช / ดีบัก)
+            - `w=` / `h=` ความกว้าง / ความสูงของ SVG
+            - `title=` ชื่อกราฟ
+            - `unit=` หน่วยของตัวเลข (เช่น `B`, `responses`, `%`)
+
+            พารามิเตอร์เฉพาะของแต่ละกราฟอยู่ในบทความของมัน บัญชีสไตล์ทั้งหมดอยู่ใน [styles](../03-styles/en.md).
+          tr: |
+            Tüm grafiklerin paylaştığı parametreler:
+
+            - `t=` biçem / tema (ör. `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` renk şeması, varsayılan sisteme uyar
+            - `num=all\|peak\|none` sayı etiketlerinin yoğunluğu
+            - `v=1` yanıtı dondur (önbellek / hata ayıklama için)
+            - `w=` / `h=` SVG genişliği / yüksekliği
+            - `title=` grafik başlığı
+            - `unit=` sayı birimi (ör. `B`, `responses`, `%`)
+
+            Her grafiğin kendi parametreleri kendi makalesindedir. Biçem kataloğunun tamamı [styles](../03-styles/en.md).
+          uk: |
+            Параметри, спільні для всіх діаграм:
+
+            - `t=` стиль / тема (наприклад, `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` колірна схема, за замовчуванням іде за системою
+            - `num=all\|peak\|none` щільність числових підписів
+            - `v=1` заморозити відповідь (для кешу / зневадження)
+            - `w=` / `h=` ширина / висота SVG
+            - `title=` заголовок діаграми
+            - `unit=` одиниця числа (наприклад, `B`, `responses`, `%`)
+
+            Власні параметри кожної діаграми — в її статті. Повний каталог стилів у [styles](../03-styles/en.md).
+          vi: |
+            Tham số dùng chung cho mọi biểu đồ:
+
+            - `t=` kiểu / chủ đề (ví dụ `evil`, `market-mono`, `progress`, `revenue`)
+            - `scheme=dark\|light` bảng màu, mặc định theo hệ thống
+            - `num=all\|peak\|none` mật độ nhãn số
+            - `v=1` đóng băng phản hồi (cho cache / gỡ lỗi)
+            - `w=` / `h=` chiều rộng / chiều cao SVG
+            - `title=` tiêu đề biểu đồ
+            - `unit=` đơn vị số (ví dụ `B`, `responses`, `%`)
+
+            Tham số riêng của từng biểu đồ nằm ở bài của nó. Danh mục kiểu đầy đủ ở [styles](../03-styles/en.md).
         confidence: 10
         reference:
           - docs/1-overview/01-what-is-draw/cn.md
@@ -87,6 +580,23 @@ data:
         question:
           cn: "扁平参数 vs JSON（?d=）—— 选哪种？"
           en: "Flat params vs JSON (?d=) — which to use?"
+          cs: "Ploché parametry vs JSON (?d=) — co použít?"
+          de: "Flache Parameter oder JSON (?d=) — was nehmen?"
+          es: "¿Parámetros planos o JSON (?d=): cuál usar?"
+          fr: "Paramètres à plat ou JSON (?d=) — que choisir ?"
+          id: "Parameter datar atau JSON (?d=) — pakai yang mana?"
+          it: "Parametri piatti o JSON (?d=) — quale usare?"
+          ja: "フラットなパラメータと JSON（?d=）— どちらを使う？"
+          ko: "평면 매개변수와 JSON(?d=) — 어느 쪽을 쓸까요?"
+          pl: "Płaskie parametry czy JSON (?d=) — co wybrać?"
+          pt-br: "Parâmetros flat ou JSON (?d=) — qual usar?"
+          pt-pt: "Parâmetros planos ou JSON (?d=) — qual escolher?"
+          ro: "Parametri plați sau JSON (?d=) — pe care îl folosești?"
+          ru: "Плоские параметры или JSON (?d=) — что выбрать?"
+          th: "พารามิเตอร์แบน กับ JSON (?d=) — ใช้อันไหน?"
+          tr: "Düz parametreler mi, JSON (?d=) mi — hangisi?"
+          uk: "Плоскі параметри чи JSON (?d=) — що обрати?"
+          vi: "Tham số phẳng hay JSON (?d=) — dùng cái nào?"
         answer:
           cn: |
             两种写法**结果完全一样**，按场景选：
@@ -102,6 +612,125 @@ data:
             - **Big data / structured → `?d=` JSON**. URL still readable, avoids parameter explosion
 
             Full comparison, edge cases in [data formats](../04-data-and-api/en.md).
+          cs: |
+            Oba zápisy dávají **stejný výstup** — vyber podle situace:
+
+            - **Málo dat (≤ 5 položek) → ploché parametry**. URL je krátká, dá se sdílet a hodí se pro `git diff`
+            - **Hodně dat / struktura → JSON `?d=`**. URL zůstane čitelná a parametry nevybouchají
+
+            Úplné srovnání a krajní případy v [data formats](../04-data-and-api/en.md).
+          de: |
+            Beide Formen liefern **dieselbe Ausgabe** — die Wahl hängt von der Lage ab:
+
+            - **Wenige Daten (≤ 5 Einträge) → flache Parameter**. Die URL bleibt kurz, teilbar und tauglich für `git diff`
+            - **Viele Daten / Struktur → JSON `?d=`**. Die URL bleibt lesbar, die Parameter explodieren nicht
+
+            Voller Vergleich und Randfälle in [data formats](../04-data-and-api/en.md).
+          es: |
+            Los dos formatos producen **la misma salida** — elige según el caso:
+
+            - **Datos pequeños (≤ 5 elementos) → parámetros planos**. La URL es corta, se puede compartir y conviene a `git diff`
+            - **Datos grandes / con estructura → JSON `?d=`**. La URL sigue siendo legible y no estallan los parámetros
+
+            La comparación completa y los casos límite, en [data formats](../04-data-and-api/en.md).
+          fr: |
+            Les deux formats produisent **la même sortie** — on choisit selon la situation :
+
+            - **Peu de données (≤ 5 éléments) → paramètres à plat**. URL courte, partageable, adaptée à `git diff`
+            - **Beaucoup de données / structurées → JSON `?d=`**. L'URL reste lisible et les paramètres n'explosent pas
+
+            Comparaison complète et cas limites dans [data formats](../04-data-and-api/en.md).
+          id: |
+            Kedua format menghasilkan **keluaran yang sama** — pilih sesuai keadaan:
+
+            - **Data sedikit (≤ 5 butir) → parameter datar**. URL pendek, mudah dibagikan, ramah `git diff`
+            - **Data besar / terstruktur → JSON `?d=`**. URL tetap terbaca dan parameter tidak meledak
+
+            Perbandingan lengkap dan kasus tepi di [data formats](../04-data-and-api/en.md).
+          it: |
+            I due formati producono **lo stesso risultato** — si sceglie in base al caso:
+
+            - **Pochi dati (≤ 5 elementi) → parametri piatti**. URL corta, condivisibile, adatta a `git diff`
+            - **Molti dati / strutturati → JSON `?d=`**. L'URL resta leggibile e i parametri non esplodono
+
+            Confronto completo e casi limite in [data formats](../04-data-and-api/en.md).
+          ja: |
+            どちらの書き方でも **出力は同一** です — 場面で選びます:
+
+            - **データが少ない（≤ 5 件）→ フラットなパラメータ**。URL が短く、共有しやすく、`git diff` 向き
+            - **データが多い / 構造がある → JSON `?d=`**。URL は読めたまま、パラメータは膨らまない
+
+            詳しい比較と境界の話は [data formats](../04-data-and-api/en.md).
+          ko: |
+            두 형식의 **결과는 같습니다** — 상황에 맞춰 고릅니다:
+
+            - **데이터가 적을 때(≤ 5개) → 평면 매개변수**. URL이 짧고, 공유하기 좋으며, `git diff`에 맞습니다
+            - **데이터가 많거나 구조가 있을 때 → JSON `?d=`**. URL은 여전히 읽을 수 있고, 매개변수가 폭발하지 않습니다
+
+            자세한 비교와 경계 사례는 [data formats](../04-data-and-api/en.md).
+          pl: |
+            Oba zapisy dają **identyczny wynik** — wybór zależy od sytuacji:
+
+            - **Mało danych (≤ 5 pozycji) → płaskie parametry**. URL jest krótki, da się go udostępnić i pasuje do `git diff`
+            - **Dużo danych / struktura → JSON `?d=`**. URL zostaje czytelny, a parametry nie wybuchają
+
+            Pełne porównanie i przypadki brzegowe w [data formats](../04-data-and-api/en.md).
+          pt-br: |
+            Os dois formatos produzem **a mesma saída** — escolha pela situação:
+
+            - **Poucos dados (≤ 5 itens) → parâmetros flat**. A URL fica curta, dá para compartilhar e combina com `git diff`
+            - **Muitos dados / com estrutura → JSON `?d=`**. A URL continua legível e os parâmetros não explodem
+
+            A comparação completa e os casos de borda estão em [data formats](../04-data-and-api/en.md).
+          pt-pt: |
+            Ambos os formatos produzem **um resultado idêntico** — a escolha depende da situação:
+
+            - **Poucos dados (≤ 5 elementos) → parâmetros planos**. O URL fica curto, pode partilhar-se e presta-se ao `git diff`
+            - **Muitos dados / com estrutura → JSON `?d=`**. O URL mantém-se legível e os parâmetros não disparam
+
+            A comparação integral e os casos-limite estão em [data formats](../04-data-and-api/en.md).
+          ro: |
+            Ambele forme dau **aceeași ieșire** — alegi după situație:
+
+            - **Date puține (≤ 5 elemente) → parametri plați**. URL scurt, ușor de trimis, potrivit pentru `git diff`
+            - **Date multe / structurate → JSON `?d=`**. URL rămâne lizibil, iar parametrii nu explodează
+
+            Comparația completă și cazurile limită în [data formats](../04-data-and-api/en.md).
+          ru: |
+            Оба формата дают **одинаковый результат** — выбор зависит от ситуации:
+
+            - **Мало данных (≤ 5 элементов) → плоские параметры**. URL короткий, им можно поделиться, он удобен для `git diff`
+            - **Много данных / есть структура → JSON `?d=`**. URL остаётся читаемым, параметры не разрастаются
+
+            Полное сравнение и крайние случаи в [data formats](../04-data-and-api/en.md).
+          th: |
+            ทั้งสองรูปแบบให้ **ผลลัพธ์เหมือนกัน** — เลือกตามสถานการณ์:
+
+            - **ข้อมูลน้อย (≤ 5 รายการ) → พารามิเตอร์แบน**. URL สั้น แชร์ได้ และเข้ากับ `git diff`
+            - **ข้อมูลมาก / มีโครงสร้าง → JSON `?d=`**. URL ยังอ่านได้ และพารามิเตอร์ไม่บาน
+
+            การเปรียบเทียบฉบับเต็มและกรณีขอบอยู่ใน [data formats](../04-data-and-api/en.md).
+          tr: |
+            İki biçim de **aynı çıktıyı** verir — duruma göre seçilir:
+
+            - **Az veri (≤ 5 öğe) → düz parametreler**. URL kısa kalır, paylaşılır ve `git diff` ile uyumludur
+            - **Çok veri / yapı varsa → JSON `?d=`**. URL okunur kalır, parametreler şişmez
+
+            Tam karşılaştırma ve uç durumlar [data formats](../04-data-and-api/en.md).
+          uk: |
+            Обидва формати дають **однаковий результат** — вибір залежить від ситуації:
+
+            - **Мало даних (≤ 5 елементів) → пласкі параметри**. URL короткий, ним можна поділитися, він зручний для `git diff`
+            - **Багато даних / є структура → JSON `?d=`**. URL лишається читаним, параметри не розростаються
+
+            Повне порівняння і крайні випадки в [data formats](../04-data-and-api/en.md).
+          vi: |
+            Hai định dạng cho **cùng một kết quả** — chọn theo tình huống:
+
+            - **Ít dữ liệu (≤ 5 mục) → tham số phẳng**. URL ngắn, chia sẻ được, hợp với `git diff`
+            - **Nhiều dữ liệu / có cấu trúc → JSON `?d=`**. URL vẫn đọc được và tham số không phình ra
+
+            So sánh đầy đủ và các trường hợp biên ở [data formats](../04-data-and-api/en.md).
         confidence: 9
         reference:
           - docs/1-overview/01-what-is-draw/cn.md
@@ -111,6 +740,23 @@ data:
         question:
           cn: "GET /draw 和 POST /draw 区别？"
           en: "GET /draw vs POST /draw — what's the difference?"
+          cs: "GET /draw a POST /draw — jaký je rozdíl?"
+          de: "GET /draw und POST /draw — wo liegt der Unterschied?"
+          es: "GET /draw y POST /draw: ¿en qué se diferencian?"
+          fr: "GET /draw et POST /draw — quelle différence ?"
+          id: "GET /draw dan POST /draw — apa bedanya?"
+          it: "GET /draw e POST /draw — che differenza c'è?"
+          ja: "GET /draw と POST /draw の違いは？"
+          ko: "GET /draw와 POST /draw의 차이는?"
+          pl: "GET /draw a POST /draw — jaka jest różnica?"
+          pt-br: "GET /draw e POST /draw — qual é a diferença?"
+          pt-pt: "GET /draw e POST /draw — em que diferem?"
+          ro: "GET /draw și POST /draw — care e diferența?"
+          ru: "GET /draw и POST /draw — в чём разница?"
+          th: "GET /draw กับ POST /draw ต่างกันอย่างไร?"
+          tr: "GET /draw ile POST /draw arasındaki fark nedir?"
+          uk: "GET /draw і POST /draw — у чому різниця?"
+          vi: "GET /draw và POST /draw khác nhau thế nào?"
         answer:
           cn: |
             - `GET /draw?...` —— 一次性 SVG，返回 `image/svg+xml`
@@ -128,6 +774,142 @@ data:
             - Charts embedded in docs (stable URL)
             - README badges / issue comments
             - Long-term sharing (short URL doesn't carry query params)
+          cs: |
+            - `GET /draw?...` — jednorázové SVG, vrací `image/svg+xml`
+            - `POST /draw?...` — vytvoří **trvalou krátkou URL**, vrací `{ "id": "...", "url": "/d/abc123" }`
+
+            K čemu je POST:
+            - Grafy vložené do dokumentace (stabilní URL)
+            - Odznaky v README / komentáře u issue
+            - Dlouhodobé sdílení (krátká URL nenese query parametry)
+          de: |
+            - `GET /draw?...` — einmaliges SVG, liefert `image/svg+xml`
+            - `POST /draw?...` — legt eine **dauerhafte Kurz-URL** an, liefert `{ "id": "...", "url": "/d/abc123" }`
+
+            Wofür POST da ist:
+            - Diagramme, die in Doku eingebettet sind (stabile URL)
+            - README-Badges / Kommentare an Issues
+            - Teilen auf Dauer (die Kurz-URL trägt keine Query-Parameter)
+          es: |
+            - `GET /draw?...` — un SVG de una sola vez, devuelve `image/svg+xml`
+            - `POST /draw?...` — crea una **URL corta permanente**, devuelve `{ "id": "...", "url": "/d/abc123" }`
+
+            Para qué sirve POST:
+            - Gráficos incrustados en la documentación (URL estable)
+            - Insignias de README / comentarios de issues
+            - Compartir a largo plazo (la URL corta no lleva parámetros de query)
+          fr: |
+            - `GET /draw?...` — un SVG ponctuel, renvoie `image/svg+xml`
+            - `POST /draw?...` — crée une **URL courte permanente**, renvoie `{ "id": "...", "url": "/d/abc123" }`
+
+            À quoi sert POST :
+            - Graphiques intégrés dans la doc (URL stable)
+            - Badges de README / commentaires d'issue
+            - Partage durable (l'URL courte ne porte pas les paramètres de query)
+          id: |
+            - `GET /draw?...` — SVG sekali pakai, mengembalikan `image/svg+xml`
+            - `POST /draw?...` — membuat **URL pendek permanen**, mengembalikan `{ "id": "...", "url": "/d/abc123" }`
+
+            Kegunaan POST:
+            - Grafik yang disematkan di dokumen (URL stabil)
+            - Lencana README / komentar issue
+            - Berbagi jangka panjang (URL pendek tidak membawa parameter query)
+          it: |
+            - `GET /draw?...` — un SVG una tantum, restituisce `image/svg+xml`
+            - `POST /draw?...` — crea un **URL breve permanente**, restituisce `{ "id": "...", "url": "/d/abc123" }`
+
+            A cosa serve POST:
+            - Grafici incorporati nella documentazione (URL stabile)
+            - Badge del README / commenti delle issue
+            - Condivisione di lunga durata (l'URL breve non porta i parametri di query)
+          ja: |
+            - `GET /draw?...` — その場限りの SVG。`image/svg+xml` を返す
+            - `POST /draw?...` — **恒久的な短い URL** を作り、`{ "id": "...", "url": "/d/abc123" }` を返す
+
+            POST の用途:
+            - 文書に埋め込むチャート（URL が変わらない）
+            - README のバッジ / issue のコメント
+            - 長く共有する（短い URL はクエリパラメータを持たない）
+          ko: |
+            - `GET /draw?...` — 한 번의 SVG, `image/svg+xml` 을 반환
+            - `POST /draw?...` — **영구적인 짧은 URL** 을 만들고 `{ "id": "...", "url": "/d/abc123" }` 를 반환
+
+            POST가 쓰이는 곳:
+            - 문서에 넣는 차트(URL이 그대로)
+            - README 배지 / 이슈 댓글
+            - 오래 공유(짧은 URL은 쿼리 매개변수를 싣지 않음)
+          pl: |
+            - `GET /draw?...` — jednorazowe SVG, zwraca `image/svg+xml`
+            - `POST /draw?...` — tworzy **trwały krótki URL**, zwraca `{ "id": "...", "url": "/d/abc123" }`
+
+            Do czego jest POST:
+            - Wykresy osadzone w dokumentacji (stabilny URL)
+            - Odznaki README / komentarze przy issue
+            - Dzielenie się na dłużej (krótki URL nie niesie parametrów query)
+          pt-br: |
+            - `GET /draw?...` — um SVG de uma vez só, retorna `image/svg+xml`
+            - `POST /draw?...` — cria uma **URL curta permanente**, retorna `{ "id": "...", "url": "/d/abc123" }`
+
+            Para que serve o POST:
+            - Gráficos embutidos na documentação (URL estável)
+            - Badges de README / comentários de issue
+            - Compartilhar por muito tempo (a URL curta não carrega os parâmetros de query)
+          pt-pt: |
+            - `GET /draw?...` — um SVG de uma só vez, devolve `image/svg+xml`
+            - `POST /draw?...` — cria um **URL curto permanente**, devolve `{ "id": "...", "url": "/d/abc123" }`
+
+            Para que serve o POST:
+            - Gráficos incorporados na documentação (URL estável)
+            - Distintivos de README / comentários de issues
+            - Partilha de longa duração (o URL curto não transporta parâmetros de query)
+          ro: |
+            - `GET /draw?...` — un SVG de o singură dată, întoarce `image/svg+xml`
+            - `POST /draw?...` — creează un **URL scurt permanent**, întoarce `{ "id": "...", "url": "/d/abc123" }`
+
+            La ce folosește POST:
+            - Grafice încorporate în documentație (URL stabil)
+            - Insigne de README / comentarii la issue
+            - Partajare pe termen lung (URL-ul scurt nu poartă parametrii de query)
+          ru: |
+            - `GET /draw?...` — разовый SVG, возвращает `image/svg+xml`
+            - `POST /draw?...` — создаёт **постоянный короткий URL**, возвращает `{ "id": "...", "url": "/d/abc123" }`
+
+            Зачем нужен POST:
+            - Диаграммы, встроенные в документацию (стабильный URL)
+            - Бейджи README / комментарии к issue
+            - Долгое распространение (короткий URL не несёт параметры query)
+          th: |
+            - `GET /draw?...` — SVG ครั้งเดียว คืน `image/svg+xml`
+            - `POST /draw?...` — สร้าง **URL สั้นถาวร** คืน `{ "id": "...", "url": "/d/abc123" }`
+
+            POST ใช้เมื่อไร:
+            - กราฟที่ฝังในเอกสาร (URL คงที่)
+            - ป้าย README / ความเห็นใน issue
+            - แชร์ระยะยาว (URL สั้นไม่พกพารามิเตอร์ query)
+          tr: |
+            - `GET /draw?...` — tek seferlik SVG, `image/svg+xml` döndürür
+            - `POST /draw?...` — **kalıcı kısa bir URL** oluşturur, `{ "id": "...", "url": "/d/abc123" }` döndürür
+
+            POST ne işe yarar:
+            - Belgelere gömülü grafikler (kararlı URL)
+            - README rozetleri / issue yorumları
+            - Uzun süreli paylaşım (kısa URL sorgu parametresi taşımaz)
+          uk: |
+            - `GET /draw?...` — разовий SVG, повертає `image/svg+xml`
+            - `POST /draw?...` — створює **постійний короткий URL**, повертає `{ "id": "...", "url": "/d/abc123" }`
+
+            Навіщо потрібен POST:
+            - Діаграми, вбудовані в документацію (стабільний URL)
+            - Бейджі README / коментарі до issue
+            - Тривале поширення (короткий URL не несе параметри query)
+          vi: |
+            - `GET /draw?...` — SVG một lần, trả về `image/svg+xml`
+            - `POST /draw?...` — tạo **URL ngắn vĩnh viễn**, trả về `{ "id": "...", "url": "/d/abc123" }`
+
+            POST dùng để:
+            - Biểu đồ nhúng trong tài liệu (URL ổn định)
+            - Huy hiệu README / bình luận issue
+            - Chia sẻ lâu dài (URL ngắn không mang tham số query)
         confidence: 9
         reference:
           - docs/1-overview/01-what-is-draw/cn.md
@@ -136,6 +918,23 @@ data:
         question:
           cn: "x-cmd/draw 返回的 SVG 是图片还是文本？"
           en: "Is the SVG returned by x-cmd/draw an image or text?"
+          cs: "Je SVG z x-cmd/draw obrázek, nebo text?"
+          de: "Ist das SVG von x-cmd/draw ein Bild oder Text?"
+          es: "¿El SVG que devuelve x-cmd/draw es una imagen o texto?"
+          fr: "Le SVG renvoyé par x-cmd/draw est-il une image ou du texte ?"
+          id: "Apakah SVG yang dikembalikan x-cmd/draw berupa gambar atau teks?"
+          it: "L'SVG restituito da x-cmd/draw è un'immagine o testo?"
+          ja: "x-cmd/draw が返す SVG は画像ですか、テキストですか？"
+          ko: "x-cmd/draw가 반환하는 SVG는 이미지인가요, 텍스트인가요?"
+          pl: "Czy SVG zwracane przez x-cmd/draw to obraz, czy tekst?"
+          pt-br: "O SVG que o x-cmd/draw retorna é imagem ou texto puro?"
+          pt-pt: "O SVG que o x-cmd/draw devolve é uma imagem ou texto?"
+          ro: "SVG-ul întors de x-cmd/draw este imagine sau text?"
+          ru: "SVG, который возвращает x-cmd/draw, — это картинка или текст?"
+          th: "SVG ที่ x-cmd/draw คืนมาเป็นรูปหรือข้อความ?"
+          tr: "x-cmd/draw hizmetinin döndürdüğü SVG bir görsel mi, metin mi?"
+          uk: "SVG, який повертає x-cmd/draw, — це зображення чи текст?"
+          vi: "SVG mà x-cmd/draw trả về là ảnh hay văn bản?"
         answer:
           cn: |
             **纯文本**。每个 SVG 内嵌 `<metadata>` 节点（title / desc / source URL）：
@@ -167,6 +966,261 @@ data:
             ```
 
             Benefit: `grep "<text>"` finds all labels, `git diff` shows chart changes, paste directly into issues / Slack.
+          cs: |
+            **Čistý text**. Každé SVG vkládá uzel `<metadata>` (title / desc / zdrojová URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Výhoda: `grep "<text>"` najde všechny popisky, `git diff` ukáže změny grafu, obsah se dá vložit rovnou do issue / Slacku.
+          de: |
+            **Reiner Text**. Jedes SVG bettet einen Knoten `<metadata>` ein (title / desc / Quell-URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Der Nutzen: `grep "<text>"` findet alle Beschriftungen, `git diff` zeigt Änderungen am Diagramm, einfügen geht direkt in Issues / Slack.
+          es: |
+            **Texto puro**. Cada SVG incluye un nodo `<metadata>` (title / desc / URL de origen):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            La ventaja: `grep "<text>"` encuentra todas las etiquetas, `git diff` muestra los cambios del gráfico, y se pega directo en issues / Slack.
+          fr: |
+            **Texte pur**. Chaque SVG intègre un nœud `<metadata>` (title / desc / URL source) :
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            L'intérêt : `grep "<text>"` trouve toutes les étiquettes, `git diff` montre les changements du graphique, et on colle directement dans une issue / Slack.
+          id: |
+            **Teks murni**. Setiap SVG menyematkan simpul `<metadata>` (title / desc / URL sumber):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Manfaatnya: `grep "<text>"` menemukan semua label, `git diff` menunjukkan perubahan grafik, dan bisa ditempel langsung ke issue / Slack.
+          it: |
+            **Testo puro**. Ogni SVG incorpora un nodo `<metadata>` (title / desc / URL di origine):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Il vantaggio: `grep "<text>"` trova tutte le etichette, `git diff` mostra i cambiamenti del grafico, e si incolla direttamente in issue / Slack.
+          ja: |
+            **プレーンテキスト**です。どの SVG も `<metadata>` ノードを埋め込みます（title / desc / 元の URL）:
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            利点: `grep "<text>"` ですべてのラベルが見つかり、`git diff` でチャートの変化が分かり、issue / Slack にそのまま貼れます。
+          ko: |
+            **순수 텍스트**입니다. 모든 SVG는 `<metadata>` 노드를 넣습니다(title / desc / 원본 URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            이점: `grep "<text>"` 로 모든 라벨을 찾고, `git diff` 로 차트 변화를 보며, issue / Slack에 바로 붙여 넣을 수 있습니다.
+          pl: |
+            **Czysty tekst**. Każde SVG osadza węzeł `<metadata>` (title / desc / źródłowy URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Korzyść: `grep "<text>"` znajduje wszystkie etykiety, `git diff` pokazuje zmiany wykresu, a treść wkleja się wprost do issue / Slacka.
+          pt-br: |
+            **Texto puro**. Cada SVG embute um nó `<metadata>` (title / desc / URL de origem):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            A vantagem: `grep "<text>"` acha todos os rótulos, `git diff` mostra a mudança do gráfico, e dá para colar direto em issues / Slack.
+          pt-pt: |
+            **Texto puro**. Cada SVG incorpora um nó `<metadata>` (title / desc / URL de origem):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            A vantagem: `grep "<text>"` encontra todas as etiquetas, `git diff` mostra as alterações do gráfico, e cola-se directamente numa issue / no Slack.
+          ro: |
+            **Text pur**. Fiecare SVG înglobează un nod `<metadata>` (title / desc / URL-ul sursă):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Folosul: `grep "<text>"` găsește toate etichetele, `git diff` arată schimbările graficului, iar conținutul se lipește direct într-un issue / Slack.
+          ru: |
+            **Чистый текст**. Каждый SVG встраивает узел `<metadata>` (title / desc / исходный URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Польза: `grep "<text>"` находит все подписи, `git diff` показывает изменения графика, а содержимое вставляется прямо в issue / Slack.
+          th: |
+            **ข้อความล้วน**. SVG ทุกไฟล์ฝังโหนด `<metadata>` (title / desc / URL ต้นทาง):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            ประโยชน์: `grep "<text>"` หาป้ายทั้งหมด `git diff` เห็นการเปลี่ยนของกราฟ และวางลง issue / Slack ได้ทันที
+          tr: |
+            **Düz metin**. Her SVG bir `<metadata>` düğümü gömer (title / desc / kaynak URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Yararı: `grep "<text>"` bütün etiketleri bulur, `git diff` grafikteki değişikliği gösterir, içerik doğrudan issue / Slack içine yapıştırılır.
+          uk: |
+            **Чистий текст**. Кожен SVG вбудовує вузол `<metadata>` (title / desc / вихідний URL):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Користь: `grep "<text>"` знаходить усі підписи, `git diff` показує зміни графіка, а вміст вставляється просто в issue / Slack.
+          vi: |
+            **Văn bản thuần**. Mỗi SVG nhúng một nút `<metadata>` (title / desc / URL nguồn):
+
+            ```xml
+            <svg viewBox="0 0 600 400" xmlns="...">
+              <metadata>
+                <title>Chrome holds the browser market</title>
+                <desc>Generated by x-cmd/draw</desc>
+                <source>/draw?type=pie&amp;labels=Chrome,Safari,Firefox</source>
+              </metadata>
+              <!-- actual graphic -->
+            </svg>
+            ```
+
+            Lợi ích: `grep "<text>"` tìm mọi nhãn, `git diff` cho thấy thay đổi của biểu đồ, và dán thẳng vào issue / Slack.
         confidence: 10
         reference:
           - docs/1-overview/01-what-is-draw/cn.md

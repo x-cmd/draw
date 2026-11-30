@@ -4,16 +4,84 @@ data:
   - name:
       en: quick start
       cn: 快速上手
+      cs: Rychlý start
+      de: Schnellstart
+      es: Inicio rápido
+      fr: Démarrage rapide
+      id: Mulai cepat
+      it: Avvio rapido
+      ja: クイックスタート
+      ko: 빠른 시작
+      pl: Szybki start
+      pt-br: Início rápido
+      pt-pt: Arranque rápido
+      ro: Pornire rapidă
+      ru: Быстрый старт
+      th: เริ่มต้นอย่างรวดเร็ว
+      tr: Hızlı başlangıç
+      uk: Швидкий старт
+      vi: Bắt đầu nhanh
     qa:
       - id: first-chart
         question:
           en: "What is the fastest way to get my first chart?"
           cn: "最快拿到第一张图的办法是什么?"
+          cs: "Jak nejrychleji získat první graf?"
+          de: "Was ist der schnellste Weg zum ersten Diagramm?"
+          es: "¿Cuál es la forma más rápida de obtener el primer gráfico?"
+          fr: "Quel est le moyen le plus rapide d'obtenir un premier graphique ?"
+          id: "Cara tercepat untuk mendapat grafik pertama?"
+          it: "Qual è il modo più rapido per ottenere il primo grafico?"
+          ja: "最初のチャートを一番早く出す方法は？"
+          ko: "첫 차트를 가장 빨리 받는 방법은?"
+          pl: "Jak najszybciej dostać pierwszy wykres?"
+          pt-br: "Qual é o jeito mais rápido de ver o primeiro gráfico?"
+          pt-pt: "Qual é a forma mais rápida de obter o primeiro gráfico?"
+          ro: "Care e cea mai rapidă cale către primul grafic?"
+          ru: "Как быстрее всего получить первый график?"
+          th: "วิธีที่เร็วที่สุดในการได้กราฟแรกคืออะไร?"
+          tr: "İlk grafiği almanın en hızlı yolu nedir?"
+          uk: "Як найшвидше отримати перший графік?"
+          vi: "Cách nhanh nhất để có biểu đồ đầu tiên là gì?"
         answer:
           en: >
             Open https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 in a browser — the SVG comes back right there. Everything else in draw is the same URL with more parameters.
           cn: >
             浏览器打开 https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3,SVG 直接就出来了。draw 的其它东西都只是同一个 URL 加更多参数。
+          cs: >
+            Otevřete v prohlížeči https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — SVG se vrátí hned. Všechno ostatní v draw je stejná URL s dalšími parametry.
+          de: >
+            Im Browser https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 öffnen — das SVG kommt sofort zurück. Alles andere in draw ist dieselbe URL mit weiteren Parametern.
+          es: >
+            Abre en el navegador https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — el SVG aparece al momento. Todo lo demás en draw es la misma URL con más parámetros.
+          fr: >
+            Ouvrez https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 dans un navigateur — le SVG revient tout de suite. Le reste de draw, c'est la même URL avec davantage de paramètres.
+          id: >
+            Buka https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 di peramban — SVG langsung muncul. Selebihnya di draw adalah URL yang sama dengan parameter tambahan.
+          it: >
+            Apri nel browser https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — l'SVG torna subito. Tutto il resto di draw è lo stesso URL con più parametri.
+          ja: >
+            ブラウザで https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 を開くと、その場で SVG が返ります。draw のほかの機能は、同じ URL にパラメータを足したものです。
+          ko: >
+            브라우저에서 https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 을 열면 SVG가 바로 돌아옵니다. draw의 나머지는 같은 URL에 매개변수를 더하는 것입니다.
+          pl: >
+            Otwórz w przeglądarce https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — SVG wraca od razu. Cała reszta draw to ten sam URL z kolejnymi parametrami.
+          pt-br: >
+            Abra no navegador https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — o SVG volta na hora. O resto do draw é essa mesma URL com mais parâmetros.
+          pt-pt: >
+            No navegador, abra https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 e o SVG surge logo ali. Tudo o resto no draw resume-se a acrescentar parâmetros a esse URL.
+          ro: >
+            Deschide în browser https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — SVG-ul se întoarce pe loc. Restul din draw este același URL cu mai mulți parametri.
+          ru: >
+            Откройте в браузере https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — SVG вернётся сразу. Всё остальное в draw — тот же URL с дополнительными параметрами.
+          th: >
+            เปิด https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 ในเบราว์เซอร์ แล้ว SVG จะกลับมาทันที ที่เหลือของ draw คือ URL เดิมบวกพารามิเตอร์
+          tr: >
+            Tarayıcıda https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 adresini açın — SVG hemen döner. draw içindeki diğer her şey, aynı URL üzerine eklenen parametrelerdir.
+          uk: >
+            Відкрийте у браузері https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 — SVG повернеться одразу. Усе інше в draw — той самий URL із додатковими параметрами.
+          vi: >
+            Mở https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3 trong trình duyệt — SVG trả về ngay. Mọi thứ khác trong draw là cùng URL đó với thêm tham số.
         confidence: 9
         reference:
           - docs/1-overview/02-quick-start/en.md
@@ -22,11 +90,62 @@ data:
         question:
           en: "What are the three ways to run draw?"
           cn: "draw 有哪三种用法?"
+          cs: "Jaké jsou tři způsoby, jak spustit draw?"
+          de: "Welche drei Wege gibt es, draw zu betreiben?"
+          es: "¿Cuáles son las tres formas de ejecutar draw?"
+          fr: "Quelles sont les trois façons de faire tourner draw ?"
+          id: "Apa tiga cara menjalankan draw?"
+          it: "Quali sono i tre modi per eseguire draw?"
+          ja: "draw を動かす三つの方法は何ですか？"
+          ko: "draw를 실행하는 세 가지 방법은?"
+          pl: "Jakie są trzy sposoby uruchomienia draw?"
+          pt-br: "Quais são as três formas de rodar o draw?"
+          pt-pt: "De que três maneiras se pode correr o draw?"
+          ro: "Care sunt cele trei feluri de a rula draw?"
+          ru: "Какие есть три способа запустить draw?"
+          th: "มีสามวิธีใดบ้างในการรัน draw?"
+          tr: "draw aracını çalıştırmanın üç yolu nedir?"
+          uk: "Які є три способи запустити draw?"
+          vi: "Ba cách chạy draw là gì?"
         answer:
           en: >
             Use the hosted service (nothing to deploy), run the Node server yourself, or install @x-cmd/draw and call draw(params) synchronously from your own code.
           cn: >
             用托管服务(什么都不用部署)、自己跑 Node 服务器、或者装 @x-cmd/draw 在自己的代码里同步调用 draw(params)。
+          cs: >
+            Použijte hostovanou službu (nic se nenasazuje), spusťte si sami server Node, nebo nainstalujte @x-cmd/draw a volejte draw(params) synchronně z vlastního kódu.
+          de: >
+            Den gehosteten Dienst nutzen (nichts bereitzustellen), den Node-Server selbst betreiben oder @x-cmd/draw installieren und draw(params) synchron aus dem eigenen Code aufrufen.
+          es: >
+            Usa el servicio alojado (nada que desplegar), ejecuta tú el servidor Node o instala @x-cmd/draw y llama a draw(params) de forma síncrona desde tu código.
+          fr: >
+            Utiliser le service hébergé (rien à déployer), lancer soi-même le serveur Node, ou installer @x-cmd/draw et appeler draw(params) de façon synchrone depuis son propre code.
+          id: >
+            Pakai layanan yang di-host (tidak ada yang perlu di-deploy), jalankan sendiri server Node, atau pasang @x-cmd/draw dan panggil draw(params) secara sinkron dari kode sendiri.
+          it: >
+            Usa il servizio ospitato (niente da distribuire), avvia tu il server Node, oppure installa @x-cmd/draw e chiama draw(params) in modo sincrono dal tuo codice.
+          ja: >
+            ホストされたサービスを使う（デプロイ不要）、Node サーバーを自分で動かす、または @x-cmd/draw を入れて自分のコードから draw(params) を同期的に呼ぶ。
+          ko: >
+            호스팅 서비스를 쓰거나(배포할 것 없음), Node 서버를 직접 띄우거나, @x-cmd/draw를 설치해 자기 코드에서 draw(params)를 동기로 호출합니다.
+          pl: >
+            Użyj usługi hostowanej (nic do wdrożenia), uruchom sam serwer Node albo zainstaluj @x-cmd/draw i wywołuj draw(params) synchronicznie z własnego kodu.
+          pt-br: >
+            Use o serviço hospedado (nada para implantar), suba você mesmo o servidor Node, ou instale @x-cmd/draw e chame draw(params) de forma síncrona no seu código.
+          pt-pt: >
+            Use o serviço alojado (não há nada para pôr no servidor), corra o servidor Node na sua máquina, ou instale @x-cmd/draw e invoque draw(params) em sincronia a partir do código da aplicação.
+          ro: >
+            Folosește serviciul găzduit (nimic de instalat pe server), rulează tu serverul Node sau instalează @x-cmd/draw și apelează draw(params) sincron din propriul cod.
+          ru: >
+            Пользуйтесь размещённым сервисом (ничего разворачивать не нужно), запустите сервер Node сами или установите @x-cmd/draw и вызывайте draw(params) синхронно из своего кода.
+          th: >
+            ใช้บริการที่โฮสต์ไว้ (ไม่ต้องดีพลอย) รันเซิร์ฟเวอร์ Node เอง หรือติดตั้ง @x-cmd/draw แล้วเรียก draw(params) แบบซิงโครนัสจากโค้ดของคุณ
+          tr: >
+            Barındırılan hizmeti kullanın (dağıtılacak bir şey yok), Node sunucusunu kendiniz çalıştırın ya da @x-cmd/draw kurup kendi kodunuzdan draw(params) işlevini eşzamanlı çağırın.
+          uk: >
+            Користуйтеся розміщеним сервісом (нічого розгортати не треба), запустіть сервер Node самі або встановіть @x-cmd/draw і викликайте draw(params) синхронно з власного коду.
+          vi: >
+            Dùng dịch vụ được lưu trữ (không phải triển khai gì), tự chạy máy chủ Node, hoặc cài @x-cmd/draw và gọi draw(params) đồng bộ từ chính mã của bạn.
         confidence: 9
         reference:
           - docs/1-overview/02-quick-start/en.md
@@ -35,11 +154,62 @@ data:
         question:
           en: "Do I need an API key or a token?"
           cn: "需要 API key 或令牌吗?"
+          cs: "Potřebuji API key nebo token?"
+          de: "Brauche ich einen API-Schlüssel oder ein Token?"
+          es: "¿Hace falta una API key o un token?"
+          fr: "Faut-il une clé d'API ou un jeton ?"
+          id: "Apakah perlu API key atau token?"
+          it: "Serve una API key o un token?"
+          ja: "API キーやトークンは必要ですか？"
+          ko: "API 키나 토큰이 필요한가요?"
+          pl: "Czy potrzebny jest klucz API albo token?"
+          pt-br: "Preciso de uma API key ou de um token?"
+          pt-pt: "É necessária uma API key ou um token?"
+          ro: "Am nevoie de o cheie API sau de un token?"
+          ru: "Нужен ли API-ключ или токен?"
+          th: "ต้องมี API key หรือโทเคนไหม?"
+          tr: "API anahtarı veya token gerekir mi?"
+          uk: "Чи потрібен ключ API або токен?"
+          vi: "Tôi có cần API key hay token không?"
         answer:
           en: >
             No. draw is a public, stateless endpoint — every request carries its own data in the URL, and nothing is stored.
           cn: >
             不需要。draw 是公开、无状态的端点——每个请求都把数据装在 URL 里,什么都不留存。
+          cs: >
+            Ne. draw je veřejný bezstavový endpoint — každý požadavek nese vlastní data v URL a nic se neukládá.
+          de: >
+            Nein. draw ist ein öffentlicher, zustandsloser Endpunkt — jede Anfrage trägt ihre Daten in der URL, und es wird nichts gespeichert.
+          es: >
+            No. draw es un endpoint público y sin estado: cada petición lleva sus datos en la URL y no se guarda nada.
+          fr: >
+            Non. draw est un endpoint public et sans état — chaque requête porte ses données dans l'URL, et rien n'est stocké.
+          id: >
+            Tidak. draw adalah endpoint publik tanpa state — setiap permintaan membawa datanya sendiri di URL, dan tidak ada yang disimpan.
+          it: >
+            No. draw è un endpoint pubblico e senza stato — ogni richiesta porta i propri dati nell'URL e non viene memorizzato nulla.
+          ja: >
+            不要です。draw は公開されたステートレスなエンドポイントで、各リクエストがデータを URL に載せ、何も保存しません。
+          ko: >
+            필요 없습니다. draw는 공개된 무상태 엔드포인트입니다. 매 요청이 데이터를 URL에 담고, 아무것도 저장하지 않습니다.
+          pl: >
+            Nie. draw to publiczny endpoint bez stanu — każde żądanie niesie własne dane w URL i nic nie jest zapisywane.
+          pt-br: >
+            Não precisa. O draw é um endpoint público, sem estado: cada requisição carrega os dados na própria URL e o serviço não armazena nada.
+          pt-pt: >
+            Não. O draw é um ponto de extremidade público e sem estado — o pedido traz os dados no URL e não se guarda coisa alguma.
+          ro: >
+            Nu. draw este un endpoint public, fără stare — fiecare cerere își poartă datele în URL și nu se stochează nimic.
+          ru: >
+            Нет. draw — публичная конечная точка без состояния: каждый запрос несёт свои данные в URL, и ничего не сохраняется.
+          th: >
+            ไม่ต้อง draw เป็นเอนด์พอยต์สาธารณะแบบไร้สถานะ — แต่ละคำขอพกข้อมูลของตัวเองไว้ใน URL และไม่มีการจัดเก็บ
+          tr: >
+            Hayır. draw herkese açık, durumsuz bir uç noktadır — her istek verisini URL içinde taşır ve hiçbir şey saklanmaz.
+          uk: >
+            Ні. draw — це публічна кінцева точка без стану: кожен запит несе свої дані в URL, і нічого не зберігається.
+          vi: >
+            Không. draw là endpoint công khai, không trạng thái — mỗi yêu cầu mang dữ liệu của nó trên URL và không lưu gì cả.
         confidence: 9
         reference:
           - docs/1-overview/02-quick-start/en.md
