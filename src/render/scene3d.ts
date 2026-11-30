@@ -467,16 +467,53 @@ export function projectScene(scene: Scene, cam: Camera): ProjScene {
     });
   }
 
+  // 节点盒(顶面 + 侧面的投影包围盒)—— 边上的文字要躲开它们
+  // (原来标签正好落在边中点 ⇒ 有时正好压在节点的字上 ✗)
+  const nodeBoxes = nodes.map((n) => {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const p of [...n.top, ...n.sides.flatMap((s) => s.pts)]) {
+      x0 = Math.min(x0, p[0]);
+      x1 = Math.max(x1, p[0]);
+      y0 = Math.min(y0, p[1]);
+      y1 = Math.max(y1, p[1]);
+    }
+    return { x0, y0, x1, y1 };
+  });
+  /** 这个点离所有节点盒都够远吗(够远 = 标签放这儿不压字 ✓) */
+  const clearOfNodes = (x: number, y: number): boolean =>
+    !nodeBoxes.some((b) => x > b.x0 - 8 && x < b.x1 + 8 && y > b.y0 - 6 && y < b.y1 + 6);
+  /** 折线上按参数取点(0..1) */
+  const at = (pr: { x: number; y: number }[], t: number): { x: number; y: number } => {
+    const seg = (pr.length - 1) * t;
+    const i = Math.min(pr.length - 2, Math.floor(seg));
+    const f = seg - i;
+    const a = pr[i]!;
+    const b = pr[i + 1]!;
+    return { x: a.x + (b.x - a.x) * f, y: a.y + (b.y - a.y) * f };
+  };
+
   const edges: ProjEdge[] = scene.edges.map((e) => {
     const pr = e.pts.map((p) => project(p, basis, focal));
     const mid = pr[Math.floor((pr.length - 1) / 2)];
+    let lx = mid.x;
+    let ly = mid.y;
+    if (!clearOfNodes(lx, ly)) {
+      // 中点压着节点 ⇒ 沿着边找一个空位(离中点越近越好)
+      let bestD = Infinity;
+      for (const t of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82]) {
+        const q = at(pr, t);
+        if (!clearOfNodes(q.x, q.y)) continue;
+        const d = Math.hypot(q.x - mid.x, q.y - mid.y);
+        if (d < bestD) { bestD = d; lx = q.x; ly = q.y; }
+      }
+    }
     return {
       from: e.from,
       to: e.to,
       label: e.label,
       pts: pr.map((p) => [p.x, p.y] as [number, number]),
-      lx: mid.x,
-      ly: mid.y,
+      lx,
+      ly,
       depth: mid.depth,
     };
   });
@@ -576,7 +613,8 @@ export function projectScene(scene: Scene, cam: Camera): ProjScene {
   for (const e of edges) for (const p of e.pts) eat(p[0], p[1]);
   for (const g of groups) for (const l of g.lines) for (const p of l) eat(p[0], p[1]);
   for (const t of tiers) for (const p of t.pts) eat(p[0], p[1]);
-  for (const l of grid) for (const p of l) eat(p[0], p[1]);
+  // 地面网格**不算进画布范围**:它只是一层背景提示,画出来比内容大得多
+  // (算了它 ⇒ 画布宽出一大截,内容缩在左边一小块 ✗)
   if (!Number.isFinite(minX)) { minX = minY = 0; maxX = maxY = 1; }
 
   return {
