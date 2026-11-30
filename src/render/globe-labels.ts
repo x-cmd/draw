@@ -9,7 +9,8 @@
 // 挑第一个**不压着别的名字、也不压着别的点**的位置;
 // 哪儿都放不下 ⇒ 这个名字不画(少一个名字好过糊成一团 ✓ —— 读者还能看图猜位置)
 
-import { textW } from './svg.js';
+// 字宽的度量 —— 跟字体同源(在 styles/inter.ts ✓ 不拖整个 svg.ts 进来 ✓)
+import { textW } from '../styles/inter.js';
 
 export interface GlobeCity {
   id: string;

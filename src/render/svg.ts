@@ -3,7 +3,9 @@ import { FONT, TAB } from '../theme.js';
 import { ticks as d3Ticks, tickStep } from 'd3-array';
 import { ApiError, type Mark } from '../specs/base.js';
 import { BASELINE } from '../styles/baseline.js';
-import { INTER_FACE_CSS, INTER_WIDTHS } from '../styles/inter.js';
+import { INTER_FACE_CSS, textW } from '../styles/inter.js';
+// 字宽的度量住在字体那份(styles/inter.ts)—— 这里转出去,别处照旧 import ✓
+export { textW };
 import { isSlot, type Skin, type Duo } from '../styles/types.js';
 
 export function esc(s: string): string {
@@ -673,13 +675,7 @@ export interface RenderOpts {
 
 // 文字宽度:与内嵌 Inter 子集同源的 advance 表,宽度 = fs × Σ(advance/em)。
 // 中文/全角 1em;子集外字符保守 1em(宁宽勿窄)
-export function textW(s: string, fs: number): number {
-  let em = 0;
-  for (const ch of s) {
-    em += ch.charCodeAt(0) > 0x2e80 ? 1 : INTER_WIDTHS[ch] ?? 1; // CJK=1em;未知拉丁按 1em(保守)
-  }
-  return em * fs;
-}
+
 
 // Catmull-Rom 平滑曲线转三次贝塞尔(t≈0.2),折线类共用
 export function smoothPath(pts: [number, number][]): string {
