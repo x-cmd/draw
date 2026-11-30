@@ -13,7 +13,7 @@
 import { parseNodes, parseEdges, parseBoundaries, type ArchNode, type ArchEdge, type ArchBoundary } from './archmap.js';
 import { esc } from './svg.js';
 import { iconOf } from './icons.js';
-import { buildScene, projectScene, DEFAULT_CAMERA, type Camera, type Scene, type ProjScene } from './scene3d.js';
+import { buildScene, projectScene, DEFAULT_CAMERA, NODE_LABEL_FS, EDGE_LABEL_FS, GROUP_LABEL_FS, type Camera, type Scene, type ProjScene } from './scene3d.js';
 
 /** 语义类型 → 色板序号(跟库那套一致:ext 中性,其余各有各的色) */
 const TYPE_COLOR: Record<string, number> = {
@@ -158,7 +158,7 @@ function sceneSvg(
       `<g class="a3d-tier" data-tier="${t.tier}">` +
       sides +
       `<polygon class="a3d-tier-top" points="${pts}" fill="var(--d-s${t.tier === 0 ? 4 : t.tier === 1 ? 5 : 6})" fill-opacity="0.07" stroke="var(--d-grid)" stroke-width="1"/>` +
-      `<text class="a3d-tier-name" x="${r2(t.lx)}" y="${r2(t.ly)}" font-size="10" fill="var(--d-faint)" text-anchor="middle">${esc(nameEn)}</text>` +
+      `<text class="a3d-tier-name" x="${r2(t.lx)}" y="${r2(t.ly)}" font-size="${EDGE_LABEL_FS}" fill="var(--d-faint)" text-anchor="middle">${esc(nameEn)}</text>` +
       `</g>`
     );
   }
@@ -174,7 +174,7 @@ function sceneSvg(
     parts.push(
       `<g class="a3d-group"${ia}>` +
       box +
-      `<text x="${r2(g.lx)}" y="${r2(g.ly)}" font-size="11" fill="var(--d-muted)" text-anchor="middle">${esc(g.label)}</text>` +
+      `<text x="${r2(g.lx)}" y="${r2(g.ly)}" font-size="${GROUP_LABEL_FS}" fill="var(--d-muted)" text-anchor="middle">${esc(g.label)}</text>` +
       `</g>`
     );
   }
@@ -186,8 +186,10 @@ function sceneSvg(
     parts.push(
       `<g class="a3d-edge"${ia}>` +
       // data-from/data-to 也要落在 path 上 —— explore 那套点击高亮找的是 path[data-from]
-      `<path class="a3d-edge-path" d="${d}"${ia} fill="none"/>` +
-      (e.label ? `<text class="a3d-edge-label" data-edge-label="${esc(e.from)} ${esc(e.to)}" x="${r2(e.lx)}" y="${r2(e.ly)}" font-size="10" fill="var(--d-muted)" text-anchor="middle">${esc(e.label)}</text>` : '') +
+      // 线的颜色**写在属性上**(不只靠 CSS):SVG 单独存下来、或者转成 PNG 时,
+      // 那些选择器未必生效 ⇒ 只靠 CSS 的话线整个没了 ✗
+      `<path class="a3d-edge-path" d="${d}"${ia} fill="none" stroke="#7DD3FC" stroke-opacity="0.8" stroke-width="1.5"/>` +
+      (e.label ? `<text class="a3d-edge-label" data-edge-label="${esc(e.from)} ${esc(e.to)}" x="${r2(e.lx)}" y="${r2(e.ly)}" font-size="${EDGE_LABEL_FS}" fill="var(--d-muted)" text-anchor="middle">${esc(e.label)}</text>` : '') +
       `</g>`
     );
   }
@@ -211,7 +213,7 @@ function sceneSvg(
       (n.icon
         ? `<image class="a3d-icon" href="${s.icon}" x="${r2(n.icon!.x - 17)}" y="${r2(n.icon!.y - 17)}" width="34" height="34" preserveAspectRatio="xMidYMid meet"/>`
         : '') +
-      `<text class="a3d-label" x="${r2(n.lx)}" y="${r2(n.ly)}" font-size="12" fill="var(--d-ink)" text-anchor="middle">${esc(s.label)}</text>` +
+      `<text class="a3d-label" x="${r2(n.lx)}" y="${r2(n.ly)}" font-size="${NODE_LABEL_FS}" fill="var(--d-ink)" text-anchor="middle">${esc(s.label)}</text>` +
       `</g>`
     );
   }

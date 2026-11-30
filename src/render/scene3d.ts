@@ -26,6 +26,12 @@
 // x 向右、y 向里(纵深)、z 向上。节点是一块板砖(有厚度),浮在自己那层的高度上。
 
 import { layeredCore } from '../layout/layered.js';
+import { textW } from './svg.js';
+
+// 三个字号(渲染器也用这几个 —— 尺寸得是**一处**说了算,不然量不准)
+export const NODE_LABEL_FS = 12;   // 节点的名字
+export const EDGE_LABEL_FS = 10;   // 边上的字(「转发」「查询」)
+export const GROUP_LABEL_FS = 11;  // 分组的牌子(「公有子网」)
 
 export interface Vec3 {
   x: number;
@@ -366,6 +372,8 @@ export interface ProjNode {
   /** 标签落点 */
   lx: number;
   ly: number;
+  /** 标签是不是挪到了板砖下面(名字太长、贴不上正面 ⇒ 挂到下面当说明) */
+  labelBelow: boolean;
   depth: number;
 }
 
@@ -452,22 +460,39 @@ export function projectScene(scene: Scene, cam: Camera): ProjScene {
     const mid = project(n.p, basis, focal);
     // 顶面朝不朝相机:相机在块的上方才看得见顶面
     const topVis = basis.cam.z > n.p.z + n.h / 2;
+    // 标签贴在**正面那块竖面**上 —— 那块面有多宽,字就有多宽的地方
+    let faceW = 0;
+    sides.forEach((s, i) => {
+      if (!s.vis) return;
+      if (Math.abs(sideNormals[i]!.y) < 0.5) return;   // 只看竖面(法线朝前后)
+      const xs = s.pts.map((p) => p[0]);
+      faceW = Math.max(faceW, Math.max(...xs) - Math.min(...xs));
+    });
+    if (!faceW) {
+      // 没有竖面朝着相机(从侧面看)⇒ 退一步,用顶面的跨度
+      const xs = top.map((p) => p[0]);
+      faceW = Math.max(...xs) - Math.min(...xs);
+    }
+    // 字比正面宽 ⇒ 硬塞进去会溢出方块 ✗ ⇒ 挂到板砖下面当说明
+    const labelBelow = textW(n.label, NODE_LABEL_FS) > faceW + 2;
+    const bottom = [pr[0], pr[1], pr[2], pr[3]].map((p) => [p.x, p.y] as [number, number]);
     nodes.push({
       id: n.id,
       top,
       // 图标:贴在板上,直立着(跟着面歪就认不出是什么)
       icon: n.icon ? { x: topMid.x, y: topMid.y - 20 } : null,
       topVis,
-      bottom: [pr[0], pr[1], pr[2], pr[3]].map((p) => [p.x, p.y] as [number, number]),
-      shadow: [pr[0], pr[1], pr[2], pr[3]].map((p) => [p.x, p.y] as [number, number]),
+      bottom,
+      shadow: bottom,
       sides,
       lx: mid.x,
-      ly: mid.y + 17,          // 标签在板下(图标在板上,各占一边)
+      ly: labelBelow ? Math.max(...bottom.map((p) => p[1])) + 13 : mid.y + 17,
+      labelBelow,
       depth: topMid.depth,
     });
   }
 
-  // 节点盒(顶面 + 侧面的投影包围盒)—— 边上的文字要躲开它们
+  // 节点盒(顶面 + 侧面的投影包围盒)—— 别的字要躲开它们
   // (原来标签正好落在边中点 ⇒ 有时正好压在节点的字上 ✗)
   const nodeBoxes = nodes.map((n) => {
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
@@ -479,9 +504,23 @@ export function projectScene(scene: Scene, cam: Camera): ProjScene {
     }
     return { x0, y0, x1, y1 };
   });
-  /** 这个点离所有节点盒都够远吗(够远 = 标签放这儿不压字 ✓) */
-  const clearOfNodes = (x: number, y: number): boolean =>
-    !nodeBoxes.some((b) => x > b.x0 - 8 && x < b.x1 + 8 && y > b.y0 - 6 && y < b.y1 + 6);
+
+  // ── 文字的避让 ──────────────────────────────────────────────────
+  // 三样东西互相要躲开:节点的方块、别的字(边上的、牌子上的)。
+  type Box = { x0: number; y0: number; x1: number; y1: number };
+  /** 一个字的盒子(锚点在中点上) */
+  const labelBox = (x: number, y: number, w: number, fs: number): Box => ({
+    x0: x - w / 2, x1: x + w / 2,
+    y0: y - fs * 0.8, y1: y + fs * 0.25,
+  });
+  const hits = (b: Box, others: Box[]): boolean =>
+    others.some((o) => b.x0 < o.x1 + 2 && b.x1 > o.x0 - 2 && b.y0 < o.y1 + 2 && b.y1 > o.y0 - 2);
+  /** 挂到板砖下面的那些名字(它们在方块外面 ⇒ 也是要躲的) */
+  const nodeLabelBoxes: Box[] = nodes
+    .filter((n) => n.labelBelow)
+    .map((n) => labelBox(n.lx, n.ly, textW(scene.nodes.find((s) => s.id === n.id)!.label, NODE_LABEL_FS), NODE_LABEL_FS));
+  /** 已经放好的字(边上的、组上的)—— 后放的躲先放的 */
+  const placed: Box[] = [];
   /** 折线上按参数取点(0..1) */
   const at = (pr: { x: number; y: number }[], t: number): { x: number; y: number } => {
     const seg = (pr.length - 1) * t;
@@ -497,15 +536,36 @@ export function projectScene(scene: Scene, cam: Camera): ProjScene {
     const mid = pr[Math.floor((pr.length - 1) / 2)];
     let lx = mid.x;
     let ly = mid.y;
-    if (!clearOfNodes(lx, ly)) {
-      // 中点压着节点 ⇒ 沿着边找一个空位(离中点越近越好)
-      let bestD = Infinity;
-      for (const t of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82]) {
+    if (e.label) {
+      const w = textW(e.label, EDGE_LABEL_FS);
+      // 候选点:沿边走(离中点越近越好)× 垂直挪开一点(别骑在线上)
+      const cands: { x: number; y: number }[] = [];
+      for (const t of [0.5, 0.44, 0.56, 0.38, 0.62, 0.32, 0.68, 0.26, 0.74, 0.2, 0.8]) {
         const q = at(pr, t);
-        if (!clearOfNodes(q.x, q.y)) continue;
-        const d = Math.hypot(q.x - mid.x, q.y - mid.y);
-        if (d < bestD) { bestD = d; lx = q.x; ly = q.y; }
+        const i = Math.min(pr.length - 2, Math.floor((pr.length - 1) * t));
+        const dx = pr[i + 1]!.x - pr[i]!.x;
+        const dy = pr[i + 1]!.y - pr[i]!.y;
+        const len = Math.hypot(dx, dy) || 1;
+        const px = -dy / len;
+        const py = dx / len;
+        for (const off of [0, -12, 12, -24, 24]) {
+          cands.push({ x: q.x + px * off, y: q.y + py * off });
+        }
       }
+      const ok = (c: { x: number; y: number }): boolean => {
+        const b = labelBox(c.x, c.y, w, EDGE_LABEL_FS);
+        return !hits(b, nodeBoxes) && !hits(b, nodeLabelBoxes) && !hits(b, placed);
+      };
+      const pick = cands.find(ok);
+      if (pick) {
+        lx = pick.x;
+        ly = pick.y;
+      } else {
+        // 哪儿都压着 ⇒ 退一步:至少别压着别的字
+        const alt = cands.find((c) => !hits(labelBox(c.x, c.y, w, EDGE_LABEL_FS), placed));
+        if (alt) { lx = alt.x; ly = alt.y; }
+      }
+      placed.push(labelBox(lx, ly, w, EDGE_LABEL_FS));
     }
     return {
       from: e.from,
@@ -541,7 +601,32 @@ export function projectScene(scene: Scene, cam: Camera): ProjScene {
       [pr[b].x, pr[b].y] as [number, number],
     ]);
     const c0 = project({ x: (min.x + max.x) / 2, y: (min.y + max.y) / 2, z: max.z }, basis, focal);
-    return { label: g.label, ids: g.ids, lines, lx: c0.x, ly: c0.y, depth: c0.depth };
+    // 牌子挂在这个盒子的**外面**(上方 → 左 → 右 → 下方)——
+    // 原来直接挂在盒子中间 ⇒ 正好压在成员方块上 ✗
+    const gw = textW(g.label, GROUP_LABEL_FS);
+    let gx0 = Infinity, gy0 = Infinity, gx1 = -Infinity, gy1 = -Infinity;
+    for (const p of pr) {
+      gx0 = Math.min(gx0, p.x);
+      gx1 = Math.max(gx1, p.x);
+      gy0 = Math.min(gy0, p.y);
+      gy1 = Math.max(gy1, p.y);
+    }
+    const cx = (gx0 + gx1) / 2;
+    const cy = (gy0 + gy1) / 2;
+    const cands: { x: number; y: number }[] = [
+      { x: cx, y: gy0 - 7 },
+      { x: gx0 - gw / 2 - 8, y: cy },
+      { x: gx1 + gw / 2 + 8, y: cy },
+      { x: cx, y: gy1 + 15 },
+      { x: c0.x, y: c0.y },
+    ];
+    const gok = (c: { x: number; y: number }): boolean => {
+      const b = labelBox(c.x, c.y, gw, GROUP_LABEL_FS);
+      return !hits(b, nodeBoxes) && !hits(b, nodeLabelBoxes) && !hits(b, placed);
+    };
+    const gpick = cands.find(gok) ?? cands[0]!;
+    placed.push(labelBox(gpick.x, gpick.y, gw, GROUP_LABEL_FS));
+    return { label: g.label, ids: g.ids, lines, lx: gpick.x, ly: gpick.y, depth: c0.depth };
   });
 
   const tiers: ProjTier[] = scene.tiers.map((t) => {
