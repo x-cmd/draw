@@ -4,16 +4,82 @@ data:
   - name:
       en: GitHub showcase
       cn: GitHub 场景
+      cs: 'Ukázka GitHub'
+      de: 'GitHub-Showcase'
+      es: 'Escaparate de GitHub'
+      fr: 'Vitrine GitHub'
+      id: 'Etalase GitHub'
+      it: 'Vetrina GitHub'
+      ja: 'GitHub ショーケース'
+      ko: 'GitHub 쇼케이스'
+      pl: 'Pokaz GitHub'
+      pt-br: 'Vitrine do GitHub'
+      pt-pt: 'Montra do GitHub'
+      ro: 'Vitrina GitHub'
+      ru: 'Витрина GitHub'
+      th: 'ตู้โชว์ GitHub'
+      tr: 'GitHub vitrini'
+      uk: 'Вітрина GitHub'
+      vi: 'Tủ trưng bày GitHub'
     qa:
       - id: not-stars
         question:
           en: "Why no chart of stars or commits?"
           cn: "为什么没有 star 数、提交数那种图?"
+          cs: "Proč žádný graf hvězdiček nebo commitů?"
+          de: "Warum kein Diagramm der Sterne oder Commits?"
+          es: "¿Por qué no hay un gráfico de estrellas o de commits?"
+          fr: "Pourquoi pas de graphique des étoiles ou des commits ?"
+          id: "Mengapa tidak ada bagan bintang atau commit?"
+          it: "Perché nessun grafico di stelle o di commit?"
+          ja: "なぜスター数やコミット数の図がないのですか?"
+          ko: "왜 스타 수나 커밋 수 차트가 없나요?"
+          pl: "Dlaczego nie ma wykresu gwiazdek ani commitów?"
+          pt-br: "Por que não há um gráfico de estrelas ou de commits?"
+          pt-pt: "Porque não há um diagrama de estrelas ou de commits?"
+          ro: "De ce nu există un grafic al stelelor sau al commit-urilor?"
+          ru: "Почему нет диаграммы звёзд или коммитов?"
+          th: "ทำไมไม่มีแผนภูมิจำนวนดาวหรือจำนวน commit?"
+          tr: "Neden yıldız ya da commit çizelgesi yok?"
+          uk: "Чому немає діаграми зірок або комітів?"
+          vi: "Vì sao không có biểu đồ số sao hay số commit?"
         answer:
           en: >
             Because nobody reads them. The pictures that earn their place on an issue, a PR or a release are the ones that show the thing itself: what it does, what changed, what the code looks like now.
           cn: >
             因为没人看。真正该贴��� issue、PR、release 上的,是能看见事情本身的图:它做什么、改了什么、代码现在长什么样。
+          cs: >
+            Protože je nikdo nečte. Obrázky, které si místo zaslouží na issue, v PR nebo u release, jsou ty, které ukazují věc samu: co dělá, co se změnilo a jak kód vypadá teď.
+          de: >
+            Weil sie niemand liest. Die Bilder, die sich auf einem Issue, einem PR oder einem Release ihren Platz verdienen, sind die, die die Sache selbst zeigen: was sie tut, was sich geändert hat, wie der Code jetzt aussieht.
+          es: >
+            Porque nadie los lee. Las imágenes que se ganan un sitio en un issue, un PR o un release son las que muestran la cosa misma: qué hace, qué cambió, cómo se ve el código ahora.
+          fr: >
+            Parce que personne ne les lit. Les images qui méritent leur place sur une issue, une PR ou une release sont celles qui montrent la chose elle-même : ce qu'elle fait, ce qui a changé, à quoi le code ressemble maintenant.
+          id: >
+            Karena tidak ada yang membacanya. Gambar yang layak menempati sebuah issue, PR, atau release adalah gambar yang menunjukkan bendanya sendiri: apa yang ia lakukan, apa yang berubah, seperti apa kode sekarang.
+          it: >
+            Perché nessuno li legge. Le immagini che si guadagnano un posto su una issue, una PR o una release sono quelle che mostrano la cosa stessa: che cosa fa, che cosa è cambiato, come appare il codice adesso.
+          ja: "誰も読まないからです。issue、PR、release に場所を得る絵は、もの自体を見せる絵です。何をするか、何が変わったか、コードが今どう見えるかです。"
+          ko: "아무도 읽지 않기 때문이에요. issue, PR, release 에 자리를 얻는 그림은 그 자체를 보여주는 그림이에요. 무엇을 하는지, 무엇이 바뀌었는지, 코드가 지금 어떻게 보이는지요."
+          pl: >
+            Bo nikt ich nie czyta. Obrazy, które zasługują na miejsce na issue, w PR albo przy release, to te, które pokazują samą rzecz: co robi, co się zmieniło, jak kod wygląda teraz.
+          pt-br: >
+            Porque ninguém os lê. As figuras que merecem lugar num issue, num PR ou num release são as que mostram a coisa em si: o que ela faz, o que mudou, como o código está agora.
+          pt-pt: >
+            Porque ninguém os lê. As imagens que merecem lugar num issue, num PR ou num release são as que mostram a própria coisa: o que faz, o que mudou, como o código se apresenta agora.
+          ro: >
+            Pentru că nu le citește nimeni. Imaginile care își câștigă locul pe un issue, un PR sau un release sunt cele care arată lucrul însuși: ce face, ce s-a schimbat, cum arată codul acum.
+          ru: >
+            Потому что их никто не читает. Картинки, которые заслуживают места на issue, в PR или у release, — те, что показывают саму вещь: что она делает, что изменилось, как код выглядит сейчас.
+          th: >
+            เพราะไม่มีใครอ่าน ภาพที่ควรได้ที่บน issue, PR หรือ release คือภาพที่แสดงสิ่งนั้นเอง: มันทำอะไร อะไรเปลี่ยนไป โค้ดตอนนี้หน้าตาเป็นอย่างไร
+          tr: >
+            Çünkü kimse onları okumaz. Bir issue, bir PR ya da bir release üzerinde yerini hak eden resimler, şeyin kendisini gösterenlerdir: ne yaptığı, neyin değiştiği, kodun şimdi nasıl göründüğü.
+          uk: >
+            Бо їх ніхто не читає. Картинки, які заробляють місце на issue, у PR чи біля release, — ті, що показують саму річ: що вона робить, що змінилося, як код виглядає зараз.
+          vi: >
+            Vì không ai đọc chúng. Những hình xứng đáng có chỗ trên một issue, một PR hay một release là những hình cho thấy chính sự việc: nó làm gì, cái gì đã đổi, mã bây giờ trông thế nào.
         confidence: 9
         reference:
           - docs/9-showcases/01-github/en.md

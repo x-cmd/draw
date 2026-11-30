@@ -4,16 +4,109 @@ data:
   - name:
       en: Healthcare showcase
       cn: 医疗场景
+      cs: "Ukázka zdravotnictví"
+      de: "Beispiel Gesundheitswesen"
+      es: "Caso de sanidad"
+      fr: "Vitrine de santé"
+      id: "Contoh kesehatan"
+      it: "Caso sanitario"
+      ja: "医療の例"
+      ko: "의료 사례"
+      pl: "Przykład ochrony zdrowia"
+      pt-br: "Vitrine de saúde"
+      pt-pt: "Montra de saúde"
+      ro: "Exemplu de sănătate"
+      ru: "Пример здравоохранения"
+      th: "ตัวอย่างสุขภาพ"
+      tr: "Sağlık vitrini"
+      uk: "Приклад медицини"
+      vi: "Ví dụ y tế"
     qa:
       - id: which-chart
         question:
           en: "Occupancy as a gauge — what does the scale buy me?"
           cn: "占用率用仪表盘,刻度有什么用?"
+          cs: "Obsazenost jako měřidlo — co mi stupnice dává?"
+          de: "Belegung als Messanzeige — was bringt mir die Skala?"
+          es: "La ocupación como medidor — ¿qué me aporta la escala?"
+          fr: "L'occupation en jauge — que m'apporte l'échelle ?"
+          id: "Keterisian sebagai pengukur — apa gunanya skala?"
+          it: "L'occupazione come indicatore — che cosa mi dà la scala?"
+          ja: "占有率をゲージにすると、目盛りは何をもたらすか?"
+          ko: "점유율을 게이지로 두면 눈금은 무엇을 주나?"
+          pl: "Obłożenie jako wskaźnik — co daje mi skala?"
+          pt-br: "Ocupação como medidor — o que a escala me entrega?"
+          pt-pt: "Ocupação como mostrador — o que me dá a escala?"
+          ro: "Ocuparea ca indicator — ce îmi aduce scala?"
+          ru: "Занятость как индикатор — что мне даёт шкала?"
+          th: "ความหนาแน่นเป็นเกจ — สเกลให้อะไร?"
+          tr: "Doluluk bir gösterge olarak — ölçek bana ne kazandırır?"
+          uk: "Завантаженість як індикатор — що мені дає шкала?"
+          vi: "Công suất là đồng hồ đo — thang đo mang lại điều gì?"
         answer:
           en: >
             With the reliability style the ring is segmented and carries a scale, so 78% is read as 78% rather than as a vague full arc. A plain gauge would hide the difference between 78% and 95%.
           cn: >
             reliability 风格的环是分段的、还带刻度,78% 就读成 78%,而不是「差不多满了」。普通仪表盘会把 78% 和 95% 的差别藏起来。
+          cs: >
+            Se stylem reliability je prstenec dělený a nese stupnici, takže 78% se čte jako 78%, a
+            ne jako mlhavý plný oblouk. Obyčejné měřidlo by schovalo rozdíl mezi 78% a 95%.
+          de: >
+            Mit dem Stil reliability ist der Ring segmentiert und trägt eine Skala, sodass 78% als
+            78% gelesen wird und nicht als ein vager voller Bogen. Eine schlichte Messanzeige würde
+            den Unterschied zwischen 78% und 95% verstecken.
+          es: >
+            Con el estilo reliability el anillo está segmentado y lleva una escala, así 78% se lee
+            como 78% y no como un arco lleno y vago. Un medidor liso escondería la diferencia entre
+            78% y 95%.
+          fr: >
+            Avec le style reliability l'anneau est segmenté et porte une échelle, de sorte que 78%
+            se lit comme 78% et non comme un arc plein et flou. Une jauge nue cacherait la
+            différence entre 78% et 95%.
+          id: >
+            Dengan gaya reliability cincinnya bersegmen dan membawa skala, jadi 78% terbaca sebagai
+            78%, bukan sebagai busur penuh yang samar. Pengukur polos akan menyembunyikan beda
+            antara 78% dan 95%.
+          it: >
+            Con lo stile reliability l'anello è segmentato e porta una scala, così 78% si legge come
+            78% e non come un arco pieno e vago. Un indicatore liscio nasconderebbe la differenza
+            tra 78% e 95%.
+          ja: >
+            reliability のスタイルでは環が分割され目盛りがあるので、78% はぼんやりした満杯の弧ではなく 78% と読める。普通のゲージは 78% と 95% の差を隠す。
+          ko: >
+            reliability 스타일에서는 고리가 나뉘어 있고 눈금이 있어 78%가 흐릿한 가득 찬 호가 아니라 78%로 읽힌다. 보통 게이지는 78%와 95%의
+            차이를 숨긴다.
+          pl: >
+            Ze stylem reliability pierścień jest podzielony i ma skalę, więc 78% czyta się jako 78%,
+            a nie jako mglisty pełny łuk. Zwykły wskaźnik ukryłby różnicę między 78% a 95%.
+          pt-br: >
+            Com o estilo reliability o anel é segmentado e traz uma escala, então 78% se lê como
+            78%, e não como um arco cheio e vago. Um medidor liso esconderia a diferença entre 78% e
+            95%.
+          pt-pt: >
+            Com o estilo reliability o anel é segmentado e traz uma escala, pelo que 78% se lê como
+            78%, e não como um arco cheio e vago. Um mostrador liso esconderia a diferença entre 78%
+            e 95%.
+          ro: >
+            Cu stilul reliability inelul este segmentat și poartă o scală, așa că 78% se citește ca
+            78%, nu ca un arc plin și vag. Un indicator simplu ar ascunde diferența dintre 78% și
+            95%.
+          ru: >
+            Со стилем reliability кольцо сегментировано и несёт шкалу, поэтому 78% читается как 78%,
+            а не как размытая полная дуга. Обычный индикатор спрятал бы разницу между 78% и 95%.
+          th: >
+            ด้วยสไตล์ reliability วงแบ่งช่วงและมีสเกล ดังนั้น 78% จึงอ่านเป็น 78%
+            ไม่ใช่ส่วนโค้งเต็มที่คลุมเครือ เกจธรรมดาจะซ่อนความต่างระหว่าง 78% กับ 95%
+          tr: >
+            reliability biçimiyle halka parçalıdır ve bir ölçek taşır, bu yüzden 78% 78% olarak
+            okunur, belirsiz dolu bir yay olarak değil. Düz bir gösterge 78% ile 95% arasındaki
+            farkı gizlerdi.
+          uk: >
+            Зі стилем reliability кільце сегментоване і має шкалу, тож 78% читається як 78%, а не як
+            розмита повна дуга. Звичайний індикатор сховав би різницю між 78% і 95%.
+          vi: >
+            Với kiểu reliability vòng được chia đoạn và có thang, nên 78% được đọc là 78%, chứ không
+            phải một cung đầy mơ hồ. Đồng hồ đo trơn sẽ giấu khác biệt giữa 78% và 95%.
         confidence: 9
         reference:
           - docs/9-showcases/08-healthcare/en.md

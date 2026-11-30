@@ -4,16 +4,117 @@ data:
   - name:
       en: Cloud architecture
       cn: 云上架构
+      cs: "Cloudová architektura"
+      de: "Cloud-Architektur"
+      es: "Arquitectura en la nube"
+      fr: "Architecture en nuage"
+      id: "Arsitektur awan"
+      it: "Architettura cloud"
+      ja: "クラウド構成"
+      ko: "클라우드 구성"
+      pl: "Architektura chmury"
+      pt-br: "Arquitetura de nuvem"
+      pt-pt: "Arquitetura em nuvem"
+      ro: "Arhitectură în nor"
+      ru: "Облачная архитектура"
+      th: "สถาปัตยกรรมคลาวด์"
+      tr: "Bulut mimarisi"
+      uk: "Хмарна архітектура"
+      vi: "Kiến trúc đám mây"
     qa:
       - id: icons
         question:
           en: "Why do the nodes carry vendor icons?"
           cn: "节点上为什么带云厂商图标?"
+          cs: "Proč uzly nesou ikony dodavatelů?"
+          de: "Warum tragen die Knoten Symbole der Anbieter?"
+          es: "¿Por qué los nodos llevan iconos del proveedor?"
+          fr: "Pourquoi les nœuds portent-ils les icônes du fournisseur ?"
+          id: "Mengapa simpul membawa ikon penyedia?"
+          it: "Perché i nodi portano le icone del fornitore?"
+          ja: "なぜ節は事業者の印を持つのですか。"
+          ko: "왜 마디는 공급자 표지를 답니까?"
+          pl: "Dlaczego węzły niosą ikony dostawców?"
+          pt-br: "Por que os nós levam ícones do fornecedor?"
+          pt-pt: "Porque é que os nós trazem ícones do fornecedor?"
+          ro: "De ce nodurile poartă pictogramele furnizorului?"
+          ru: "Почему узлы несут значки поставщика?"
+          th: "เหตุใดปมจึงมีไอคอนผู้ให้บริการ"
+          tr: "Düğümler neden sağlayıcı simgesi taşır?"
+          uk: "Чому вузли несуть значки постачальника?"
+          vi: "Vì sao nút mang biểu tượng nhà cung cấp?"
         answer:
           en: >
             Because the reader needs to recognise the services at a glance. "a box
             labelled API" and "a box with Lambda's orange glyph" are not the same
             thing — and the icons survive into the PNG that ends up in a README.
+          cs: >
+            Protože služby je třeba poznat na první pohled. „rámeček s popiskem API“ a
+            „rámeček s oranžovým znakem Lambda“ není totéž — a ikony zůstanou v PNG,
+            které skončí v README.
+          de: >
+            Weil man die Dienste auf einen Blick erkennen muss. „ein Kasten mit der
+            Beschriftung API“ und „ein Kasten mit dem orangefarbenen Zeichen von Lambda“
+            sind nicht dasselbe — und die Symbole bleiben in dem PNG, das in einem
+            README landet.
+          es: >
+            Porque hay que reconocer los servicios de un vistazo. «una caja con el
+            rótulo API» y «una caja con el glifo naranja de Lambda» no son lo mismo, y
+            los iconos siguen en el PNG que acaba en un README.
+          fr: >
+            Parce qu'il faut reconnaître les services d'un coup d'œil. « une boîte
+            étiquetée API » et « une boîte avec le glyphe orange de Lambda » ne sont pas
+            la même chose, et les icônes restent dans le PNG qui finit dans un README.
+          id: >
+            Karena pembaca perlu mengenali layanan dalam sekali lihat. «kotak berlabel
+            API» dan «kotak dengan lambang jingga Lambda» bukan hal yang sama — dan ikon
+            itu tetap ada di PNG yang berakhir di README.
+          it: >
+            Perché i servizi vanno riconosciuti a colpo d'occhio. «un riquadro con
+            l'etichetta API» e «un riquadro con il segno arancione di Lambda» non sono
+            la stessa cosa, e le icone restano nel PNG che finisce in un README.
+          ja: >
+            サービスを一目で見分ける必要があるからです。「API と書かれた箱」と「Lambda の橙色の印がある箱」は同じではありません。印は README
+            に入る PNG にも残ります。
+          ko: >
+            서비스를 한눈에 알아봐야 하기 때문입니다. 「API라고 적힌 상자」와 「Lambda의 주황 표지가 있는 상자」는 같지 않습니다. 표지는
+            README에 들어가는 PNG에도 남습니다.
+          pl: >
+            Bo usługi trzeba poznać od razu. „ramka z napisem API” i „ramka z
+            pomarańczowym znakiem Lambda” to nie to samo — a ikony zostają w PNG, które
+            trafia do README.
+          pt-br: >
+            Porque você precisa reconhecer os serviços de relance. «uma caixa com o
+            rótulo API» e «uma caixa com o glifo laranja da Lambda» não são a mesma
+            coisa — e os ícones continuam no PNG que acaba num README.
+          pt-pt: >
+            Porque é preciso reconhecer os serviços de imediato. «uma caixa com a
+            etiqueta API» e «uma caixa com o sinal laranja da Lambda» não são a mesma
+            coisa — e os ícones permanecem no PNG que acaba num README.
+          ro: >
+            Pentru că serviciile trebuie recunoscute dintr-o privire. „o casetă cu
+            eticheta API” și „o casetă cu semnul portocaliu al lui Lambda” nu sunt
+            același lucru, iar pictogramele rămân în PNG-ul care ajunge într-un README.
+          ru: >
+            Потому что службы надо узнать с одного взгляда. «ящик с подписью API» и
+            «ящик с оранжевым знаком Lambda» — не одно и то же, и значки остаются в PNG,
+            который попадает в README.
+          th: >
+            เพราะต้องรู้จักบริการในครั้งเดียว «กล่องที่แปะว่า API» กับ
+            «กล่องที่มีตราสีส้มของ Lambda» ไม่ใช่สิ่งเดียวกัน และไอคอนยังอยู่ใน PNG
+            ที่ไปอยู่ใน README
+          tr: >
+            Çünkü hizmetlerin bir bakışta tanınması gerekir. «API etiketli bir kutu» ile
+            «Lambda'nın turuncu imini taşıyan bir kutu» aynı şey değildir — ve simgeler
+            bir README dosyasına giden PNG içinde kalır.
+          uk: >
+            Бо служби треба впізнати з одного погляду. «ящик із підписом API» і «ящик із
+            жовтогарячим знаком Lambda» — не одне й те саме, і значки лишаються в PNG,
+            який потрапляє в README.
+          vi: >
+            Vì người đọc cần nhận ra dịch vụ trong một cái nhìn. «một hộp ghi nhãn API»
+            và «một hộp mang dấu cam của Lambda» không phải một thứ — và biểu tượng còn
+            trong PNG kết thúc ở README.
         confidence: 9
         reference:
           - docs/9-showcases/14-cloud-architecture/en.md
@@ -22,11 +123,84 @@ data:
         question:
           en: "What do the dashed frames mean?"
           cn: "那些虚线框是什么?"
+          cs: "Co znamenají čárkované rámy?"
+          de: "Was bedeuten die gestrichelten Rahmen?"
+          es: "¿Qué significan los marcos de trazo discontinuo?"
+          fr: "Que signifient les cadres en tirets ?"
+          id: "Apa arti bingkai putus-putus itu?"
+          it: "Che cosa significano le cornici tratteggiate?"
+          ja: "破線の枠は何ですか。"
+          ko: "파선 틀은 무엇입니까?"
+          pl: "Co znaczą kreskowane ramki?"
+          pt-br: "O que significam as molduras tracejadas?"
+          pt-pt: "O que significam os traços a tracejado?"
+          ro: "Ce înseamnă cadrele întrerupte?"
+          ru: "Что значат пунктирные рамки?"
+          th: "กรอบเส้นประหมายถึงอะไร"
+          tr: "Kesik çerçeveler ne anlama gelir?"
+          uk: "Що означають пунктирні рамки?"
+          vi: "Những khung nét đứt nghĩa là gì?"
         answer:
           en: >
             They are the `b=` boundaries: the public and private subnets, the data
             lake and the warehouse, the cluster. The grouping is part of the URL,
             not something drawn by hand.
+          cs: >
+            Jsou to hranice z `b=`: veřejná a soukromá podsíť, datové jezero a datový
+            sklad, svazek. Seskupení je součást URL, není kreslené rukou.
+          de: >
+            Es sind die Grenzen aus `b=`: das öffentliche und das private Teilnetz, der
+            Datensee und das Datenlager, der Verbund. Die Gruppierung ist Teil der URL,
+            nicht von Hand gezeichnet.
+          es: >
+            Son los límites de `b=`: la subred pública y la privada, el lago de datos y
+            el almacén, el clúster. La agrupación forma parte de la URL, no se dibuja a
+            mano.
+          fr: >
+            Ce sont les frontières de `b=` : le sous-réseau public et le privé, le lac
+            de données et l'entrepôt, la grappe. Le regroupement fait partie de l'URL,
+            il n'est pas tracé à la main.
+          id: >
+            Itu batas dari `b=`: subjaringan publik dan privat, danau data dan gudang
+            data, gugus. Pengelompokannya bagian dari URL, bukan gambar tangan.
+          it: >
+            Sono i confini di `b=`: la sottorete pubblica e quella privata, il lago di
+            dati e il magazzino, il gruppo. Il raggruppamento fa parte della URL, non è
+            disegnato a mano.
+          ja: >
+            それは `b=` の境界です。公開と非公開の区分、データ湖とデータ倉庫、まとまりです。まとまりは URL の一部で、手で描いたものではありません。
+          ko: >
+            그것은 `b=` 경계입니다. 공개와 비공개의 구분, 자료 호수와 자료 창고, 묶음입니다. 묶음은 URL의 일부이고, 손으로 그린 것이
+            아닙니다.
+          pl: >
+            To granice z `b=`: publiczna i prywatna podsieć, jezioro danych i
+            hurtownia, wiązka. Grupowanie jest częścią URL, nie jest rysowane ręką.
+          pt-br: >
+            São os limites de `b=`: a sub-rede pública e a privada, o lago de dados e o
+            depósito, o agrupamento. O agrupamento faz parte da URL, não é desenhado à
+            mão.
+          pt-pt: >
+            São as fronteiras de `b=`: a rede pública e a privada, o lago de dados e o
+            armazém, o grupo. O agrupamento faz parte do URL e precisa de estar lá; não
+            se desenha à mão.
+          ro: >
+            Sunt hotarele din `b=`: subrețeaua publică și cea privată, lacul de date și
+            depozitul, grupul. Gruparea face parte din URL, nu este desenată de mână.
+          ru: >
+            Это границы из `b=`: открытая и закрытая подсети, озеро данных и хранилище,
+            связка. Группировка — часть URL, её не рисуют рукой.
+          th: >
+            คือเขตของ `b=` เครือข่ายย่อยสาธารณะกับส่วนตัว ทะเลสาบข้อมูลกับคลังข้อมูล
+            และกลุ่ม การจัดกลุ่มเป็นส่วนของ URL ไม่ได้วาดด้วยมือ
+          tr: >
+            Bunlar `b=` sınırlarıdır: genel ve özel alt ağ, veri gölü ve veri ambarı,
+            küme. Gruplama URL'nin parçasıdır, elle çizilmez.
+          uk: >
+            Це межі з `b=`: відкрита й закрита підмережі, озеро даних і сховище,
+            зв'язка. Групування — частина URL, його не малюють рукою.
+          vi: >
+            Đó là ranh giới của `b=`: mạng con công khai và riêng, hồ dữ liệu và kho dữ
+            liệu, cụm. Cách nhóm là một phần của URL, không vẽ tay.
         confidence: 9
         reference:
           - docs/9-showcases/14-cloud-architecture/en.md

@@ -4,11 +4,45 @@ data:
   - name:
       en: Butterfly chart
       cn: 双翼条形图
+      cs: "Motýlkový graf"
+      de: "Schmetterlingsdiagramm"
+      es: "Gráfico de mariposa"
+      fr: "Graphique papillon"
+      id: "Diagram kupu-kupu"
+      it: "Grafico a farfalla"
+      ja: "バタフライチャート"
+      ko: "버터플라이 차트"
+      pl: "Wykres motylkowy"
+      pt-br: "Gráfico borboleta"
+      pt-pt: "Gráfico em borboleta"
+      ro: "Diagramă fluture"
+      ru: "Диаграмма-бабочка"
+      th: "แผนภูมิผีเสื้อ"
+      tr: "Kelebek grafik"
+      uk: "Діаграма-метелик"
+      vi: "Biểu đồ cánh bướm"
     qa:
       - id: what
         question:
           en: "What is this chart called?"
           cn: "这种图叫什么名字?"
+          cs: "Jak se tento graf jmenuje?"
+          de: "Wie heißt dieses Diagramm?"
+          es: "¿Cómo se llama este gráfico?"
+          fr: "Comment s'appelle ce graphique ?"
+          id: "Diagram ini disebut apa?"
+          it: "Come si chiama questo grafico?"
+          ja: "この図は何と呼ばれますか?"
+          ko: "이 차트는 무엇이라고 부르나요?"
+          pl: "Jak nazywa się ten wykres?"
+          pt-br: "Como esse gráfico se chama?"
+          pt-pt: "Como se chama este gráfico?"
+          ro: "Cum se numește această diagramă?"
+          ru: "Как называется эта диаграмма?"
+          th: "แผนภูมินี้เรียกว่าอะไร?"
+          tr: "Bu grafiğin adı nedir?"
+          uk: "Як називається ця діаграма?"
+          vi: "Biểu đồ này gọi là gì?"
         answer:
           en: >
             A butterfly chart — two bar series mirrored around a shared centre axis. The same construction is called a
@@ -17,6 +51,82 @@ data:
           cn: >
             双翼条形图 —— 两个柱系列共用一根中轴、往两侧长。同一个形状:类别按大小排序时叫龙卷风图,
             年龄 × 性别时叫人口金字塔,更宽泛的说法是双向柱状图。
+          cs: >
+            Motýlkový graf — dvě sloupcové řady zrcadlené kolem společné středové osy. Stejná
+            konstrukce se jmenuje tornádový graf, když jsou kategorie seřazené podle velikosti,
+            populační pyramida pro věk × pohlaví a obecněji rozbíhavý sloupcový graf.
+          de: >
+            Ein Schmetterlingsdiagramm — zwei Balkenreihen, die sich um eine gemeinsame Mittelachse
+            spiegeln. Dieselbe Konstruktion heißt Tornadodiagramm, wenn die Kategorien nach Größe
+            geordnet sind, Bevölkerungspyramide bei Alter × Geschlecht, und allgemeiner
+            divergierendes Balkendiagramm.
+          es: >
+            Un gráfico de mariposa: dos series de barras reflejadas alrededor de un eje central
+            compartido. La misma construcción se llama gráfico de tornado cuando las categorías se
+            ordenan por magnitud, pirámide de población para edad × sexo y, de forma más general,
+            gráfico de barras divergentes.
+          fr: >
+            Un graphique papillon — deux séries de barres en miroir autour d'un axe central commun.
+            La même construction s'appelle graphique tornade quand les catégories sont classées par
+            grandeur, pyramide des âges pour l'âge × le sexe, et plus largement graphique à barres
+            divergentes.
+          id: >
+            Diagram kupu-kupu — dua seri batang yang bercermin di sekitar sumbu tengah yang sama.
+            Bentuk yang sama disebut diagram tornado bila kategori diurutkan menurut besaran,
+            piramida penduduk untuk umur × jenis kelamin, dan secara lebih umum diagram batang
+            divergen.
+          it: >
+            Un grafico a farfalla — due serie di barre specchiate attorno a un asse centrale
+            condiviso. La stessa costruzione si chiama grafico tornado quando le categorie sono
+            ordinate per grandezza, piramide della popolazione per età × sesso e, più in generale,
+            grafico a barre divergenti.
+          ja: >
+            バタフライチャートです。二つの棒系列が、共通の中心軸を挟んで向かい合います。カテゴリを大きさ順に並べるとトルネードチャート、年齢 ×
+            性別なら人口ピラミッド、より広くは発散棒グラフと呼ばれます。
+          ko: >
+            버터플라이 차트입니다. 두 막대 계열이 공유 중심축을 두고 마주 봅니다. 범주를 크기로 줄 세우면 토네이도 차트, 나이 × 성별이면 인구 피라미드, 더 넓게는
+            발산 막대 차트라고 부릅니다.
+          pl: >
+            Wykres motylkowy — dwie serie słupków odbite wokół wspólnej osi środkowej. Ta sama
+            konstrukcja nazywa się wykresem tornada, gdy kategorie są uporządkowane według
+            wielkości, piramidą wieku dla wieku × płci i ogólniej rozbieżnym wykresem słupkowym.
+          pt-br: >
+            Um gráfico borboleta — duas séries de barras espelhadas em torno de um eixo central
+            compartilhado. A mesma construção se chama gráfico tornado quando as categorias estão
+            ordenadas pelo tamanho, pirâmide etária para idade × sexo e, de modo mais geral, gráfico
+            de barras divergentes.
+          pt-pt: >
+            Um gráfico em borboleta — duas séries de barras espelhadas em torno de um eixo central
+            partilhado. A mesma construção chama-se gráfico tornado quando as categorias estão
+            ordenadas pela grandeza, pirâmide etária para idade × sexo e, de forma mais geral,
+            gráfico de barras divergentes.
+          ro: >
+            O diagramă fluture — două serii de bare oglindite în jurul unei axe centrale comune.
+            Aceeași construcție se numește diagramă tornadă când categoriile sunt ordonate după
+            mărime, piramidă a populației pentru vârstă × sex și, mai larg, diagramă cu bare
+            divergente.
+          ru: >
+            Диаграмма-бабочка — два ряда столбцов, зеркально расположенных вокруг общей центральной
+            оси. Та же конструкция называется диаграммой-торнадо, когда категории упорядочены по
+            величине, половозрастной пирамидой для возраста × пола и в более широком смысле
+            расходящейся столбчатой диаграммой.
+          th: >
+            แผนภูมิผีเสื้อ คือแท่งสองชุดที่สะท้อนรอบแกนกลางร่วม
+            รูปเดียวกันเรียกว่าแผนภูมิทอร์นาโดเมื่อเรียงหมวดตามขนาด พีระมิดประชากรสำหรับอายุ × เพศ
+            และกว้างกว่านั้นคือแผนภูมิแท่งแยกออก
+          tr: >
+            Kelebek grafik — ortak bir orta eksenin iki yanında aynalanmış iki çubuk serisi. Aynı
+            kurulum, kategoriler büyüklüğe göre sıralanınca tornado grafik, yaş × cinsiyet için
+            nüfus piramidi ve daha genel olarak ıraksak çubuk grafik adını alır.
+          uk: >
+            Діаграма-метелик — два ряди стовпчиків, дзеркально розташованих навколо спільної
+            центральної осі. Та сама побудова зветься діаграмою-торнадо, коли категорії впорядковані
+            за величиною, статево-віковою пірамідою для віку × статі і ширше розбіжною стовпчиковою
+            діаграмою.
+          vi: >
+            Biểu đồ cánh bướm — hai chuỗi cột phản chiếu quanh một trục giữa dùng chung. Cùng một
+            hình ấy gọi là biểu đồ lốc xoáy khi các hạng được xếp theo độ lớn, tháp dân số cho tuổi
+            × giới, và nói rộng hơn là biểu đồ cột phân kỳ.
         confidence: 9
         reference:
           - docs/2-data-charts/11-butterfly/en.md
@@ -25,6 +135,23 @@ data:
         question:
           en: "Do the two sides share one scale?"
           cn: "两侧共用一把标尺吗?"
+          cs: "Sdílejí obě strany jednu stupnici?"
+          de: "Teilen sich die beiden Seiten eine Skala?"
+          es: "¿Los dos lados comparten una sola escala?"
+          fr: "Les deux côtés partagent-ils une seule échelle ?"
+          id: "Apakah kedua sisi berbagi satu skala?"
+          it: "I due lati condividono una sola scala?"
+          ja: "左右は目盛りを一つ共有しますか?"
+          ko: "양쪽이 눈금 하나를 나누나요?"
+          pl: "Czy obie strony dzielą jedną skalę?"
+          pt-br: "Os dois lados compartilham uma só escala?"
+          pt-pt: "Os dois lados partilham uma única escala?"
+          ro: "Cele două părți împart o singură scară?"
+          ru: "Две стороны делят одну шкалу?"
+          th: "สองข้างใช้สเกลเดียวกันหรือไม่?"
+          tr: "İki yan tek bir ölçek paylaşır mı?"
+          uk: "Чи два боки ділять одну шкалу?"
+          vi: "Hai bên có dùng chung một thang đo không?"
         answer:
           en: >
             The bars do — that is the point of the chart: the lengths are comparable. A line always gets its own scale,
@@ -32,6 +159,60 @@ data:
           cn: >
             柱共用 —— 这正是这张图的意义:长度可比。折线永远是自己的标尺,因为单位通常不一样
             (GB 对毫秒)。
+          cs: >
+            Sloupce ano — o to jde: délky jsou srovnatelné. Čára dostane vždy vlastní stupnici,
+            protože její jednotka bývá jiná (GB proti milisekundám).
+          de: >
+            Die Balken ja — genau darum geht es: die Längen sind vergleichbar. Eine Linie bekommt
+            immer eine eigene Skala, weil ihre Einheit meist eine andere ist (GB gegen
+            Millisekunden).
+          es: >
+            Las barras sí: de eso se trata, las longitudes son comparables. Una línea tiene siempre
+            su propia escala, porque su unidad suele ser otra (GB frente a milisegundos).
+          fr: >
+            Les barres, oui — c'est tout l'intérêt : les longueurs sont comparables. Une ligne a
+            toujours sa propre échelle, parce que son unité est en général différente (des Go face à
+            des millisecondes).
+          id: >
+            Batangnya ya — itulah gunanya: panjangnya bisa dibandingkan. Garis selalu mendapat
+            skalanya sendiri, karena satuannya biasanya berbeda (GB lawan milidetik).
+          it: >
+            Le barre sì: è il senso del grafico, le lunghezze sono confrontabili. Una linea ha
+            sempre la propria scala, perché la sua unità di solito è un'altra (GB contro
+            millisecondi).
+          ja: >
+            棒は共有します。長さを比べられることが、この図の意味です。折れ線はいつも独自の目盛りを持ちます。単位が違うことが多いからです（GB とミリ秒）。
+          ko: >
+            막대는 나눕니다. 길이를 견주는 것이 이 차트의 뜻입니다. 선은 언제나 자기 눈금을 받습니다. 단위가 보통 다르기 때문입니다 (GB 대 밀리초).
+          pl: >
+            Słupki tak — o to chodzi: długości są porównywalne. Linia zawsze dostaje własną skalę,
+            bo jej jednostka zwykle jest inna (GB wobec milisekund).
+          pt-br: >
+            As barras, sim — é esse o sentido: os comprimentos são comparáveis. Uma linha sempre
+            ganha a própria escala, porque a unidade dela costuma ser outra (GB contra
+            milissegundos).
+          pt-pt: >
+            As barras, sim — é esse o propósito: os comprimentos são comparáveis. Uma linha recebe
+            sempre a sua própria escala, porque a unidade costuma ser outra (GB face a
+            milissegundos).
+          ro: >
+            Barele da — acesta este rostul: lungimile sunt comparabile. O linie primește mereu scara
+            ei, pentru că unitatea ei diferă de obicei (GB față de milisecunde).
+          ru: >
+            Столбцы — да, в этом смысл: длины сравнимы. Линия всегда получает свою шкалу, потому что
+            единица у неё обычно другая (GB против миллисекунд).
+          th: >
+            แท่งใช้ร่วมกัน นี่คือจุดหมาย ความยาวเทียบกันได้ เส้นได้สเกลของตนเองเสมอ
+            เพราะหน่วยมักไม่เหมือนกัน (GB เทียบกับมิลลิวินาที)
+          tr: >
+            Çubuklar paylaşır — grafiğin anlamı budur: uzunluklar karşılaştırılabilir. Bir çizgi her
+            zaman kendi ölçeğini alır, çünkü birimi genellikle başkadır (GB, milisaniyeye karşı).
+          uk: >
+            Стовпчики — так, у цьому сенс: довжини порівнянні. Лінія завжди отримує свою шкалу, бо
+            її одиниця зазвичай інша (GB проти мілісекунд).
+          vi: >
+            Cột thì có — đó chính là ý: độ dài so được. Đường luôn có thang đo riêng, vì đơn vị của
+            nó thường khác (GB đối với mili giây).
         confidence: 9
         reference:
           - docs/2-data-charts/11-butterfly/en.md
@@ -40,6 +221,23 @@ data:
         question:
           en: "Where does the unit go?"
           cn: "单位写在哪?"
+          cs: "Kam patří jednotka?"
+          de: "Wohin gehört die Einheit?"
+          es: "¿Dónde va la unidad?"
+          fr: "Où place-t-on l'unité ?"
+          id: "Satuan diletakkan di mana?"
+          it: "Dove va l'unità?"
+          ja: "単位はどこに書きますか?"
+          ko: "단위는 어디에 두나요?"
+          pl: "Gdzie trafia jednostka?"
+          pt-br: "Onde entra a unidade?"
+          pt-pt: "Onde fica a unidade?"
+          ro: "Unde se pune unitatea?"
+          ru: "Куда писать единицу?"
+          th: "หน่วยเขียนไว้ที่ไหน?"
+          tr: "Birim nereye yazılır?"
+          uk: "Куди писати одиницю?"
+          vi: "Đơn vị để ở đâu?"
         answer:
           en: >
             In the legend, in the series name — `left=peak memory (GB):…`. Not on the axis: a reader who finds "1k"
@@ -47,6 +245,67 @@ data:
           cn: >
             写在图例的名字里 —— `left=peak memory (GB):…`。不要放轴上:读者在轴上看到「1k」根本不知道
             那是 MB,而图例是他唯一会看的地方。
+          cs: >
+            Do legendy, do názvu řady — `left=peak memory (GB):…`. Ne na osu: kdo pod osou najde
+            „1k“, nemá jak poznat, že to znamená megabajty, a legenda je jediné místo, kam se dívá.
+          de: >
+            In die Legende, in den Namen der Reihe — `left=peak memory (GB):…`. Nicht auf die Achse:
+            wer unter einer Achse „1k“ findet, kann nicht wissen, dass damit Megabyte gemeint sind,
+            und die Legende ist der einzige Ort, den man anschaut.
+          es: >
+            En la leyenda, dentro del nombre de la serie — `left=peak memory (GB):…`. No en el eje:
+            quien encuentra «1k» bajo un eje no tiene forma de saber que significa megabytes, y la
+            leyenda es el único sitio que mira.
+          fr: >
+            Dans la légende, dans le nom de la série — `left=peak memory (GB):…`. Pas sur l'axe :
+            qui trouve « 1k » sous un axe n'a aucun moyen de savoir que cela veut dire mégaoctets,
+            et la légende est le seul endroit regardé.
+          id: >
+            Di legenda, di dalam nama seri — `left=peak memory (GB):…`. Bukan di sumbu: pembaca yang
+            menemukan «1k» di bawah sumbu tidak punya cara untuk tahu bahwa itu megabita, dan
+            legenda adalah satu-satunya tempat yang ia lihat.
+          it: >
+            Nella legenda, nel nome della serie — `left=peak memory (GB):…`. Non sull'asse: chi
+            trova «1k» sotto un asse non ha modo di sapere che significa megabyte, e la legenda è
+            l'unico posto che si guarda.
+          ja: >
+            凡例の、系列名の中です。`left=peak memory
+            (GB):…`。軸には置きません。軸の下に「1k」を見つけても、それがメガバイトだとは分からず、見る場所は凡例だけです。
+          ko: >
+            범례 안, 계열 이름 안에 둡니다. `left=peak memory (GB):…`. 축에는 두지 않습니다. 축 아래에서 «1k» 를 찾아도 그것이 메가바이트인
+            줄 알 길이 없고, 범례가 사람이 보는 유일한 곳입니다.
+          pl: >
+            Do legendy, do nazwy serii — `left=peak memory (GB):…`. Nie na oś: kto znajdzie „1k” pod
+            osią, nie ma jak wiedzieć, że to megabajty, a legenda jest jedynym miejscem, na które
+            się patrzy.
+          pt-br: >
+            Na legenda, no nome da série — `left=peak memory (GB):…`. Não no eixo: quem acha «1k»
+            debaixo de um eixo não tem como saber que isso quer dizer megabytes, e a legenda é o
+            único lugar que a pessoa olha.
+          pt-pt: >
+            Na legenda, no nome da série — `left=peak memory (GB):…`. Não no eixo: quem encontra
+            «1k» por baixo de um eixo não tem maneira de saber que isso significa megabytes, e a
+            legenda é o único sítio que se olha.
+          ro: >
+            În legendă, în numele seriei — `left=peak memory (GB):…`. Nu pe axă: cine găsește „1k”
+            sub o axă nu are de unde să știe că înseamnă megaocteți, iar legenda este singurul loc
+            privit.
+          ru: >
+            В легенду, в имя ряда — `left=peak memory (GB):…`. Не на ось: кто видит «1k» под осью,
+            никак не узнает, что это мегабайты, а легенда — единственное место, куда смотрят.
+          th: >
+            อยู่ในคำอธิบายสัญลักษณ์ ในชื่อของชุด — `left=peak memory (GB):…` ไม่วางบนแกน คนที่เห็น
+            «1k» ใต้แกนไม่มีทางรู้ว่านั่นคือเมกะไบต์ และคำอธิบายสัญลักษณ์คือที่เดียวที่เขาดู
+          tr: >
+            Göstergede, seri adının içinde — `left=peak memory (GB):…`. Eksende değil: bir eksenin
+            altında «1k» bulan kişi bunun megabayt olduğunu bilemez ve gösterge bakılan tek yerdir.
+          uk: >
+            У легенду, в назву ряду — `left=peak memory (GB):…`. Не на вісь: хто бачить «1k» під
+            віссю, ніяк не дізнається, що це мегабайти, а легенда — єдине місце, куди дивляться.
+          vi: >
+            Trong chú giải, trong tên chuỗi — `left=peak memory (GB):…`. Không để trên trục: ai thấy
+            «1k» dưới một trục thì không có cách nào biết đó là megabyte, và chú giải là chỗ duy
+            nhất họ nhìn.
         confidence: 9
         reference:
           - docs/2-data-charts/11-butterfly/en.md
@@ -54,11 +313,45 @@ data:
   - name:
       en: Variants
       cn: 变体
+      cs: "Varianty"
+      de: "Varianten"
+      es: "Variantes"
+      fr: "Variantes"
+      id: "Varian"
+      it: "Varianti"
+      ja: "変種"
+      ko: "변종"
+      pl: "Warianty"
+      pt-br: "Variantes"
+      pt-pt: "Variantes"
+      ro: "Variante"
+      ru: "Варианты"
+      th: "รูปแบบ"
+      tr: "Çeşitler"
+      uk: "Варіанти"
+      vi: "Biến thể"
     qa:
       - id: variants
         question:
           en: "Can the bars be stacked? Can the chart stand up?"
           cn: "柱能堆叠吗?图能站起来吗?"
+          cs: "Dají se sloupce skládat? Může graf stát?"
+          de: "Können die Balken gestapelt werden? Kann das Diagramm aufrecht stehen?"
+          es: "¿Se pueden apilar las barras? ¿El gráfico puede ponerse en vertical?"
+          fr: "Peut-on empiler les barres ? Le graphique peut-il se tenir debout ?"
+          id: "Bisakah batang ditumpuk? Bisakah diagram berdiri?"
+          it: "Le barre si possono impilare? Il grafico può stare in verticale?"
+          ja: "棒は積み上げられますか? 図は立てられますか?"
+          ko: "막대를 쌓을 수 있나요? 차트를 세울 수 있나요?"
+          pl: "Czy słupki można układać w stos? Czy wykres może stanąć?"
+          pt-br: "Dá para empilhar as barras? O gráfico pode ficar em pé?"
+          pt-pt: "As barras podem ser empilhadas? O gráfico pode ficar na vertical?"
+          ro: "Barele pot fi stivuite? Diagrama poate sta în picioare?"
+          ru: "Можно ли составить столбцы? Может ли диаграмма стоять?"
+          th: "แท่งซ้อนได้หรือไม่? แผนภูมิตั้งขึ้นได้หรือไม่?"
+          tr: "Çubuklar yığılabilir mi? Grafik ayakta durabilir mi?"
+          uk: "Чи можна складати стовпчики? Чи може діаграма стояти?"
+          vi: "Cột có xếp chồng được không? Biểu đồ có đứng lên được không?"
         answer:
           en: >
             Both. `left=code:1,2;comments:3,4` stacks segments on a side (semicolon between them); `dir=tb` turns the
@@ -66,6 +359,68 @@ data:
           cn: >
             都能。`left=code:1,2;comments:3,4` 让一侧堆叠(段与段之间用分号);`dir=tb` 把图转过来,
             柱自中轴往上/往下长,而不是往左右。
+          cs: >
+            Obojí. `left=code:1,2;comments:3,4` skládá segmenty na jedné straně (středník mezi
+            nimi); `dir=tb` graf otočí, takže sloupce rostou nahoru a dolů místo doleva a doprava.
+          de: >
+            Beides. `left=code:1,2;comments:3,4` stapelt Segmente auf einer Seite (Semikolon
+            dazwischen); `dir=tb` dreht das Diagramm, sodass die Balken nach oben und unten wachsen
+            statt nach links und rechts.
+          es: >
+            Las dos cosas. `left=code:1,2;comments:3,4` apila segmentos en un lado (punto y coma
+            entre ellos); `dir=tb` gira el gráfico para que las barras crezcan hacia arriba y hacia
+            abajo en lugar de hacia la izquierda y la derecha.
+          fr: >
+            Les deux. `left=code:1,2;comments:3,4` empile des segments d'un côté (point-virgule
+            entre eux) ; `dir=tb` tourne le graphique pour que les barres grandissent vers le haut
+            et le bas au lieu de la gauche et de la droite.
+          id: >
+            Keduanya bisa. `left=code:1,2;comments:3,4` menumpuk segmen pada satu sisi (titik koma
+            di antaranya); `dir=tb` memutar diagram sehingga batang tumbuh ke atas dan ke bawah,
+            bukan ke kiri dan ke kanan.
+          it: >
+            Entrambe le cose. `left=code:1,2;comments:3,4` impila i segmenti su un lato (punto e
+            virgola fra loro); `dir=tb` ruota il grafico così che le barre crescano verso l'alto e
+            verso il basso invece che a sinistra e a destra.
+          ja: >
+            どちらもできます。`left=code:1,2;comments:3,4` は一方に区間を積み上げます（あいだはセミコロン）。`dir=tb`
+            は図を倒し、棒は左右ではなく上下に伸びます。
+          ko: >
+            둘 다 됩니다. `left=code:1,2;comments:3,4` 는 한쪽에 구간을 쌓습니다 (사이는 세미콜론). `dir=tb` 는 차트를 돌려, 막대가
+            좌우가 아니라 위아래로 자랍니다.
+          pl: >
+            I jedno, i drugie. `left=code:1,2;comments:3,4` układa segmenty w stos po jednej stronie
+            (średnik między nimi); `dir=tb` obraca wykres, więc słupki rosną w górę i w dół zamiast
+            w lewo i w prawo.
+          pt-br: >
+            Os dois. `left=code:1,2;comments:3,4` empilha segmentos num lado (ponto e vírgula entre
+            eles); `dir=tb` vira o gráfico, de modo que as barras crescem para cima e para baixo em
+            vez de para a esquerda e a direita.
+          pt-pt: >
+            Ambas as coisas. `left=code:1,2;comments:3,4` empilha segmentos num lado (ponto e
+            vírgula entre eles); `dir=tb` roda o gráfico, de modo que as barras crescem para cima e
+            para baixo em vez de para a esquerda e para a direita.
+          ro: >
+            Ambele. `left=code:1,2;comments:3,4` stivuiește segmente pe o parte (punct și virgulă
+            între ele); `dir=tb` întoarce diagrama, astfel că barele cresc în sus și în jos în loc
+            de stânga și dreapta.
+          ru: >
+            И то и другое. `left=code:1,2;comments:3,4` составляет сегменты на одной стороне (точка
+            с запятой между ними); `dir=tb` поворачивает диаграмму, и столбцы растут вверх и вниз, а
+            не влево и вправо.
+          th: >
+            ได้ทั้งสองอย่าง `left=code:1,2;comments:3,4` ซ้อนท่อนบนข้างหนึ่ง (คั่นด้วยอัฒภาค)
+            `dir=tb` หมุนแผนภูมิให้แท่งงอกขึ้นและลง แทนที่จะไปซ้ายและขวา
+          tr: >
+            İkisi de. `left=code:1,2;comments:3,4` bir yanda parçaları yığar (aralarında noktalı
+            virgül); `dir=tb` grafiği çevirir, çubuklar sola ve sağa değil yukarı ve aşağı uzar.
+          uk: >
+            І те, й те. `left=code:1,2;comments:3,4` складає сегменти на одному боці (крапка з комою
+            між ними); `dir=tb` повертає діаграму, і стовпчики ростуть угору та вниз, а не ліворуч і
+            праворуч.
+          vi: >
+            Được cả hai. `left=code:1,2;comments:3,4` xếp các đoạn chồng lên một bên (dấu chấm phẩy
+            ở giữa); `dir=tb` xoay biểu đồ để cột mọc lên và xuống thay vì sang trái và phải.
         confidence: 9
         reference:
           - docs/2-data-charts/11-butterfly/en.md
@@ -74,6 +429,23 @@ data:
         question:
           en: "Can one side be a line instead of bars?"
           cn: "一侧能不能是折线而不是柱?"
+          cs: "Může být jedna strana čára místo sloupců?"
+          de: "Kann eine Seite eine Linie sein statt Balken?"
+          es: "¿Un lado puede ser una línea en vez de barras?"
+          fr: "Un côté peut-il être une ligne plutôt que des barres ?"
+          id: "Bisakah satu sisi berupa garis, bukan batang?"
+          it: "Un lato può essere una linea invece delle barre?"
+          ja: "一方を棒ではなく折れ線にできますか?"
+          ko: "한쪽을 막대 대신 선으로 둘 수 있나요?"
+          pl: "Czy jedna strona może być linią zamiast słupków?"
+          pt-br: "Um lado pode ser uma linha em vez de barras?"
+          pt-pt: "Um lado pode ser uma linha em vez de barras?"
+          ro: "O parte poate fi o linie în loc de bare?"
+          ru: "Может ли одна сторона быть линией, а не столбцами?"
+          th: "ข้างหนึ่งเป็นเส้นแทนแท่งได้หรือไม่?"
+          tr: "Bir yan çubuk yerine çizgi olabilir mi?"
+          uk: "Чи може один бік бути лінією, а не стовпчиками?"
+          vi: "Một bên có thể là đường thay vì cột không?"
         answer:
           en: >
             Yes — `line=Name:v,v,v&lineside=right`, and leave that side's bars out. You can also keep the bars and lay
@@ -81,6 +453,62 @@ data:
           cn: >
             能 —— `line=名字:v,v,v&lineside=right`,那一侧就别给柱了。也可以柱照留、折线叠在上面,
             折线有自己的标尺。
+          cs: >
+            Ano — `line=Name:v,v,v&lineside=right` a sloupce té strany vynechte. Sloupce můžou
+            zůstat a čára ležet přes ně; čára pak má vlastní stupnici.
+          de: >
+            Ja — `line=Name:v,v,v&lineside=right`, und die Balken dieser Seite weglassen. Die Balken
+            können auch bleiben und die Linie darüber liegen; die Linie hat dann ihre eigene Skala.
+          es: >
+            Sí — `line=Name:v,v,v&lineside=right`, y no ponga barras en ese lado. También puede
+            dejar las barras y tender la línea sobre ellas; la línea tiene entonces su propia
+            escala.
+          fr: >
+            Oui — `line=Name:v,v,v&lineside=right`, et n'indiquez pas de barres de ce côté. On peut
+            aussi garder les barres et poser la ligne par-dessus ; la ligne a alors sa propre
+            échelle.
+          id: >
+            Bisa — `line=Name:v,v,v&lineside=right`, dan jangan beri batang di sisi itu. Batang juga
+            boleh tetap ada dan garis diletakkan di atasnya; garis itu lalu punya skala sendiri.
+          it: >
+            Sì — `line=Name:v,v,v&lineside=right`, e si omettono le barre di quel lato. Si possono
+            anche tenere le barre e stendere la linea sopra di esse; la linea ha allora la propria
+            scala.
+          ja: >
+            できます。`line=Name:v,v,v&lineside=right`
+            とし、その側の棒は渡しません。棒を残して折れ線を重ねることもできます。そのとき折れ線は独自の目盛りを持ちます。
+          ko: >
+            됩니다. `line=Name:v,v,v&lineside=right` 로 두고 그 쪽의 막대는 빼십시오. 막대를 남기고 선을 그 위에 얹을 수도 있습니다. 그때
+            선은 자기 눈금을 가집니다.
+          pl: >
+            Tak — `line=Name:v,v,v&lineside=right` i pomiń słupki tej strony. Można też zostawić
+            słupki i położyć linię na nich; linia ma wtedy własną skalę.
+          pt-br: >
+            Sim — `line=Name:v,v,v&lineside=right`, e deixe de fora as barras desse lado. Também dá
+            para manter as barras e deitar a linha por cima; a linha fica então com a própria
+            escala.
+          pt-pt: >
+            Sim — `line=Name:v,v,v&lineside=right`, e omitem-se as barras desse lado. Também se
+            podem manter as barras e pôr a linha por cima; a linha fica então com a sua própria
+            escala.
+          ro: >
+            Da — `line=Name:v,v,v&lineside=right`, și lăsați deoparte barele acelei părți. Puteți
+            păstra și barele și așeza linia peste ele; linia are atunci scara ei.
+          ru: >
+            Да — `line=Name:v,v,v&lineside=right`, и не задавайте столбцы этой стороны. Столбцы
+            можно оставить и положить линию поверх; у линии тогда своя шкала.
+          th: >
+            ได้ — `line=Name:v,v,v&lineside=right` แล้วไม่ใส่แท่งของข้างนั้น
+            จะเก็บแท่งไว้แล้ววางเส้นทับก็ได้ เส้นนั้นจึงมีสเกลของตนเอง
+          tr: >
+            Evet — `line=Name:v,v,v&lineside=right` ve o yanın çubuklarını vermeyin. Çubuklar durup
+            çizgi üstlerine de serilebilir; çizginin o zaman kendi ölçeği olur.
+          uk: >
+            Так — `line=Name:v,v,v&lineside=right`, і не задавайте стовпчики того боку. Стовпчики
+            можна лишити і покласти лінію поверх; у лінії тоді своя шкала.
+          vi: >
+            Được — `line=Name:v,v,v&lineside=right`, và đừng đưa cột của bên ấy. Cũng có thể giữ cột
+            và đặt đường lên trên; đường khi đó có thang đo riêng.
         confidence: 9
         reference:
           - docs/2-data-charts/11-butterfly/en.md

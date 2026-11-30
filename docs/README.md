@@ -4,10 +4,9 @@ One endpoint, every chart is a URL you can paste anywhere.
 `https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3` returns an SVG; the same URL with `/explore`
 in front of it opens the interactive app, where you can hover the data, tweak the parameters and edit the values.
 
-The pages here exist in 19 languages (English, 中文, 日本語, Deutsch, Español, 한국어, Français,
-Italiano, Português, Polski, Русский, Українська, ไทย, Türkçe, Bahasa Indonesia, Čeština, Română,
-Việt Nam) and carry their own `faq.yml` with the questions that page raises. Pages that have not been
-written yet are in English and Chinese only.
+The 59 articles are available in 19 languages, including Brazilian Portuguese
+(`pt-br`) and European Portuguese (`pt-pt`). The 58 available `faq.yml` files
+provide questions and answers in the same set of languages.
 
 Folder names carry a numeric prefix for ordering — the prefix is dropped when the site is published.
 

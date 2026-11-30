@@ -4,16 +4,114 @@ data:
   - name:
       en: Logistics showcase
       cn: 物流场景
+      cs: "Logistická ukázka"
+      de: "Logistikbeispiel"
+      es: "Muestra de logística"
+      fr: "Vitrine logistique"
+      id: "Etalase logistik"
+      it: "Vetrina logistica"
+      ja: "物流の見本"
+      ko: "물류 전시"
+      pl: "Pokaz logistyki"
+      pt-br: "Mostra de logística"
+      pt-pt: "Montra de logística"
+      ro: "Vitrină de logistică"
+      ru: "Логистическая витрина"
+      th: "ชุดตัวอย่างโลจิสติกส์"
+      tr: "Lojistik vitrini"
+      uk: "Логістична вітрина"
+      vi: "Tủ mẫu hậu cần"
     qa:
       - id: which-chart
         question:
           en: "Why a Sankey for order-to-door?"
           cn: "订单到交付为什么用桑基图?"
+          cs: "Proč Sankey od objednávky ke dveřím?"
+          de: "Warum ein Sankey von der Bestellung bis zur Tür?"
+          es: "¿Por qué un Sankey del pedido a la puerta?"
+          fr: "Pourquoi un Sankey de la commande à la porte ?"
+          id: "Mengapa Sankey dari pesanan ke pintu?"
+          it: "Perché un Sankey dall'ordine alla porta?"
+          ja: "注文から玄関までをなぜ Sankey にするのですか。"
+          ko: "주문에서 문앞까지를 왜 Sankey 로 합니까?"
+          pl: "Dlaczego Sankey od zamówienia do drzwi?"
+          pt-br: "Por que um Sankey do pedido até a porta?"
+          pt-pt: "Porque um diagrama de Sankey da encomenda até à porta?"
+          ro: "De ce un Sankey de la comandă la ușă?"
+          ru: "Почему Sankey от заказа до двери?"
+          th: "ทำไมใช้ซังกีสำหรับจากคำสั่งถึงหน้าบ้าน"
+          tr: "Siparişten kapıya neden bir Sankey?"
+          uk: "Чому Sankey від замовлення до дверей?"
+          vi: "Vì sao dùng Sankey cho đường từ đơn đến cửa?"
         answer:
           en: >
             Because orders do not all take the same route — some skip picking, some go straight out. A funnel would hide that; the Sankey keeps every path and its size.
           cn: >
             因为订单走的路不一样 —— 有的跳过拣货,有的直接发走。漏斗图看不出来,桑基图把每条路径和它的量都留着。
+          cs: >
+            Protože objednávky nejdou všechny stejnou cestou — některé přeskočí
+            vychystání, některé jdou rovnou ven. Trychtýř by to schoval; Sankey nechá
+            každou cestu i její objem.
+          de: >
+            Weil die Bestellungen nicht alle denselben Weg nehmen — manche überspringen
+            die Kommissionierung, manche gehen gerade hinaus. Ein Trichter würde das
+            verdecken; das Sankey behält jeden Weg und seine Menge.
+          es: >
+            Porque los pedidos no siguen todos la misma ruta — algunos saltan la
+            preparación, otros salen directos. Un embudo lo ocultaría; el Sankey guarda
+            cada ruta y su tamaño.
+          fr: >
+            Parce que les commandes ne prennent pas toutes le même chemin — certaines
+            sautent la préparation, d'autres sortent tout droit. Un entonnoir cacherait
+            cela ; le Sankey garde chaque chemin et sa taille.
+          id: >
+            Karena pesanan tidak semua menempuh jalan yang sama — ada yang melewatkan
+            pengambilan, ada yang keluar langsung. Corong akan menyembunyikan itu;
+            Sankey menyimpan setiap jalan dan ukurannya.
+          it: >
+            Perché gli ordini non seguono tutti la stessa via — alcuni saltano il
+            prelievo, altri escono diretti. Un imbuto lo nasconderebbe; il Sankey tiene
+            ogni via e la sua misura.
+          ja: >
+            注文がみな同じ道を通るわけではないからです。仕分けを飛ばすものも、まっすぐ出るものもあります。漏斗はそれを隠します。Sankey
+            はどの道も、その量も残します。
+          ko: >
+            주문이 모두 같은 길을 가지 않기 때문입니다. 집어 담기를 건너뛰는 것도 있고, 곧장 나가는 것도 있습니다. 깔때기는 그것을 가립니다.
+            Sankey 는 길마다, 그 양도 남깁니다.
+          pl: >
+            Bo zamówienia nie idą wszystkie tą samą drogą — niektóre omijają
+            kompletację, niektóre wychodzą prosto. Lejek by to ukrył; Sankey zostawia
+            każdą drogę i jej wielkość.
+          pt-br: >
+            Porque os pedidos não seguem todos o mesmo caminho — alguns pulam a
+            separação, outros saem direto. Um funil esconderia isso; o Sankey guarda
+            cada caminho e o tamanho dele.
+          pt-pt: >
+            Porque as encomendas não seguem todas o mesmo percurso — algumas saltam a
+            recolha, outras saem logo. Um funil esconderia isso; o Sankey conserva cada
+            percurso e a respetiva quantidade.
+          ro: >
+            Pentru că comenzile nu urmează toate același drum — unele sar culegerea,
+            altele ies direct. O pâlnie ar ascunde asta; Sankey păstrează fiecare drum
+            și mărimea lui.
+          ru: >
+            Потому что заказы идут не все одним путём — одни пропускают комплектацию,
+            другие выходят прямо. Воронка это спрятала бы; Sankey оставляет каждый путь
+            и его величину.
+          th: >
+            เพราะคำสั่งไม่ได้เดินทางเดียวกันทั้งหมด บางรายการข้ามการหยิบ บางรายการออกตรง
+            กรวยจะซ่อนสิ่งนั้น ซังกีเก็บทุกทางและขนาดของทางนั้น
+          tr: >
+            Çünkü siparişlerin hepsi aynı yolu tutmaz — kimisi toplamayı atlar, kimisi
+            dosdoğru çıkar. Bir huni bunu gizlerdi; Sankey her yolu ve onun miktarını
+            tutar.
+          uk: >
+            Бо замовлення йдуть не всі одним шляхом — одні пропускають комплектування,
+            інші виходять прямо. Лійка це сховала б; Sankey лишає кожен шлях і його
+            величину.
+          vi: >
+            Vì đơn không đi cùng một lối — có đơn bỏ khâu soạn, có đơn ra thẳng. Một
+            phễu sẽ giấu điều đó; Sankey giữ mỗi lối và lượng của lối ấy.
         confidence: 9
         reference:
           - docs/9-showcases/10-logistics/en.md

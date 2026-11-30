@@ -4,16 +4,99 @@ data:
   - name:
       en: Gantt v2
       cn: 甘特图 v2
+      cs: "Ganttův diagram v2"
+      de: "Gantt-Diagramm v2"
+      es: "Diagrama de Gantt v2"
+      fr: "Diagramme de Gantt v2"
+      id: "Diagram Gantt v2"
+      it: "Diagramma di Gantt v2"
+      ja: "ガントチャート v2"
+      ko: "간트 차트 v2"
+      pl: "Wykres Gantta v2"
+      pt-br: "Gráfico de Gantt v2"
+      pt-pt: "Diagrama de Gantt v2"
+      ro: "Diagramă Gantt v2"
+      ru: "Диаграмма Ганта v2"
+      th: "แผนภูมิแกนต์ v2"
+      tr: "Gantt çizelgesi v2"
+      uk: "Діаграма Ґанта v2"
+      vi: "Biểu đồ Gantt v2"
     qa:
       - id: same-source
         question:
           en: "Is it a different syntax?"
           cn: "语法不一样吗?"
+          cs: "Je to jiná syntaxe?"
+          de: "Ist das eine andere Syntax?"
+          es: "¿Es otra sintaxis?"
+          fr: "Est-ce une autre syntaxe ?"
+          id: "Apakah sintaksnya berbeda?"
+          it: "È una sintassi diversa?"
+          ja: "構文は別物か?"
+          ko: "문법이 다른가?"
+          pl: "Czy to inna składnia?"
+          pt-br: "A sintaxe é outra?"
+          pt-pt: "A sintaxe é diferente?"
+          ro: "Este o altă sintaxă?"
+          ru: "Это другой синтаксис?"
+          th: "ไวยากรณ์คนละแบบหรือ?"
+          tr: "Sözdizimi başka mı?"
+          uk: "Це інший синтаксис?"
+          vi: "Cú pháp có khác không?"
         answer:
           en: >
             No — same `m=` source as `/draw/gantt`. Only the face changed: bars coloured by status, a badge per row, a legend underneath.
           cn: >
             不是 —— `m=` 的源码和 `/draw/gantt` 完全一样。变的是脸:条按状态着色、每行一个角标、底下有图例。
+          cs: >
+            Ne — stejný zdroj `m=` jako `/draw/gantt`. Změnila se jen tvář: pruhy obarvené podle
+            stavu, odznak na řádku, legenda vespod.
+          de: >
+            Nein — dieselbe `m=`-Quelle wie `/draw/gantt`. Geändert hat sich nur das Gesicht: Balken
+            nach Status gefärbt, ein Abzeichen je Zeile, eine Legende darunter.
+          es: >
+            No — la misma fuente `m=` que `/draw/gantt`. Solo cambió la cara: barras coloreadas por
+            estado, una insignia por fila, una leyenda debajo.
+          fr: >
+            Non — la même source `m=` que `/draw/gantt`. Seul le visage a changé : barres colorées
+            selon l'état, un badge par ligne, une légende en dessous.
+          id: >
+            Tidak — sumber `m=` sama dengan `/draw/gantt`. Yang berubah hanya wajahnya: batang
+            diwarnai menurut status, lencana tiap baris, legenda di bawah.
+          it: >
+            No — la stessa sorgente `m=` di `/draw/gantt`. È cambiato solo il volto: barre colorate
+            per stato, un badge per riga, una legenda sotto.
+          ja: >
+            違う。`m=` のソースは `/draw/gantt` と同じ。変わったのは顔だけ。状態で色を付けた棒、行ごとのバッジ、下の凡例。
+          ko: >
+            아니다. `m=` 소스는 `/draw/gantt` 와 같다. 바뀐 것은 얼굴뿐이다. 상태별 색의 막대, 행마다 배지, 아래의 범례.
+          pl: >
+            Nie — to samo źródło `m=` co `/draw/gantt`. Zmieniła się tylko twarz: paski barwione
+            według stanu, odznaka w wierszu, legenda pod spodem.
+          pt-br: >
+            Não — a mesma fonte `m=` de `/draw/gantt`. Só a cara mudou: barras coloridas pelo
+            estado, um selo por linha, uma legenda embaixo.
+          pt-pt: >
+            Não — a mesma fonte `m=` de `/draw/gantt`. Só a face mudou: barras coloridas pelo
+            estado, um crachá por linha, uma legenda em baixo.
+          ro: >
+            Nu — aceeași sursă `m=` ca `/draw/gantt`. S-a schimbat doar fața: bare colorate după
+            stare, o insignă pe rând, o legendă dedesubt.
+          ru: >
+            Нет — тот же источник `m=`, что у `/draw/gantt`. Изменилось только лицо: полосы по
+            статусу, значок в строке, легенда внизу.
+          th: >
+            ไม่ใช่ — แหล่ง `m=` เดียวกับ `/draw/gantt`. ที่เปลี่ยนคือใบหน้า: แท่งระบายตามสถานะ
+            ป้ายแต่ละแถว คำอธิบายข้างล่าง
+          tr: >
+            Hayır — `/draw/gantt` ile aynı `m=` kaynağı. Değişen yalnız yüz: duruma göre renkli
+            çubuklar, satırda bir rozet, altta bir gösterge.
+          uk: >
+            Ні — те саме джерело `m=`, що й у `/draw/gantt`. Змінилося лише обличчя: смуги за
+            станом, відзнака в рядку, легенда внизу.
+          vi: >
+            Không — cùng nguồn `m=` với `/draw/gantt`. Chỉ mặt đổi: thanh tô theo trạng thái, một
+            huy hiệu mỗi dòng, chú giải bên dưới.
         confidence: 9
         reference:
           - docs/6-schedule/02-gantt2/en.md
@@ -21,16 +104,96 @@ data:
   - name:
       en: Gantt v2
       cn: 甘特图 v2
+      cs: "Ganttův diagram v2"
+      de: "Gantt-Diagramm v2"
+      es: "Diagrama de Gantt v2"
+      fr: "Diagramme de Gantt v2"
+      id: "Diagram Gantt v2"
+      it: "Diagramma di Gantt v2"
+      ja: "ガントチャート v2"
+      ko: "간트 차트 v2"
+      pl: "Wykres Gantta v2"
+      pt-br: "Gráfico de Gantt v2"
+      pt-pt: "Diagrama de Gantt v2"
+      ro: "Diagramă Gantt v2"
+      ru: "Диаграмма Ганта v2"
+      th: "แผนภูมิแกนต์ v2"
+      tr: "Gantt çizelgesi v2"
+      uk: "Діаграма Ґанта v2"
+      vi: "Biểu đồ Gantt v2"
     qa:
       - id: old-one
         question:
           en: "What happened to /draw/gantt?"
           cn: "老的 `/draw/gantt` 呢?"
+          cs: "Co se stalo s /draw/gantt?"
+          de: "Was wurde aus /draw/gantt?"
+          es: "¿Qué pasó con /draw/gantt?"
+          fr: "Qu'est devenu /draw/gantt ?"
+          id: "Apa yang terjadi pada /draw/gantt?"
+          it: "Che fine ha fatto /draw/gantt?"
+          ja: "/draw/gantt はどうなった?"
+          ko: "/draw/gantt 는 어떻게 됐나?"
+          pl: "Co się stało z /draw/gantt?"
+          pt-br: "O que aconteceu com /draw/gantt?"
+          pt-pt: "O que aconteceu a /draw/gantt?"
+          ro: "Ce s-a întâmplat cu /draw/gantt?"
+          ru: "Что стало с /draw/gantt?"
+          th: "/draw/gantt เป็นอย่างไร?"
+          tr: "/draw/gantt ne oldu?"
+          uk: "Що сталося з /draw/gantt?"
+          vi: "/draw/gantt thì sao?"
         answer:
           en: >
             Still there, untouched, with its own look. The two endpoints take the same source and draw differently.
           cn: >
             还在,一行未动,还是它自己那张脸。两个端点吃同一份源码,画出来不一样。
+          cs: >
+            Pořád tam je, nedotčený, se svým vzhledem. Dva konce berou stejný zdroj a kreslí jinak.
+          de: >
+            Es ist noch da, unangetastet, mit eigenem Aussehen. Die zwei Endpunkte nehmen dieselbe
+            Quelle und zeichnen verschieden.
+          es: >
+            Sigue ahí, intacto, con su propio aspecto. Los dos extremos toman la misma fuente y
+            dibujan distinto.
+          fr: >
+            Il est toujours là, intact, avec son propre aspect. Les deux adresses prennent la même
+            source et dessinent autrement.
+          id: >
+            Masih ada, tidak tersentuh, dengan tampilannya sendiri. Dua titik akhir mengambil sumber
+            yang sama dan menggambar berbeda.
+          it: >
+            È ancora lì, intatto, col suo aspetto. I due estremi prendono la stessa sorgente e
+            disegnano in modo diverso.
+          ja: >
+            まだある。手は入っておらず、見た目も元のまま。二つの端点は同じソースを取り、描き方が違う。
+          ko: >
+            그대로 있다. 손대지 않았고 자기 모습을 유지한다. 두 끝점은 같은 소스를 받아 다르게 그린다.
+          pl: >
+            Nadal jest, nietknięty, ze swoim wyglądem. Dwa końce biorą to samo źródło i rysują
+            inaczej.
+          pt-br: >
+            Continua lá, intocado, com o próprio visual. Os dois endereços pegam a mesma fonte e
+            desenham diferente.
+          pt-pt: >
+            Continua lá, intocado, com o seu aspeto. Os dois endereços recebem a mesma fonte e
+            desenham de forma diferente.
+          ro: >
+            E tot acolo, neatins, cu înfățișarea lui. Cele două capete iau aceeași sursă și
+            desenează diferit.
+          ru: >
+            Он на месте, не тронут, со своим видом. Два конца берут один источник и рисуют
+            по-разному.
+          th: >
+            ยังอยู่ ไม่ถูกแตะ และคงรูปของตัวเอง. สองจุดปลายรับแหล่งเดียวกันแล้ววาดคนละแบบ
+          tr: >
+            Duruyor, el sürülmedi, kendi görünümüyle. İki uç aynı kaynağı alır ve başka türlü çizer.
+          uk: >
+            Він на місці, не займаний, зі своїм виглядом. Два кінці беруть те саме джерело й малюють
+            по-різному.
+          vi: >
+            Vẫn đó, không đụng tới, với diện mạo riêng. Hai đầu cuối nhận cùng nguồn và vẽ khác
+            nhau.
         confidence: 9
         reference:
           - docs/6-schedule/02-gantt2/en.md

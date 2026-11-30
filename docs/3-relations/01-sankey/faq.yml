@@ -4,16 +4,99 @@ data:
   - name:
       en: sankey diagram
       cn: 桑基图
+      cs: "diagram sankey"
+      de: "Sankey-Diagramm"
+      es: "diagrama sankey"
+      fr: "diagramme sankey"
+      id: "diagram sankey"
+      it: "diagramma sankey"
+      ja: "sankey 図"
+      ko: "sankey 그림"
+      pl: "diagram sankey"
+      pt-br: "diagrama sankey"
+      pt-pt: "diagrama sankey"
+      ro: "diagramă sankey"
+      ru: "диаграмма sankey"
+      th: "แผนภาพ sankey"
+      tr: "sankey diyagramı"
+      uk: "діаграма sankey"
+      vi: "sơ đồ sankey"
     qa:
       - id: flow-definition
         question:
           en: "How do I define the flow?"
           cn: "流量怎么定义?"
+          cs: "Jak se definuje tok?"
+          de: "Wie definiere ich den Fluss?"
+          es: "¿Cómo defino el flujo?"
+          fr: "Comment définit-on le flux ?"
+          id: "Bagaimana aliran didefinisikan?"
+          it: "Come si definisce il flusso?"
+          ja: "流れはどう定義しますか?"
+          ko: "흐름은 어떻게 정의합니까?"
+          pl: "Jak zdefiniować przepływ?"
+          pt-br: "Como defino o fluxo?"
+          pt-pt: "Como se define o fluxo?"
+          ro: "Cum definesc fluxul?"
+          ru: "Как задать поток?"
+          th: "กำหนดกระแสอย่างไร?"
+          tr: "Akışı nasıl tanımlarım?"
+          uk: "Як задати потік?"
+          vi: "Định nghĩa dòng chảy thế nào?"
         answer:
           en: >
             nodes= lists the names, links=Source>Target:value describes the edges. The names in links must match the nodes exactly.
           cn: >
             nodes= 列出节点名,links=Source>Target:value 描述连线。links 里的名字必须和 nodes 完全一致。
+          cs: >
+            nodes= vypíše jména, links=Source>Target:value popisuje hrany. Jména v links se musí
+            přesně shodovat s nodes.
+          de: >
+            nodes= listet die Namen, links=Source>Target:value beschreibt die Kanten. Die Namen in
+            links müssen genau zu nodes passen.
+          es: >
+            nodes= enumera los nombres, links=Source>Target:value describe las aristas. Los nombres
+            en links tienen que coincidir exactamente con nodes.
+          fr: >
+            nodes= énumère les noms, links=Source>Target:value décrit les arêtes. Les noms dans
+            links doivent correspondre exactement à nodes.
+          id: >
+            nodes= menyebutkan nama, links=Source>Target:value menguraikan sisi. Nama di links harus
+            sama persis dengan nodes.
+          it: >
+            nodes= elenca i nomi, links=Source>Target:value descrive gli archi. I nomi in links
+            devono coincidere esattamente con nodes.
+          ja: >
+            nodes= が名前を並べ、links=Source>Target:value が辺を書きます。links の名前は nodes と完全に一致させます。
+          ko: >
+            nodes= 가 이름을 나열하고, links=Source>Target:value 가 변을 적습니다. links 의 이름은 nodes 와 완전히 같아야 합니다.
+          pl: >
+            nodes= wypisuje nazwy, links=Source>Target:value opisuje krawędzie. Nazwy w links muszą
+            dokładnie zgadzać się z nodes.
+          pt-br: >
+            nodes= lista os nomes, links=Source>Target:value descreve as arestas. Os nomes em links
+            têm de bater exatamente com nodes.
+          pt-pt: >
+            nodes= lista os nomes, links=Source>Target:value descreve as arestas. Os nomes em links
+            têm de coincidir exatamente com nodes.
+          ro: >
+            nodes= enumeră numele, links=Source>Target:value descrie muchiile. Numele din links
+            trebuie să se potrivească exact cu nodes.
+          ru: >
+            nodes= перечисляет имена, links=Source>Target:value описывает рёбра. Имена в links
+            должны точно совпадать с nodes.
+          th: >
+            nodes= ไล่ชื่อ, links=Source>Target:value อธิบายเส้นเชื่อม ชื่อใน links ต้องตรงกับ nodes
+            ทุกตัวอักษร
+          tr: >
+            nodes= adları listeler, links=Source>Target:value kenarları anlatır. links içindeki
+            adlar nodes ile birebir aynı olmalıdır.
+          uk: >
+            nodes= перелічує імена, links=Source>Target:value описує ребра. Імена в links мають
+            точно збігатися з nodes.
+          vi: >
+            nodes= liệt kê tên, links=Source>Target:value mô tả các cạnh. Tên trong links phải khớp
+            nodes từng ký tự.
         confidence: 9
         reference:
           - docs/3-relations/01-sankey/en.md
@@ -22,11 +105,76 @@ data:
         question:
           en: "Why does one of my links not show up?"
           cn: "为什么有一条连线没画出来?"
+          cs: "Proč se jedna z mých hran neukáže?"
+          de: "Warum erscheint eine meiner Kanten nicht?"
+          es: "¿Por qué no aparece una de mis conexiones?"
+          fr: "Pourquoi l'un de mes liens n'apparaît-il pas ?"
+          id: "Mengapa salah satu tautan saya tidak muncul?"
+          it: "Perché uno dei miei collegamenti non compare?"
+          ja: "なぜ一本のリンクが描かれないのですか?"
+          ko: "왜 연결 하나가 안 보입니까?"
+          pl: "Dlaczego jedna z moich krawędzi się nie pokazuje?"
+          pt-br: "Por que uma das minhas conexões não aparece?"
+          pt-pt: "Porque é que uma das minhas ligações não aparece?"
+          ro: "De ce nu apare una dintre legăturile mele?"
+          ru: "Почему одно из моих рёбер не появляется?"
+          th: "ทำไมเส้นเชื่อมเส้นหนึ่งไม่ขึ้น?"
+          tr: "Bağlantılarımdan biri neden görünmüyor?"
+          uk: "Чому одне з моїх ребер не з’являється?"
+          vi: "Sao một liên kết của tôi không hiện?"
         answer:
           en: >
             Two reasons: the name does not match a node exactly, or the value is zero — zero-value links are deliberately not drawn.
           cn: >
             两个原因:名字和节点没完全对上,或者值是 0——值为 0 的连线本来就不画。
+          cs: >
+            Dva důvody: jméno se s uzlem přesně neshoduje, nebo je hodnota nula — hrany s nulovou
+            hodnotou se záměrně nekreslí.
+          de: >
+            Zwei Gründe: der Name trifft einen Knoten nicht genau, oder der Wert ist null — Kanten
+            mit dem Wert null werden absichtlich nicht gezeichnet.
+          es: >
+            Dos razones: el nombre no coincide exactamente con un nodo, o el valor es cero — las
+            conexiones de valor cero no se dibujan a propósito.
+          fr: >
+            Deux raisons : le nom ne correspond pas exactement à un nœud, ou la valeur est zéro —
+            les liens de valeur nulle ne sont volontairement pas dessinés.
+          id: >
+            Dua sebab: namanya tidak persis sama dengan simpul, atau nilainya nol — tautan bernilai
+            nol memang tidak digambar.
+          it: >
+            Due ragioni: il nome non coincide esattamente con un nodo, oppure il valore è zero — i
+            collegamenti di valore zero non vengono disegnati di proposito.
+          ja: >
+            理由は二つです。名前がノードと完全には一致しないか、値がゼロです。値がゼロのリンクは意図して描きません。
+          ko: >
+            이유는 둘입니다. 이름이 노드와 완전히 같지 않거나, 값이 0입니다. 값이 0인 연결은 일부러 그리지 않습니다.
+          pl: >
+            Dwa powody: nazwa nie zgadza się dokładnie z węzłem albo wartość jest zerem — krawędzie
+            o wartości zero celowo nie są rysowane.
+          pt-br: >
+            Dois motivos: o nome não coincide exatamente com um nó, ou o valor é zero — conexões de
+            valor zero de propósito não são desenhadas.
+          pt-pt: >
+            Duas razões: o nome não coincide exatamente com um nó, ou o valor é zero — as ligações
+            de valor zero não são desenhadas de propósito.
+          ro: >
+            Două motive: numele nu se potrivește exact cu un nod, sau valoarea este zero —
+            legăturile cu valoarea zero nu se desenează în mod deliberat.
+          ru: >
+            Две причины: имя не совпадает с узлом точно, или значение равно нулю — рёбра с нулевым
+            значением намеренно не рисуются.
+          th: >
+            มีสองเหตุ ชื่อไม่ตรงกับโหนดเป๊ะ หรือค่าเป็นศูนย์ — เส้นเชื่อมที่ค่าเป็นศูนย์จงใจไม่วาด
+          tr: >
+            İki neden: ad bir düğümle birebir tutmaz, ya da değer sıfırdır — değeri sıfır olan
+            bağlantılar bilerek çizilmez.
+          uk: >
+            Дві причини: ім’я не збігається з вузлом точно, або значення дорівнює нулю — ребра з
+            нульовим значенням навмисно не малюються.
+          vi: >
+            Hai lý do: tên không khớp đúng một nút, hoặc giá trị bằng không — liên kết có giá trị
+            bằng không thì cố tình không vẽ.
         confidence: 9
         reference:
           - docs/3-relations/01-sankey/en.md
@@ -35,11 +183,66 @@ data:
         question:
           en: "How many nodes can a sankey hold?"
           cn: "sankey 最多放多少个节点?"
+          cs: "Kolik uzlů sankey unese?"
+          de: "Wie viele Knoten fasst ein Sankey?"
+          es: "¿Cuántos nodos caben en un sankey?"
+          fr: "Combien de nœuds un sankey peut-il tenir ?"
+          id: "Berapa simpul yang bisa dipegang sankey?"
+          it: "Quanti nodi può tenere un sankey?"
+          ja: "sankey はノードをいくつ持てますか?"
+          ko: "sankey 는 노드를 몇 개까지 담습니까?"
+          pl: "Ile węzłów pomieści sankey?"
+          pt-br: "Quantos nós um sankey comporta?"
+          pt-pt: "Quantos nós pode um sankey ter?"
+          ro: "Câte noduri poate ține un sankey?"
+          ru: "Сколько узлов вмещает sankey?"
+          th: "sankey รับโหนดได้กี่โหนด?"
+          tr: "Bir sankey kaç düğüm taşır?"
+          uk: "Скільки вузлів вміщує sankey?"
+          vi: "Một sankey chứa được bao nhiêu nút?"
         answer:
           en: >
             About 20. Beyond that it gets crowded and you should group the small steps into one band.
           cn: >
             大约 20 个。再多就挤,小的步骤应该合并成一条带。
+          cs: >
+            Asi 20. Nad to se to namačká a malé kroky se mají sloučit do jednoho pásu.
+          de: >
+            Etwa 20. Darüber wird es eng, und die kleinen Schritte sollten zu einem Band
+            zusammengefasst werden.
+          es: >
+            Unos 20. Más allá se aprieta, y conviene agrupar los pasos pequeños en una banda.
+          fr: >
+            Environ 20. Au-delà cela se tasse, et il faut regrouper les petites étapes en une bande.
+          id: >
+            Sekitar 20. Lebih dari itu menjadi sesak, dan langkah kecil sebaiknya digabung menjadi
+            satu pita.
+          it: >
+            Circa 20. Oltre si affolla, e i passi piccoli vanno raggruppati in una fascia.
+          ja: >
+            およそ 20 です。それを超えると詰まるので、小さい段階は一本の帯にまとめます。
+          ko: >
+            약 20개입니다. 더 많으면 비좁고, 작은 단계는 하나의 띠로 묶어야 합니다.
+          pl: >
+            Około 20. Powyżej robi się ciasno i małe kroki trzeba złożyć w jedno pasmo.
+          pt-br: >
+            Cerca de 20. Além disso fica apertado, e os passos pequenos devem ser agrupados numa
+            faixa.
+          pt-pt: >
+            Cerca de 20. Para além disso fica apertado, e os passos pequenos devem ser agrupados
+            numa faixa.
+          ro: >
+            Cam 20. Peste asta se înghesuie, iar pașii mici trebuie grupați într-o bandă.
+          ru: >
+            Около 20. Дальше становится тесно, и мелкие шаги стоит собрать в одну полосу.
+          th: >
+            ประมาณ 20 เกินกว่านั้นจะแน่น และควรยุบขั้นเล็กๆ เป็นแถบเดียว
+          tr: >
+            Yaklaşık 20. Ötesinde sıkışır ve küçük adımlar tek bir şeritte toplanmalıdır.
+          uk: >
+            Близько 20. Далі стає тісно, і дрібні кроки варто зібрати в одну смугу.
+          vi: >
+            Khoảng 20. Nhiều hơn thì chật, và các bước nhỏ nên gộp thành một dải.
         confidence: 9
         reference:
           - docs/3-relations/01-sankey/en.md

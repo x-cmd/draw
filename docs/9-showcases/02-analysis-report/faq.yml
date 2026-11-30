@@ -4,16 +4,82 @@ data:
   - name:
       en: Analysis report
       cn: 分析报告
+      cs: 'Analytická zpráva'
+      de: 'Analysebericht'
+      es: 'Informe de análisis'
+      fr: 'Rapport d''analyse'
+      id: 'Laporan analisis'
+      it: 'Report di analisi'
+      ja: '分析レポート'
+      ko: '분석 보고서'
+      pl: 'Raport analityczny'
+      pt-br: 'Relatório de análise'
+      pt-pt: 'Relatório analítico'
+      ro: 'Raport de analiză'
+      ru: 'Аналитический отчёт'
+      th: 'รายงานวิเคราะห์'
+      tr: 'Çözümleme raporu'
+      uk: 'Аналітичний звіт'
+      vi: 'Báo cáo phân tích'
     qa:
       - id: which-chart
         question:
           en: "How do I put a count and a percentage on one chart?"
           cn: "数量和百分比怎么放同一张图?"
+          cs: "Jak dát počet a procento na jeden graf?"
+          de: "Wie setze ich eine Anzahl und einen Prozentsatz in ein Diagramm?"
+          es: "¿Cómo pongo un recuento y un porcentaje en un solo gráfico?"
+          fr: "Comment mettre un compte et un pourcentage sur un seul graphique ?"
+          id: "Bagaimana cara menaruh jumlah dan persentase pada satu bagan?"
+          it: "Come metto un conteggio e una percentuale su un solo grafico?"
+          ja: "個数と割合を一つの図に置くには?"
+          ko: "개수와 백분율을 한 차트에 어떻게 놓나요?"
+          pl: "Jak umieścić liczbę i procent na jednym wykresie?"
+          pt-br: "Como ponho uma contagem e uma porcentagem no mesmo gráfico?"
+          pt-pt: "Como se põe uma contagem e uma percentagem no mesmo diagrama?"
+          ro: "Cum pun un număr și un procent pe același grafic?"
+          ru: "Как поместить число и процент на одну диаграмму?"
+          th: "จะใส่จำนวนและเปอร์เซ็นต์บนแผนภูมิเดียวกันได้อย่างไร?"
+          tr: "Bir sayımı ve bir yüzdeyi aynı çizelgeye nasıl koyarım?"
+          uk: "Як помістити число й відсоток на одну діаграму?"
+          vi: "Làm sao đặt một số đếm và một phần trăm trên cùng một biểu đồ?"
         answer:
           en: >
             Use the combo chart: columns for the count, a line for the rate. The line rides on a second y-axis, so the two scales never have to agree.
           cn: >
             用混合图:数量走柱子,比率走折线。折线挂在第二根纵轴上,两个量程不必强行对齐。
+          cs: >
+            Použijte graf `combo`: sloupce pro počet, čáru pro podíl. Čára jede na druhé ose y, takže se obě měřítka nemusí shodnout.
+          de: >
+            Nimm das `combo`-Diagramm: Säulen für die Anzahl, eine Linie für die Quote. Die Linie liegt auf einer zweiten y-Achse, die beiden Skalen müssen sich also nicht einigen.
+          es: >
+            Usa el gráfico `combo`: columnas para el recuento, una línea para la tasa. La línea va en un segundo eje y, así que las dos escalas no tienen que ponerse de acuerdo.
+          fr: >
+            Utilisez le graphique `combo` : des colonnes pour le compte, une ligne pour le taux. La ligne roule sur un second axe y, donc les deux échelles n'ont pas à s'accorder.
+          id: >
+            Pakai bagan `combo`: kolom untuk jumlah, garis untuk laju. Garis itu menumpang pada sumbu y kedua, jadi kedua skala tidak perlu sepakat.
+          it: >
+            Usate il grafico `combo`: colonne per il conteggio, una linea per il tasso. La linea viaggia su un secondo asse y, quindi le due scale non devono accordarsi.
+          ja: "`combo` の図を使います。個数は柱、率は線です。線は第二の y 軸に乗るので、二つの目盛りは一致しなくて構いません。"
+          ko: "`combo` 차트를 써요. 개수는 기둥, 비율은 선이에요. 선은 둘째 y 축에 타서 두 눈금이 맞출 필요가 없어요."
+          pl: >
+            Użyjcie wykresu `combo`: słupki dla liczby, linia dla udziału. Linia jedzie na drugiej osi y, więc obie skale nie muszą się zgadzać.
+          pt-br: >
+            Use o gráfico `combo`: colunas para a contagem, uma linha para a taxa. A linha anda num segundo eixo y, então as duas escalas não precisam concordar.
+          pt-pt: >
+            Usa-se o diagrama `combo`: colunas para a contagem, uma linha para a taxa. A linha segue num segundo eixo das ordenadas, pelo que as duas escalas não têm de concordar.
+          ro: >
+            Folosiți graficul `combo`: coloane pentru număr, o linie pentru rată. Linia merge pe o a doua axă y, așa că cele două scări nu trebuie să se pună de acord.
+          ru: >
+            Возьмите диаграмму `combo`: столбцы для числа, линия для доли. Линия едет по второй оси y, поэтому двум шкалам не нужно сходиться.
+          th: >
+            ใช้แผนภูมิ `combo`: คอลัมน์สำหรับจำนวน เส้นสำหรับอัตรา เส้นขี่แกน y ที่สอง ดังนั้นสองสเกลไม่ต้องตกลงกัน
+          tr: >
+            `combo` çizelgesini kullanın: sayım için sütunlar, oran için bir çizgi. Çizgi ikinci bir y eksenine biner, bu yüzden iki ölçeğin uzlaşması gerekmez.
+          uk: >
+            Візьміть діаграму `combo`: стовпці для числа, лінія для частки. Лінія їде другою віссю y, тож двом шкалам не треба сходитися.
+          vi: >
+            Hãy dùng biểu đồ `combo`: cột cho số đếm, một đường cho tỷ lệ. Đường đi trên trục y thứ hai, nên hai thước không phải đồng ý với nhau.
         confidence: 9
         reference:
           - docs/9-showcases/02-analysis-report/en.md

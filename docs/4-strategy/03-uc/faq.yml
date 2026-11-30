@@ -4,16 +4,67 @@ data:
   - name:
       en: Use case diagram
       cn: 用例图
+      cs: 'Diagram případů užití'
+      de: 'Anwendungsfalldiagramm'
+      es: 'Diagrama de casos de uso'
+      fr: 'Diagramme de cas d''utilisation'
+      id: 'Diagram kasus penggunaan'
+      it: 'Diagramma dei casi d''uso'
+      ja: 'ユースケース図'
+      ko: '유스케이스 다이어그램'
+      pl: 'Diagram przypadków użycia'
+      pt-br: 'Diagrama de casos de uso'
+      pt-pt: 'Diagrama de casos de utilização'
+      ro: 'Diagramă de cazuri de utilizare'
+      ru: 'Диаграмма вариантов использования'
+      th: 'แผนภาพกรณีการใช้งาน'
+      tr: 'Kullanım senaryosu diyagramı'
+      uk: 'Діаграма варіантів використання'
+      vi: 'Sơ đồ ca sử dụng'
     qa:
       - id: include
         question:
           en: "How do I show that one use case needs another?"
           cn: "怎么表示「这个用例要用那个」?"
+          cs: "Jak ukážu, že jeden případ užití potřebuje jiný?"
+          de: "Wie zeige ich, dass ein Anwendungsfall einen anderen braucht?"
+          es: "¿Cómo muestro que un caso de uso necesita otro?"
+          fr: "Comment montrer qu'un cas d'utilisation en exige un autre ?"
+          id: "Bagaimana saya menunjukkan bahwa satu kasus penggunaan membutuhkan yang lain?"
+          it: "Come mostro che un caso d'uso ne richiede un altro?"
+          ja: "あるユースケースが別のを必要とするのは、どう表しますか？"
+          ko: "한 유스케이스가 다른 것을 필요로 함을 어떻게 나타내나요?"
+          pl: "Jak pokazać, że jeden przypadek użycia potrzebuje innego?"
+          pt-br: "Como mostro que um caso de uso precisa de outro?"
+          pt-pt: "Como se mostra que um caso de utilização precisa de outro?"
+          ro: "Cum arăt că un caz de utilizare are nevoie de altul?"
+          ru: "Как показать, что один вариант использования нуждается в другом?"
+          th: "จะแสดงว่ากรณีการใช้งานหนึ่งต้องใช้อีกกรณีได้อย่างไร?"
+          tr: "Bir senaryonun diğerine ihtiyaç duyduğunu nasıl gösteririm?"
+          uk: "Як показати, що один варіант використання потребує іншого?"
+          vi: "Làm sao cho thấy một ca sử dụng cần một ca khác?"
         answer:
           en: >
             Label the association `<<include>>` or `<<extend>>` — the line becomes a dashed dependency, the UML way.
           cn: >
             在关联上写 `<<include>>` 或 `<<extend>>` —— 线变成虚线依赖,这就是 UML 的写法。
+          cs: "Asociaci popište `<<include>>` nebo `<<extend>>` — čára se stane čárkovanou závislostí, tak to dělá UML."
+          de: "Beschrifte die Assoziation mit `<<include>>` oder `<<extend>>` — die Linie wird eine gestrichelte Abhängigkeit, so macht es UML."
+          es: "Etiqueta la asociación con `<<include>>` o `<<extend>>` — la línea pasa a ser una dependencia discontinua, a la manera de UML."
+          fr: "Libellez l'association `<<include>>` ou `<<extend>>` — le trait devient une dépendance en pointillés, à la manière UML."
+          id: "Beri label asosiasi `<<include>>` atau `<<extend>>` — garisnya menjadi dependensi putus-putus, cara UML."
+          it: "Etichettate l'associazione `<<include>>` o `<<extend>>` — la linea diventa una dipendenza tratteggiata, alla maniera UML."
+          ja: "関連に `<<include>>` または `<<extend>>` と書きます。線は破線の依存になり、それが UML の書き方です。"
+          ko: "연관에 `<<include>>` 또는 `<<extend>>` 라고 적어요. 선이 파선 의존이 되고, 그것이 UML 방식이에요."
+          pl: "Opiszcie asocjację `<<include>>` albo `<<extend>>` — linia staje się przerywaną zależnością, po umlowemu."
+          pt-br: "Rotule a associação com `<<include>>` ou `<<extend>>` — a linha vira uma dependência tracejada, do jeito UML."
+          pt-pt: "Etiquete-se a associação com `<<include>>` ou `<<extend>>` — o traço passa a uma dependência tracejada, à maneira UML."
+          ro: "Etichetați asocierea cu `<<include>>` sau `<<extend>>` — linia devine o dependență întreruptă, în felul UML."
+          ru: "Подпишите ассоциацию `<<include>>` или `<<extend>>` — линия станет пунктирной зависимостью, как принято в UML."
+          th: "ใส่ป้ายความสัมพันธ์เป็น `<<include>>` หรือ `<<extend>>` — เส้นจะกลายเป็นเส้นประแบบพึ่งพา ตามแบบ UML"
+          tr: "İlişkiyi `<<include>>` ya da `<<extend>>` diye etiketleyin — çizgi kesikli bir bağımlılık olur, UML'nin yolu budur."
+          uk: "Підпишіть асоціацію `<<include>>` або `<<extend>>` — лінія стане пунктирною залежністю, як прийнято в UML."
+          vi: "Gắn nhãn liên kết bằng `<<include>>` hoặc `<<extend>>` — nét trở thành phụ thuộc nét đứt, theo cách của UML."
         confidence: 9
         reference:
           - docs/4-strategy/03-uc/en.md
@@ -21,16 +72,67 @@ data:
   - name:
       en: Use case diagram
       cn: 用例图
+      cs: 'Diagram případů užití'
+      de: 'Anwendungsfalldiagramm'
+      es: 'Diagrama de casos de uso'
+      fr: 'Diagramme de cas d''utilisation'
+      id: 'Diagram kasus penggunaan'
+      it: 'Diagramma dei casi d''uso'
+      ja: 'ユースケース図'
+      ko: '유스케이스 다이어그램'
+      pl: 'Diagram przypadków użycia'
+      pt-br: 'Diagrama de casos de uso'
+      pt-pt: 'Diagrama de casos de utilização'
+      ro: 'Diagramă de cazuri de utilizare'
+      ru: 'Диаграмма вариантов использования'
+      th: 'แผนภาพกรณีการใช้งาน'
+      tr: 'Kullanım senaryosu diyagramı'
+      uk: 'Діаграма варіантів використання'
+      vi: 'Sơ đồ ca sử dụng'
     qa:
       - id: boundary
         question:
           en: "What does `b=` draw?"
           cn: "`b=` 画的是什么?"
+          cs: "Co kreslí `b=`?"
+          de: "Was zeichnet `b=`?"
+          es: "¿Qué dibuja `b=`?"
+          fr: "Que dessine `b=` ?"
+          id: "Apa yang digambar `b=`?"
+          it: "Che cosa disegna `b=`?"
+          ja: "`b=` は何を描きますか？"
+          ko: "`b=` 는 무엇을 그리나요?"
+          pl: "Co rysuje `b=`?"
+          pt-br: "O que `b=` desenha?"
+          pt-pt: "O que desenha `b=`?"
+          ro: "Ce desenează `b=`?"
+          ru: "Что рисует `b=`?"
+          th: "`b=` วาดอะไร?"
+          tr: "`b=` ne çizer?"
+          uk: "Що малює `b=`?"
+          vi: "`b=` vẽ cái gì?"
         answer:
           en: >
             The system boundary — a dashed box around the use cases it names, with the label on top.
           cn: >
             系统边界 —— 一个虚线框,框住它点名的那些用例,标签在框上。
+          cs: "Hranici systému — čárkovaný rámeček kolem případů užití, které jmenuje, s popiskem nahoře."
+          de: "Die Systemgrenze — ein gestrichelter Kasten um die Anwendungsfälle, die sie nennt, mit der Beschriftung oben."
+          es: "El límite del sistema — un recuadro discontinuo alrededor de los casos de uso que nombra, con la etiqueta arriba."
+          fr: "La frontière du système — un cadre en pointillés autour des cas d'utilisation qu'elle nomme, avec le libellé au-dessus."
+          id: "Batas sistem — kotak putus-putus di sekeliling kasus penggunaan yang disebutnya, dengan label di atas."
+          it: "Il confine del sistema — un riquadro tratteggiato intorno ai casi d'uso che nomina, con l'etichetta in alto."
+          ja: "システム境界です。名前を挙げたユースケースを囲む破線の枠で、ラベルは上に付きます。"
+          ko: "시스템 경계예요. 이름을 적은 유스케이스를 둘러싼 파선 상자이고, 라벨은 위에 붙어요."
+          pl: "Granicę systemu — przerywaną ramkę wokół nazwanych przypadków użycia, z etykietą u góry."
+          pt-br: "O limite do sistema — uma caixa tracejada em volta dos casos de uso que ele nomeia, com o rótulo em cima."
+          pt-pt: "A fronteira do sistema — uma caixa tracejada à volta dos casos de utilização que nomeia, com a etiqueta por cima."
+          ro: "Granița sistemului — o casetă întreruptă în jurul cazurilor de utilizare pe care le numește, cu eticheta deasupra."
+          ru: "Границу системы — пунктирную рамку вокруг названных вариантов использования, с подписью сверху."
+          th: "ขอบเขตระบบ — กล่องเส้นประรอบกรณีการใช้งานที่มันเอ่ยชื่อ โดยมีป้ายอยู่ด้านบน"
+          tr: "Sistem sınırı — adlandırdığı senaryoların çevresinde kesikli bir kutu, etiket üstte."
+          uk: "Межу системи — пунктирну рамку навколо названих варіантів використання, з підписом зверху."
+          vi: "Biên hệ thống — một hộp nét đứt quanh các ca sử dụng mà nó nêu tên, nhãn nằm phía trên."
         confidence: 9
         reference:
           - docs/4-strategy/03-uc/en.md

@@ -2,18 +2,117 @@ id: x-draw-5-architecture-07-icons
 
 data:
   - name:
-      en: Icons
-      cn: 图标
+      en: "Icons"
+      cn: "图标"
+      cs: "Ikony"
+      de: "Symbole"
+      es: "Iconos"
+      fr: "Icônes"
+      id: "Ikon"
+      it: "Icone"
+      ja: "アイコン"
+      ko: "아이콘"
+      pl: "Ikony"
+      pt-br: "Ícones"
+      pt-pt: "Ícones"
+      ro: "Pictograme"
+      ru: "Значки"
+      th: "ไอคอน"
+      tr: "Simgeler"
+      uk: "Піктограми"
+      vi: "Biểu tượng"
     qa:
       - id: source
         question:
           en: "Where do the icons come from?"
           cn: "图标哪来的?"
+          cs: "Odkud ikony jsou?"
+          de: "Woher kommen die Symbole?"
+          es: "¿De dónde salen los iconos?"
+          fr: "D'où viennent les icônes ?"
+          id: "Ikon berasal dari mana?"
+          it: "Da dove vengono le icone?"
+          ja: "アイコンはどこから来ますか?"
+          ko: "아이콘은 어디서 옵니까?"
+          pl: "Skąd są ikony?"
+          pt-br: "De onde vêm os ícones?"
+          pt-pt: "De onde vêm os ícones?"
+          ro: "De unde vin pictogramele?"
+          ru: "Откуда значки?"
+          th: "ไอคอนมาจากไหน?"
+          tr: "Simgeler nereden gelir?"
+          uk: "Звідки піктограми?"
+          vi: "Biểu tượng lấy từ đâu?"
         answer:
           en: >
-            From the open-source library in mingrammer/diagrams (Apache-2.0). We took
-            the common ones, scaled them to 48×48, quantised them and embedded them as
-            data URIs — so the SVG and the PNG both carry them, with no external fetch.
+            From the open-source library in mingrammer/diagrams (Apache-2.0). We took the common
+            ones, scaled them to 48×48, quantised them and embedded them as data URIs — so the SVG
+            and the PNG both carry them, with no external fetch.
+          cs: >
+            Z otevřené knihovny v mingrammer/diagrams (Apache-2.0). Vzaly se běžné, zmenšily na
+            48×48, kvantovaly a vložily jako data URI — SVG i PNG je nesou obě, bez vnějšího
+            stažení.
+          de: >
+            Aus der quelloffenen Bibliothek in mingrammer/diagrams (Apache-2.0). Genommen wurden die
+            gängigen, auf 48×48 skaliert, quantisiert und als data URIs eingebettet — SVG und PNG
+            tragen sie beide, ohne externen Abruf.
+          es: >
+            De la biblioteca de código abierto en mingrammer/diagrams (Apache-2.0). Se tomaron los
+            habituales, se escalaron a 48×48, se cuantizaron y se incrustaron como data URI — así el
+            SVG y el PNG los llevan ambos, sin petición externa.
+          fr: >
+            De la bibliothèque libre dans mingrammer/diagrams (Apache-2.0). Les courantes ont été
+            prises, ramenées à 48×48, quantifiées et incorporées en data URI — le SVG et le PNG les
+            portent tous les deux, sans récupération externe.
+          id: >
+            Dari pustaka terbuka di mingrammer/diagrams (Apache-2.0). Yang umum diambil, diskalakan
+            ke 48×48, dikuantisasi, dan disematkan sebagai data URI — jadi SVG dan PNG sama-sama
+            membawanya, tanpa pengambilan luar.
+          it: >
+            Dalla raccolta aperta in mingrammer/diagrams (Apache-2.0). Si sono prese quelle comuni,
+            ridotte a 48×48, quantizzate e incorporate come data URI — così SVG e PNG le portano
+            entrambi, senza una richiesta esterna.
+          ja: >
+            mingrammer/diagrams のオープンな集からです（Apache-2.0）。よく使うものを取り、48×48 に縮め、量子化し、data URI として埋めました —
+            だから SVG も PNG もそれを持ち、外へ取りに行きません。
+          ko: >
+            mingrammer/diagrams의 열린 모음에서 옵니다(Apache-2.0). 흔한 것을 취해 48×48로 줄이고, 양자화하고, data URI로
+            넣었습니다 — 그래서 SVG와 PNG가 둘 다 지니며, 밖으로 가져오지 않습니다.
+          pl: >
+            Z otwartej biblioteki w mingrammer/diagrams (Apache-2.0). Wzięto zwykłe, zmniejszono do
+            48×48, skwantowano i osadzono jako data URI — SVG i PNG niosą je oba, bez zewnętrznego
+            pobrania.
+          pt-br: >
+            Da biblioteca aberta em mingrammer/diagrams (Apache-2.0). Foram pegos os comuns,
+            reduzidos a 48×48, quantizados e embutidos como data URI — assim o SVG e o PNG carregam
+            os dois, sem busca externa.
+          pt-pt: >
+            Da biblioteca aberta em mingrammer/diagrams (Apache-2.0). Tomaram-se os correntes,
+            reduziram-se a 48×48, reduziram-se a uma paleta e incorporaram-se como data URI — assim
+            o SVG e o PNG os trazem ambos, sem ida à rede.
+          ro: >
+            Din biblioteca deschisă din mingrammer/diagrams (Apache-2.0). S-au luat cele obișnuite,
+            reduse la 48×48, cuantizate și încorporate ca data URI — astfel SVG și PNG le poartă pe
+            amândouă, fără cerere externă.
+          ru: >
+            Из открытой библиотеки в mingrammer/diagrams (Apache-2.0). Взяты обычные, уменьшены до
+            48×48, квантованы и встроены как data URI — SVG и PNG несут их оба, без внешнего
+            запроса.
+          th: >
+            จากคลังเปิดใน mingrammer/diagrams (Apache-2.0) เอาที่ใช้บ่อย ย่อเป็น 48×48 ลดสี
+            และฝังเป็น data URI — ดังนั้น SVG และ PNG พกมันไปทั้งคู่ ไม่ดึงจากภายนอก
+          tr: >
+            mingrammer/diagrams içindeki açık kitaplıktan (Apache-2.0). Yaygın olanlar alındı,
+            48×48'e ölçeklendi, nicelendi ve data URI olarak gömüldü — böylece SVG de PNG de onları
+            taşır, dışarıdan çekmeden.
+          uk: >
+            З відкритої бібліотеки в mingrammer/diagrams (Apache-2.0). Взято звичайні, зменшено до
+            48×48, квантовано і вбудовано як data URI — SVG і PNG несуть їх обидва, без зовнішнього
+            запиту.
+          vi: >
+            Từ thư viện mở trong mingrammer/diagrams (Apache-2.0). Phần thường gặp được lấy, thu về
+            48×48, lượng tử hóa và nhúng thành data URI — nên SVG và PNG đều mang chúng, không lấy
+            từ ngoài.
         confidence: 9
         reference:
           - docs/5-architecture/07-icons/en.md
@@ -22,13 +121,110 @@ data:
         question:
           en: "How do I put an icon on a node?"
           cn: "图标怎么写到节点上?"
+          cs: "Jak se ikona napíše na uzel?"
+          de: "Wie setzt man ein Symbol auf einen Knoten?"
+          es: "¿Cómo se pone un icono en un nodo?"
+          fr: "Comment poser une icône sur un nœud ?"
+          id: "Bagaimana ikon diletakkan pada simpul?"
+          it: "Come si mette un'icona su un nodo?"
+          ja: "ノードにアイコンをどう載せますか?"
+          ko: "노드에 아이콘을 어떻게 올립니까?"
+          pl: "Jak się kładzie ikonę na węzeł?"
+          pt-br: "Como eu coloco um ícone num nó?"
+          pt-pt: "Como se põe um ícone num nó?"
+          ro: "Cum se pune o pictogramă pe un nod?"
+          ru: "Как поставить значок на узел?"
+          th: "ใส่ไอคอนบนโหนดอย่างไร?"
+          tr: "Bir düğüme simge nasıl konur?"
+          uk: "Як поставити піктограму на вузол?"
+          vi: "Đặt biểu tượng lên nút thế nào?"
         answer:
           en: >
-            One more optional field: `n=id;type;label[;subtitle][;position][;icon]`,
-            where the icon looks like `aws:ec2`. It lands where the type badge
-            would be. The field can sit before or after the subtitle and position —
-            whatever looks like `aws:ec2` is the icon, `r0c1` is the position,
-            anything else is the subtitle.
+            One more optional field: `n=id;type;label[;subtitle][;position][;icon]`, where the icon
+            looks like `aws:ec2`. It lands where the type badge would be. The field can sit before
+            or after the subtitle and position — whatever looks like `aws:ec2` is the icon, `r0c1`
+            is the position, anything else is the subtitle.
+          cs: >
+            Ještě jedno volitelné pole: `n=id;type;label[;subtitle][;position][;icon]`, kde ikona
+            vypadá jako `aws:ec2`. Sedí tam, kde by byla značka typu. Pole může být před titulkem a
+            pozicí i za nimi — co vypadá jako `aws:ec2`, je ikona, `r0c1` je pozice, všechno ostatní
+            je titulek.
+          de: >
+            Ein weiteres optionales Feld: `n=id;type;label[;subtitle][;position][;icon]`, wobei das
+            Symbol wie `aws:ec2` aussieht. Es sitzt dort, wo die Typmarke wäre. Das Feld kann vor
+            oder nach Untertitel und Position stehen — was wie `aws:ec2` aussieht, ist das Symbol,
+            `r0c1` ist die Position, alles andere der Untertitel.
+          es: >
+            Un campo opcional más: `n=id;type;label[;subtitle][;position][;icon]`, donde el icono se
+            parece a `aws:ec2`. Cae donde estaría la marca de tipo. El campo puede ir antes o
+            después del subtítulo y la posición — lo que parece `aws:ec2` es el icono, `r0c1` es la
+            posición, lo demás es el subtítulo.
+          fr: >
+            Un champ facultatif de plus : `n=id;type;label[;subtitle][;position][;icon]`, où l'icône
+            ressemble à `aws:ec2`. Elle se place là où serait la marque de type. Le champ peut se
+            placer avant ou après le sous-titre et la position — ce qui ressemble à `aws:ec2` est
+            l'icône, `r0c1` est la position, le reste est le sous-titre.
+          id: >
+            Satu bidang opsional lagi: `n=id;type;label[;subtitle][;position][;icon]`, dengan ikon
+            berbentuk `aws:ec2`. Ikon mendarat di tempat lencana tipe. Bidang boleh duduk sebelum
+            atau sesudah subjudul dan posisi — yang berbentuk `aws:ec2` adalah ikon, `r0c1` adalah
+            posisi, yang lain adalah subjudul.
+          it: >
+            Un campo facoltativo in più: `n=id;type;label[;subtitle][;position][;icon]`, dove
+            l'icona assomiglia a `aws:ec2`. Sta dove starebbe il contrassegno di tipo. Il campo può
+            stare prima o dopo il sottotitolo e la posizione — ciò che sembra `aws:ec2` è l'icona,
+            `r0c1` è la posizione, tutto il resto è il sottotitolo.
+          ja: >
+            任意の欄がもう一つ: `n=id;type;label[;subtitle][;position][;icon]`。アイコンは `aws:ec2`
+            のように見えます。型の印があった場所に乗ります。欄は副題や位置の前でも後でも置けます — `aws:ec2` に見えるものがアイコン、`r0c1` が位置、それ以外が副題です。
+          ko: >
+            선택 칸이 하나 더 있습니다. `n=id;type;label[;subtitle][;position][;icon]`. 아이콘은 `aws:ec2`처럼 보입니다.
+            타입 표식이 있을 자리에 앉습니다. 칸은 부제와 위치의 앞이나 뒤에 둘 수 있습니다 — `aws:ec2`처럼 보이면 아이콘, `r0c1`은 위치, 나머지는
+            부제입니다.
+          pl: >
+            Jeszcze jedno pole opcjonalne: `n=id;type;label[;subtitle][;position][;icon]`, gdzie
+            ikona wygląda jak `aws:ec2`. Siada tam, gdzie byłby znaczek typu. Pole może stać przed
+            podpisem i pozycją albo za nimi — to, co wygląda jak `aws:ec2`, jest ikoną, `r0c1` jest
+            pozycją, wszystko inne jest podpisem.
+          pt-br: >
+            Mais um campo opcional: `n=id;type;label[;subtitle][;position][;icon]`, em que o ícone
+            parece `aws:ec2`. Ele cai onde ficaria o selo de tipo. O campo pode ficar antes ou
+            depois do subtítulo e da posição — o que parece `aws:ec2` é o ícone, `r0c1` é a posição,
+            o resto é o subtítulo.
+          pt-pt: >
+            Mais um campo facultativo: `n=id;type;label[;subtitle][;position][;icon]`, em que o
+            ícone parece `aws:ec2`. Fica onde estaria o distintivo de tipo. O campo pode ficar antes
+            ou depois do subtítulo e da posição — o que parece `aws:ec2` é o ícone, `r0c1` é a
+            posição, o resto é o subtítulo.
+          ro: >
+            Încă un câmp opțional: `n=id;type;label[;subtitle][;position][;icon]`, unde pictograma
+            arată ca `aws:ec2`. Stă unde ar fi marca de tip. Câmpul poate sta înainte sau după
+            subtitlu și poziție — ce arată ca `aws:ec2` este pictograma, `r0c1` este poziția, restul
+            este subtitlul.
+          ru: >
+            Ещё одно необязательное поле: `n=id;type;label[;subtitle][;position][;icon]`, где значок
+            похож на `aws:ec2`. Он садится туда, где была бы метка типа. Поле может стоять до
+            подзаголовка и позиции или после — то, что похоже на `aws:ec2`, это значок, `r0c1` это
+            позиция, всё остальное подзаголовок.
+          th: >
+            เพิ่มช่องเลือกอีกหนึ่ง: `n=id;type;label[;subtitle][;position][;icon]` โดยไอคอนดูเหมือน
+            `aws:ec2` มันลงตรงที่ป้ายชนิดจะอยู่ ช่องอยู่ก่อนหรือหลังคำบรรยายรองกับตำแหน่งก็ได้ —
+            สิ่งที่ดูเหมือน `aws:ec2` คือไอคอน `r0c1` คือตำแหน่ง ที่เหลือคือคำบรรยายรอง
+          tr: >
+            Bir isteğe bağlı alan daha: `n=id;type;label[;subtitle][;position][;icon]`, simge
+            `aws:ec2` gibi görünür. Tür rozetinin olacağı yere oturur. Alan, alt yazı ve konumun
+            önünde ya da arkasında durabilir — `aws:ec2` gibi görünen simgedir, `r0c1` konumdur,
+            geri kalan alt yazıdır.
+          uk: >
+            Ще одне необов'язкове поле: `n=id;type;label[;subtitle][;position][;icon]`, де
+            піктограма схожа на `aws:ec2`. Вона сідає туди, де була б мітка типу. Поле може стояти
+            до підзаголовка й позиції або після — те, що схоже на `aws:ec2`, це піктограма, `r0c1`
+            це позиція, все інше підзаголовок.
+          vi: >
+            Thêm một trường tùy chọn: `n=id;type;label[;subtitle][;position][;icon]`, biểu tượng
+            trông như `aws:ec2`. Nó nằm ở chỗ huy hiệu kiểu. Trường có thể đứng trước hoặc sau phụ
+            đề và vị trí — cái trông như `aws:ec2` là biểu tượng, `r0c1` là vị trí, phần còn lại là
+            phụ đề.
         confidence: 9
         reference:
           - docs/5-architecture/07-icons/en.md
@@ -37,11 +233,89 @@ data:
         question:
           en: "Why embed the icons instead of linking them?"
           cn: "为什么内嵌,不外链?"
+          cs: "Proč je vkládat a neodkazovat?"
+          de: "Warum einbetten statt einen Verweis zu setzen?"
+          es: "¿Por qué incrustarlos en vez de enlazarlos?"
+          fr: "Pourquoi les incorporer au lieu de les lier ?"
+          id: "Mengapa disematkan, bukan ditautkan?"
+          it: "Perché incorporarle invece di collegarle?"
+          ja: "なぜリンクせず埋め込むのですか?"
+          ko: "왜 잇지 않고 넣습니까?"
+          pl: "Czemu osadzać, a nie podlinkować?"
+          pt-br: "Por que embutir em vez de ligar?"
+          pt-pt: "Porque incorporar em vez de ligar?"
+          ro: "De ce se încorporează, nu se leagă?"
+          ru: "Почему встраивать, а не ссылаться?"
+          th: "ทำไมต้องฝัง ไม่โยง?"
+          tr: "Neden bağlamak yerine gömülür?"
+          uk: "Чому вбудовувати, а не посилатися?"
+          vi: "Sao phải nhúng, không liên kết?"
         answer:
           en: >
-            Because the PNG output is the one that ends up in a README, and the
-            rasteriser does not fetch external images — linked icons would vanish
-            from every PNG. Embedding costs a few KB per SVG.
+            Because the PNG output is the one that ends up in a README, and the rasteriser does not
+            fetch external images — linked icons would vanish from every PNG. Embedding costs a few
+            KB per SVG.
+          cs: >
+            Protože výstup PNG je to, co skončí v README, a rasterizér nenačítá vnější obrázky —
+            odkazované ikony by z každého PNG zmizely. Vložení stojí pár KB na každé SVG.
+          de: >
+            Weil die PNG-Ausgabe die ist, die in einem README landet, und der Rasterisierer externe
+            Bilder nicht holt — Symbole per Verweis verschwänden aus jedem PNG. Das Einbetten kostet
+            ein paar KB je SVG.
+          es: >
+            Porque la salida PNG es la que acaba en un README, y el rasterizador no pide imágenes
+            externas — los iconos enlazados desaparecerían de cada PNG. Incrustar cuesta unos KB por
+            SVG.
+          fr: >
+            Parce que la sortie PNG est celle qui finit dans un README, et le rastériseur ne va pas
+            chercher les images externes — les icônes liées disparaîtraient de chaque PNG.
+            Incorporer coûte quelques KB par SVG.
+          id: >
+            Karena keluaran PNG-lah yang masuk ke README, dan pengubah ke titik tidak mengambil
+            gambar luar — ikon yang ditautkan akan hilang dari setiap PNG. Menyematkan berharga
+            beberapa KB tiap SVG.
+          it: >
+            Perché l'uscita PNG è quella che finisce in un README, e il rasterizzatore non va a
+            prendere le immagini esterne — le icone collegate sparirebbero da ogni PNG. Incorporare
+            costa qualche KB per SVG.
+          ja: >
+            README に入るのは PNG の出力で、点にする側は外の画像を取りに行かないからです — リンクしたアイコンはどの PNG からも消えます。埋め込みは SVG ごとに数
+            KB かかります。
+          ko: >
+            README에 들어가는 것은 PNG 출력이고, 점으로 바꾸는 쪽은 바깥 그림을 가지러 가지 않기 때문입니다 — 이은 아이콘은 어느 PNG에서도 사라집니다.
+            넣으면 SVG마다 몇 KB가 듭니다.
+          pl: >
+            Bo wyjście PNG jest tym, co ląduje w README, a rasteryzer nie pobiera obrazów
+            zewnętrznych — podlinkowane ikony zniknęłyby z każdego PNG. Osadzenie kosztuje kilka KB
+            na każde SVG.
+          pt-br: >
+            Porque a saída PNG é a que acaba num README, e o rasterizador não busca imagens externas
+            — ícones ligados sumiriam de cada PNG. Embutir custa alguns KB por SVG.
+          pt-pt: >
+            Porque a saída PNG é a que acaba num README, e o rasterizador não vai buscar imagens
+            externas — ícones ligados desapareceriam de cada PNG. Incorporar custa alguns KB por
+            SVG.
+          ro: >
+            Pentru că ieșirea PNG este cea care ajunge într-un README, iar rasterizatorul nu aduce
+            imagini externe — pictogramele legate ar dispărea din fiecare PNG. Încorporarea costă
+            câțiva KB pe fiecare SVG.
+          ru: >
+            Потому что выход PNG — это то, что попадает в README, а растеризатор не забирает внешние
+            изображения — значки по ссылке пропали бы из каждого PNG. Встраивание стоит несколько KB
+            на каждый SVG.
+          th: >
+            เพราะผล PNG คือสิ่งที่ลงใน README และตัวแปลงเป็นจุดไม่ดึงภาพภายนอก —
+            ไอคอนที่โยงจะหายจากทุก PNG การฝังกินไม่กี่ KB ต่อ SVG
+          tr: >
+            Çünkü README'ye giren PNG çıktısıdır ve rasterleştirici dış görüntüleri çekmez — bağlı
+            simgeler her PNG'den kaybolurdu. Gömmek her SVG için birkaç KB tutar.
+          uk: >
+            Бо вихід PNG — це те, що потрапляє в README, а перетворювач на точки не забирає зовнішні
+            зображення — піктограми за посиланням зникли б із кожного PNG. Вбудовування коштує
+            кілька KB на кожен SVG.
+          vi: >
+            Vì đầu ra PNG là thứ vào README, và bộ chuyển thành điểm không đi lấy ảnh ngoài — biểu
+            tượng liên kết sẽ biến khỏi mọi PNG. Nhúng tốn vài KB mỗi SVG.
         confidence: 9
         reference:
           - docs/5-architecture/07-icons/en.md

@@ -4,16 +4,84 @@ data:
   - name:
       en: Code composition
       cn: 代码构成图
+      cs: Složení kódu
+      de: Codezusammensetzung
+      es: composición del código
+      fr: composition du code
+      id: komposisi kode
+      it: composizione del codice
+      ja: コード構成
+      ko: 코드 구성
+      pl: skład kodu
+      pt-br: composição do código
+      pt-pt: composição do código
+      ro: compoziția codului
+      ru: состав кода
+      th: สัดส่วนโค้ด
+      tr: kod bileşimi
+      uk: склад коду
+      vi: thành phần mã
     qa:
       - id: input
         question:
           en: "What exactly does it accept?"
           cn: "到底接受什么输入?"
+          cs: "Co přesně přijímá?"
+          de: "Was genau nimmt es an?"
+          es: "¿Qué acepta exactamente?"
+          fr: "Qu'accepte-t-il au juste ?"
+          id: "Tepatnya apa yang diterima?"
+          it: "Che cosa accetta di preciso?"
+          ja: "いったい何を受け付ける?"
+          ko: "정확히 무엇을 받나요?"
+          pl: "Co dokładnie przyjmuje?"
+          pt-br: "O que exatamente ele aceita?"
+          pt-pt: "O que é que aceita, ao certo?"
+          ro: "Ce acceptă, mai exact?"
+          ru: "Что именно он принимает?"
+          th: "มันรับอะไรเข้าไปกันแน่?"
+          tr: "Tam olarak ne kabul eder?"
+          uk: "Що саме він приймає?"
+          vi: "Nó nhận đúng cái gì?"
         answer:
           en: >
             The JSON that `tokei --output json` prints — the whole thing or a trimmed object with just `code`, `comments` and `blanks` per language. The per-file detail is ignored; only the three totals per language are drawn.
           cn: >
             `tokei --output json` 打印的那份 JSON —— 整份,或者裁剪成每门语言只有 `code`、`comments`、`blanks` 的精简对象。每个文件的明细会被忽略,只画每门语言那三个合计数。
+          cs: >
+            JSON, který vypíše `tokei --output json` — celý, nebo ořezaný objekt, kde má každý jazyk jen `code`, `comments` a `blanks`. Detail po souborech se ignoruje; kreslí se jen tři součty na jazyk.
+          de: >
+            Das JSON, das `tokei --output json` ausgibt — das Ganze oder ein gekürztes Objekt mit nur `code`, `comments` und `blanks` je Sprache. Die Dateidetails werden ignoriert; gezeichnet werden nur die drei Summen je Sprache.
+          es: >
+            El JSON que imprime `tokei --output json` — entero, o un objeto recortado con solo `code`, `comments` y `blanks` por lenguaje. El detalle por archivo se ignora; solo se dibujan los tres totales por lenguaje.
+          fr: >
+            Le JSON que `tokei --output json` imprime — en entier, ou un objet allégé avec seulement `code`, `comments` et `blanks` par langage. Le détail par fichier est ignoré ; seuls les trois totaux par langage sont dessinés.
+          id: >
+            JSON yang dicetak `tokei --output json` — utuh, atau objek yang dipangkas sehingga tiap bahasa hanya punya `code`, `comments`, dan `blanks`. Rincian per berkas diabaikan; yang digambar hanya tiga jumlah per bahasa.
+          it: >
+            Il JSON che stampa `tokei --output json` — per intero, oppure un oggetto ridotto con solo `code`, `comments` e `blanks` per linguaggio. Il dettaglio per file viene ignorato; si disegnano solo i tre totali per linguaggio.
+          ja: >
+            `tokei --output json` が印字する JSON です。全部でも、言語ごとに `code`、`comments`、`blanks` だけ残した切り詰めたオブジェクトでも構いません。ファイルごとの明細は無視され、言語ごとの三つの合計だけが描かれます。
+          ko: >
+            `tokei --output json`이 찍는 JSON입니다. 전부이거나, 언어마다 `code`, `comments`, `blanks`만 남긴 잘린 객체입니다. 파일별 내역은 무시되고, 언어별 합계 세 개만 그려집니다.
+          pl: >
+            JSON, który wypisuje `tokei --output json` — całość albo przycięty obiekt, w którym każdy język ma tylko `code`, `comments` i `blanks`. Szczegół per plik jest pomijany; rysowane są tylko trzy sumy na język.
+          pt-br: >
+            O JSON que `tokei --output json` imprime — o arquivo inteiro, ou um objeto enxuto com só `code`, `comments` e `blanks` por linguagem. O detalhe de cada arquivo é ignorado; o desenho usa só os três totais por linguagem.
+          pt-pt: >
+            O JSON impresso por `tokei --output json` — na íntegra, ou um objeto reduzido com apenas `code`, `comments` e `blanks` por linguagem. O pormenor por ficheiro é ignorado; desenham-se somente os três totais de cada linguagem.
+          ro: >
+            JSON-ul pe care îl tipărește `tokei --output json` — întregul, sau un obiect tăiat cu doar `code`, `comments` și `blanks` pe limbaj. Detaliul pe fișier este ignorat; se desenează doar cele trei totaluri pe limbaj.
+          ru: >
+            JSON, который печатает `tokei --output json` — целиком или урезанный объект, где у каждого языка только `code`, `comments` и `blanks`. Подробности по файлам отбрасываются; рисуются только три суммы на язык.
+          th: >
+            JSON ที่ `tokei --output json` พิมพ์ออกมา — ทั้งก้อน หรือวัตถุที่ตัดให้แต่ละภาษาเหลือแค่ `code`, `comments` และ `blanks` รายละเอียดรายไฟล์ถูกทิ้ง วาดแค่ยอดรวมสามตัวต่อภาษา
+          tr: >
+            `tokei --output json` çıktısının JSON'u — tamamı ya da dil başına yalnızca `code`, `comments` ve `blanks` bırakan kırpılmış bir nesne. Dosya ayrıntısı yok sayılır; yalnızca dil başına üç toplam çizilir.
+          uk: >
+            JSON, який друкує `tokei --output json` — цілком або обрізаний об'єкт, де в кожної мови лише `code`, `comments` і `blanks`. Подробиці по файлах ігноруються; малюються лише три суми на мову.
+          vi: >
+            JSON mà `tokei --output json` in ra — cả khối, hoặc một đối tượng đã cắt còn `code`, `comments` và `blanks` cho mỗi ngôn ngữ. Chi tiết từng tệp bị bỏ; chỉ vẽ ba tổng theo ngôn ngữ.
         confidence: 9
         reference:
           - docs/2-data-charts/10-tokei/en.md
@@ -21,16 +89,84 @@ data:
   - name:
       en: Code composition
       cn: 代码构成图
+      cs: Složení kódu
+      de: Codezusammensetzung
+      es: composición del código
+      fr: composition du code
+      id: komposisi kode
+      it: composizione del codice
+      ja: コード構成
+      ko: 코드 구성
+      pl: skład kodu
+      pt-br: composição do código
+      pt-pt: composição do código
+      ro: compoziția codului
+      ru: состав кода
+      th: สัดส่วนโค้ด
+      tr: kod bileşimi
+      uk: склад коду
+      vi: thành phần mã
     qa:
       - id: increment
         question:
           en: "How do I show only what a pull request changed?"
           cn: "只想看 PR 改了什么呢?"
+          cs: "Jak ukážu jen to, co změnil pull request?"
+          de: "Wie zeige ich nur, was ein Pull Request geändert hat?"
+          es: "¿Cómo muestro solo lo que cambió un pull request?"
+          fr: "Comment ne montrer que ce qu'une pull request a changé ?"
+          id: "Bagaimana menampilkan hanya yang diubah pull request?"
+          it: "Come mostro solo ciò che una pull request ha cambiato?"
+          ja: "pull request が変えた分だけ見せるには?"
+          ko: "풀 리퀘스트가 바꾼 것만 어떻게 보나요?"
+          pl: "Jak pokazać tylko to, co zmienił pull request?"
+          pt-br: "Como mostro só o que o pull request mudou?"
+          pt-pt: "Como mostro apenas o que o pull request alterou?"
+          ro: "Cum arăt doar ce a schimbat un pull request?"
+          ru: "Как показать только то, что изменил pull request?"
+          th: "จะโชว์เฉพาะที่ pull request เปลี่ยนได้อย่างไร?"
+          tr: "Yalnızca bir pull request'in değiştirdiğini nasıl gösteririm?"
+          uk: "Як показати лише те, що змінив pull request?"
+          vi: "Làm sao chỉ hiện phần pull request đã đổi?"
         answer:
           en: >
             Run tokei over the files the diff touches — `git diff --name-only origin/main… | xargs tokei --output json` — and post that. The chart then shows the increment rather than the whole repository.
           cn: >
             把 tokei 跑在这次改动碰到的文件上 —— `git diff --name-only origin/main… | xargs tokei --output json` —— 再 POST 进去,画出来的就是增量而不是整个仓库。
+          cs: >
+            Spusťte tokei nad soubory, kterých se diff dotkne — `git diff --name-only origin/main… | xargs tokei --output json` — a to pošlete. Graf pak ukáže přírůstek, ne celý repozitář.
+          de: >
+            Lassen Sie tokei über die Dateien laufen, die der Diff berührt — `git diff --name-only origin/main… | xargs tokei --output json` — und senden Sie das. Das Diagramm zeigt dann den Zuwachs, nicht das ganze Repository.
+          es: >
+            Ejecute tokei sobre los archivos que toca el diff — `git diff --name-only origin/main… | xargs tokei --output json` — y haga POST de eso. El gráfico muestra entonces el incremento, no el repositorio entero.
+          fr: >
+            Lancez tokei sur les fichiers que le diff touche — `git diff --name-only origin/main… | xargs tokei --output json` — puis envoyez ça. Le graphique montre alors l'incrément, pas tout le dépôt.
+          id: >
+            Jalankan tokei pada berkas yang disentuh diff — `git diff --name-only origin/main… | xargs tokei --output json` — lalu POST hasilnya. Grafik lalu menunjukkan tambahan, bukan seluruh repositori.
+          it: >
+            Esegua tokei sui file che il diff tocca — `git diff --name-only origin/main… | xargs tokei --output json` — e invii quello. Il grafico mostra allora l'incremento, non l'intero repository.
+          ja: >
+            diff が触れたファイルに tokei をかけます—— `git diff --name-only origin/main… | xargs tokei --output json` ——それを POST します。図はリポジトリ全体ではなく増分を描きます。
+          ko: >
+            diff가 건드린 파일에 tokei를 돌립니다 — `git diff --name-only origin/main… | xargs tokei --output json` — 그리고 그걸 POST합니다. 차트는 저장소 전체가 아니라 증분을 보여 줍니다.
+          pl: >
+            Uruchom tokei na plikach, których dotyka diff — `git diff --name-only origin/main… | xargs tokei --output json` — i wyślij wynik. Wykres pokaże wtedy przyrost, nie całe repozytorium.
+          pt-br: >
+            Rode o tokei nos arquivos que o diff toca — `git diff --name-only origin/main… | xargs tokei --output json` — e dê POST nisso. O gráfico mostra o acréscimo, não o repositório inteiro.
+          pt-pt: >
+            Execute o tokei sobre os ficheiros que o diff toca — `git diff --name-only origin/main… | xargs tokei --output json` — e faça POST disso. O gráfico mostra então o incremento, não o repositório inteiro.
+          ro: >
+            Rulați tokei pe fișierele pe care le atinge diff-ul — `git diff --name-only origin/main… | xargs tokei --output json` — și faceți POST. Graficul arată atunci incrementul, nu tot depozitul.
+          ru: >
+            Запустите tokei по файлам, которых касается diff — `git diff --name-only origin/main… | xargs tokei --output json` — и отправьте это. Диаграмма покажет прирост, а не весь репозиторий.
+          th: >
+            รัน tokei บนไฟล์ที่ diff แตะ — `git diff --name-only origin/main… | xargs tokei --output json` — แล้ว POST เข้าไป แผนภูมิจะโชว์ส่วนเพิ่ม ไม่ใช่ทั้งรีโพซิทอรี
+          tr: >
+            Diff'in değdiği dosyalarda tokei çalıştırın — `git diff --name-only origin/main… | xargs tokei --output json` — ve bunu gönderin. Grafik o zaman tüm depoyu değil artışı gösterir.
+          uk: >
+            Запустіть tokei по файлах, яких торкається diff — `git diff --name-only origin/main… | xargs tokei --output json` — і надішліть це. Діаграма покаже приріст, а не весь репозиторій.
+          vi: >
+            Chạy tokei trên các tệp mà diff đụng tới — `git diff --name-only origin/main… | xargs tokei --output json` — rồi gửi kết quả. Biểu đồ lúc đó hiện phần tăng thêm, không phải cả kho.
         confidence: 9
         reference:
           - docs/2-data-charts/10-tokei/en.md

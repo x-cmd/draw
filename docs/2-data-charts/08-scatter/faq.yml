@@ -4,16 +4,84 @@ data:
   - name:
       en: scatter plot
       cn: 散点图
+      cs: bodový graf
+      de: Streudiagramm
+      es: gráfico de dispersión
+      fr: nuage de points
+      id: diagram sebar
+      it: grafico a dispersione
+      ja: 散布図
+      ko: 산점도
+      pl: wykres punktowy
+      pt-br: gráfico de dispersão
+      pt-pt: nuvem de pontos
+      ro: diagramă de dispersie
+      ru: диаграмма рассеяния
+      th: แผนภูมิกระจาย
+      tr: saçılım grafiği
+      uk: діаграма розсіювання
+      vi: biểu đồ phân tán
     qa:
       - id: data-format
         question:
           en: "How do I pass scatter data?"
           cn: "散点图的数据怎么传?"
+          cs: "Jak předám data bodového grafu?"
+          de: "Wie übergebe ich die Daten fürs Streudiagramm?"
+          es: "¿Cómo paso los datos del gráfico de dispersión?"
+          fr: "Comment passer les données du nuage de points ?"
+          id: "Bagaimana cara memasukkan data diagram sebar?"
+          it: "Come passo i dati del grafico a dispersione?"
+          ja: "散布図のデータはどう渡す?"
+          ko: "산점도 데이터는 어떻게 넣나요?"
+          pl: "Jak podać dane wykresu punktowego?"
+          pt-br: "Como eu passo os dados do gráfico de dispersão?"
+          pt-pt: "Como se passam os dados da nuvem de pontos?"
+          ro: "Cum transmit datele diagramei de dispersie?"
+          ru: "Как передать данные диаграммы рассеяния?"
+          th: "ส่งข้อมูลแผนภูมิกระจายอย่างไร?"
+          tr: "Saçılım verisini nasıl veririm?"
+          uk: "Як передати дані діаграми розсіювання?"
+          vi: "Truyền dữ liệu biểu đồ phân tán thế nào?"
         answer:
           en: >
             As x1,y1;x2,y2;x3,y3 — semicolons between points, commas between the two coordinates. Easy to mix up.
           cn: >
             写成 x1,y1;x2,y2;x3,y3——点之间用分号,一个点的两个坐标之间用逗号。这两个符号很容易搞混。
+          cs: >
+            Jako x1,y1;x2,y2;x3,y3 — středník mezi body, čárka mezi oběma souřadnicemi. Snadno se to splete.
+          de: >
+            Als x1,y1;x2,y2;x3,y3 — Semikolon zwischen den Punkten, Komma zwischen den beiden Koordinaten. Leicht zu verwechseln.
+          es: >
+            Como x1,y1;x2,y2;x3,y3 — punto y coma entre puntos, coma entre las dos coordenadas. Es fácil confundirlos.
+          fr: >
+            Sous la forme x1,y1;x2,y2;x3,y3 — point-virgule entre les points, virgule entre les deux coordonnées. Facile de les confondre.
+          id: >
+            Bentuknya x1,y1;x2,y2;x3,y3 — titik koma antar titik, koma antar dua koordinat. Mudah tertukar.
+          it: >
+            Nella forma x1,y1;x2,y2;x3,y3 — punto e virgola tra i punti, virgola tra le due coordinate. È facile confonderli.
+          ja: >
+            x1,y1;x2,y2;x3,y3 の形です。点と点の間はセミコロン、一つの点の二つの座標の間はカンマ。この二つは取り違えやすいです。
+          ko: >
+            x1,y1;x2,y2;x3,y3 형식입니다. 점과 점 사이는 세미콜론, 한 점의 두 좌표 사이는 쉼표입니다. 둘을 헷갈리기 쉽습니다.
+          pl: >
+            Jako x1,y1;x2,y2;x3,y3 — średnik między punktami, przecinek między dwiema współrzędnymi. Łatwo to pomylić.
+          pt-br: >
+            Escreva x1,y1;x2,y2;x3,y3 — ponto e vírgula separa os pontos, vírgula separa as duas coordenadas. Esses dois sinais se confundem fácil.
+          pt-pt: >
+            Escreva-se x1,y1;x2,y2;x3,y3 — o ponto e vírgula separa os pontos e a vírgula separa as duas coordenadas. Os dois sinais confundem-se com facilidade.
+          ro: >
+            Ca x1,y1;x2,y2;x3,y3 — punct și virgulă între puncte, virgulă între cele două coordonate. Se confundă ușor.
+          ru: >
+            В виде x1,y1;x2,y2;x3,y3 — точка с запятой между точками, запятая между двумя координатами. Их легко перепутать.
+          th: >
+            เขียนเป็น x1,y1;x2,y2;x3,y3 — อัฒภาคคั่นจุด จุลภาคคั่นพิกัดทั้งสอง สองตัวนี้สลับกันง่าย
+          tr: >
+            x1,y1;x2,y2;x3,y3 biçiminde — noktalar arasında noktalı virgül, iki koordinat arasında virgül. Karıştırmak kolay.
+          uk: >
+            Як x1,y1;x2,y2;x3,y3 — крапка з комою між точками, кома між двома координатами. Їх легко сплутати.
+          vi: >
+            Dạng x1,y1;x2,y2;x3,y3 — chấm phẩy giữa các điểm, phẩy giữa hai tọa độ. Hai dấu này rất dễ lẫn.
         confidence: 9
         reference:
           - docs/2-data-charts/08-scatter/en.md
@@ -22,11 +90,62 @@ data:
         question:
           en: "How many points can I plot?"
           cn: "最多能画多少个点?"
+          cs: "Kolik bodů můžu vykreslit?"
+          de: "Wie viele Punkte kann ich zeichnen?"
+          es: "¿Cuántos puntos puedo dibujar?"
+          fr: "Combien de points puis-je tracer ?"
+          id: "Berapa banyak titik yang bisa saya gambar?"
+          it: "Quanti punti posso tracciare?"
+          ja: "点はいくつまで描けますか?"
+          ko: "점은 최대 몇 개까지 그릴 수 있나요?"
+          pl: "Ile punktów mogę nanieść?"
+          pt-br: "Quantos pontos eu consigo plotar?"
+          pt-pt: "Quantos pontos se podem traçar?"
+          ro: "Câte puncte pot reprezenta?"
+          ru: "Сколько точек можно нанести?"
+          th: "วาดได้กี่จุด?"
+          tr: "Kaç nokta çizebilirim?"
+          uk: "Скільки точок можна нанести?"
+          vi: "Vẽ được bao nhiêu điểm?"
         answer:
           en: >
             Around 200 points stay readable; beyond that the cloud turns into a solid blob.
           cn: >
             大约 200 个点还能看清;再多就糊成一坨。
+          cs: >
+            Kolem 200 bodů zůstává čitelných; nad to se mrak slepí v jednu kaňku.
+          de: >
+            Etwa 200 Punkte bleiben lesbar; darüber wird die Wolke zu einem einzigen Klecks.
+          es: >
+            Unos 200 puntos siguen siendo legibles; más allá la nube se vuelve una mancha sólida.
+          fr: >
+            Environ 200 points restent lisibles ; au-delà, le nuage devient une tache pleine.
+          id: >
+            Sekitar 200 titik masih terbaca; lebih dari itu awan jadi gumpalan padat.
+          it: >
+            Circa 200 punti restano leggibili; oltre, la nuvola diventa una macchia piena.
+          ja: >
+            200 点くらいまでは読めます。それを超えると雲がベタ塗りになります。
+          ko: >
+            200개 안쪽이면 읽을 수 있고, 그 이상은 구름이 한 덩어리로 뭉개집니다.
+          pl: >
+            Około 200 punktów da się jeszcze odczytać; powyżej chmura zlewa się w jedną plamę.
+          pt-br: >
+            Uns 200 pontos ainda dá para ler; passando disso a nuvem vira uma mancha só.
+          pt-pt: >
+            Cerca de 200 pontos mantêm-se legíveis; para além disso a nuvem transforma-se numa mancha compacta.
+          ro: >
+            Cam 200 de puncte rămân lizibile; peste, norul devine o pată compactă.
+          ru: >
+            Около 200 точек ещё читаются; дальше облако сливается в сплошное пятно.
+          th: >
+            ประมาณ 200 จุดยังอ่านออก เกินกว่านั้นเมฆกลายเป็นก้อนทึบ
+          tr: >
+            Yaklaşık 200 nokta okunur kalır; fazlasında bulut tek bir lekeye döner.
+          uk: >
+            Близько 200 точок ще читаються; далі хмара зливається в суцільну пляму.
+          vi: >
+            Khoảng 200 điểm vẫn đọc được; nhiều hơn thì đám mây đặc thành một vệt.
         confidence: 9
         reference:
           - docs/2-data-charts/08-scatter/en.md
@@ -35,11 +154,62 @@ data:
         question:
           en: "Does scatter draw a trend line?"
           cn: "散点图会画趋势线吗?"
+          cs: "Kreslí bodový graf trendovou čáru?"
+          de: "Zeichnet das Streudiagramm eine Trendlinie?"
+          es: "¿El gráfico de dispersión dibuja una línea de tendencia?"
+          fr: "Le nuage de points trace-t-il une droite de tendance ?"
+          id: "Apakah diagram sebar menggambar garis tren?"
+          it: "Il grafico a dispersione disegna una linea di tendenza?"
+          ja: "散布図はトレンド線を描きますか?"
+          ko: "산점도에 추세선이 그려지나요?"
+          pl: "Czy wykres punktowy rysuje linię trendu?"
+          pt-br: "O gráfico de dispersão desenha linha de tendência?"
+          pt-pt: "A nuvem de pontos desenha uma linha de tendência?"
+          ro: "Diagrama de dispersie desenează o linie de tendință?"
+          ru: "Диаграмма рассеяния рисует линию тренда?"
+          th: "แผนภูมิกระจายวาดเส้นแนวโน้มไหม?"
+          tr: "Saçılım grafiği eğilim çizgisi çizer mi?"
+          uk: "Чи малює діаграма розсіювання лінію тренду?"
+          vi: "Biểu đồ phân tán có vẽ đường xu hướng không?"
         answer:
           en: >
             Not currently — draw renders the points only. Compute the fit yourself and add it as a separate series.
           cn: >
             目前不会——draw 只画点。拟合要自己算,再当成另一条 series 加进去。
+          cs: >
+            Zatím ne — draw kreslí jen body. Proložení si spočítejte sami a přidejte ho jako samostatnou řadu.
+          de: >
+            Derzeit nicht — draw zeichnet nur die Punkte. Die Anpassung rechnen Sie selbst und hängen sie als eigene Serie an.
+          es: >
+            Ahora no — draw solo dibuja los puntos. Calcule el ajuste usted y añádalo como otra serie.
+          fr: >
+            Pas pour l'instant — draw ne trace que les points. Calculez l'ajustement vous-même et ajoutez-le comme une série à part.
+          id: >
+            Belum — draw hanya menggambar titiknya. Hitung sendiri pencocokannya, lalu tambahkan sebagai series terpisah.
+          it: >
+            Per ora no — draw disegna solo i punti. Calcoli lei l'adattamento e lo aggiunga come serie a parte.
+          ja: >
+            今は描きません——draw は点だけです。フィットは自分で計算して、別の series として足してください。
+          ko: >
+            지금은 그리지 않습니다. draw는 점만 그립니다. 맞춤은 직접 계산해서 별도의 series로 넣으세요.
+          pl: >
+            Na razie nie — draw rysuje same punkty. Dopasowanie policz sam i dodaj je jako osobną serię.
+          pt-br: >
+            Por enquanto não — o draw só desenha os pontos. Calcule o ajuste você mesmo e acrescente como outra series.
+          pt-pt: >
+            De momento não — o draw desenha apenas os pontos. Calcule o ajuste à parte e acrescente-o como outra series.
+          ro: >
+            Deocamdată nu — draw desenează doar punctele. Calculați ajustarea și adăugați-o ca o serie separată.
+          ru: >
+            Пока нет — draw рисует только точки. Подгонку посчитайте сами и добавьте отдельной series.
+          th: >
+            ตอนนี้ยังไม่วาด — draw วาดแค่จุด คำนวณเส้นพอดีเองแล้วใส่เป็น series อีกชุด
+          tr: >
+            Şimdilik hayır — draw yalnızca noktaları çizer. Uydurmayı kendiniz hesaplayıp ayrı bir series olarak ekleyin.
+          uk: >
+            Поки ні — draw малює лише точки. Підгонку порахуйте самі й додайте окремою series.
+          vi: >
+            Hiện chưa — draw chỉ vẽ các điểm. Tự tính đường khớp rồi thêm thành một series riêng.
         confidence: 9
         reference:
           - docs/2-data-charts/08-scatter/en.md

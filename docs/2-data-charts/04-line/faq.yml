@@ -4,16 +4,67 @@ data:
   - name:
       en: line chart
       cn: 折线图
+      cs: spojnicový graf
+      de: Liniendiagramm
+      es: gráfico de líneas
+      fr: graphique linéaire
+      id: diagram garis
+      it: grafico a linee
+      ja: 折れ線グラフ
+      ko: 꺾은선 차트
+      pl: wykres liniowy
+      pt-br: gráfico de linhas
+      pt-pt: gráfico de linhas
+      ro: diagramă liniară
+      ru: линейная диаграмма
+      th: แผนภูมิเส้น
+      tr: çizgi grafik
+      uk: лінійна діаграма
+      vi: biểu đồ đường
     qa:
       - id: y-axis
         question:
           en: "How do I fix the Y axis range?"
           cn: "怎么固定 Y 轴范围?"
+          cs: "Jak zafixuji rozsah osy Y?"
+          de: "Wie lege ich den Bereich der Y-Achse fest?"
+          es: "¿Cómo fijo el rango del eje Y?"
+          fr: "Comment fixer la plage de l'axe Y ?"
+          id: "Bagaimana mengunci rentang sumbu Y?"
+          it: "Come si fissa l'intervallo dell'asse Y?"
+          ja: "Y 軸の範囲はどう固定しますか?"
+          ko: "Y축 범위는 어떻게 고정하나요?"
+          pl: "Jak ustalić zakres osi Y?"
+          pt-br: "Como fixo a faixa do eixo Y?"
+          pt-pt: "Como fixo o intervalo do eixo Y?"
+          ro: "Cum fixez intervalul axei Y?"
+          ru: "Как зафиксировать диапазон оси Y?"
+          th: "จะตรึงช่วงแกน Y ได้อย่างไร?"
+          tr: "Y ekseni aralığını nasıl sabitlerim?"
+          uk: "Як зафіксувати діапазон осі Y?"
+          vi: "Làm thế nào để cố định khoảng trục Y?"
         answer:
           en: >
             Set ymin= and/or ymax=. The axis otherwise auto-fits to the data, which can make a small change look dramatic.
           cn: >
             设 ymin= 和/或 ymax=。默认 Y 轴会跟着数据自动缩放,一点点变化就会显得很惊心动魄。
+          cs: "Nastavte ymin= a/nebo ymax=. Jinak se osa sama přizpůsobí datům a malá změna může vypadat dramaticky."
+          de: "Setzen Sie ymin= und/oder ymax=. Sonst passt sich die Achse den Daten an, und eine kleine Änderung kann dramatisch wirken."
+          es: "Ponga ymin= y/o ymax=. Si no, el eje se ajusta solo a los datos y un cambio pequeño puede parecer enorme."
+          fr: "Réglez ymin= et/ou ymax=. Sinon l'axe s'ajuste aux données, et un petit changement peut paraître spectaculaire."
+          id: "Setel ymin= dan/atau ymax=. Kalau tidak, sumbu menyesuaikan data sendiri, sehingga perubahan kecil bisa terlihat dramatis."
+          it: "Impostate ymin= e/o ymax=. Altrimenti l'asse si adatta ai dati e un piccolo cambiamento può sembrare enorme."
+          ja: "ymin= と/または ymax= を指定します。指定しないと軸はデータに合わせて伸び縮みし、わずかな変化が大きく見えます。"
+          ko: "ymin= 과/또는 ymax= 를 지정하세요. 그렇지 않으면 축이 데이터에 맞춰져 작은 변화도 크게 보입니다."
+          pl: "Ustawcie ymin= i/lub ymax=. Inaczej oś sama dopasuje się do danych i mała zmiana może wyglądać dramatycznie."
+          pt-br: "Defina ymin= e/ou ymax=. Sem isso o eixo se ajusta aos dados, e uma mudança pequena pode parecer dramática."
+          pt-pt: "Defina ymin= e/ou ymax=. Sem isso o eixo ajusta-se aos dados, e uma mudança pequena pode parecer dramática."
+          ro: "Setați ymin= și/sau ymax=. Altfel axa se potrivește singură datelor, iar o schimbare mică poate părea dramatică."
+          ru: "Задайте ymin= и/или ymax=. Иначе ось подстроится под данные, и небольшое изменение будет выглядеть драматично."
+          th: "ตั้ง ymin= และ/หรือ ymax= ไม่งั้นแกนจะขยายตามข้อมูล การเปลี่ยนนิดเดียวอาจดูใหญ่โต"
+          tr: "ymin= ve/veya ymax= verin. Yoksa eksen veriye oturur ve küçük bir değişim dramatik görünebilir."
+          uk: "Задайте ymin= і/або ymax=. Інакше вісь підлаштується під дані, і невелика зміна виглядатиме драматично."
+          vi: "Đặt ymin= và/hoặc ymax=. Nếu không, trục tự khớp dữ liệu và một thay đổi nhỏ có thể trông rất lớn."
         confidence: 9
         reference:
           - docs/2-data-charts/04-line/en.md
@@ -22,11 +73,45 @@ data:
         question:
           en: "What happens if my series have different lengths?"
           cn: "几条 series 长度不一样会怎样?"
+          cs: "Co se stane, když mají řady různou délku?"
+          de: "Was passiert, wenn meine Reihen verschieden lang sind?"
+          es: "¿Qué pasa si mis series tienen distinta longitud?"
+          fr: "Que se passe-t-il si mes séries ont des longueurs différentes ?"
+          id: "Apa yang terjadi jika seri saya panjangnya berbeda?"
+          it: "Che succede se le serie hanno lunghezze diverse?"
+          ja: "系列の長さが違うとどうなりますか?"
+          ko: "시리즈 길이가 다르면 어떻게 되나요?"
+          pl: "Co się stanie, gdy serie mają różną długość?"
+          pt-br: "O que acontece se as séries tiverem comprimentos diferentes?"
+          pt-pt: "O que acontece se as séries tiverem comprimentos diferentes?"
+          ro: "Ce se întâmplă dacă seriile au lungimi diferite?"
+          ru: "Что будет, если ряды разной длины?"
+          th: "ถ้าแต่ละชุดยาวไม่เท่ากันจะเกิดอะไร?"
+          tr: "Serilerim farklı uzunluktaysa ne olur?"
+          uk: "Що буде, якщо ряди різної довжини?"
+          vi: "Chuyện gì xảy ra nếu các chuỗi dài ngắn khác nhau?"
         answer:
           en: >
             All series are drawn to the shortest one, so the extra points are dropped. Give every series the same number of values.
           cn: >
             所有 series 都会按最短的那条来画,多出来的点被丢掉。每条 series 给同样多的值就行。
+          cs: "Všechny řady se kreslí po nejkratší, takže body navíc odpadnou. Dejte každé řadě stejný počet hodnot."
+          de: "Alle Reihen werden bis zur kürzesten gezeichnet, die übrigen Punkte entfallen. Geben Sie jeder Reihe gleich viele Werte."
+          es: "Todas las series se dibujan hasta la más corta, así que los puntos de más se descartan. Dé a cada serie el mismo número de valores."
+          fr: "Toutes les séries sont tracées jusqu'à la plus courte, les points en trop sont abandonnés. Donnez à chaque série le même nombre de valeurs."
+          id: "Semua seri digambar sampai yang terpendek, jadi titik lebihnya dibuang. Beri setiap seri jumlah nilai yang sama."
+          it: "Tutte le serie si disegnano fino alla più corta, quindi i punti in più cadono. Date a ogni serie lo stesso numero di valori."
+          ja: "すべての系列は最短のものまでしか描かれず、余った点は捨てられます。各系列に同じ個数の値を渡してください。"
+          ko: "모든 시리즈는 가장 짧은 것까지만 그려지고 남는 점은 버려집니다. 시리즈마다 값 개수를 같게 주세요."
+          pl: "Wszystkie serie rysują się do najkrótszej, więc dodatkowe punkty odpadają. Dajcie każdej serii tyle samo wartości."
+          pt-br: "Todas as séries são desenhadas até a mais curta, então os pontos a mais são descartados. Dê a cada série a mesma quantidade de valores."
+          pt-pt: "Todas as séries são desenhadas até à mais curta, pelo que os pontos a mais são descartados. Dê a cada série o mesmo número de valores."
+          ro: "Toate seriile se desenează până la cea mai scurtă, deci punctele în plus cad. Dați fiecărei serii același număr de valori."
+          ru: "Все ряды рисуются до самого короткого, лишние точки отбрасываются. Дайте каждому ряду одинаковое число значений."
+          th: "ทุกชุดถูกวาดถึงชุดที่สั้นสุด จุดที่เกินถูกทิ้ง ให้ทุกชุดมีจำนวนค่าเท่ากัน"
+          tr: "Bütün seriler en kısaya kadar çizilir, fazla noktalar düşer. Her seriye aynı sayıda değer verin."
+          uk: "Усі ряди малюються до найкоротшого, зайві точки відкидаються. Дайте кожному ряду однакову кількість значень."
+          vi: "Mọi chuỗi được vẽ đến chuỗi ngắn nhất, điểm thừa bị bỏ. Hãy cho mỗi chuỗi cùng số giá trị."
         confidence: 9
         reference:
           - docs/2-data-charts/04-line/en.md
@@ -35,11 +120,48 @@ data:
         question:
           en: "Do I have to repeat the X labels for every point?"
           cn: "每个点都要重复写 X 标签吗?"
+          cs: "Musím popisek X opakovat u každého bodu?"
+          de: "Muss ich die X-Beschriftung bei jedem Punkt wiederholen?"
+          es: "¿Tengo que repetir las etiquetas X en cada punto?"
+          fr: "Faut-il répéter les étiquettes X pour chaque point ?"
+          id: "Apakah label X harus diulang di setiap titik?"
+          it: "Devo ripetere le etichette X per ogni punto?"
+          ja: "X ラベルは点ごとに繰り返す必要がありますか?"
+          ko: "X 라벨을 점마다 반복해야 하나요?"
+          pl: "Czy etykiety X trzeba powtarzać przy każdym punkcie?"
+          pt-br: "Preciso repetir os rótulos X em cada ponto?"
+          pt-pt: "Tenho de repetir as etiquetas X em cada ponto?"
+          ro: "Trebuie să repet etichetele X la fiecare punct?"
+          ru: "Нужно ли повторять подписи X у каждой точки?"
+          th: "ต้องเขียนป้าย X ซ้ำทุกจุดหรือไม่?"
+          tr: "X etiketlerini her noktada tekrarlamalı mıyım?"
+          uk: "Чи треба повторювати підписи X біля кожної точки?"
+          vi: "Có phải lặp nhãn X cho từng điểm không?"
         answer:
           en: >
             No. If you pass fewer labels than data points, the first N are used; if you pass more, the extras become missing values.
           cn: >
             不用。标签比数据点少就取前 N 个;比数据点多,多出来的会当成缺失值。
+          cs: "Ne. Když předáte méně popisků než bodů, použije se prvních N; když jich předáte víc, přebytečné se stanou chybějícími hodnotami."
+          de: >
+            Nein. Weniger Beschriftungen als Datenpunkte: es werden die ersten N genommen; mehr Beschriftungen: der Rest wird zu fehlenden Werten.
+          es: "No. Si pasa menos etiquetas que puntos de datos, se usan las primeras N; si pasa más, las sobrantes se vuelven valores que faltan."
+          fr: >
+            Non. Moins d'étiquettes que de points : les N premières sont prises ; davantage : le surplus devient des valeurs manquantes.
+          id: "Tidak. Jika label lebih sedikit daripada titik data, yang dipakai adalah N pertama; jika lebih banyak, sisanya menjadi nilai yang hilang."
+          it: "No. Se passate meno etichette che punti dati, si usano le prime N; se ne passate di più, quelle in più diventano valori mancanti."
+          ja: "いいえ。ラベルがデータ点より少なければ先頭の N 個を使い、多ければ余りは欠測になります。"
+          ko: "아닙니다. 라벨이 데이터 점보다 적으면 앞의 N개를 쓰고, 더 많으면 남는 것은 결측이 됩니다."
+          pl: >
+            Nie. Mniej etykiet niż punktów danych: brane są pierwsze N; więcej etykiet: nadmiar staje się brakami.
+          pt-br: "Não. Se passar menos rótulos do que pontos de dados, usam-se os primeiros N; se passar mais, o excedente vira valor ausente."
+          pt-pt: "Não. Se passar menos etiquetas do que pontos de dados, usam-se as primeiras N; se passar mais, o excedente passa a valor em falta."
+          ro: "Nu. Dacă dați mai puține etichete decât puncte de date, se folosesc primele N; dacă dați mai multe, restul devin valori lipsă."
+          ru: "Нет. Если подписей меньше, чем точек, берутся первые N; если больше, лишние становятся пропусками."
+          th: "ไม่ต้อง ถ้าป้ายน้อยกว่าจุดข้อมูลจะใช้ N ตัวแรก ถ้ามากกว่า ส่วนเกินกลายเป็นค่าขาด"
+          tr: "Hayır. Etiket sayısı veri noktasından azsa ilk N alınır; fazlaysa artanlar eksik değer olur."
+          uk: "Ні. Якщо підписів менше, ніж точок, беруться перші N; якщо більше, зайві стають пропусками."
+          vi: "Không. Nếu nhãn ít hơn điểm dữ liệu thì lấy N cái đầu; nếu nhiều hơn, phần dư thành giá trị thiếu."
         confidence: 9
         reference:
           - docs/2-data-charts/04-line/en.md

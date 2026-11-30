@@ -4,16 +4,103 @@ data:
   - name:
       en: Education showcase
       cn: 教学场景
+      cs: "Ukázka výuky"
+      de: "Bildungsbeispiel"
+      es: "Caso de enseñanza"
+      fr: "Vitrine d'enseignement"
+      id: "Contoh pendidikan"
+      it: "Caso didattico"
+      ja: "教学の例"
+      ko: "교육 사례"
+      pl: "Przykład dydaktyczny"
+      pt-br: "Vitrine de ensino"
+      pt-pt: "Montra de ensino"
+      ro: "Exemplu de învățământ"
+      ru: "Пример обучения"
+      th: "ตัวอย่างการศึกษา"
+      tr: "Eğitim vitrini"
+      uk: "Приклад навчання"
+      vi: "Ví dụ giáo dục"
     qa:
       - id: which-chart
         question:
           en: "Why a scatter plot for attendance and scores?"
           cn: "出勤和成绩为什么用散点图?"
+          cs: "Proč bodový graf pro docházku a známky?"
+          de: "Warum ein Streudiagramm für Anwesenheit und Noten?"
+          es: "¿Por qué un gráfico de dispersión para asistencia y notas?"
+          fr: "Pourquoi un nuage de points pour la présence et les notes ?"
+          id: "Mengapa sebaran untuk kehadiran dan nilai?"
+          it: "Perché un grafico a dispersione per presenza e voti?"
+          ja: "出席と成績になぜ散布図か?"
+          ko: "출석과 성적에 왜 산점도인가?"
+          pl: "Dlaczego wykres punktowy dla obecności i ocen?"
+          pt-br: "Por que dispersão para presença e notas?"
+          pt-pt: "Porque é que se usa uma dispersão para a assiduidade e as classificações?"
+          ro: "De ce un nor de puncte pentru prezență și note?"
+          ru: "Почему диаграмма рассеяния для посещаемости и оценок?"
+          th: "ทำไมใช้จุดกระจายกับความเข้าเรียนและคะแนน?"
+          tr: "Yoklama ve notlar için neden saçılım?"
+          uk: "Чому діаграма розсіювання для відвідуваності й оцінок?"
+          vi: "Vì sao dùng phân tán cho chuyên cần và điểm?"
         answer:
           en: >
             Because the question is about the relationship, not the averages. One point per student: a tight diagonal means attendance tracks the score, a cloud means it does not.
           cn: >
             因为问的是关系,不是平均分。一个学生一个点:点贴着斜线说明出勤和成绩同向,散成一片就说明没关系。
+          cs: >
+            Protože otázka je o vztahu, ne o průměrech. Jeden bod na studenta: těsná úhlopříčka
+            znamená, že docházka sleduje známku, mrak znamená, že ne.
+          de: >
+            Weil die Frage dem Zusammenhang gilt, nicht den Durchschnitten. Ein Punkt je Student:
+            eine enge Diagonale heißt, dass die Anwesenheit der Note folgt, eine Wolke heißt, dass
+            nicht.
+          es: >
+            Porque la pregunta es la relación, no los promedios. Un punto por estudiante: una
+            diagonal ceñida quiere decir que la asistencia sigue a la nota, una nube quiere decir
+            que no.
+          fr: >
+            Parce que la question porte sur la relation, pas sur les moyennes. Un point par étudiant
+            : une diagonale serrée veut dire que la présence suit la note, un nuage veut dire que
+            non.
+          id: >
+            Karena pertanyaannya soal hubungan, bukan rata-rata. Satu titik tiap mahasiswa: diagonal
+            yang rapat berarti kehadiran mengikuti nilai, awan berarti tidak.
+          it: >
+            Perché la domanda riguarda la relazione, non le medie. Un punto per studente: una
+            diagonale stretta significa che la presenza segue il voto, una nuvola significa di no.
+          ja: >
+            問いが関係であって、平均ではないから。学生ひとりに一点。斜めに寄れば出席が成績に沿い、雲のように散れば沿わない。
+          ko: >
+            질문이 평균이 아니라 관계이기 때문이다. 학생 한 명에 점 하나. 대각선이 촘촘하면 출석이 성적을 따르고, 구름이면 그렇지 않다.
+          pl: >
+            Bo pytanie dotyczy związku, nie średnich. Jeden punkt na studenta: ciasna przekątna
+            znaczy, że obecność idzie za oceną, chmura znaczy, że nie.
+          pt-br: >
+            Porque a pergunta é a relação, não as médias. Um ponto por aluno: uma diagonal apertada
+            quer dizer que a presença acompanha a nota, uma nuvem quer dizer que não.
+          pt-pt: >
+            Porque a pergunta é a relação, não as médias. Um ponto por estudante: uma diagonal
+            apertada quer dizer que a assiduidade acompanha a classificação, uma nuvem quer dizer
+            que não.
+          ro: >
+            Pentru că întrebarea este despre relație, nu despre medii. Un punct pe student: o
+            diagonală strânsă înseamnă că prezența urmează nota, un nor înseamnă că nu.
+          ru: >
+            Потому что вопрос о связи, а не о средних. Одна точка на студента: плотная диагональ
+            значит, что посещаемость следует за оценкой, облако значит, что нет.
+          th: >
+            เพราะคำถามคือความสัมพันธ์ ไม่ใช่ค่าเฉลี่ย นักเรียนหนึ่งคนหนึ่งจุด
+            แนวทแยงที่ชิดกันแปลว่าความเข้าเรียนไปตามคะแนน กระจายเป็นกลุ่มเมฆแปลว่าไม่
+          tr: >
+            Çünkü soru ilişki hakkındadır, ortalamalar hakkında değil. Öğrenci başına bir nokta:
+            sıkı bir köşegen yoklamanın notu izlediği anlamına gelir, bir bulut ise izlemediği.
+          uk: >
+            Бо питання про зв'язок, а не про середні. Одна точка на студента: щільна діагональ
+            означає, що відвідуваність іде за оцінкою, хмара означає, що ні.
+          vi: >
+            Vì câu hỏi là mối quan hệ, không phải các mức trung bình. Một sinh viên một điểm: đường
+            chéo khít nghĩa là chuyên cần đi theo điểm, một đám mây nghĩa là không.
         confidence: 9
         reference:
           - docs/9-showcases/07-education/en.md

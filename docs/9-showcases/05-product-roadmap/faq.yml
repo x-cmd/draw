@@ -4,16 +4,107 @@ data:
   - name:
       en: Product showcase
       cn: 产品场景
+      cs: Produktová ukázka
+      de: Produkt-Showcase
+      es: Escaparate de producto
+      fr: Vitrine produit
+      id: Contoh produk
+      it: Vetrina prodotto
+      ja: 製品の実例
+      ko: 제품 사례
+      pl: Pokaz produktu
+      pt-br: Vitrine de produto
+      pt-pt: Montra de produto
+      ro: Vitrina de produs
+      ru: Продуктовая витрина
+      th: ตัวอย่างผลิตภัณฑ์
+      tr: Ürün vitrini
+      uk: Продуктова вітрина
+      vi: Tủ trưng bày sản phẩm
     qa:
       - id: which-chart
         question:
           en: "Mind map or Gantt for a launch plan?"
           cn: "上线计划用导图还是甘特图?"
+          cs: "Myšlenková mapa, nebo Gantt pro plán vydání?"
+          de: "Mindmap oder Gantt für einen Freigabeplan?"
+          es: "¿Mapa mental o Gantt para un plan de lanzamiento?"
+          fr: "Carte mentale ou Gantt pour un plan de lancement ?"
+          id: "Peta pikiran atau Gantt untuk rencana peluncuran?"
+          it: "Mappa mentale o Gantt per un piano di lancio?"
+          ja: "公開計画にはマインドマップと Gantt のどちらですか?"
+          ko: "출시 계획에는 마인드맵과 Gantt 중 무엇인가요?"
+          pl: "Mapa myśli czy Gantt dla planu wydania?"
+          pt-br: "Mapa mental ou Gantt para um plano de lançamento?"
+          pt-pt: "Para um plano de lançamento, mapa mental ou Gantt?"
+          ro: "Hartă mentală sau Gantt pentru un plan de lansare?"
+          ru: "Ментальная карта или Gantt для плана запуска?"
+          th: "แผนที่ความคิดหรือ Gantt สำหรับแผนปล่อย?"
+          tr: "Bir yayın planı için zihin haritası mı, Gantt mı?"
+          uk: "Ментальна карта чи Gantt для плану запуску?"
+          vi: "Sơ đồ tư duy hay Gantt cho kế hoạch phát hành?"
         answer:
           en: >
             The mind map for what has to happen and who owns it; the Gantt for when it happens and what blocks what. The launch checklist above is the first, the sprint plan the second.
           cn: >
             导图讲「要做什么、谁负责」,甘特图讲「什么时候做、卡在哪」。上面的上线检查清单是前者,迭代计划是后者。
+          cs: >
+            Myšlenková mapa na to, co se má stát a kdo to vlastní; Gantt na to, kdy se to stane a co
+            co blokuje. Kontrolní seznam vydání výše je to první, plán sprintu to druhé.
+          de: >
+            Die Mindmap dafür, was geschehen muss und wem es gehört; der Gantt dafür, wann es
+            geschieht und was was blockiert. Die Freigabe-Checkliste oben ist das Erste, der
+            Sprintplan das Zweite.
+          es: >
+            El mapa mental para qué tiene que ocurrir y quién es el dueño; el Gantt para cuándo
+            ocurre y qué bloquea qué. La lista de lanzamiento de arriba es lo primero, el plan del
+            sprint lo segundo.
+          fr: >
+            La carte mentale pour ce qui doit arriver et qui le possède ; le Gantt pour quand cela
+            arrive et ce qui bloque quoi. La liste de lancement ci-dessus est la première, le plan
+            de sprint le second.
+          id: >
+            Peta pikiran untuk apa yang harus terjadi dan siapa pemiliknya; Gantt untuk kapan itu
+            terjadi dan apa yang menghalangi apa. Daftar periksa peluncuran di atas adalah yang
+            pertama, rencana sprint yang kedua.
+          it: >
+            La mappa mentale per che cosa deve accadere e chi lo possiede; il Gantt per quando
+            accade e che cosa blocca che cosa. La lista di lancio sopra è la prima, il piano dello
+            sprint la seconda.
+          ja: >
+            何が起きなければならず、誰が持つかはマインドマップ。いつ起き、何が何を止めるかは Gantt。上の公開チェックリストが前者、スプリント計画が後者。
+          ko: >
+            무엇이 일어나야 하고 누가 맡는지는 마인드맵. 언제 일어나고 무엇이 무엇을 막는지가 Gantt. 위의 출시 점검표가 전자, 스프린트 계획이 후자.
+          pl: >
+            Mapa myśli na to, co ma się stać i kto to posiada; Gantt na to, kiedy się dzieje i co co
+            blokuje. Lista kontrolna wydania wyżej jest tym pierwszym, plan sprintu tym drugim.
+          pt-br: >
+            O mapa mental para o que tem de acontecer e quem é o dono; o Gantt para quando acontece
+            e o que trava o quê. A lista de lançamento acima é o primeiro, o plano do sprint o
+            segundo.
+          pt-pt: >
+            O mapa mental diz o que tem de ocorrer e quem fica responsável; o Gantt diz quando
+            ocorre e o que impede o quê. A lista de lançamento, acima, é o primeiro caso; o plano do
+            sprint é o segundo.
+          ro: >
+            Harta mentală pentru ce trebuie să se întâmple și cine deține; Gantt pentru când se
+            întâmplă și ce blochează ce. Lista de lansare de mai sus este prima, planul de sprint a
+            doua.
+          ru: >
+            Ментальная карта — что должно случиться и кто этим владеет; Gantt — когда это случается и
+            что что блокирует. Чеклист запуска выше — первое, план спринта — второе.
+          th: >
+            แผนที่ความคิดสำหรับสิ่งที่ต้องเกิดและใครรับผิดชอบ Gantt สำหรับเมื่อไรและอะไรขวางอะไร
+            รายการตรวจด้านบนคือแบบแรก แผนสปรินต์คือแบบหลัง
+          tr: >
+            Ne olması gerektiği ve kimin sahibi olduğu için zihin haritası; ne zaman olduğu ve neyin
+            neyi engellediği için Gantt. Yukarıdaki yayın listesi birincisi, sprint planı ikincisi.
+          uk: >
+            Ментальна карта — що має статися і хто цим володіє; Gantt — коли це стається і що що
+            блокує. Чекліст запуску вище — перше, план спринту — друге.
+          vi: >
+            Sơ đồ tư duy cho việc gì phải xảy ra và ai sở hữu; Gantt cho khi nào xảy ra và cái gì
+            chặn cái gì. Danh sách phát hành ở trên là cái trước, kế hoạch sprint là cái sau.
         confidence: 9
         reference:
           - docs/9-showcases/05-product-roadmap/en.md

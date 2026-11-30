@@ -4,16 +4,84 @@ data:
   - name:
       en: combo chart
       cn: 组合图
+      cs: kombinovaný graf
+      de: Kombinationsdiagramm
+      es: gráfico combinado
+      fr: graphique combiné
+      id: grafik kombo
+      it: grafico combinato
+      ja: 複合グラフ
+      ko: 복합 차트
+      pl: wykres złożony
+      pt-br: gráfico combinado
+      pt-pt: gráfico misto
+      ro: grafic combinat
+      ru: комбинированная диаграмма
+      th: แผนภูมิผสม
+      tr: birleşik grafik
+      uk: комбінована діаграма
+      vi: biểu đồ kết hợp
     qa:
       - id: add-line
         question:
           en: "How do I put a line on top of the bars?"
           cn: "怎么在柱子上叠一条线?"
+          cs: "Jak položím čáru přes sloupce?"
+          de: "Wie lege ich eine Linie über die Balken?"
+          es: "¿Cómo pongo una línea encima de las barras?"
+          fr: "Comment poser une courbe par-dessus les barres ?"
+          id: "Bagaimana cara menaruh garis di atas batang?"
+          it: "Come metto una linea sopra le barre?"
+          ja: "棒の上に線を重ねるには?"
+          ko: "막대 위에 선을 어떻게 올리나요?"
+          pl: "Jak nałożyć linię na słupki?"
+          pt-br: "Como eu coloco uma linha em cima das barras?"
+          pt-pt: "Como se coloca uma linha por cima das barras?"
+          ro: "Cum pun o linie peste bare?"
+          ru: "Как наложить линию на столбцы?"
+          th: "จะวางเส้นทับบนแท่งอย่างไร?"
+          tr: "Çubukların üstüne çizgiyi nasıl koyarım?"
+          uk: "Як накласти лінію на стовпці?"
+          vi: "Đặt một đường lên trên các cột thế nào?"
         answer:
           en: >
             Use line= with the same labels as the bars: line=Conversion:2,3,4,5. The line gets its own right-hand axis automatically.
           cn: >
             用 line=,标签跟柱子一致:line=Conversion:2,3,4,5。线会自动配一根右侧的 Y 轴。
+          cs: >
+            Použijte line= se stejnými popisky jako sloupce: line=Conversion:2,3,4,5. Čára dostane automaticky vlastní pravou osu.
+          de: >
+            Nutzen Sie line= mit denselben Beschriftungen wie die Balken: line=Conversion:2,3,4,5. Die Linie bekommt automatisch eine eigene rechte Achse.
+          es: >
+            Use line= con las mismas etiquetas que las barras: line=Conversion:2,3,4,5. La línea recibe sola un eje a la derecha.
+          fr: >
+            Utilisez line= avec les mêmes étiquettes que les barres : line=Conversion:2,3,4,5. La courbe reçoit automatiquement son propre axe à droite.
+          id: >
+            Pakai line= dengan label yang sama seperti batang: line=Conversion:2,3,4,5. Garisnya otomatis dapat sumbu kanan sendiri.
+          it: >
+            Usi line= con le stesse etichette delle barre: line=Conversion:2,3,4,5. La linea riceve da sola un asse a destra.
+          ja: >
+            棒と同じラベルで line= を使います: line=Conversion:2,3,4,5。線には右側の Y 軸が自動で付きます。
+          ko: >
+            막대와 같은 라벨로 line= 을 씁니다: line=Conversion:2,3,4,5. 선에는 오른쪽 Y축이 자동으로 붙습니다.
+          pl: >
+            Użyj line= z tymi samymi etykietami co słupki: line=Conversion:2,3,4,5. Linia dostaje automatycznie własną prawą oś.
+          pt-br: >
+            Use line= com os mesmos rótulos das barras: line=Conversion:2,3,4,5. A linha ganha sozinha um eixo Y à direita.
+          pt-pt: >
+            Utilize line= com as mesmas etiquetas das barras: line=Conversion:2,3,4,5. A linha recebe automaticamente um eixo Y à direita.
+          ro: >
+            Folosiți line= cu aceleași etichete ca barele: line=Conversion:2,3,4,5. Linia primește automat o axă proprie în dreapta.
+          ru: >
+            Используйте line= с теми же подписями, что у столбцов: line=Conversion:2,3,4,5. Линия сама получает правую ось Y.
+          th: >
+            ใช้ line= ด้วยป้ายเดียวกับแท่ง: line=Conversion:2,3,4,5 เส้นได้แกนขวาของตัวเองโดยอัตโนมัติ
+          tr: >
+            Çubuklarla aynı etiketlerle line= kullanın: line=Conversion:2,3,4,5. Çizgi otomatik olarak kendi sağ eksenini alır.
+          uk: >
+            Використайте line= з тими самими підписами, що й стовпці: line=Conversion:2,3,4,5. Лінія сама отримує праву вісь Y.
+          vi: >
+            Dùng line= với cùng nhãn như các cột: line=Conversion:2,3,4,5. Đường tự nhận một trục Y bên phải.
         confidence: 9
         reference:
           - docs/2-data-charts/09-combo/en.md
@@ -22,11 +90,62 @@ data:
         question:
           en: "Why do my two axes confuse the reader?"
           cn: "为什么两根轴让人看糊涂?"
+          cs: "Proč obě osy čtenáře matou?"
+          de: "Warum verwirren meine zwei Achsen den Leser?"
+          es: "¿Por qué mis dos ejes confunden al lector?"
+          fr: "Pourquoi mes deux axes embrouillent-ils le lecteur ?"
+          id: "Kenapa dua sumbu saya bikin pembaca bingung?"
+          it: "Perché i due assi confondono chi legge?"
+          ja: "なぜ二本の軸は読み手を混乱させる?"
+          ko: "왜 두 축이 읽는 사람을 헷갈리게 하나요?"
+          pl: "Dlaczego dwie osie mylą czytelnika?"
+          pt-br: "Por que os dois eixos confundem quem lê?"
+          pt-pt: "Porque é que os dois eixos confundem quem lê?"
+          ro: "De ce cele două axe îl încurcă pe cititor?"
+          ru: "Почему две оси сбивают читателя с толку?"
+          th: "ทำไมสองแกนถึงทำให้คนอ่านงง?"
+          tr: "İki eksen okuru neden şaşırtıyor?"
+          uk: "Чому дві осі збивають читача з пантелику?"
+          vi: "Vì sao hai trục làm người đọc rối?"
         answer:
           en: >
             The dual axis adapts automatically, but if the two sides carry different units — a percentage against dollars — label both axes or the reader will misread it.
           cn: >
             双轴是自动适配的,但两边单位不同的时候(百分比对美元),要么把两边都标出来,否则读者一定会误读。
+          cs: >
+            Dvojitá osa se přizpůsobí sama, ale když strany nesou různé jednotky — procenta proti dolarům — popište obě osy, jinak si to čtenář špatně přečte.
+          de: >
+            Die Doppelachse passt sich von allein an, aber wenn die Seiten verschiedene Einheiten tragen — Prozent gegen Dollar — beschriften Sie beide Achsen, sonst liest der Betrachter falsch.
+          es: >
+            El eje doble se adapta solo, pero si los lados llevan unidades distintas — un porcentaje frente a dólares — etiquete ambos ejes o el lector lo malinterpretará.
+          fr: >
+            Le double axe s'adapte tout seul, mais si les deux côtés portent des unités différentes — un pourcentage face à des dollars — étiquetez les deux axes, sinon le lecteur se trompe.
+          id: >
+            Sumbu ganda menyesuaikan sendiri, tetapi jika kedua sisi membawa satuan berbeda — persentase lawan dolar — beri label kedua sumbu, kalau tidak pembaca akan salah baca.
+          it: >
+            Il doppio asse si adatta da solo, ma se i due lati portano unità diverse — una percentuale contro i dollari — etichetti entrambi gli assi, altrimenti chi legge fraintende.
+          ja: >
+            二軸は自動で合います。ただし両側の単位が違うとき(パーセント対ドル)は、両方の軸に名前を付けないと読み手が読み違えます。
+          ko: >
+            쌍축은 알아서 맞춰집니다. 다만 양쪽 단위가 다를 때(퍼센트 대 달러) 두 축을 모두 적지 않으면 읽는 사람이 잘못 읽습니다.
+          pl: >
+            Podwójna oś dopasowuje się sama, ale gdy strony niosą różne jednostki — procent wobec dolarów — podpisz obie osie, inaczej czytelnik odczyta źle.
+          pt-br: >
+            O eixo duplo se ajusta sozinho, mas se os lados tiverem unidades diferentes — porcentagem contra dólar — rotule os dois eixos, senão quem lê entende errado.
+          pt-pt: >
+            O eixo duplo ajusta-se sozinho, mas se os lados tiverem unidades diferentes — uma percentagem face a dólares — etiquete ambos os eixos, caso contrário o leitor interpreta mal.
+          ro: >
+            Axa dublă se adaptează singură, dar dacă cele două laturi poartă unități diferite — un procent față de dolari — etichetați ambele axe, altfel cititorul citește greșit.
+          ru: >
+            Двойная ось подстраивается сама, но если по сторонам разные единицы — проценты против долларов — подпишите обе оси, иначе читатель прочтёт неверно.
+          th: >
+            แกนคู่ปรับเองได้ แต่ถ้าสองฝั่งคนละหน่วย — เปอร์เซ็นต์กับดอลลาร์ — ต้องติดป้ายทั้งสองแกน ไม่งั้นคนอ่านจะอ่านผิด
+          tr: >
+            Çift eksen kendiliğinden uyar, ama iki yan farklı birim taşıyorsa — yüzdeye karşı dolar — her iki ekseni de etiketleyin, yoksa okur yanlış okur.
+          uk: >
+            Подвійна вісь підлаштовується сама, але якщо з боків різні одиниці — відсотки проти доларів — підпишіть обидві осі, інакше читач прочитає хибно.
+          vi: >
+            Trục kép tự khớp, nhưng nếu hai bên khác đơn vị — phần trăm đối với đô la — hãy ghi nhãn cả hai trục, không thì người đọc sẽ hiểu sai.
         confidence: 9
         reference:
           - docs/2-data-charts/09-combo/en.md

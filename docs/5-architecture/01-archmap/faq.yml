@@ -4,16 +4,100 @@ data:
   - name:
       en: Architecture diagram
       cn: 架构图
+      cs: "Diagram architektury"
+      de: "Architekturdiagramm"
+      es: "Diagrama de arquitectura"
+      fr: "Diagramme d'architecture"
+      id: "Diagram arsitektur"
+      it: "Diagramma di architettura"
+      ja: "アーキテクチャ図"
+      ko: "아키텍처 다이어그램"
+      pl: "Diagram architektury"
+      pt-br: "Diagrama de arquitetura"
+      pt-pt: "Diagrama de arquitetura"
+      ro: "Diagramă de arhitectură"
+      ru: "Архитектурная диаграмма"
+      th: "แผนภาพสถาปัตยกรรม"
+      tr: "Mimari diyagram"
+      uk: "Архітектурна діаграма"
+      vi: "Sơ đồ kiến trúc"
     qa:
       - id: how-it-works
         question:
           en: "Do I have to draw the boxes and the lines myself?"
           cn: "方块和线要自己画吗?"
+          cs: "Musím krabice a čáry kreslit sám?"
+          de: "Muss ich die Kästen und die Linien selbst zeichnen?"
+          es: "¿Hay que dibujar las cajas y las líneas a mano?"
+          fr: "Faut-il dessiner soi-même les boîtes et les traits ?"
+          id: "Apakah kotak dan garis harus digambar sendiri?"
+          it: "Bisogna disegnare da soli le caselle e le linee?"
+          ja: "箱と線は自分で描かなければなりませんか?"
+          ko: "상자와 선을 직접 그려야 하나요?"
+          pl: "Czy skrzynki i linie trzeba rysować samemu?"
+          pt-br: "Preciso desenhar as caixas e as linhas na mão?"
+          pt-pt: "É preciso desenhar as caixas e as linhas à mão?"
+          ro: "Trebuie desenate cutiile și liniile de mână?"
+          ru: "Нужно ли рисовать ящики и линии самому?"
+          th: "ต้องวาดกล่องและเส้นเองหรือไม่?"
+          tr: "Kutuları ve çizgileri kendim mi çizmeliyim?"
+          uk: "Чи треба малювати скриньки і лінії самому?"
+          vi: "Có phải tự vẽ hộp và đường không?"
         answer:
           en: >
             No. You name the nodes and say which one points at which; the engine sizes the boxes, packs them onto the grid you gave and routes the lines around them.
           cn: >
             不用。你只写节点、写谁指向谁,引擎负责量盒子、放到你给的格子上,并把线绕开走。
+          cs: >
+            Ne. Uzly se pojmenují a řekne se, který ukazuje na který; stroj krabice změří, srovná je
+            na zadanou mřížku a čáry vede okolo.
+          de: >
+            Nein. Die Knoten werden benannt, und es wird gesagt, welcher auf welchen zeigt; die
+            Maschine misst die Kästen, packt sie auf das vorgegebene Gitter und führt die Linien um
+            sie herum.
+          es: >
+            No. Se nombran los nodos y se dice cuál apunta a cuál; el motor mide las cajas, las
+            acomoda en la cuadrícula indicada y traza las líneas alrededor.
+          fr: >
+            Non. On nomme les nœuds et l'on dit lequel pointe vers lequel ; le moteur mesure les
+            boîtes, les range sur la grille indiquée et trace les traits autour.
+          id: >
+            Tidak. Simpul diberi nama dan dinyatakan mana yang menunjuk ke mana; mesin mengukur
+            kotak, menata mereka pada kisi yang diberikan, dan merutekan garis di sekelilingnya.
+          it: >
+            No. Si nominano i nodi e si dice quale punta a quale; il motore misura le caselle, le
+            dispone sulla griglia indicata e traccia le linee intorno.
+          ja: >
+            いいえ。ノードに名前を付け、どれがどれを指すかを書くだけです。描画側が箱の大きさを測り、渡した格子に詰め、線を回り道させます。
+          ko: >
+            아닙니다. 노드에 이름을 붙이고 어느 것이 어느 것을 가리키는지 적으면 됩니다. 그리는 쪽이 상자를 재고, 넘긴 격자에 담고, 선을 돌아 가게 합니다.
+          pl: >
+            Nie. Węzłom nadaje się nazwy i mówi, który wskazuje który; maszyna mierzy skrzynki,
+            układa je na podanej siatce i prowadzi linie wokół.
+          pt-br: >
+            Não. Você nomeia os nós e diz qual aponta para qual; o motor mede as caixas, arruma as
+            caixas na grade que você passou e traça as linhas em volta.
+          pt-pt: >
+            Não. Nomeiam-se os nós e indica-se qual aponta para qual; o motor mede as caixas,
+            dispõe-nas na grelha indicada e encaminha as linhas em redor.
+          ro: >
+            Nu. Nodurile se numesc și se spune care arată spre care; motorul măsoară cutiile, le
+            așază pe grila indicată și trasează liniile în jur.
+          ru: >
+            Нет. Узлы называют и говорят, какой указывает на какой; движок измеряет ящики,
+            укладывает их на заданную сетку и проводит линии вокруг.
+          th: >
+            ไม่ต้อง ตั้งชื่อโหนด แล้วบอกว่าโหนดไหนชี้ไปโหนดไหน เครื่องวัดกล่อง จัดลงตารางที่ให้มา
+            และเดินเส้นอ้อม
+          tr: >
+            Hayır. Düğümlere ad verilir ve hangisinin hangisini gösterdiği söylenir; motor kutuları
+            ölçer, verdiğiniz ızgaraya dizer ve çizgileri çevrelerinden geçirir.
+          uk: >
+            Ні. Вузли називають і кажуть, який указує на який; рушій вимірює скриньки, кладе їх на
+            задану сітку і проводить лінії навколо.
+          vi: >
+            Không. Nút được đặt tên và nói rõ nút nào trỏ tới nút nào; bộ máy đo hộp, xếp chúng lên
+            lưới đã cho và đi đường vòng quanh.
         confidence: 9
         reference:
           - docs/5-architecture/01-archmap/en.md
@@ -21,16 +105,111 @@ data:
   - name:
       en: Node types
       cn: 节点类型
+      cs: "Typy uzlů"
+      de: "Knotentypen"
+      es: "Tipos de nodo"
+      fr: "Types de nœud"
+      id: "Tipe simpul"
+      it: "Tipi di nodo"
+      ja: "ノードの種類"
+      ko: "노드 종류"
+      pl: "Typy węzłów"
+      pt-br: "Tipos de nó"
+      pt-pt: "Tipos de nó"
+      ro: "Tipuri de nod"
+      ru: "Типы узлов"
+      th: "ชนิดของโหนด"
+      tr: "Düğüm türleri"
+      uk: "Типи вузлів"
+      vi: "Kiểu nút"
     qa:
       - id: types
         question:
           en: "What do the node types change?"
           cn: "节点类型影响什么?"
+          cs: "Co mění typy uzlů?"
+          de: "Was ändern die Knotentypen?"
+          es: "¿Qué cambian los tipos de nodo?"
+          fr: "Que changent les types de nœud ?"
+          id: "Apa yang diubah oleh tipe simpul?"
+          it: "Che cosa cambiano i tipi di nodo?"
+          ja: "ノードの種類は何を変えますか?"
+          ko: "노드 종류는 무엇을 바꾸나요?"
+          pl: "Co zmieniają typy węzłów?"
+          pt-br: "O que os tipos de nó mudam?"
+          pt-pt: "O que mudam os tipos de nó?"
+          ro: "Ce schimbă tipurile de nod?"
+          ru: "Что меняют типы узлов?"
+          th: "ชนิดของโหนดเปลี่ยนอะไร?"
+          tr: "Düğüm türleri neyi değiştirir?"
+          uk: "Що змінюють типи вузлів?"
+          vi: "Kiểu nút thay đổi điều gì?"
         answer:
           en: >
             The colour and the icon — `fe` front end, `be` back end, `db` database, `cloud` managed service, `ext` external, `sec` security, `bus` message bus, `svc` generic service.
           cn: >
             颜色和图标 —— `fe` 前端、`be` 后端、`db` 数据库、`cloud` 云服务、`ext` 外部系统、`sec` 安全、`bus` 消息、`svc` 通用服务。
+          cs: >
+            Barvu a ikonu — `fe` rozhraní, `be` server, `db` databáze, `cloud` spravovaná služba,
+            `ext` cizí systém, `sec` zabezpečení, `bus` sběrnice zpráv, `svc` obecná služba.
+          de: >
+            Farbe und Symbol — `fe` Oberfläche, `be` Server, `db` Datenbank, `cloud` verwalteter
+            Dienst, `ext` fremdes System, `sec` Sicherheit, `bus` Nachrichtenbus, `svc` allgemeiner
+            Dienst.
+          es: >
+            El color y el icono — `fe` interfaz, `be` servidor, `db` base de datos, `cloud` servicio
+            gestionado, `ext` sistema externo, `sec` seguridad, `bus` bus de mensajes, `svc`
+            servicio genérico.
+          fr: >
+            La couleur et l'icône — `fe` interface, `be` serveur, `db` base de données, `cloud`
+            service géré, `ext` système externe, `sec` sécurité, `bus` bus de messages, `svc`
+            service générique.
+          id: >
+            Warna dan ikon — `fe` antarmuka, `be` peladen, `db` basis data, `cloud` layanan
+            terkelola, `ext` sistem luar, `sec` keamanan, `bus` bus pesan, `svc` layanan umum.
+          it: >
+            Il colore e l'icona — `fe` interfaccia, `be` server, `db` base di dati, `cloud` servizio
+            gestito, `ext` sistema esterno, `sec` sicurezza, `bus` bus di messaggi, `svc` servizio
+            generico.
+          ja: >
+            色とアイコンです。`fe` は画面側、`be` はサーバ側、`db` はデータベース、`cloud` は管理されたサービス、`ext` は外部のシステム、`sec`
+            はセキュリティ、`bus` はメッセージのバス、`svc` は汎用のサービスです。
+          ko: >
+            색과 아이콘입니다. `fe` 는 화면 쪽, `be` 는 서버 쪽, `db` 는 데이터베이스, `cloud` 는 관리되는 서비스, `ext` 는 바깥 시스템,
+            `sec` 는 보안, `bus` 는 메시지 버스, `svc` 는 범용 서비스입니다.
+          pl: >
+            Kolor i ikonę — `fe` interfejs, `be` serwer, `db` baza danych, `cloud` usługa
+            zarządzana, `ext` obcy system, `sec` bezpieczeństwo, `bus` magistrala komunikatów, `svc`
+            usługa ogólna.
+          pt-br: >
+            A cor e o ícone — `fe` interface, `be` servidor, `db` banco de dados, `cloud` serviço
+            gerenciado, `ext` sistema de fora, `sec` segurança, `bus` barramento de mensagens, `svc`
+            serviço genérico.
+          pt-pt: >
+            A cor e o ícone — `fe` interface, `be` servidor, `db` base de dados, `cloud` serviço
+            gerido, `ext` sistema externo, `sec` segurança, `bus` barramento de mensagens, `svc`
+            serviço genérico.
+          ro: >
+            Culoarea și pictograma — `fe` interfață, `be` server, `db` bază de date, `cloud`
+            serviciu gestionat, `ext` sistem din afară, `sec` securitate, `bus` magistrală de
+            mesaje, `svc` serviciu generic.
+          ru: >
+            Цвет и значок — `fe` интерфейс, `be` сервер, `db` база данных, `cloud` управляемая
+            служба, `ext` внешняя система, `sec` безопасность, `bus` шина сообщений, `svc` общая
+            служба.
+          th: >
+            สีและไอคอน — `fe` ส่วนหน้า, `be` ส่วนหลัง, `db` ฐานข้อมูล, `cloud` บริการที่มีคนดูแล,
+            `ext` ระบบภายนอก, `sec` ความปลอดภัย, `bus` บัสข้อความ, `svc` บริการทั่วไป
+          tr: >
+            Renk ve simge — `fe` arayüz, `be` sunucu, `db` veri tabanı, `cloud` yönetilen hizmet,
+            `ext` dış sistem, `sec` güvenlik, `bus` ileti yolu, `svc` genel hizmet.
+          uk: >
+            Колір і значок — `fe` інтерфейс, `be` сервер, `db` база даних, `cloud` керована служба,
+            `ext` зовнішня система, `sec` безпека, `bus` шина повідомлень, `svc` загальна служба.
+          vi: >
+            Màu và biểu tượng — `fe` giao diện, `be` máy chủ, `db` cơ sở dữ liệu, `cloud` dịch vụ
+            được quản lý, `ext` hệ thống bên ngoài, `sec` bảo mật, `bus` tuyến thông điệp, `svc`
+            dịch vụ chung.
         confidence: 9
         reference:
           - docs/5-architecture/01-archmap/en.md
@@ -38,16 +217,103 @@ data:
   - name:
       en: Boundaries
       cn: 边界
+      cs: "Hranice"
+      de: "Grenzen"
+      es: "Fronteras"
+      fr: "Frontières"
+      id: "Batas"
+      it: "Confini"
+      ja: "境界"
+      ko: "경계"
+      pl: "Granice"
+      pt-br: "Fronteiras"
+      pt-pt: "Fronteiras"
+      ro: "Granițe"
+      ru: "Границы"
+      th: "ขอบเขต"
+      tr: "Sınırlar"
+      uk: "Межі"
+      vi: "Biên"
     qa:
       - id: boundary
         question:
           en: "How do I group boxes together?"
           cn: "怎么把方块框成一组?"
+          cs: "Jak dám krabice do jedné skupiny?"
+          de: "Wie fasse ich Kästen zu einer Gruppe zusammen?"
+          es: "¿Cómo se agrupan las cajas?"
+          fr: "Comment regrouper des boîtes ?"
+          id: "Bagaimana cara mengelompokkan kotak?"
+          it: "Come si raggruppano le caselle?"
+          ja: "箱をどうやって一つの組にしますか?"
+          ko: "상자를 어떻게 한 묶음으로 만드나요?"
+          pl: "Jak zgrupować skrzynki?"
+          pt-br: "Como agrupo as caixas?"
+          pt-pt: "Como se agrupam as caixas?"
+          ro: "Cum se grupează cutiile?"
+          ru: "Как собрать ящики в одну группу?"
+          th: "จะรวมกล่องเป็นกลุ่มได้อย่างไร?"
+          tr: "Kutuları nasıl bir araya toplarım?"
+          uk: "Як зібрати скриньки в одну групу?"
+          vi: "Làm sao gom các hộp thành một nhóm?"
         answer:
           en: >
             With `b=label;id id …` — every id after the semicolon is boxed together under that label. The ids must exist already; a boundary never creates nodes.
           cn: >
             用 `b=名称;id id …` —— 分号后面的 id 会被框在一起、归到这个名字下。id 必须先存在,边界不会替你建节点。
+          cs: >
+            Pomocí `b=label;id id …` — každé id za středníkem se orámuje společně pod tímto jménem.
+            Id už musejí existovat; hranice uzly nezakládá.
+          de: >
+            Mit `b=label;id id …` — jede Id nach dem Semikolon wird unter diesem Namen gemeinsam
+            eingerahmt. Die Ids müssen schon existieren; eine Grenze legt keine Knoten an.
+          es: >
+            Con `b=label;id id …` — cada id después del punto y coma queda encerrado junto bajo ese
+            nombre. Los ids tienen que existir ya; una frontera no crea nodos.
+          fr: >
+            Avec `b=label;id id …` — chaque identifiant après le point-virgule est encadré ensemble
+            sous ce nom. Les identifiants doivent déjà exister ; une frontière ne crée pas de nœuds.
+          id: >
+            Dengan `b=label;id id …` — tiap id setelah titik koma dilingkup bersama di bawah nama
+            itu. Id harus sudah ada; batas tidak membuat simpul.
+          it: >
+            Con `b=label;id id …` — ogni id dopo il punto e virgola viene incorniciato insieme sotto
+            quel nome. Gli id devono già esistere; un confine non crea nodi.
+          ja: >
+            `b=label;id id …` を使います。セミコロンの後の id は、その名前の下にまとめて枠取られます。id
+            は先に存在していなければなりません。境界はノードを作りません。
+          ko: >
+            `b=label;id id …` 를 씁니다. 쌍반점 뒤의 id 는 그 이름 아래로 함께 테두리에 들어갑니다. id 는 먼저 있어야 합니다. 경계는 노드를
+            만들지 않습니다.
+          pl: >
+            Przez `b=label;id id …` — każdy identyfikator po średniku jest obramowany razem pod tą
+            nazwą. Identyfikatory muszą już istnieć; granica nie tworzy węzłów.
+          pt-br: >
+            Com `b=label;id id …` — cada id depois do ponto e vírgula fica enquadrado junto sob esse
+            nome. Os ids já têm de existir; uma fronteira não cria nós.
+          pt-pt: >
+            Com `b=label;id id …` — cada identificador a seguir ao ponto e vírgula fica enquadrado
+            em conjunto sob esse nome. Os identificadores têm de existir já; uma fronteira não cria
+            nós.
+          ro: >
+            Cu `b=label;id id …` — fiecare identificator de după punct și virgulă este încadrat
+            împreună sub acel nume. Identificatorii trebuie să existe deja; o graniță nu creează
+            noduri.
+          ru: >
+            Через `b=label;id id …` — каждый идентификатор после точки с запятой обводится вместе
+            под этим именем. Идентификаторы уже должны существовать; граница узлы не создаёт.
+          th: >
+            ใช้ `b=label;id id …` id หลังอัฒภาคจะถูกใส่กรอบร่วมกันภายใต้ชื่อนั้น id ต้องมีอยู่ก่อน
+            ขอบเขตไม่สร้างโหนด
+          tr: >
+            `b=label;id id …` ile — noktalı virgülden sonraki her kimlik bu adın altında birlikte
+            çerçevelenir. Kimlikler önceden var olmalıdır; bir sınır düğüm oluşturmaz.
+          uk: >
+            Через `b=label;id id …` — кожен ідентифікатор після крапки з комою обводиться разом під
+            цим ім’ям. Ідентифікатори вже мають існувати; межа вузлів не створює.
+          vi: >
+            Bằng `b=label;id id …` — mỗi id sau dấu chấm phẩy bị đóng khung chung dưới tên ấy. Id
+            phải có sẵn; biên không tạo nút.
         confidence: 9
         reference:
           - docs/5-architecture/01-archmap/en.md

@@ -4,11 +4,45 @@ data:
   - name:
       en: Four-arrow compass
       cn: 四向箭头
+      cs: 'Čtyřsměrný kompas'
+      de: 'Vierpfeil-Kompass'
+      es: 'Brújula de cuatro flechas'
+      fr: 'Boussole à quatre flèches'
+      id: 'Kompas empat panah'
+      it: 'Bussola a quattro frecce'
+      ja: '四方矢印'
+      ko: '사방 화살표'
+      pl: 'Kompas czterech strzałek'
+      pt-br: 'Bússola de quatro setas'
+      pt-pt: 'Bússola de quatro setas'
+      ro: 'Busolă cu patru săgeți'
+      ru: 'Компас из четырёх стрелок'
+      th: 'เข็มทิศสี่ลูกศร'
+      tr: 'Dört oklu pusula'
+      uk: 'Компас із чотирьох стрілок'
+      vi: 'La bàn bốn mũi tên'
     qa:
       - id: vs-quadrant
         question:
           en: "How is this different from the quadrant chart?"
           cn: "和四象限图有什么不同?"
+          cs: "Čím se to liší od kvadrantového grafu?"
+          de: "Worin unterscheidet sich das vom Quadrantendiagramm?"
+          es: "¿En qué se diferencia del gráfico de cuadrantes?"
+          fr: "En quoi est-ce différent du graphique en quadrants ?"
+          id: "Apa bedanya dengan grafik kuadran?"
+          it: "In che cosa è diverso dal grafico a quadranti?"
+          ja: "四象限図とどう違いますか？"
+          ko: "사분면 차트와 어떻게 다른가요?"
+          pl: "Czym to się różni od wykresu ćwiartkowego?"
+          pt-br: "No que isso difere do gráfico de quadrantes?"
+          pt-pt: "Em que difere isto do diagrama de quadrantes?"
+          ro: "Prin ce diferă de diagrama pe cadrane?"
+          ru: "Чем это отличается от квадрантной диаграммы?"
+          th: "ต่างจากแผนภูมิสี่จตุภาคอย่างไร?"
+          tr: "Çeyrek grafikten farkı nedir?"
+          uk: "Чим це відрізняється від квадрантної діаграми?"
+          vi: "Khác biểu đồ tứ phân ở chỗ nào?"
         answer:
           en: >
             The quadrant cuts a plane into four regions along two axes; the compass sends four
@@ -17,6 +51,38 @@ data:
           cn: >
             四象限用两条轴把平面切成四块;四向箭头是四条箭头从中心射出,一个方向一支。
             要往区域里放东西就用四象限,四个答案从一个中心往外就用四向箭头。
+          cs: >
+            Kvadrant řeže rovinu na čtyři oblasti podél dvou os; kompas vysílá ze středu čtyři šipky, jednu na směr. Kvadrant zvolte, když věci řadíte do oblastí, kompas, když čtyři odpovědi vybíhají z jednoho středu.
+          de: >
+            Der Quadrant schneidet eine Fläche entlang zweier Achsen in vier Regionen; der Kompass schickt vier Pfeile aus einer Mitte, eine je Richtung. Nimm den Quadranten, wenn du Dinge in Regionen legst, den Kompass, wenn die vier Antworten aus einer Mitte strahlen.
+          es: >
+            El cuadrante corta un plano en cuatro regiones a lo largo de dos ejes; la brújula manda cuatro flechas desde un centro, una por dirección. Elige el cuadrante cuando colocas cosas en regiones, la brújula cuando las cuatro respuestas irradian desde un centro.
+          fr: >
+            Le quadrant découpe un plan en quatre régions le long de deux axes ; la boussole envoie quatre flèches depuis un centre, une par direction. Prenez le quadrant pour placer des choses dans des régions, la boussole quand les quatre réponses rayonnent depuis un milieu.
+          id: >
+            Kuadran memotong bidang menjadi empat wilayah sepanjang dua sumbu; kompas mengirim empat panah dari satu pusat, satu per arah. Pilih kuadran saat Anda menaruh hal ke dalam wilayah, kompas saat empat jawaban memancar dari satu tengah.
+          it: >
+            Il quadrante taglia un piano in quattro regioni lungo due assi; la bussola manda quattro frecce da un centro, una per direzione. Scegliete il quadrante quando collocate le cose in regioni, la bussola quando le quattro risposte si irradiano da un centro.
+          ja: "四象限は二本の軸で平面を四つの領域に切ります。四方矢印は中心から四本、方向ごとに一本の矢印を出します。ものを領域に置くなら四象限、四つの答えが一つの中心から放射するなら四方矢印を選んでください。"
+          ko: "사분면은 두 축을 따라 평면을 네 영역으로 자릅니다. 사방 화살표는 중심에서 방향마다 하나씩, 화살표 네 개를 보냅니다. 사물을 영역에 놓을 때는 사분면, 네 가지 답이 한 가운데에서 뻗어 나갈 때는 사방 화살표를 고르세요."
+          pl: >
+            Ćwiartka tnie płaszczyznę na cztery obszary wzdłuż dwóch osi; kompas wysyła cztery strzałki ze środka, po jednej na kierunek. Wybierzcie ćwiartkę, gdy układacie rzeczy w obszarach, kompas, gdy cztery odpowiedzi promieniują z jednego środka.
+          pt-br: >
+            O quadrante corta um plano em quatro regiões ao longo de dois eixos; a bússola manda quatro setas a partir de um centro, uma por direção. Escolha o quadrante quando você coloca coisas em regiões, a bússola quando as quatro respostas irradiam de um meio.
+          pt-pt: >
+            O quadrante corta um plano em quatro regiões ao longo de dois eixos; a bússola envia quatro setas a partir de um centro, uma por direção. Escolha-se o quadrante para colocar coisas em regiões, a bússola quando as quatro respostas irradiam de um centro.
+          ro: >
+            Cadranul taie un plan în patru regiuni de-a lungul a două axe; busola trimite patru săgeți dintr-un centru, câte una pe direcție. Alegeți cadranul când plasați lucruri în regiuni, busola când cele patru răspunsuri radiază dintr-un mijloc.
+          ru: >
+            Квадрант режет плоскость на четыре области вдоль двух осей; компас выпускает четыре стрелки из центра, по одной на направление. Берите квадрант, когда раскладываете вещи по областям, компас — когда четыре ответа расходятся из одной середины.
+          th: >
+            สี่จตุภาคตัดระนาบเป็นสี่เขตตามสองแกน ส่วนเข็มทิศยิงลูกศรสี่ดอกออกจากจุดกลาง ทิศละดอก เลือกสี่จตุภาคเมื่อวางสิ่งของลงในเขต เลือกเข็มทิศเมื่อคำตอบสี่ข้อแผ่ออกจากตรงกลางจุดเดียว
+          tr: >
+            Çeyrek, iki eksen boyunca düzlemi dört bölgeye keser; pusula bir merkezden dört ok çıkarır, yöne bir ok. Nesneleri bölgelere koyuyorsanız çeyreği, dört yanıt bir ortadan yayılıyorsa pusulayı seçin.
+          uk: >
+            Квадрант ріже площину на чотири області вздовж двох осей; компас випускає чотири стрілки з центра, по одній на напрям. Беріть квадрант, коли розкладаєте речі по областях, компас — коли чотири відповіді розходяться з однієї середини.
+          vi: >
+            Tứ phân cắt một mặt phẳng thành bốn vùng dọc hai trục; la bàn bắn bốn mũi tên từ một tâm, mỗi hướng một mũi. Chọn tứ phân khi đặt mọi thứ vào các vùng, chọn la bàn khi bốn câu trả lời tỏa ra từ một điểm giữa.
         confidence: 9
         reference:
           - docs/4-strategy/02-compass/en.md
@@ -25,12 +91,63 @@ data:
         question:
           en: "How do I add a second line to a direction?"
           cn: "一个方向怎么写两行?"
+          cs: "Jak ke směru přidám druhý řádek?"
+          de: "Wie setze ich eine zweite Zeile an eine Richtung?"
+          es: "¿Cómo añado una segunda línea a una dirección?"
+          fr: "Comment ajouter une seconde ligne à une direction ?"
+          id: "Bagaimana cara menambah baris kedua pada satu arah?"
+          it: "Come aggiungo una seconda riga a una direzione?"
+          ja: "一つの方向に二行目を足すには？"
+          ko: "한 방향에 두 번째 줄을 어떻게 넣나요?"
+          pl: "Jak dodać drugi wiersz do kierunku?"
+          pt-br: "Como acrescento uma segunda linha a uma direção?"
+          pt-pt: "Como se acrescenta uma segunda linha a uma direção?"
+          ro: "Cum adaug un al doilea rând unei direcții?"
+          ru: "Как добавить вторую строку к направлению?"
+          th: "จะใส่บรรทัดที่สองให้ทิศหนึ่งได้อย่างไร?"
+          tr: "Bir yöne ikinci satır nasıl eklenir?"
+          uk: "Як додати другий рядок до напряму?"
+          vi: "Làm sao thêm dòng thứ hai cho một hướng?"
         answer:
           en: >
             Write label:note — for example up=Self:from within. The colon separates the two,
             so a label cannot contain a colon.
           cn: >
             写 标签:说明,比如 up=自己:自内而外。冒号用来分隔,所以标签里不能有冒号。
+          cs: >
+            Napište label:note — například up=Self:from within. Dvojtečka obojí odděluje, takže popisek dvojtečku obsahovat nemůže.
+          de: >
+            Schreibe label:note — zum Beispiel up=Self:from within. Der Doppelpunkt trennt beides, eine Beschriftung kann also keinen Doppelpunkt enthalten.
+          es: >
+            Escribe label:note — por ejemplo up=Self:from within. Los dos puntos separan las dos partes, así que una etiqueta no puede contener dos puntos.
+          fr: >
+            Écrivez label:note — par exemple up=Self:from within. Les deux-points séparent les deux, un libellé ne peut donc pas contenir de deux-points.
+          id: >
+            Tulis label:note — misalnya up=Self:from within. Titik dua memisahkan keduanya, jadi label tidak boleh berisi titik dua.
+          it: >
+            Scrivete label:note — per esempio up=Self:from within. I due punti separano le due parti, quindi un'etichetta non può contenere i due punti.
+          ja: >
+            label:note と書きます。たとえば up=Self:from within です。コロンが二つを分けるので、ラベルにコロンは含められません。
+          ko: >
+            label:note 라고 씁니다. 예를 들면 up=Self:from within 입니다. 콜론이 둘을 나누므로 라벨에는 콜론을 넣을 수 없습니다.
+          pl: >
+            Napiszcie label:note — na przykład up=Self:from within. Dwukropek rozdziela obie części, więc etykieta nie może zawierać dwukropka.
+          pt-br: >
+            Escreva label:note — por exemplo up=Self:from within. Os dois-pontos separam os dois, então um rótulo não pode conter dois-pontos.
+          pt-pt: >
+            Escreva-se label:note — por exemplo up=Self:from within. Os dois pontos separam as duas partes, pelo que uma etiqueta não pode conter dois pontos.
+          ro: >
+            Scrieți label:note — de exemplu up=Self:from within. Două puncte separă cele două părți, deci o etichetă nu poate conține două puncte.
+          ru: >
+            Напишите label:note — например up=Self:from within. Двоеточие разделяет две части, поэтому подпись не может содержать двоеточие.
+          th: >
+            เขียน label:note เช่น up=Self:from within ทวิภาคแยกสองส่วน ดังนั้นป้ายจึงมีทวิภาคไม่ได้
+          tr: >
+            label:note yazın — örneğin up=Self:from within. İki nokta ikisini ayırır, bu yüzden bir etiket iki nokta içeremez.
+          uk: >
+            Напишіть label:note — наприклад up=Self:from within. Двокрапка розділяє дві частини, тож підпис не може містити двокрапку.
+          vi: >
+            Viết label:note — ví dụ up=Self:from within. Dấu hai chấm tách hai phần, nên nhãn không được chứa dấu hai chấm.
         confidence: 9
         reference:
           - docs/4-strategy/02-compass/en.md
@@ -39,12 +156,46 @@ data:
         question:
           en: "Can I leave a direction out?"
           cn: "某个方向可以不写吗?"
+          cs: "Můžu nějaký směr vynechat?"
+          de: "Kann ich eine Richtung weglassen?"
+          es: "¿Puedo omitir una dirección?"
+          fr: "Puis-je omettre une direction ?"
+          id: "Bolehkah satu arah dibiarkan kosong?"
+          it: "Posso omettere una direzione?"
+          ja: "ある方向を書かずに済ませられますか？"
+          ko: "어떤 방향을 빼도 되나요?"
+          pl: "Czy mogę pominąć jakiś kierunek?"
+          pt-br: "Posso deixar uma direção de fora?"
+          pt-pt: "Pode omitir-se uma direção?"
+          ro: "Pot lăsa o direcție deoparte?"
+          ru: "Можно не указывать какое-то направление?"
+          th: "จะละทิศหนึ่งได้ไหม?"
+          tr: "Bir yön boş bırakılabilir mi?"
+          uk: "Чи можна пропустити якийсь напрям?"
+          vi: "Có thể bỏ một hướng không?"
         answer:
           en: >
             Yes — a direction with no label is simply not drawn. But at least one direction
             is required, otherwise it is a 400.
           cn: >
             可以 —— 没有标签的方向就不画那支箭头。但至少要有一个方向,一个都没有是 400。
+          cs: "Ano — směr bez popisku se prostě nekreslí. Alespoň jeden směr ale být musí, jinak je to 400."
+          de: "Ja — eine Richtung ohne Beschriftung wird einfach nicht gezeichnet. Mindestens eine Richtung muss es aber geben, sonst ist es ein 400."
+          es: "Sí — una dirección sin etiqueta simplemente no se dibuja. Pero hace falta al menos una dirección; si no hay ninguna, es un 400."
+          fr: "Oui — une direction sans libellé n'est tout simplement pas dessinée. Il en faut au moins une, sinon c'est un 400."
+          id: "Boleh — arah tanpa label tidak digambar. Tetapi paling sedikit satu arah wajib ada, kalau tidak hasilnya 400."
+          it: "Sì — una direzione senza etichetta non viene disegnata. Serve però almeno una direzione, altrimenti è un 400."
+          ja: "はい。ラベルのない方向は、その矢印を描きません。ただし方向は少なくとも一つ必要で、一つもないと 400 です。"
+          ko: "돼요. 라벨이 없는 방향은 그 화살표를 그리지 않아요. 다만 방향은 적어도 하나 있어야 하고, 하나도 없으면 400이에요."
+          pl: "Tak — kierunek bez etykiety po prostu nie jest rysowany. Co najmniej jeden kierunek jest jednak wymagany, inaczej jest to 400."
+          pt-br: "Sim — uma direção sem rótulo simplesmente não é desenhada. Mas pelo menos uma direção é obrigatória, senão é um 400."
+          pt-pt: "Sim — uma direção sem etiqueta não é desenhada. É porém obrigatória pelo menos uma direção; caso contrário, obtém-se um 400."
+          ro: "Da — o direcție fără etichetă pur și simplu nu se desenează. Este însă necesară cel puțin o direcție, altfel este un 400."
+          ru: "Да — направление без подписи просто не рисуется. Но хотя бы одно направление обязательно, иначе это 400."
+          th: "ได้ ทิศที่ไม่มีป้ายจะไม่ถูกวาด แต่ต้องมีอย่างน้อยหนึ่งทิศ ไม่งั้นได้ 400"
+          tr: "Evet — etiketi olmayan yön hiç çizilmez. Ama en az bir yön gerekir, yoksa sonuç 400 olur."
+          uk: "Так — напрям без підпису просто не малюється. Але хоча б один напрям обов'язковий, інакше це 400."
+          vi: "Có — hướng không có nhãn thì không được vẽ. Nhưng phải có ít nhất một hướng, không thì đó là 400."
         confidence: 9
         reference:
           - docs/4-strategy/02-compass/en.md

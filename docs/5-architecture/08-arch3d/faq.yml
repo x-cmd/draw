@@ -4,11 +4,45 @@ data:
   - name:
       en: 3D architecture
       cn: 三维架构图
+      cs: 'Trojrozměrná architektura'
+      de: '3D-Architektur'
+      es: 'Arquitectura 3D'
+      fr: 'Architecture 3D'
+      id: 'Arsitektur 3D'
+      it: 'Architettura 3D'
+      ja: '三次元アーキテクチャ'
+      ko: '3차원 아키텍처'
+      pl: 'Architektura 3D'
+      pt-br: 'Arquitetura 3D'
+      pt-pt: 'Arquitetura tridimensional'
+      ro: 'Arhitectură 3D'
+      ru: 'Трёхмерная архитектура'
+      th: 'สถาปัตยกรรม 3 มิติ'
+      tr: '3B mimari'
+      uk: 'Тривимірна архітектура'
+      vi: 'Kiến trúc 3D'
     qa:
       - id: height-axis
         question:
           en: "What does the height axis mean in a 3D architecture diagram?"
           cn: "三维架构图的高度轴表示什么?"
+          cs: "Co znamená výšková osa v trojrozměrném diagramu architektury?"
+          de: "Was bedeutet die Höhenachse in einem 3D-Architekturdiagramm?"
+          es: "¿Qué significa el eje de altura en un diagrama de arquitectura 3D?"
+          fr: "Que signifie l'axe de hauteur dans un diagramme d'architecture 3D ?"
+          id: "Apa arti sumbu tinggi pada diagram arsitektur 3D?"
+          it: "Che cosa significa l'asse dell'altezza in un diagramma di architettura 3D?"
+          ja: "三次元アーキテクチャ図の高さ軸は何を意味しますか？"
+          ko: "3차원 아키텍처 다이어그램에서 높이 축은 무엇을 뜻하나요?"
+          pl: "Co oznacza oś wysokości na diagramie architektury 3D?"
+          pt-br: "O que significa o eixo de altura num diagrama de arquitetura 3D?"
+          pt-pt: "Que significa o eixo da altura num diagrama de arquitectura tridimensional?"
+          ro: "Ce înseamnă axa înălțimii într-o diagramă de arhitectură 3D?"
+          ru: "Что означает ось высоты на трёхмерной диаграмме архитектуры?"
+          th: "แกนความสูงในแผนภาพสถาปัตยกรรม 3 มิติหมายถึงอะไร?"
+          tr: "3B mimari diyagramında yükseklik ekseni ne anlama gelir?"
+          uk: "Що означає вісь висоти на тривимірній діаграмі архітектури?"
+          vi: "Trục cao trong sơ đồ kiến trúc 3D có nghĩa là gì?"
         answer:
           en: >
             It is flow depth. Each connected component is cycle-broken and layered
@@ -20,6 +54,39 @@ data:
             是流的深度。引擎对每个连通分量去环、沿最长路径分层:只有出边的是源(SOURCE),
             在最上层;只有入边的是汇(SINK),在最下层;其余待在中层(MID)。
             上游实实在在地坐在下游的上方。
+          cs: >
+            Je to hloubka toku. Každá souvislá komponenta se zbaví cyklů a vrství se podél nejdelší cesty: uzly jen s výstupními hranami (zdroje) jdou do horní vrstvy (SOURCE), uzly jen se vstupními hranami (ústí) jdou do dolní vrstvy (SINK) a všechno ostatní zůstává uprostřed (MID). Zdroje doslova sedí nad svým dolním tokem.
+          de: >
+            Sie ist die Flusstiefe. Jede Zusammenhangskomponente wird von Zyklen befreit und entlang des längsten Pfads geschichtet: Knoten mit nur ausgehenden Kanten (Quellen) kommen in die obere Schicht (SOURCE), Knoten mit nur eingehenden Kanten (Senken) in die untere Schicht (SINK), alles andere bleibt in der Mitte (MID). Quellen sitzen buchstäblich über ihrem stromabwärtigen Teil.
+          es: >
+            Es la profundidad del flujo. Cada componente conexa se libera de ciclos y se capa a lo largo de su camino más largo: los nodos con solo aristas de salida (fuentes) van a la capa de arriba (SOURCE), los nodos con solo aristas de entrada (sumideros) van a la de abajo (SINK) y todo lo demás se queda en el medio (MID). Las fuentes se sientan literalmente encima de lo que tienen aguas abajo.
+          fr: >
+            C'est la profondeur du flux. Chaque composante connexe est débarrassée de ses cycles et étagee le long de son plus long chemin : les nœuds qui n'ont que des arêtes sortantes (sources) vont à l'étage du haut (SOURCE), ceux qui n'ont que des arêtes entrantes (puits) vont à l'étage du bas (SINK), et tout le reste reste au milieu (MID). Les sources sont littéralement assises au-dessus de leur aval.
+          id: >
+            Itu kedalaman aliran. Setiap komponen terhubung dibebaskan dari siklus dan dilapisi sepanjang jalur terpanjangnya: simpul yang hanya punya sisi keluar (sumber) naik ke lapisan atas (SOURCE), simpul yang hanya punya sisi masuk (muara) turun ke lapisan bawah (SINK), dan yang lain tetap di tengah (MID). Sumber benar-benar duduk di atas bagian hilirnya.
+          it: >
+            È la profondità del flusso. Ogni componente connessa viene liberata dai cicli e livellata lungo il cammino più lungo: i nodi con soli archi in uscita (sorgenti) vanno al livello alto (SOURCE), i nodi con soli archi in entrata (pozzi) vanno al livello basso (SINK) e tutto il resto resta in mezzo (MID). Le sorgenti stanno letteralmente sopra il loro a valle.
+          ja: "流れの深さです。各連結成分は環を切られ、最長経路に沿って層になります。出る辺だけを持つノード（源）は最上段（SOURCE）、入る辺だけを持つノード（汇）は最下段（SINK）、それ以外は中段（MID）です。源は文字どおり下流の上に座ります。"
+          ko: >
+            흐름의 깊이예요. 각 연결 성분은 순환이 끊기고 가장 긴 경로를 따라 층이 됩니다. 나가는 변만 있는 노드(원천)는 맨 위 층(SOURCE), 들어오는 변만 있는 노드(싱크)는 맨 아래 층(SINK), 나머지는 가운데(MID)에 남아요. 원천은 말 그대로 하류 위에 앉습니다.
+          pl: >
+            To głębokość przepływu. Każda spójna składowa jest oczyszczana z cykli i warstwowana wzdłuż najdłuższej ścieżki: węzły z samymi krawędziami wychodzącymi (źródła) idą na górną warstwę (SOURCE), węzły z samymi krawędziami wchodzącymi (ujścia) na dolną (SINK), a reszta zostaje w środku (MID). Źródła siedzą dosłownie nad swoim dołem strumienia.
+          pt-br: >
+            É a profundidade do fluxo. Cada componente conexo perde os ciclos e é empilhado ao longo do caminho mais longo: nós só com arestas de saída (fontes) vão para a camada de cima (SOURCE), nós só com arestas de entrada (sumidouros) vão para a de baixo (SINK) e o resto fica no meio (MID). As fontes ficam literalmente acima do que está a jusante.
+          pt-pt: >
+            É a profundidade do fluxo. Cada componente conexa é liberta dos ciclos e empilhada ao longo do caminho mais longo: os nós só com arestas de saída (origens) vão para a camada de cima (SOURCE), os nós só com arestas de entrada (destinos) vão para a de baixo (SINK) e o resto fica no meio (MID). As origens ficam literalmente por cima do que está a jusante.
+          ro: >
+            Este adâncimea fluxului. Fiecare componentă conexă este eliberată de cicluri și stratificată de-a lungul celui mai lung drum: nodurile doar cu muchii de ieșire (surse) merg pe stratul de sus (SOURCE), nodurile doar cu muchii de intrare (scurgeri) merg pe cel de jos (SINK), iar restul rămâne la mijloc (MID). Sursele stau literalmente deasupra a ceea ce este în aval.
+          ru: >
+            Это глубина потока. Каждая компонента связности освобождается от циклов и складывается вдоль самого длинного пути: узлы только с исходящими рёбрами (источники) идут на верхний слой (SOURCE), узлы только с входящими рёбрами (стоки) — на нижний (SINK), а всё остальное остаётся посередине (MID). Источники буквально сидят над тем, что ниже по потоку.
+          th: >
+            มันคือความลึกของกระแส แต่ละส่วนที่เชื่อมถึงกันถูกตัดวงวน แล้วแบ่งชั้นตามเส้นทางที่ยาวที่สุด: โหนดที่มีแต่เส้นออก (ต้นทาง) ไปชั้นบน (SOURCE) โหนดที่มีแต่เส้นเข้า (สุดทาง) ไปชั้นล่าง (SINK) ที่เหลืออยู่ตรงกลาง (MID) ต้นทางนั่งอยู่เหนือปลายน้ำจริง ๆ
+          tr: >
+            Akış derinliğidir. Her bağlı bileşenin döngüleri kesilir ve en uzun yol boyunca katmanlanır: yalnız çıkan kenarı olan düğümler (kaynaklar) üst kata gider (SOURCE), yalnız giren kenarı olan düğümler (kuyular) alt kata gider (SINK), geri kalan ortada kalır (MID). Kaynaklar, aşağı akışlarının tam üstünde oturur.
+          uk: >
+            Це глибина потоку. Кожну компоненту зв’язності звільняють від циклів і шарують уздовж найдовшого шляху: вузли лише з вихідними ребрами (джерела) ідуть на верхній шар (SOURCE), вузли лише з вхідними ребрами (стоки) — на нижній (SINK), а решта лишається посередині (MID). Джерела буквально сидять над тим, що нижче за потоком.
+          vi: >
+            Đó là độ sâu của luồng. Mỗi thành phần liên thông được phá vòng và xếp tầng dọc theo đường dài nhất: nút chỉ có cạnh đi ra (nguồn) lên tầng trên (SOURCE), nút chỉ có cạnh đi vào (đích) xuống tầng dưới (SINK), phần còn lại ở giữa (MID). Nguồn ngồi đúng phía trên phần hạ nguồn của nó.
         confidence: 9
         reference:
           - docs/5-architecture/08-arch3d/en.md
@@ -28,6 +95,23 @@ data:
         question:
           en: "Why is my r0c1 position ignored on /draw/arch3d?"
           cn: "为什么 /draw/arch3d 不理我写的 r0c1 格子坐标?"
+          cs: "Proč se na /draw/arch3d ignoruje moje pozice r0c1?"
+          de: "Warum wird meine Position r0c1 auf /draw/arch3d ignoriert?"
+          es: "¿Por qué se ignora mi posición r0c1 en /draw/arch3d?"
+          fr: "Pourquoi ma position r0c1 est-elle ignorée sur /draw/arch3d ?"
+          id: "Mengapa posisi r0c1 saya diabaikan di /draw/arch3d?"
+          it: "Perché la mia posizione r0c1 viene ignorata su /draw/arch3d?"
+          ja: "なぜ /draw/arch3d では r0c1 の位置が無視されるのですか？"
+          ko: "왜 /draw/arch3d 에서는 r0c1 위치가 무시되나요?"
+          pl: "Dlaczego moja pozycja r0c1 jest ignorowana na /draw/arch3d?"
+          pt-br: "Por que a posição r0c1 é ignorada em /draw/arch3d?"
+          pt-pt: "Porque é que a posição r0c1 é ignorada em /draw/arch3d?"
+          ro: "De ce este ignorată poziția mea r0c1 pe /draw/arch3d?"
+          ru: "Почему моя позиция r0c1 игнорируется на /draw/arch3d?"
+          th: "ทำไมตำแหน่ง r0c1 ของฉันถึงถูกละเว้นบน /draw/arch3d?"
+          tr: "r0c1 konumum /draw/arch3d üzerinde neden yok sayılır?"
+          uk: "Чому мою позицію r0c1 ігноровано на /draw/arch3d?"
+          vi: "Vì sao vị trí r0c1 của tôi bị bỏ qua trên /draw/arch3d?"
         answer:
           en: >
             Because tiers are derived from the edges, not hand-placed. The engine
@@ -38,6 +122,40 @@ data:
             因为层是引擎按边算出来的,不是手摆的。三维版对每个连通分量自动分层,
             `n=` 里的位置段写了也不生效 —— 想让节点换层,得改边。
             (第六段 `icon` 仍然有效,比如 `aws:cloudfront`。)
+          cs: >
+            Protože vrstvy se odvozují z hran, ne ručním umístěním. Engine vrství každou souvislou komponentu sám, takže pole pozice v `n=` ve 3D druhu nic nedělá — chcete-li uzel přesunout do jiné vrstvy, změňte hrany. (Šesté pole `icon` pořád funguje, např. `aws:cloudfront`.)
+          de: >
+            Weil die Schichten aus den Kanten kommen, nicht von Hand. Die Engine schichtet jede Zusammenhangskomponente selbst, das Positionsfeld von `n=` tut in der 3D-Art also nichts — um einen Knoten in eine andere Schicht zu schieben, änderst du die Kanten. (Das sechste Feld `icon` wirkt weiter, z. B. `aws:cloudfront`.)
+          es: >
+            Porque las capas salen de las aristas, no se colocan a mano. El motor capa cada componente conexa por su cuenta, así que el campo de posición de `n=` no tiene efecto en el tipo 3D — para mover un nodo a otra capa, cambia las aristas. (El sexto campo `icon` sigue funcionando, por ejemplo `aws:cloudfront`.)
+          fr: >
+            Parce que les étages viennent des arêtes, pas d'un placement à la main. Le moteur étage chaque composante connexe lui-même, le champ de position de `n=` n'a donc aucun effet dans le type 3D — pour déplacer un nœud vers un autre étage, changez les arêtes. (Le sixième champ `icon` fonctionne toujours, par exemple `aws:cloudfront`.)
+          id: >
+            Karena lapisan diturunkan dari sisi, bukan diletakkan tangan. Mesin melapisi setiap komponen terhubung sendiri, jadi ruas posisi pada `n=` tidak berpengaruh pada jenis 3D — untuk memindahkan simpul ke lapisan lain, ubah sisinya. (Ruas keenam `icon` tetap bekerja, misalnya `aws:cloudfront`.)
+          it: >
+            Perché i livelli derivano dagli archi, non da un posizionamento a mano. Il motore livella da solo ogni componente connessa, quindi il campo posizione di `n=` non ha effetto nel tipo 3D — per spostare un nodo su un altro livello, cambiate gli archi. (Il sesto campo `icon` funziona ancora, per esempio `aws:cloudfront`.)
+          ja: >
+            段は辺から決まり、手で置くものではないからです。エンジンが連結成分ごとに自分で層を作るので、三次元種では `n=` の位置欄は効きません。ノードを別の段へ移すには辺を変えてください。（六番目の欄 `icon` は引き続き効きます。例: `aws:cloudfront`。）
+          ko: >
+            층이 변에서 나오고 손으로 놓지 않기 때문이에요. 엔진이 연결 성분마다 스스로 층을 나누므로, 3차원 종류에서는 `n=` 의 위치 칸이 효과가 없습니다. 노드를 다른 층으로 옮기려면 변을 바꾸세요. (여섯째 칸 `icon` 은 그대로 동작합니다. 예: `aws:cloudfront`.)
+          pl: >
+            Bo warstwy wynikają z krawędzi, nie z ręcznego układania. Silnik warstwuje każdą spójną składową sam, więc pole pozycji w `n=` nie działa w rodzaju 3D — żeby przenieść węzeł na inną warstwę, zmieńcie krawędzie. (Szóste pole `icon` nadal działa, np. `aws:cloudfront`.)
+          pt-br: >
+            Porque as camadas saem das arestas, não de um posicionamento manual. O motor empilha cada componente conexo sozinho, então o campo de posição de `n=` não tem efeito no tipo 3D — para mover um nó de camada, mude as arestas. (O sexto campo `icon` continua valendo, por exemplo `aws:cloudfront`.)
+          pt-pt: >
+            Porque as camadas derivam das arestas, não de uma colocação à mão. O motor empilha cada componente conexa por si, pelo que o campo de posição de `n=` não tem efeito no tipo tridimensional — para mudar um nó de camada, alteram-se as arestas. (O sexto campo `icon` continua a resultar, por exemplo `aws:cloudfront`.)
+          ro: >
+            Pentru că straturile se deduc din muchii, nu din așezarea de mână. Motorul stratifică singur fiecare componentă conexă, așa că câmpul de poziție din `n=` nu are efect la tipul 3D — ca să mutați un nod pe alt strat, schimbați muchiile. (Al șaselea câmp `icon` funcționează în continuare, de exemplu `aws:cloudfront`.)
+          ru: >
+            Потому что слои выводятся из рёбер, а не ставятся вручную. Движок сам раскладывает каждую компоненту связности, поэтому поле позиции в `n=` в трёхмерном виде ничего не делает — чтобы перенести узел на другой слой, меняйте рёбра. (Шестое поле `icon` по-прежнему работает, например `aws:cloudfront`.)
+          th: >
+            เพราะชั้นถูกอนุมานจากเส้นเชื่อม ไม่ได้วางด้วยมือ เอนจินแบ่งชั้นให้แต่ละส่วนที่เชื่อมถึงกันเอง ดังนั้นช่องตำแหน่งใน `n=` ไม่มีผลในชนิด 3 มิติ — ถ้าจะย้ายโหนดไปอีกชั้น ให้แก้เส้นเชื่อม (ช่องที่หก `icon` ยังใช้ได้ เช่น `aws:cloudfront`)
+          tr: >
+            Çünkü katmanlar elle yerleşimden değil kenarlardan çıkar. Motor her bağlı bileşeni kendisi katmanlar, bu yüzden `n=` içindeki konum alanının 3B türde etkisi yoktur — bir düğümü başka kata taşımak için kenarları değiştirin. (Altıncı alan `icon` çalışmaya devam eder, örneğin `aws:cloudfront`.)
+          uk: >
+            Бо шари виводяться з ребер, а не ставляться вручну. Рушій сам шарує кожну компоненту зв’язності, тож поле позиції в `n=` у тривимірному виді нічого не робить — щоб перенести вузол на інший шар, змініть ребра. (Шосте поле `icon` і далі працює, наприклад `aws:cloudfront`.)
+          vi: >
+            Vì tầng được suy ra từ cạnh, không phải đặt tay. Bộ máy tự xếp tầng từng thành phần liên thông, nên trường vị trí trong `n=` không có tác dụng ở loại 3D — muốn chuyển nút sang tầng khác thì đổi cạnh. (Trường thứ sáu `icon` vẫn chạy, ví dụ `aws:cloudfront`.)
         confidence: 9
         reference:
           - docs/5-architecture/08-arch3d/en.md
@@ -46,6 +164,23 @@ data:
         question:
           en: "Can I rotate the 3D scene?"
           cn: "三维场景能转吗?"
+          cs: "Můžu trojrozměrnou scénu otáčet?"
+          de: "Kann ich die 3D-Szene drehen?"
+          es: "¿Puedo girar la escena 3D?"
+          fr: "Puis-je tourner la scène 3D ?"
+          id: "Bisakah saya memutar adegan 3D?"
+          it: "Posso ruotare la scena 3D?"
+          ja: "3D シーンは回せますか？"
+          ko: "3D 장면을 돌릴 수 있나요?"
+          pl: "Czy mogę obracać scenę 3D?"
+          pt-br: "Dá para girar a cena 3D?"
+          pt-pt: "Pode rodar-se a cena tridimensional?"
+          ro: "Pot roti scena 3D?"
+          ru: "Можно ли повернуть 3D-сцену?"
+          th: "หมุนฉาก 3 มิติได้ไหม?"
+          tr: "3B sahneyi döndürebilir miyim?"
+          uk: "Чи можна обертати 3D-сцену?"
+          vi: "Tôi có xoay được cảnh 3D không?"
         answer:
           en: >
             Yes — on the explore page (/draw/explore/arch3d?…). The static SVG is
@@ -56,6 +191,40 @@ data:
             能 —— 在 explore 页(/draw/explore/arch3d?…)。静态 SVG 永远是默认相机
             那一眼等轴测;explore 拿同一份场景换相机再投影,转出来的画面和
             URL 渲染的是同一张。
+          cs: >
+            Ano — na stránce explore (/draw/explore/arch3d?…). Statické SVG je vždy výchozí izometrická kamera; explore načte stejnou scénu a znovu ji promítne pohyblivou kamerou, takže otáčený obrázek je tentýž, který vykreslí URL.
+          de: >
+            Ja — auf der Explore-Seite (/draw/explore/arch3d?…). Das statische SVG ist immer die isometrische Standardkamera; explore lädt dieselbe Szene und projiziert sie mit einer beweglichen Kamera neu, das gedrehte Bild ist also dasselbe, das die URL zeichnet.
+          es: >
+            Sí — en la página explore (/draw/explore/arch3d?…). El SVG estático es siempre la cámara isométrica predeterminada; explore carga la misma escena y la vuelve a proyectar con una cámara móvil, así que la imagen que giras es la misma que dibuja la URL.
+          fr: >
+            Oui — sur la page explore (/draw/explore/arch3d?…). Le SVG statique est toujours la caméra isométrique par défaut ; explore charge la même scène et la reprojette avec une caméra mobile, l'image que vous tournez est donc celle que l'URL dessine.
+          id: >
+            Bisa — di halaman explore (/draw/explore/arch3d?…). SVG statis selalu kamera isometrik bawaan; explore memuat adegan yang sama dan memproyeksikannya ulang dengan kamera yang dapat digerakkan, jadi gambar yang Anda putar adalah gambar yang sama dengan yang digambar URL.
+          it: >
+            Sì — sulla pagina explore (/draw/explore/arch3d?…). L'SVG statico è sempre la camera isometrica predefinita; explore carica la stessa scena e la riproietta con una camera mobile, quindi l'immagine che ruotate è la stessa che disegna l'URL.
+          ja: >
+            はい。explore ページ（/draw/explore/arch3d?…）で回せます。静的な SVG は常に既定の等角カメラです。explore は同じシーンを読み込み、動かせるカメラで投影し直すので、回している絵は URL が描く絵と同じです。
+          ko: >
+            돼요. explore 페이지(/draw/explore/arch3d?…)에서 돌릴 수 있어요. 정적 SVG 는 언제나 기본 등각 카메라입니다. explore 는 같은 장면을 읽어 움직일 수 있는 카메라로 다시 투영하므로, 돌리는 그림은 URL 이 그리는 그림과 같아요.
+          pl: >
+            Tak — na stronie explore (/draw/explore/arch3d?…). Statyczny SVG to zawsze domyślna kamera izometryczna; explore wczytuje tę samą scenę i rzutuje ją ruchomą kamerą, więc obracany obraz jest tym samym, który rysuje URL.
+          pt-br: >
+            Dá — na página explore (/draw/explore/arch3d?…). O SVG estático é sempre a câmera isométrica padrão; o explore carrega a mesma cena e a reprojeta com uma câmera móvel, então a figura que você gira é a mesma que a URL desenha.
+          pt-pt: >
+            Pode — na página explore (/draw/explore/arch3d?…). O SVG estático é sempre a câmara isométrica predefinida; o explore carrega a mesma cena e volta a projectá-la com uma câmara móvel, pelo que a imagem que se roda é a mesma que o URL desenha.
+          ro: >
+            Da — pe pagina explore (/draw/explore/arch3d?…). SVG-ul static este mereu camera izometrică implicită; explore încarcă aceeași scenă și o reproiectează cu o cameră mobilă, deci imaginea pe care o rotiți este aceeași pe care o desenează URL-ul.
+          ru: >
+            Да — на странице explore (/draw/explore/arch3d?…). Статический SVG всегда снят камерой изометрии по умолчанию; explore загружает ту же сцену и заново проецирует её подвижной камерой, так что повёрнутая картинка — та же, которую рисует URL.
+          th: >
+            ได้ — บนหน้า explore (/draw/explore/arch3d?…) SVG แบบนิ่งเป็นกล้องไอโซเมตริกปริยายเสมอ explore โหลดฉากเดียวกันแล้วฉายใหม่ด้วยกล้องที่ขยับได้ ดังนั้นภาพที่คุณหมุนคือภาพเดียวกับที่ URL วาด
+          tr: >
+            Evet — explore sayfasında (/draw/explore/arch3d?…). Durağan SVG her zaman varsayılan izometrik kameradır; explore aynı sahneyi yükler ve hareketli kamerayla yeniden izdüşürür, dolayısıyla döndürdüğünüz resim URL’nin çizdiği resmin aynısıdır.
+          uk: >
+            Так — на сторінці explore (/draw/explore/arch3d?…). Статичний SVG завжди знято типовою ізометричною камерою; explore завантажує ту саму сцену й наново проєктує її рухомою камерою, тож обернена картинка — та сама, яку малює URL.
+          vi: >
+            Được — trên trang explore (/draw/explore/arch3d?…). SVG tĩnh luôn là camera đẳng cự mặc định; explore tải cùng cảnh và chiếu lại bằng camera di chuyển được, nên hình bạn xoay chính là hình mà URL vẽ.
         confidence: 8
         reference:
           - docs/5-architecture/08-arch3d/en.md
@@ -64,6 +233,23 @@ data:
         question:
           en: "How do I get a flat, printable version of the same graph?"
           cn: "同一张图想要平面可打印的版本怎么办?"
+          cs: "Jak získám plochou, tisknutelnou verzi téhož grafu?"
+          de: "Wie bekomme ich eine flache, druckbare Fassung desselben Graphen?"
+          es: "¿Cómo obtengo una versión plana e imprimible del mismo grafo?"
+          fr: "Comment obtenir une version à plat, imprimable, du même graphe ?"
+          id: "Bagaimana cara mendapat versi datar yang bisa dicetak dari graf yang sama?"
+          it: "Come ottengo una versione piatta e stampabile dello stesso grafo?"
+          ja: "同じグラフの、印刷できる平面版はどう出しますか？"
+          ko: "같은 그래프의 인쇄용 평면판은 어떻게 받나요?"
+          pl: "Jak dostać płaską, drukowalną wersję tego samego grafu?"
+          pt-br: "Como obtenho uma versão plana e imprimível do mesmo grafo?"
+          pt-pt: "Como se obtém uma versão plana e imprimível do mesmo grafo?"
+          ro: "Cum obțin o variantă plată, de tipărit, a aceluiași graf?"
+          ru: "Как получить плоскую, печатную версию того же графа?"
+          th: "จะเอาแบบแบนที่พิมพ์ได้ของกราฟเดียวกันได้อย่างไร?"
+          tr: "Aynı grafın düz, basılabilir sürümünü nasıl alırım?"
+          uk: "Як отримати плоску, придатну до друку версію того самого графа?"
+          vi: "Làm sao lấy bản phẳng, in được của cùng một đồ thị?"
         answer:
           en: >
             Add `view=flat`. It renders the flat version — one plane per tier,
@@ -72,6 +258,38 @@ data:
           cn: >
             加 `view=flat`。它用同一套 `n=`/`e=`/`b=` 参数出二维版 —— 每层一张
             平面图、并排摆 —— 正好和三维渲染对照着看。
+          cs: >
+            Přidejte `view=flat`. Vykreslí to plochou verzi — jednu rovinu na vrstvu, vedle sebe — přesně se stejnými parametry `n=`/`e=`/`b=`, takže se to snadno srovná s trojrozměrným vykreslením.
+          de: >
+            Hänge `view=flat` an. Das zeichnet die flache Fassung — eine Ebene je Schicht, nebeneinander — mit genau denselben Parametern `n=`/`e=`/`b=`, der Vergleich mit der 3D-Zeichnung ist dann leicht.
+          es: >
+            Añade `view=flat`. Dibuja la versión plana — un plano por capa, uno al lado del otro — con exactamente los mismos parámetros `n=`/`e=`/`b=`, y así es fácil compararla con el dibujo 3D.
+          fr: >
+            Ajoutez `view=flat`. Cela dessine la version à plat — un plan par étage, côte à côte — avec exactement les mêmes paramètres `n=`/`e=`/`b=`, ce qui rend la comparaison avec le rendu 3D facile.
+          id: >
+            Tambahkan `view=flat`. Ia menggambar versi datar — satu bidang per lapisan, berdampingan — dengan parameter `n=`/`e=`/`b=` yang persis sama, sehingga mudah dibandingkan dengan gambar 3D.
+          it: >
+            Aggiungete `view=flat`. Disegna la versione piatta — un piano per livello, affiancati — con esattamente gli stessi parametri `n=`/`e=`/`b=`, così il confronto con il disegno 3D è facile.
+          ja: "`view=flat` を足します。同じ `n=`/`e=`/`b=` のまま平面版を出します。段ごとに一枚の平面を横に並べるので、三次元の描画と見比べやすくなります。"
+          ko: "`view=flat` 을 붙이세요. 똑같은 `n=`/`e=`/`b=` 매개변수로 평면판을 그립니다. 층마다 평면 한 장을 나란히 놓아서 3차원 그림과 비교하기 쉬워요."
+          pl: >
+            Dopiszcie `view=flat`. Rysuje wersję płaską — jedną płaszczyznę na warstwę, obok siebie — dokładnie tymi samymi parametrami `n=`/`e=`/`b=`, więc łatwo ją zestawić z rysunkiem 3D.
+          pt-br: >
+            Acrescente `view=flat`. Ele desenha a versão plana — um plano por camada, lado a lado — com exatamente os mesmos parâmetros `n=`/`e=`/`b=`, o que facilita comparar com a renderização 3D.
+          pt-pt: >
+            Acrescenta-se `view=flat`. Desenha a versão plana — um plano por camada, lado a lado — com exactamente os mesmos parâmetros `n=`/`e=`/`b=`, o que facilita a comparação com a renderização tridimensional.
+          ro: >
+            Adăugați `view=flat`. Desenează varianta plată — un plan pe strat, unul lângă altul — cu exact aceiași parametri `n=`/`e=`/`b=`, așa că se compară ușor cu randarea 3D.
+          ru: >
+            Добавьте `view=flat`. Рисуется плоская версия — одна плоскость на слой, рядом — ровно с теми же параметрами `n=`/`e=`/`b=`, поэтому её легко сличить с трёхмерным рисунком.
+          th: >
+            เติม `view=flat` มันวาดแบบแบน — ระนาบละชั้น วางเรียงกัน — ด้วยพารามิเตอร์ `n=`/`e=`/`b=` ชุดเดียวกันเป๊ะ จึงเทียบกับภาพ 3 มิติได้ง่าย
+          tr: >
+            `view=flat` ekleyin. Düz sürümü çizer — katman başına bir düzlem, yan yana — tam olarak aynı `n=`/`e=`/`b=` parametreleriyle, bu yüzden 3B çizimle karşılaştırmak kolaydır.
+          uk: >
+            Додайте `view=flat`. Малюється плоска версія — одна площина на шар, поруч — рівно з тими самими параметрами `n=`/`e=`/`b=`, тому її легко звірити з тривимірним малюнком.
+          vi: >
+            Thêm `view=flat`. Nó vẽ bản phẳng — mỗi tầng một mặt phẳng, đặt cạnh nhau — bằng đúng các tham số `n=`/`e=`/`b=`, nên dễ đối chiếu với bản dựng 3D.
         confidence: 9
         reference:
           - docs/5-architecture/08-arch3d/en.md

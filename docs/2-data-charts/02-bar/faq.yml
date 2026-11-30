@@ -4,16 +4,67 @@ data:
   - name:
       en: bar chart
       cn: 柱状图
+      cs: sloupcový graf
+      de: Säulendiagramm
+      es: gráfico de columnas
+      fr: diagramme en colonnes
+      id: diagram batang
+      it: grafico a colonne
+      ja: 棒グラフ
+      ko: 세로 막대 차트
+      pl: wykres kolumnowy
+      pt-br: gráfico de colunas
+      pt-pt: gráfico de colunas
+      ro: diagramă cu coloane
+      ru: столбчатая диаграмма
+      th: แผนภูมิคอลัมน์
+      tr: sütun grafik
+      uk: стовпчикова діаграма
+      vi: biểu đồ cột
     qa:
       - id: stacked
         question:
           en: "How do I make a stacked bar?"
           cn: "怎么画堆叠柱状图?"
+          cs: "Jak udělám skládaný sloupcový graf?"
+          de: "Wie mache ich ein gestapeltes Säulendiagramm?"
+          es: "¿Cómo hago un gráfico de columnas apilado?"
+          fr: "Comment faire un diagramme en colonnes empilé ?"
+          id: "Bagaimana membuat diagram batang bertumpuk?"
+          it: "Come si fa un grafico a colonne impilato?"
+          ja: "積み上げ棒グラフはどう描きますか?"
+          ko: "누적 세로 막대는 어떻게 그리나요?"
+          pl: "Jak zrobić skumulowany wykres kolumnowy?"
+          pt-br: "Como faço um gráfico de colunas empilhado?"
+          pt-pt: "Como faço um gráfico de colunas empilhado?"
+          ro: "Cum fac o diagramă cu coloane stivuite?"
+          ru: "Как сделать столбчатую диаграмму с накоплением?"
+          th: "จะวาดแผนภูมิคอลัมน์แบบซ้อนได้อย่างไร?"
+          tr: "Yığılmış sütun grafik nasıl çizilir?"
+          uk: "Як зробити стовпчикову діаграму з накопиченням?"
+          vi: "Làm thế nào để vẽ biểu đồ cột chồng?"
         answer:
           en: >
             Add stack=1. Without it, multiple series are drawn side by side (grouped) by default.
           cn: >
             加 stack=1。不加的话,多条 series 默认是并排(分组)的。
+          cs: "Přidejte stack=1. Bez něj se více řad kreslí vedle sebe (seskupeně) jako výchozí."
+          de: "Fügen Sie stack=1 hinzu. Ohne das werden mehrere Reihen standardmäßig nebeneinander (gruppiert) gezeichnet."
+          es: "Añada stack=1. Sin eso, varias series se dibujan lado a lado (agrupadas) por defecto."
+          fr: "Ajoutez stack=1. Sans cela, plusieurs séries sont dessinées côte à côte (groupées) par défaut."
+          id: "Tambahkan stack=1. Tanpa itu, beberapa seri digambar berdampingan (berkelompok) sebagai bawaan."
+          it: "Aggiungete stack=1. Senza, più serie vengono disegnate affiancate (raggruppate) per impostazione."
+          ja: "stack=1 を足します。無いと複数系列は既定で横並び（グループ）になります。"
+          ko: "stack=1 을 붙이세요. 없으면 여러 시리즈는 기본적으로 나란히(그룹) 그려집니다."
+          pl: "Dodajcie stack=1. Bez tego wiele serii rysuje się obok siebie (zgrupowane) jako domyślne."
+          pt-br: "Acrescente stack=1. Sem isso, várias séries são desenhadas lado a lado (agrupadas) por padrão."
+          pt-pt: "Acrescente stack=1. Sem isso, várias séries são desenhadas lado a lado (agrupadas) por predefinição."
+          ro: "Adăugați stack=1. Fără el, mai multe serii se desenează alăturat (grupate) implicit."
+          ru: "Добавьте stack=1. Без него несколько рядов рисуются рядом (с группировкой) по умолчанию."
+          th: "เติม stack=1 ถ้าไม่เติม หลายชุดจะถูกวาดวางข้างกัน (จัดกลุ่ม) เป็นค่าเริ่มต้น"
+          tr: "stack=1 ekleyin. Olmazsa birden çok seri varsayılan olarak yan yana (gruplanmış) çizilir."
+          uk: "Додайте stack=1. Без нього кілька рядів малюються поруч (згруповані) типово."
+          vi: "Thêm stack=1. Không có nó, nhiều chuỗi được vẽ cạnh nhau (nhóm) theo mặc định."
         confidence: 9
         reference:
           - docs/2-data-charts/02-bar/en.md
@@ -22,11 +73,62 @@ data:
         question:
           en: "How do I add a second series?"
           cn: "怎么加第二条 series?"
+          cs: "Jak přidám druhou řadu?"
+          de: "Wie füge ich eine zweite Reihe hinzu?"
+          es: "¿Cómo añado una segunda serie?"
+          fr: "Comment ajouter une deuxième série ?"
+          id: "Bagaimana menambah seri kedua?"
+          it: "Come si aggiunge una seconda serie?"
+          ja: "2 本目の系列はどう足しますか?"
+          ko: "두 번째 시리즈는 어떻게 넣나요?"
+          pl: "Jak dodać drugą serię?"
+          pt-br: "Como acrescento uma segunda série?"
+          pt-pt: "Como acrescento uma segunda série?"
+          ro: "Cum adaug a doua serie?"
+          ru: "Как добавить второй ряд?"
+          th: "จะเพิ่มชุดที่สองได้อย่างไร?"
+          tr: "İkinci seriyi nasıl eklerim?"
+          uk: "Як додати другий ряд?"
+          vi: "Làm thế nào để thêm chuỗi thứ hai?"
         answer:
           en: >
             Use series=A:10,20,30. The part before the colon is the legend name and can be any text, including Chinese.
           cn: >
             写 series=A:10,20,30。冒号前面是图例名,可以是任意文字,中文也行。
+          cs: >
+            Použijte series=A:10,20,30. Část před dvojtečkou je název legendy a může to být libovolný text, včetně čínštiny.
+          de: >
+            Verwenden Sie series=A:10,20,30. Der Teil vor dem Doppelpunkt ist der Legendenname und darf beliebiger Text sein, auch Chinesisch.
+          es: >
+            Use series=A:10,20,30. Lo que va antes de los dos puntos es el nombre de la leyenda y puede ser cualquier texto, también chino.
+          fr: >
+            Utilisez series=A:10,20,30. La partie avant les deux-points est le nom de légende et peut être n'importe quel texte, y compris du chinois.
+          id: >
+            Gunakan series=A:10,20,30. Bagian sebelum titik dua adalah nama legenda dan boleh berupa teks apa pun, termasuk bahasa Tionghoa.
+          it: >
+            Usate series=A:10,20,30. La parte prima dei due punti è il nome in legenda e può essere un testo qualsiasi, anche cinese.
+          ja: >
+            series=A:10,20,30 と書きます。コロンの前が凡例名で、中国語を含む任意の文字で構いません。
+          ko: >
+            series=A:10,20,30 이라고 씁니다. 콜론 앞이 범례 이름이며 중국어를 포함한 아무 글자나 됩니다.
+          pl: >
+            Użyjcie series=A:10,20,30. Część przed dwukropkiem to nazwa legendy i może być dowolnym tekstem, także chińskim.
+          pt-br: >
+            Use series=A:10,20,30. A parte antes dos dois-pontos é o nome da legenda e pode ser qualquer texto, inclusive chinês.
+          pt-pt: >
+            Use series=A:10,20,30. A parte antes dos dois pontos é o nome da legenda e pode ser qualquer texto, incluindo chinês.
+          ro: >
+            Folosiți series=A:10,20,30. Partea dinainte de două puncte este numele din legendă și poate fi orice text, inclusiv chineză.
+          ru: >
+            Пишите series=A:10,20,30. Часть до двоеточия — имя легенды, это любой текст, в том числе китайский.
+          th: >
+            เขียน series=A:10,20,30 ส่วนก่อนโคลอนคือชื่อคำอธิบาย เป็นข้อความอะไรก็ได้ รวมถึงภาษาจีน
+          tr: >
+            series=A:10,20,30 yazın. İki nokta üst üste öncesi gösterge adıdır ve Çince dahil herhangi bir metin olabilir.
+          uk: >
+            Пишіть series=A:10,20,30. Частина до двокрапки — ім'я легенди, це будь-який текст, зокрема китайською.
+          vi: >
+            Viết series=A:10,20,30. Phần trước dấu hai chấm là tên chú giải, có thể là chữ bất kỳ, kể cả tiếng Trung.
         confidence: 9
         reference:
           - docs/2-data-charts/02-bar/en.md
@@ -35,11 +137,45 @@ data:
         question:
           en: "How many categories fit on the X axis?"
           cn: "X 轴最多放多少个类别?"
+          cs: "Kolik kategorií se vejde na osu X?"
+          de: "Wie viele Kategorien passen auf die X-Achse?"
+          es: "¿Cuántas categorías caben en el eje X?"
+          fr: "Combien de catégories tiennent sur l'axe X ?"
+          id: "Berapa kategori yang muat di sumbu X?"
+          it: "Quante categorie stanno sull'asse X?"
+          ja: "X 軸にはカテゴリがいくつ載りますか?"
+          ko: "X축에는 분류가 몇 개까지 들어가나요?"
+          pl: "Ile kategorii mieści się na osi X?"
+          pt-br: "Quantas categorias cabem no eixo X?"
+          pt-pt: "Quantas categorias cabem no eixo X?"
+          ro: "Câte categorii încap pe axa X?"
+          ru: "Сколько категорий помещается на ось X?"
+          th: "แกน X ใส่หมวดหมู่ได้กี่อัน?"
+          tr: "X eksenine kaç kategori sığar?"
+          uk: "Скільки категорій вміщується на вісь X?"
+          vi: "Trục X chứa được bao nhiêu hạng mục?"
         answer:
           en: >
             About 50 labels stay readable; beyond that the labels start to collide and you should switch to hbar.
           cn: >
             大约 50 个标签还能看清;再多标签就会挤在一起,那种情况改用 hbar。
+          cs: "Asi 50 popisků zůstane čitelných; nad to se popisky začnou srážet a měli byste přejít na hbar."
+          de: "Etwa 50 Beschriftungen bleiben lesbar; darüber stoßen sie aneinander und Sie sollten auf hbar wechseln."
+          es: "Unos 50 rótulos se siguen leyendo; más allá empiezan a chocar y conviene pasar a hbar."
+          fr: "Environ 50 étiquettes restent lisibles ; au-delà elles se chevauchent et il faut passer à hbar."
+          id: "Sekitar 50 label masih terbaca; lebih dari itu label mulai bertabrakan dan sebaiknya beralih ke hbar."
+          it: "Circa 50 etichette restano leggibili; oltre iniziano a scontrarsi e conviene passare a hbar."
+          ja: "およそ 50 ラベルまで読めます。それを超えるとラベルがぶつかり合うので hbar に替えてください。"
+          ko: "라벨 약 50개까지는 읽을 수 있습니다. 그 이상이면 라벨이 겹치기 시작하니 hbar 로 바꾸세요."
+          pl: "Około 50 etykiet zostaje czytelnych; powyżej zaczynają się zderzać i trzeba przejść na hbar."
+          pt-br: "Cerca de 50 rótulos continuam legíveis; além disso eles começam a colidir e convém mudar para hbar."
+          pt-pt: "Cerca de 50 etiquetas mantêm-se legíveis; para lá disso começam a colidir e convém mudar para hbar."
+          ro: "Cam 50 de etichete rămân lizibile; peste asta încep să se ciocnească și trebuie trecut la hbar."
+          ru: "Около 50 подписей ещё читаются; дальше они начинают наезжать друг на друга, и стоит перейти на hbar."
+          th: "ป้ายประมาณ 50 อันยังอ่านออก มากกว่านั้นป้ายเริ่มชนกัน ควรเปลี่ยนไปใช้ hbar"
+          tr: "Yaklaşık 50 etiket okunaklı kalır; ötesi birbirine biner ve hbar geçmek gerekir."
+          uk: "Близько 50 підписів ще читаються; далі вони починають накладатися, і варто перейти на hbar."
+          vi: "Khoảng 50 nhãn vẫn đọc được; nhiều hơn thì nhãn bắt đầu đè lên nhau và nên chuyển sang hbar."
         confidence: 9
         reference:
           - docs/2-data-charts/02-bar/en.md

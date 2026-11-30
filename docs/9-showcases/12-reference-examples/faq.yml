@@ -4,17 +4,142 @@ data:
   - name:
       en: Reference charts
       cn: 参考图
+      cs: Referenční grafy
+      de: Referenzdiagramme
+      es: Gráficos de referencia
+      fr: Graphiques de référence
+      id: Grafik acuan
+      it: Grafici di riferimento
+      ja: 参考チャート
+      ko: 참고 차트
+      pl: Wykresy odniesienia
+      pt-br: Gráficos de referência
+      pt-pt: Exemplos de referência
+      ro: Grafice de referință
+      ru: Эталонные диаграммы
+      th: แผนภูมิอ้างอิง
+      tr: Referans grafikler
+      uk: Еталонні діаграми
+      vi: Biểu đồ tham chiếu
     qa:
       - id: why
         question:
           en: "Why check other people's charts?"
           cn: "为什么要对别人家的图?"
+          cs: "Proč kontrolovat cizí grafy?"
+          de: "Warum die Diagramme anderer Leute prüfen?"
+          es: "¿Por qué revisar los gráficos de otras personas?"
+          fr: "Pourquoi vérifier les graphiques des autres ?"
+          id: "Mengapa memeriksa grafik orang lain?"
+          it: "Perché controllare i grafici degli altri?"
+          ja: "他人のチャートを確かめるのはなぜですか?"
+          ko: "남의 차트를 확인하는 이유는?"
+          pl: "Po co sprawdzać cudze wykresy?"
+          pt-br: "Por que conferir os gráficos dos outros?"
+          pt-pt: "Porque se verificam os gráficos de outrem?"
+          ro: "De ce să verificăm graficele altora?"
+          ru: "Зачем проверять чужие диаграммы?"
+          th: "ทำไมต้องตรวจแผนภูมิของคนอื่น?"
+          tr: "Başkalarının grafiklerini neden yoklarız?"
+          uk: "Навіщо перевіряти чужі діаграми?"
+          vi: "Vì sao phải xem biểu đồ của người khác?"
         answer:
           en: >
             Because "could we draw that?" is the question that decides whether draw is useful.
             A reference is a question first and a style second — the agent leaderboard is a
             question draw can answer, the character network needs the ECharts overlay, and the
             animated illustration is not draw's question at all.
+          cs: >
+            Protože „dokázali bychom to nakreslit?“ je otázka, která rozhoduje, jestli
+            je draw k užitku. Reference je nejdřív otázka a teprve potom styl — žebříček
+            agentů je otázka, na kterou draw umí odpovědět, síť postav potřebuje překryv
+            ECharts a animovaná ilustrace není otázka pro draw vůbec.
+          de: >
+            Weil „könnten wir das zeichnen?“ die Frage ist, die entscheidet, ob draw
+            nützlich ist. Eine Referenz ist zuerst eine Frage und erst danach ein Stil —
+            die Agenten-Rangliste ist eine Frage, die draw beantworten kann, das
+            Figurennetz braucht die ECharts-Überlagerung, und die animierte Illustration
+            ist überhaupt nicht die Frage von draw.
+          es: >
+            Porque «¿podríamos dibujar eso?» es la pregunta que decide si draw es útil.
+            Una referencia es primero una pregunta y después un estilo — la
+            clasificación de agentes es una pregunta que draw puede responder, la red de
+            personajes necesita la capa ECharts, y la ilustración animada no es en
+            absoluto la pregunta de draw.
+          fr: >
+            Parce que « pourrions-nous dessiner cela ? » est la question qui décide si
+            draw est utile. Une référence est d'abord une question et ensuite un style —
+            le classement d'agents est une question à laquelle draw peut répondre, le
+            réseau de personnages a besoin de la couche ECharts, et l'illustration
+            animée n'est pas du tout la question de draw.
+          id: >
+            Karena «bisakah kami menggambar itu?» adalah pertanyaan yang memutuskan
+            apakah draw berguna. Acuan adalah pertanyaan lebih dulu, gaya kemudian —
+            papan peringkat agen adalah pertanyaan yang dapat dijawab draw, jaringan
+            tokoh butuh lapisan ECharts, dan ilustrasi animasi sama sekali bukan
+            pertanyaan draw.
+          it: >
+            Perché «sapremmo disegnarlo?» è la domanda che decide se draw è utile. Un
+            riferimento è prima una domanda e poi uno stile — la classifica di agenti è
+            una domanda a cui draw sa rispondere, la rete di personaggi ha bisogno della
+            copertura ECharts, e l'illustrazione animata non è affatto la domanda di
+            draw.
+          ja: >
+            「これは描けるか」が、draw が役に立つかを決める問いだからである。参考はまず問いで、様式はあとから来る。エージェント順位表は draw が答えられる
+            問い、人物ネットワークは ECharts の重ね合わせが要り、アニメーションイラストは draw の問いではない。
+          ko: >
+            「이것을 그릴 수 있는가」가 draw가 쓸모 있는지를 가르는 질문이기 때문이다. 참고는 질문이 먼저이고 양식은 다음이다. 에이전트
+            순위표는 draw가 답할 수 있는 질문이고, 인물 네트워크는 ECharts 겹침이 필요하며, 애니메이션 삽화는 draw의 질문이 전혀
+            아니다.
+          pl: >
+            Bo „czy umielibyśmy to narysować?” jest pytaniem, które rozstrzyga, czy draw
+            się przydaje. Odniesienie jest najpierw pytaniem, a dopiero potem stylem —
+            ranking agentów to pytanie, na które draw umie odpowiedzieć, sieć postaci
+            potrzebuje nakładki ECharts, a animowana ilustracja wcale nie jest pytaniem
+            draw.
+          pt-br: >
+            Porque «será que a gente desenharia isso?» é a pergunta que decide se o draw
+            é útil. Referência é primeiro uma pergunta e só depois um estilo — o ranking
+            de agentes é uma pergunta que o draw responde, a rede de personagens precisa
+            da camada do ECharts, e a ilustração animada não é pergunta do draw de jeito
+            nenhum.
+          pt-pt: >
+            Porque «conseguiríamos desenhar isto?» é a pergunta que decide se o draw é
+            útil. Uma referência é primeiro uma pergunta e só depois um estilo — a
+            tabela de agentes é uma pergunta a que o draw responde, a rede de figuras
+            precisa da camada ECharts, e a ilustração animada não é de todo a pergunta
+            do draw.
+          ro: >
+            Pentru că «am putea desena asta?» este întrebarea care decide dacă draw este
+            util. O referință este mai întâi o întrebare și abia apoi un stil —
+            clasamentul de agenți este o întrebare la care draw poate răspunde, rețeaua
+            de personaje are nevoie de stratul ECharts, iar ilustrația animată nu este
+            deloc întrebarea lui draw.
+          ru: >
+            Потому что «смогли бы мы это нарисовать?» — вопрос, который решает, полезен
+            ли draw. Образец сначала вопрос, а стиль уже потом — рейтинг агентов draw
+            умеет ответить, сети персонажей нужно наложение ECharts, а анимированная
+            иллюстрация вовсе не вопрос draw.
+          th: >
+            เพราะ「เราวาดอันนั้นได้หรือไม่」คือคำถามที่ชี้ว่า draw มีประโยชน์หรือไม่
+            ตัวอย่างเป็นคำถามก่อน แล้วจึงเป็นสไตล์ ตารางอันดับเอเจนต์เป็นคำถามที่ draw
+            ตอบได้ เครือข่ายตัวละครต้องใช้ชั้นทับ ECharts
+            และภาพประกอบเคลื่อนไหวไม่ใช่คำถามของ draw เลย
+          tr: >
+            Çünkü «bunu çizebilir miydik?» draw'un işe yarayıp yaramadığına karar veren
+            sorudur. Referans önce bir sorudur, stil sonra gelir — ajan sıralaması
+            draw'un yanıtlayabildiği bir sorudur, karakter ağı ECharts katmanını ister,
+            animasyonlu çizim ise draw'un sorusu hiç değildir.
+          uk: >
+            Бо «чи змогли б ми це намалювати?» — питання, яке вирішує, чи корисний draw.
+            Зразок спершу є питанням, а стиль іде потому — на рейтинг агентів draw уміє
+            відповісти, мережі персонажів потрібне накладання ECharts, а анімована
+            ілюстрація зовсім не питання draw.
+          vi: >
+            Vì «mình vẽ được cái đó không?» là câu hỏi quyết định draw có ích hay không.
+            Tham chiếu trước hết là một câu hỏi, kiểu cách đến sau — bảng xếp hạng tác
+            nhân là câu hỏi draw trả lời được, mạng nhân vật cần lớp phủ ECharts, còn
+            minh họa động hoàn toàn không phải câu hỏi của draw.
         confidence: 9
         reference:
           - docs/9-showcases/12-reference-examples/en.md
@@ -23,12 +148,119 @@ data:
         question:
           en: "Is the data in these charts real?"
           cn: "这些图的数据是真的吗?"
+          cs: "Jsou data v těchto grafech skutečná?"
+          de: "Sind die Daten in diesen Diagrammen echt?"
+          es: "¿Los datos de estos gráficos son reales?"
+          fr: "Les données de ces graphiques sont-elles réelles ?"
+          id: "Apakah data dalam grafik ini nyata?"
+          it: "I dati di questi grafici sono reali?"
+          ja: "これらのチャートのデータは本物ですか?"
+          ko: "이 차트들의 데이터는 실제인가?"
+          pl: "Czy dane na tych wykresach są prawdziwe?"
+          pt-br: "Os dados destes gráficos são reais?"
+          pt-pt: "Os dados destes gráficos são reais?"
+          ro: "Datele din aceste grafice sunt reale?"
+          ru: "Данные на этих диаграммах настоящие?"
+          th: "ข้อมูลในแผนภูมิเหล่านี้เป็นของจริงหรือ?"
+          tr: "Bu grafiklerdeki veri gerçek mi?"
+          uk: "Дані на цих діаграмах справжні?"
+          vi: "Dữ liệu trong các biểu đồ này có thật không?"
         answer:
           en: >
             Yes. The leaderboard uses FrontierHarness' published evaluation results — twelve
             harnesses with their pass rate and median cost per task — and the character network
             uses the co-occurrence dataset from the novels. Toy data always looks better than
             real data, which is exactly why it proves less.
+          cs: >
+            Ano. Žebříček používá zveřejněné výsledky hodnocení FrontierHarness —
+            dvanáct harnessů s úspěšností a mediánem nákladů na úlohu — a síť postav
+            používá datovou sadu společného výskytu z románů. Hračková data vypadají
+            vždy lépe než skutečná, a právě proto toho méně dokazují.
+          de: >
+            Ja. Die Rangliste nutzt die veröffentlichten Auswertungsergebnisse von
+            FrontierHarness — zwölf Harnesses mit Bestehensquote und Mediankosten je
+            Aufgabe — und das Figurennetz nutzt den Datensatz zum gemeinsamen Auftreten
+            aus den Romanen. Spielzeugdaten sehen immer besser aus als echte Daten, und
+            genau deshalb beweisen sie weniger.
+          es: >
+            Sí. La clasificación usa los resultados de evaluación publicados por
+            FrontierHarness — doce harnesses con su tasa de aprobación y el coste
+            mediano por tarea — y la red de personajes usa el conjunto de coaparición de
+            las novelas. Los datos de juguete siempre se ven mejor que los datos reales,
+            y justo por eso prueban menos.
+          fr: >
+            Oui. Le classement utilise les résultats d'évaluation publiés par
+            FrontierHarness — douze harness avec leur taux de réussite et le coût médian
+            par tâche — et le réseau de personnages utilise le jeu de cooccurrences des
+            romans. Les données jouet ont toujours meilleure mine que les données
+            réelles, et c'est exactement pour cela qu'elles prouvent moins.
+          id: >
+            Ya. Papan peringkat memakai hasil evaluasi yang diterbitkan FrontierHarness
+            — dua belas harness dengan tingkat lulus dan biaya median per tugas — dan
+            jaringan tokoh memakai himpunan data kemunculan bersama dari novel. Data
+            mainan selalu tampak lebih bagus daripada data nyata, dan justru karena itu
+            ia membuktikan lebih sedikit.
+          it: >
+            Sì. La classifica usa i risultati di valutazione pubblicati da
+            FrontierHarness — dodici harness con il tasso di superamento e il costo
+            mediano per compito — e la rete di personaggi usa il dataset di
+            co-occorrenza dei romanzi. I dati giocattolo hanno sempre un aspetto
+            migliore dei dati reali, ed è esattamente per questo che provano meno.
+          ja: >
+            本物である。順位表は FrontierHarness が公開した評価結果を使う。十二の harness について合格率とタスクあたりの中央コストがある。
+            人物ネットワークは小説の共起データセットを使う。おもちゃのデータはいつも実データより良く見え、だからこそ証明できることは少ない。
+          ko: >
+            실제다. 순위표는 FrontierHarness가 공개한 평가 결과를 쓴다. harness 열둘의 통과율과 작업당 중앙 비용이다. 인물
+            네트워크는 소설의 공기 데이터셋을 쓴다. 장난감 데이터는 언제나 실제 데이터보다 좋아 보이며, 바로 그래서 증명하는 바가 적다.
+          pl: >
+            Tak. Ranking korzysta z opublikowanych wyników oceny FrontierHarness —
+            dwanaście harnessów ze wskaźnikiem zaliczeń i medianą kosztu zadania — a
+            sieć postaci ze zbioru współwystąpień z powieści. Dane zabawkowe zawsze
+            wyglądają lepiej niż prawdziwe i właśnie dlatego mniej dowodzą.
+          pt-br: >
+            Sim. O ranking usa os resultados de avaliação publicados pela
+            FrontierHarness — doze harnesses com a taxa de aprovação e o custo mediano
+            por tarefa — e a rede de personagens usa o conjunto de coocorrência dos
+            romances. Dado de brinquedo sempre parece melhor do que dado real, e é
+            exatamente por isso que ele prova menos.
+          pt-pt: >
+            Sim. A tabela usa os resultados de avaliação publicados pela FrontierHarness
+            — doze harnesses com a taxa de aprovação e o custo mediano por tarefa — e a
+            rede de figuras usa o conjunto de dados de co-ocorrência dos romances. Os
+            dados de faz-de-conta parecem sempre melhores do que os dados reais, e é
+            exatamente por isso que provam menos.
+          ro: >
+            Da. Clasamentul folosește rezultatele de evaluare publicate de
+            FrontierHarness — douăsprezece harness-uri cu rata de trecere și costul
+            median pe sarcină — iar rețeaua de personaje folosește setul de co-ocurență
+            din romane. Datele de jucărie arată mereu mai bine decât datele reale, și
+            exact de aceea dovedesc mai puțin.
+          ru: >
+            Да. Рейтинг берёт опубликованные результаты оценки FrontierHarness —
+            двенадцать harness с долей прохождения и медианной стоимостью задачи — а
+            сеть персонажей берёт набор совместной встречаемости из романов. Игрушечные
+            данные всегда выглядят лучше настоящих, и именно поэтому доказывают меньше.
+          th: >
+            เป็นของจริง ตารางอันดับใช้ผลประเมินที่ FrontierHarness เผยแพร่ — harness
+            สิบสองตัว พร้อมอัตราผ่านและต้นทุนมัธยฐานต่องาน —
+            เครือข่ายตัวละครใช้ชุดข้อมูลการปรากฏร่วมจากนวนิยาย
+            ข้อมูลสมมติดูดีกว่าข้อมูลจริงเสมอ และนั่นคือเหตุที่มันพิสูจน์ได้น้อยกว่า
+          tr: >
+            Evet. Sıralama FrontierHarness'in yayımlanmış değerlendirme sonuçlarını
+            kullanır — geçme oranı ve görev başına ortanca maliyetiyle on iki harness —
+            karakter ağı da romanlardaki birlikte geçme veri kümesini kullanır. Oyuncak
+            veri her zaman gerçek veriden daha iyi görünür ve tam bu yüzden daha az
+            kanıtlar.
+          uk: >
+            Так. Рейтинг бере оприлюднені результати оцінювання FrontierHarness —
+            дванадцять harness із часткою проходження і медіанною вартістю завдання — а
+            мережа персонажів бере набір спільної зустрічності з романів. Іграшкові дані
+            завжди виглядають краще за справжні, і саме тому доводять менше.
+          vi: >
+            Có. Bảng xếp hạng dùng kết quả đánh giá mà FrontierHarness đã công bố — mười
+            hai harness với tỷ lệ đạt và chi phí trung vị mỗi nhiệm vụ — còn mạng nhân
+            vật dùng tập dữ liệu đồng hiện từ tiểu thuyết. Dữ liệu đồ chơi lúc nào cũng
+            trông đẹp hơn dữ liệu thật, và chính vì thế nó chứng minh được ít hơn.
         confidence: 9
         reference:
           - docs/9-showcases/12-reference-examples/en.md
@@ -37,11 +269,94 @@ data:
         question:
           en: "Why does the character network only have eight people?"
           cn: "人物关系图为什么只有八个人?"
+          cs: "Proč má síť postav jen osm lidí?"
+          de: "Warum hat das Figurennetz nur acht Personen?"
+          es: "¿Por qué la red de personajes solo tiene ocho personas?"
+          fr: "Pourquoi le réseau de personnages n'a-t-il que huit personnes ?"
+          id: "Mengapa jaringan tokoh hanya delapan orang?"
+          it: "Perché la rete di personaggi ha solo otto persone?"
+          ja: "人物ネットワークが八人なのはなぜですか?"
+          ko: "인물 네트워크가 여덟 명뿐인 이유는?"
+          pl: "Dlaczego sieć postaci ma tylko osiem osób?"
+          pt-br: "Por que a rede de personagens só tem oito pessoas?"
+          pt-pt: "Porque tem a rede de figuras apenas oito pessoas?"
+          ro: "De ce rețeaua de personaje are doar opt oameni?"
+          ru: "Почему в сети персонажей только восемь человек?"
+          th: "ทำไมเครือข่ายตัวละครมีแค่แปดคน?"
+          tr: "Karakter ağında neden yalnızca sekiz kişi var?"
+          uk: "Чому в мережі персонажів лише вісім людей?"
+          vi: "Vì sao mạng nhân vật chỉ có tám người?"
         answer:
           en: >
             Because the URL carries the data and GitHub's Camo proxy rejects image URLs over
             about 2.7KB with a 414. Eight characters keep it under that; a bigger graph has to
             live on a short link.
+          cs: >
+            Protože URL nese data a proxy Camo na GitHubu odmítá obrázkové URL nad
+            zhruba 2.7KB stavem 414. Osm postav se pod tuhle mez vejde; větší graf musí
+            žít na zkráceném odkazu.
+          de: >
+            Weil die URL die Daten trägt und der Camo-Proxy von GitHub Bild-URLs über
+            etwa 2.7KB mit einem 414 ablehnt. Acht Figuren bleiben darunter; ein
+            größerer Graph muss auf einem Kurzlink leben.
+          es: >
+            Porque la URL lleva los datos y el proxy Camo de GitHub rechaza las URL de
+            imagen por encima de unos 2.7KB con un 414. Ocho personajes se quedan por
+            debajo; un grafo mayor tiene que vivir en un enlace corto.
+          fr: >
+            Parce que l'URL porte les données et que le proxy Camo de GitHub rejette les
+            URL d'image au-delà d'environ 2.7KB avec un 414. Huit personnages restent en
+            dessous ; un graphe plus grand doit vivre sur un lien court.
+          id: >
+            Karena URL membawa data dan proksi Camo GitHub menolak URL gambar di atas
+            sekitar 2.7KB dengan 414. Delapan tokoh tetap di bawah batas itu; graf yang
+            lebih besar harus tinggal di tautan pendek.
+          it: >
+            Perché l'URL porta i dati e il proxy Camo di GitHub rifiuta le URL di
+            immagine oltre circa 2.7KB con un 414. Otto personaggi restano sotto quella
+            soglia; un grafo più grande deve vivere su un collegamento corto.
+          ja: >
+            URL がデータを運び、GitHub の Camo プロキシはおよそ 2.7KB を超える画像 URL を 414 で拒むからである。八人ならその下に収
+            まる。より大きなグラフは短いリンクの上で暮らすしかない。
+          ko: >
+            URL이 데이터를 싣고, GitHub의 Camo 프록시가 약 2.7KB를 넘는 이미지 URL을 414로 거절하기 때문이다. 여덟 사람은
+            그 아래에 남는다. 더 큰 그래프는 짧은 링크 위에 살아야 한다.
+          pl: >
+            Bo URL niesie dane, a proxy Camo GitHuba odrzuca adresy obrazów powyżej
+            około 2.7KB kodem 414. Osiem postaci mieści się poniżej; większy graf musi
+            żyć na skróconym łączu.
+          pt-br: >
+            Porque a URL carrega os dados e o proxy Camo do GitHub recusa URLs de imagem
+            acima de cerca de 2.7KB com um 414. Oito personagens ficam abaixo disso; um
+            grafo maior tem de viver num link curto.
+          pt-pt: >
+            Porque o URL transporta os dados e o proxy Camo do GitHub rejeita URL de
+            imagem acima de cerca de 2.7KB com um 414. Oito figuras ficam abaixo desse
+            limiar; um grafo maior tem de viver numa ligação curta.
+          ro: >
+            Pentru că URL-ul poartă datele, iar proxy-ul Camo de la GitHub respinge
+            URL-urile de imagine de peste aproximativ 2.7KB cu un 414. Opt personaje
+            rămân sub prag; un graf mai mare trebuie să trăiască pe o legătură scurtă.
+          ru: >
+            Потому что URL несёт данные, а прокси Camo у GitHub отвергает URL картинок
+            длиннее примерно 2.7KB ответом 414. Восемь персонажей остаются ниже порога;
+            больший граф должен жить на короткой ссылке.
+          th: >
+            เพราะ URL แบกข้อมูล และพร็อกซี Camo ของ GitHub ปฏิเสธ URL
+            รูปที่ยาวเกินประมาณ 2.7KB ด้วย 414 แปดตัวละครอยู่ใต้ขีดนั้น
+            กราฟที่ใหญ่กว่าต้องอาศัยลิงก์สั้น
+          tr: >
+            Çünkü URL veriyi taşır ve GitHub'un Camo vekili yaklaşık 2.7KB üzerindeki
+            görsel URL'lerini 414 ile geri çevirir. Sekiz karakter bunun altında kalır;
+            daha büyük bir çizge kısa bir bağlantıda yaşamak zorundadır.
+          uk: >
+            Бо URL несе дані, а проксі Camo у GitHub відхиляє URL зображень довші за
+            приблизно 2.7KB відповіддю 414. Вісім персонажів лишаються нижче порога;
+            більший граф мусить жити на короткому посиланні.
+          vi: >
+            Vì URL mang dữ liệu, và proxy Camo của GitHub từ chối URL ảnh dài hơn khoảng
+            2.7KB bằng mã 414. Tám nhân vật nằm dưới ngưỡng đó; đồ thị lớn hơn phải sống
+            trên một liên kết ngắn.
         confidence: 8
         reference:
           - docs/9-showcases/12-reference-examples/en.md

@@ -4,11 +4,45 @@ data:
   - name:
       en: Terminal
       cn: 终端图
+      cs: okno terminálu
+      de: Terminalfenster
+      es: ventana de terminal
+      fr: fenêtre de terminal
+      id: jendela terminal
+      it: finestra di terminale
+      ja: ターミナル図
+      ko: 터미널 그림
+      pl: okno terminala
+      pt-br: janela do terminal
+      pt-pt: janela de comandos
+      ro: fereastră de terminal
+      ru: окно терминала
+      th: หน้าต่างเทอร์มินัล
+      tr: uçbirim penceresi
+      uk: вікно термінала
+      vi: cửa sổ dòng lệnh
     qa:
       - id: what
         question:
           en: "What does /draw/tty draw?"
           cn: "/draw/tty 画的是什么?"
+          cs: "Co kreslí /draw/tty?"
+          de: "Was zeichnet /draw/tty?"
+          es: "¿Qué dibuja /draw/tty?"
+          fr: "Que dessine /draw/tty ?"
+          id: "Apa yang digambar /draw/tty?"
+          it: "Che cosa disegna /draw/tty?"
+          ja: "/draw/tty は何を描きますか?"
+          ko: "/draw/tty 는 무엇을 그리나요?"
+          pl: "Co rysuje /draw/tty?"
+          pt-br: "O que /draw/tty desenha?"
+          pt-pt: "O que é que /draw/tty desenha?"
+          ro: "Ce desenează /draw/tty?"
+          ru: "Что рисует /draw/tty?"
+          th: "/draw/tty วาดอะไร?"
+          tr: "/draw/tty ne çizer?"
+          uk: "Що малює /draw/tty?"
+          vi: "/draw/tty vẽ cái gì?"
         answer:
           en: >
             A command-line session as an Apple-style window: traffic lights, a
@@ -19,6 +53,79 @@ data:
             一段命令行会话,画成苹果风格的窗口:红黄绿灯、标题栏、一行带
             `$` 提示符和光标的命令,下面是输出 —— ANSI 转义还原成颜色。
             就是 README 里那张「终端截图」,但是清晰、可改的 SVG。
+          cs: >
+            Relaci příkazové řádky jako okno ve stylu Apple: semafory, titulní lištu, jeden řádek
+            příkazu s výzvou `$` a kurzorem, pak výstup — s ANSI sekvencemi vrácenými do barev. Je to
+            „snímek terminálu“ do README jako ostré, upravitelné SVG.
+          de: >
+            Eine Befehlszeilensitzung als Fenster im Apple-Stil: Ampeln, eine Titelleiste, eine
+            Befehlszeile mit der Eingabeaufforderung `$` und einem Cursor, dann die Ausgabe — mit
+            ANSI-Sequenzen, die wieder Farben sind. Es ist der „Terminal-Screenshot“ für das README
+            als scharfes, editierbares SVG.
+          es: >
+            Una sesión de línea de órdenes como ventana al estilo Apple: semáforos, una barra de
+            título, una línea de órdenes con el indicador `$` y un cursor, luego la salida — con las
+            secuencias ANSI devueltas a colores. Es la «captura de terminal» del README como un SVG
+            nítido y editable.
+          fr: >
+            Une session de ligne de commande comme une fenêtre façon Apple : les feux, une barre de
+            titre, une ligne de commande avec l'invite `$` et un curseur, puis la sortie — avec les
+            séquences ANSI rendues en couleurs. C'est la « capture de terminal » du README, en SVG net
+            et éditable.
+          id: >
+            Sesi baris perintah sebagai jendela bergaya Apple: lampu lalu lintas, bilah judul, satu
+            baris perintah dengan prompt `$` dan kursor, lalu keluaran — dengan urutan ANSI
+            dikembalikan menjadi warna. Itulah «cuplikan terminal» README sebagai SVG yang tajam dan
+            dapat disunting.
+          it: >
+            Una sessione a riga di comando come finestra in stile Apple: semafori, una barra del
+            titolo, una riga di comando con il prompt `$` e un cursore, poi l'uscita — con le sequenze
+            ANSI riportate a colori. È la «cattura del terminale» del README, come SVG nitido e
+            modificabile.
+          ja: >
+            コマンドラインのセッションを Apple 風の窓として描きます。信号灯、タイトルバー、`$` のプロンプトとカーソル付きのコマンド一行、それから出力。ANSI
+            エスケープは色に戻ります。README の「ターミナルの画面」を、くっきり編集できる SVG にしたものです。
+          ko: >
+            명령줄 세션을 Apple 스타일 창으로 그립니다. 신호등, 제목 막대, `$` 프롬프트와 커서가 있는 명령 한 줄, 그다음 출력. ANSI 이스케이프는 색으로
+            돌아옵니다. README 의 «터미널 화면»을 선명하고 고칠 수 있는 SVG 로 만든 것입니다.
+          pl: >
+            Sesję wiersza poleceń jako okno w stylu Apple: sygnalizację, pasek tytułu, jeden wiersz
+            polecenia z zachętą `$` i kursorem, potem wynik — z sekwencjami ANSI przywróconymi do
+            kolorów. To „zrzut terminala” do README jako ostre, edytowalne SVG.
+          pt-br: >
+            Uma sessão de linha de comando como janela no estilo Apple: semáforos, uma barra de
+            título, uma linha de comando com o prompt `$` e um cursor, depois a saída — com as
+            sequências ANSI devolvidas em cores. É a «captura de tela do terminal» do README como um
+            SVG nítido e editável.
+          pt-pt: >
+            Uma sessão de linha de comandos como janela ao estilo Apple: semáforos, uma barra de
+            título, uma linha de comandos com o convite `$` e um cursor, depois a saída — com as
+            sequências ANSI devolvidas em cores. É a «captura de ecrã do terminal» do README, num SVG
+            nítido que se pode editar.
+          ro: >
+            O sesiune de linie de comandă ca fereastră în stil Apple: semafoare, o bară de titlu, o
+            linie de comandă cu promptul `$` și un cursor, apoi ieșirea — cu secvențele ANSI readuse
+            la culori. Este «captura de terminal» din README, ca un SVG clar și editabil.
+          ru: >
+            Сеанс командной строки как окно в стиле Apple: светофор, строка заголовка, одна командная
+            строка с приглашением `$` и курсором, затем вывод — с ANSI-последовательностями,
+            возвращёнными в цвета. Это «снимок терминала» для README в виде чёткого, правимого SVG.
+          th: >
+            เซสชันบรรทัดคำสั่งในรูปหน้าต่างสไตล์ Apple: ไฟสัญญาณ แถบชื่อเรื่อง
+            บรรทัดคำสั่งหนึ่งบรรทัดพร้อมพรอมต์ `$` และเคอร์เซอร์ แล้วจึงเป็นผลลัพธ์ โดยลำดับ ANSI
+            ถูกคืนเป็นสี นั่นคือ «ภาพหน้าจอเทอร์มินัล» ใน README ในรูป SVG ที่คมและแก้ได้
+          tr: >
+            Bir komut satırı oturumunu Apple tarzı pencere olarak çizer: trafik ışıkları, bir başlık
+            çubuğu, `$` istemi ve imleçli bir komut satırı, sonra çıktı — ANSI dizileri renklere
+            döner. README'deki «uçbirim görüntüsü»nün net, düzenlenebilir SVG halidir.
+          uk: >
+            Сеанс командного рядка як вікно в стилі Apple: світлофор, рядок заголовка, один командний
+            рядок із запрошенням `$` і курсором, потім вивід — з ANSI-послідовностями, поверненими в
+            кольори. Це «знімок термінала» для README як чітке, редаговане SVG.
+          vi: >
+            Một phiên dòng lệnh như cửa sổ kiểu Apple: đèn tín hiệu, thanh tiêu đề, một dòng lệnh với
+            dấu nhắc `$` và con trỏ, rồi đầu ra — chuỗi ANSI được trả về màu. Đó là «ảnh thiết bị đầu
+            cuối» của README dưới dạng SVG sắc và sửa được.
         confidence: 9
         reference:
           - docs/7-infographics/03-terminal/en.md
@@ -27,6 +134,23 @@ data:
         question:
           en: "What is the difference between cmd= and out=?"
           cn: "cmd= 和 out= 有什么区别?"
+          cs: "Jaký je rozdíl mezi cmd= a out=?"
+          de: "Was ist der Unterschied zwischen cmd= und out=?"
+          es: "¿Cuál es la diferencia entre cmd= y out=?"
+          fr: "Quelle est la différence entre cmd= et out= ?"
+          id: "Apa beda cmd= dan out=?"
+          it: "Qual è la differenza tra cmd= e out=?"
+          ja: "cmd= と out= の違いは何ですか?"
+          ko: "cmd= 와 out= 은 어떻게 다른가요?"
+          pl: "Czym różni się cmd= od out=?"
+          pt-br: "Qual é a diferença entre cmd= e out=?"
+          pt-pt: "Qual a diferença entre cmd= e out=?"
+          ro: "Care este diferența dintre cmd= și out=?"
+          ru: "Чем cmd= отличается от out=?"
+          th: "cmd= กับ out= ต่างกันอย่างไร?"
+          tr: "cmd= ile out= arasındaki fark nedir?"
+          uk: "Чим cmd= відрізняється від out=?"
+          vi: "cmd= và out= khác nhau thế nào?"
         answer:
           en: >
             `cmd=` is the command line shown in the window; `out=` is the output
@@ -39,6 +163,79 @@ data:
             不给 `out=` 时,内置小 shell 会真的跑 `cmd=` —— `help`、`echo`、
             `clear`,还有 `draw <图种> --labels A,B --values 1,2`(六种图种)。
             想展示真实程序的打印,就用 `out=` 把输出贴进来。
+          cs: >
+            `cmd=` je příkazový řádek zobrazený v okně; `out=` je text výstupu (může nést ANSI sekvence).
+            Když `out=` chybí, vestavěný mini shell opravdu spustí `cmd=` — `help`, `echo`, `clear` a `draw <kind> --labels A,B --values 1,2` v šesti
+            druzích grafů. `out=` předejte, chcete-li ukázat tisk skutečného programu.
+          de: >
+            `cmd=` ist die Befehlszeile im Fenster; `out=` ist der Ausgabetext (er darf ANSI-Sequenzen
+            tragen). Fehlt `out=`, führt eine eingebaute Mini-Shell `cmd=` wirklich aus — `help`, `echo`, `clear` und
+            `draw <kind> --labels A,B --values 1,2` in sechs Diagrammarten. Geben Sie `out=` mit, um den Ausdruck eines echten Programms zu
+            zeigen.
+          es: >
+            `cmd=` es la línea de órdenes que se ve en la ventana; `out=` es el texto de salida (puede
+            llevar secuencias ANSI). Si falta `out=`, un mini shell integrado ejecuta de verdad `cmd=` —
+            `help`, `echo`, `clear` y `draw <kind> --labels A,B --values 1,2` en seis tipos de gráfico. Pase `out=` para mostrar la impresión de un
+            programa real.
+          fr: >
+            `cmd=` est la ligne de commande affichée dans la fenêtre ; `out=` est le texte de sortie (il
+            peut porter des séquences ANSI). Quand `out=` est absent, un mini-shell intégré exécute
+            vraiment `cmd=` — `help`, `echo`, `clear` et `draw <kind> --labels A,B --values 1,2` pour six sortes de graphiques. Passez `out=` pour montrer
+            l'impression d'un vrai programme.
+          id: >
+            `cmd=` adalah baris perintah yang tampil di jendela; `out=` adalah teks keluaran (boleh membawa
+            urutan ANSI). Jika `out=` tidak ada, mini shell bawaan benar-benar menjalankan `cmd=` — `help`,
+            `echo`, `clear`, dan `draw <kind> --labels A,B --values 1,2` untuk enam jenis bagan. Lewatkan `out=` untuk menampilkan cetakan program
+            yang sungguhan.
+          it: >
+            `cmd=` è la riga di comando mostrata nella finestra; `out=` è il testo dell'uscita (può portare
+            sequenze ANSI). Se `out=` manca, un mini shell integrato esegue davvero `cmd=` — `help`, `echo`, `clear` e
+            `draw <kind> --labels A,B --values 1,2` in sei tipi di grafico. Passate `out=` per mostrare la stampa di un programma vero.
+          ja: >
+            `cmd=` は窓に出るコマンド行、`out=` は出力のテキストです（ANSI エスケープを含んでよい）。`out=` が無いとき、内蔵のミニシェルが `cmd=`
+            を実際に実行します。`help`、`echo`、`clear`、そして六種類のチャートの `draw <kind> --labels A,B --values 1,2` です。本物のプログラムの印字を出すなら `out=` を渡します。
+          ko: >
+            `cmd=` 는 창에 보이는 명령줄이고, `out=` 은 출력 텍스트입니다(ANSI 이스케이프를 담을 수 있다). `out=` 이 없으면 내장 미니 셸이 `cmd=` 를 실제로
+            실행합니다. `help`, `echo`, `clear`, 그리고 여섯 가지 차트의 `draw <kind> --labels A,B --values 1,2` 입니다. 진짜 프로그램의 인쇄를 보이려면 `out=` 을 넘깁니다.
+          pl: >
+            `cmd=` to wiersz polecenia pokazany w oknie; `out=` to tekst wyniku (może nieść sekwencje ANSI).
+            Gdy brak `out=`, wbudowany mini shell naprawdę uruchamia `cmd=` — `help`, `echo`, `clear` oraz `draw <kind> --labels A,B --values 1,2` w
+            sześciu rodzajach wykresów. Podaj `out=`, żeby pokazać wydruk prawdziwego programu.
+          pt-br: >
+            `cmd=` é a linha de comando mostrada na janela; `out=` é o texto da saída (pode trazer
+            sequências ANSI). Quando `out=` falta, um mini shell embutido executa `cmd=` de verdade — `help`,
+            `echo`, `clear` e `draw <kind> --labels A,B --values 1,2` em seis tipos de gráfico. Passe `out=` para mostrar a impressão de um programa
+            real.
+          pt-pt: >
+            `cmd=` é a linha de comandos mostrada na janela; `out=` é o texto da saída (pode trazer
+            sequências ANSI). Na ausência de `out=`, um mini shell integrado executa mesmo `cmd=` — `help`,
+            `echo`, `clear` e `draw <kind> --labels A,B --values 1,2` em seis espécies de gráfico. Passe-se `out=` para mostrar a impressão de um
+            programa real.
+          ro: >
+            `cmd=` este linia de comandă afișată în fereastră; `out=` este textul ieșirii (poate purta
+            secvențe ANSI). Când `out=` lipsește, un mini shell încorporat execută chiar `cmd=` — `help`, `echo`,
+            `clear` și `draw <kind> --labels A,B --values 1,2` în șase feluri de grafice. Treceți `out=` ca să arătați tipărirea unui program
+            real.
+          ru: >
+            `cmd=` — командная строка в окне; `out=` — текст вывода (может нести ANSI-последовательности).
+            Когда `out=` нет, встроенная мини-оболочка правда запускает `cmd=` — `help`, `echo`, `clear` и `draw <kind> --labels A,B --values 1,2` в шести
+            видах графиков. Передайте `out=`, чтобы показать печать настоящей программы.
+          th: >
+            `cmd=` คือบรรทัดคำสั่งที่โชว์ในหน้าต่าง `out=` คือข้อความผลลัพธ์ (อาจมีลำดับ ANSI) เมื่อไม่มี
+            `out=` มินิเชลล์ในตัวจะรัน `cmd=` จริง — `help`, `echo`, `clear` และ `draw <kind> --labels A,B --values 1,2` สำหรับแผนภูมิหกชนิด ส่ง `out=`
+            เมื่ออยากโชว์ข้อความที่โปรแกรมจริงพิมพ์ออกมา
+          tr: >
+            `cmd=` pencerede görünen komut satırıdır; `out=` çıktı metnidir (ANSI dizileri taşıyabilir). `out=`
+            yoksa gömülü bir mini kabuk `cmd=` komutunu gerçekten çalıştırır — `help`, `echo`, `clear` ve altı
+            grafik türünde `draw <kind> --labels A,B --values 1,2`. Gerçek bir programın baskısını göstermek için `out=` geçin.
+          uk: >
+            `cmd=` — командний рядок у вікні; `out=` — текст виводу (може нести ANSI-послідовності). Коли
+            `out=` немає, вбудована мініоболонка справді запускає `cmd=` — `help`, `echo`, `clear` і `draw <kind> --labels A,B --values 1,2` у шести видах
+            графіків. Передайте `out=`, щоб показати друк справжньої програми.
+          vi: >
+            `cmd=` là dòng lệnh hiện trong cửa sổ; `out=` là chữ của đầu ra (có thể mang chuỗi ANSI). Khi
+            không có `out=`, mini shell gắn sẵn thực sự chạy `cmd=` — `help`, `echo`, `clear` và `draw <kind> --labels A,B --values 1,2` cho sáu kiểu biểu
+            đồ. Đưa `out=` để cho thấy bản in của một chương trình thật.
         confidence: 9
         reference:
           - docs/7-infographics/03-terminal/en.md
@@ -47,6 +244,23 @@ data:
         question:
           en: "My ANSI output breaks the URL — how do I pass it?"
           cn: "带 ANSI 的输出怎么放进 URL?"
+          cs: "Výstup s ANSI mi rozbije URL — jak ho předám?"
+          de: "Meine ANSI-Ausgabe zerbricht die URL — wie übergebe ich sie?"
+          es: "Mi salida ANSI rompe la URL — ¿cómo la paso?"
+          fr: "Ma sortie ANSI casse l'URL — comment la passer ?"
+          id: "Keluaran ANSI saya merusak URL — bagaimana cara memberikannya?"
+          it: "La mia uscita ANSI rompe l'URL — come la passo?"
+          ja: "ANSI 付きの出力が URL を壊します。どう渡せばよいですか?"
+          ko: "ANSI 출력이 URL 을 깨뜨립니다. 어떻게 넘기나요?"
+          pl: "Wynik z ANSI psuje URL — jak go przekazać?"
+          pt-br: "Minha saída com ANSI quebra a URL — como eu passo isso?"
+          pt-pt: "A saída com ANSI parte o URL — como se passa?"
+          ro: "Ieșirea mea ANSI strică URL-ul — cum o trec?"
+          ru: "Вывод с ANSI ломает URL — как его передать?"
+          th: "ผลลัพธ์ที่มี ANSI ทำให้ URL พัง — ส่งอย่างไร?"
+          tr: "ANSI çıktım URL'yi bozuyor — nasıl geçireyim?"
+          uk: "Вивід з ANSI ламає URL — як його передати?"
+          vi: "Đầu ra có ANSI làm hỏng URL — đưa vào thế nào?"
         answer:
           en: >
             URL-encode it: ESC as `%1B`, newline as `%0A`, `%` itself as `%25`.
@@ -56,6 +270,72 @@ data:
             URL-encode:ESC 写 `%1B`,换行写 `%0A`,`%` 自身写 `%25`。
             图里这些转义会还原成颜色。交互页 /draw/explore/tty 直接收原始输出,
             帮你复制编好码的 URL。
+          cs: >
+            Zakódujte ho do URL: ESC jako `%1B`, nový řádek jako `%0A`, samotné `%` jako `%25`. Sekvence se
+            v obrázku vrátí jako barvy. Interaktivní stránka /draw/explore/tty bere surový výstup a
+            zkopíruje vám zakódovanou URL.
+          de: >
+            URL-kodieren: ESC als `%1B`, Zeilenumbruch als `%0A`, `%` selbst als `%25`. Die Sequenzen kommen
+            im Bild als Farben zurück. Die interaktive Seite /draw/explore/tty nimmt die rohe Ausgabe
+            und kopiert die kodierte URL für Sie.
+          es: >
+            Codifíquelo en la URL: ESC como `%1B`, salto de línea como `%0A`, el propio `%` como `%25`. Las
+            secuencias vuelven como colores en la imagen. La página interactiva /draw/explore/tty toma
+            la salida en bruto y copia la URL codificada por usted.
+          fr: >
+            Encodez-la dans l'URL : ESC en `%1B`, saut de ligne en `%0A`, `%` lui-même en `%25`. Les
+            séquences reviennent en couleurs dans l'image. La page interactive /draw/explore/tty prend
+            la sortie brute et copie l'URL encodée pour vous.
+          id: >
+            Kodekan di URL: ESC sebagai `%1B`, baris baru sebagai `%0A`, `%` sendiri sebagai `%25`. Urutan
+            itu kembali menjadi warna di gambar. Halaman interaktif /draw/explore/tty menerima
+            keluaran mentah dan menyalin URL yang sudah dikodekan untuk Anda.
+          it: >
+            Codificatela nell'URL: ESC come `%1B`, a capo come `%0A`, `%` stesso come `%25`. Le sequenze
+            tornano colori nell'immagine. La pagina interattiva /draw/explore/tty prende l'uscita
+            grezza e copia per voi l'URL codificato.
+          ja: >
+            URL エンコードします。ESC は `%1B`、改行は `%0A`、`%` 自体は `%25` です。エスケープは絵の中で色に戻ります。対話ページ /draw/explore/tty
+            は生の出力を受け取り、符号化済みの URL をコピーしてくれます。
+          ko: >
+            URL 인코딩합니다. ESC 는 `%1B`, 줄바꿈은 `%0A`, `%` 자체는 `%25` 입니다. 이스케이프는 그림에서 색으로 돌아옵니다. 대화 페이지
+            /draw/explore/tty 가 날것의 출력을 받아 부호화된 URL 을 복사해 줍니다.
+          pl: >
+            Zakoduj w URL: ESC jako `%1B`, nowy wiersz jako `%0A`, samo `%` jako `%25`. Sekwencje wracają w
+            obrazie jako kolory. Strona interaktywna /draw/explore/tty bierze surowy wynik i kopiuje
+            za ciebie zakodowany URL.
+          pt-br: >
+            Codifique na URL: ESC como `%1B`, quebra de linha como `%0A`, o próprio `%` como `%25`. As
+            sequências voltam como cores na figura. A página interativa /draw/explore/tty recebe a
+            saída crua e copia a URL codificada para você.
+          pt-pt: >
+            Codifique-se no URL: ESC como `%1B`, quebra de linha como `%0A`, o próprio `%` como `%25`. As
+            sequências regressam como cores na figura. A página interativa /draw/explore/tty recebe a
+            saída em bruto e copia o URL codificado.
+          ro: >
+            Codificați în URL: ESC ca `%1B`, rândul nou ca `%0A`, `%` însuși ca `%25`. Secvențele revin ca
+            culori în imagine. Pagina interactivă /draw/explore/tty ia ieșirea brută și copiază URL-ul
+            codificat pentru dumneavoastră.
+          ru: >
+            Закодируйте в URL: ESC как `%1B`, перевод строки как `%0A`, сам `%` как `%25`.
+            Последовательности возвращаются в картинке цветами. Интерактивная страница
+            /draw/explore/tty берёт сырой вывод и копирует закодированный URL за вас.
+          th: >
+            เข้ารหัสใน URL: ESC เป็น `%1B` ขึ้นบรรทัดใหม่เป็น `%0A` และ `%` เองเป็น `%25`
+            ลำดับเหล่านั้นกลับมาเป็นสีในภาพ หน้าโต้ตอบ /draw/explore/tty รับผลลัพธ์ดิบแล้วคัดลอก URL
+            ที่เข้ารหัสแล้วให้
+          tr: >
+            URL'de kodlayın: ESC `%1B`, satır sonu `%0A`, `%` kendisi `%25`. Diziler resimde renk olarak
+            döner. Etkileşimli sayfa /draw/explore/tty ham çıktıyı alır ve kodlanmış URL'yi sizin için
+            kopyalar.
+          uk: >
+            Закодуйте в URL: ESC як `%1B`, переведення рядка як `%0A`, сам `%` як `%25`. Послідовності
+            повертаються на картинці кольорами. Інтерактивна сторінка /draw/explore/tty бере сирий
+            вивід і копіює закодований URL за вас.
+          vi: >
+            Hãy mã hóa trong URL: ESC là `%1B`, xuống dòng là `%0A`, chính `%` là `%25`. Chuỗi đó trở lại
+            thành màu trong hình. Trang tương tác /draw/explore/tty nhận đầu ra thô và sao chép URL đã
+            mã hóa cho bạn.
         confidence: 8
         reference:
           - docs/7-infographics/03-terminal/en.md
@@ -64,6 +344,23 @@ data:
         question:
           en: "The bottom of my output is missing — why?"
           cn: "输出底下少了几行,怎么回事?"
+          cs: "Dole ve výstupu chybí řádky — proč?"
+          de: "Unten in meiner Ausgabe fehlen Zeilen — warum?"
+          es: "Faltan líneas al final de mi salida — ¿por qué?"
+          fr: "Le bas de ma sortie manque — pourquoi ?"
+          id: "Bagian bawah keluaran saya hilang — mengapa?"
+          it: "Manca il fondo della mia uscita — perché?"
+          ja: "出力の下が欠けています。なぜですか?"
+          ko: "출력 아래쪽이 없습니다. 왜 그런가요?"
+          pl: "Na dole wyniku brakuje wierszy — dlaczego?"
+          pt-br: "O fim da minha saída sumiu — por quê?"
+          pt-pt: "Falta o fundo da saída — porquê?"
+          ro: "Lipsește partea de jos a ieșirii mele — de ce?"
+          ru: "Снизу вывода не хватает строк — почему?"
+          th: "ผลลัพธ์ด้านล่างหายไป — เพราะอะไร?"
+          tr: "Çıktımın altı eksik — neden?"
+          uk: "Знизу виводу бракує рядків — чому?"
+          vi: "Phần dưới đầu ra của tôi mất — vì sao?"
         answer:
           en: >
             `rows=` caps the window height (default 24) and overflow is cut from
@@ -72,6 +369,56 @@ data:
           cn: >
             `rows=` 限着窗口高度(默认 24),装不下的从下面截掉。
             要完整截图就把 `rows=` 调大,或者把输出剪到要紧的几行。
+          cs: >
+            `rows=` omezuje výšku okna (výchozí 24) a přebytek se odřízne zdola. Pro úplný snímek zvedněte
+            `rows=`, nebo výstup zkraťte na řádky, na kterých záleží.
+          de: >
+            `rows=` begrenzt die Fensterhöhe (Voreinstellung 24) und der Überhang wird von unten
+            abgeschnitten. Erhöhen Sie `rows=` für ein vollständiges Bild oder kürzen Sie die Ausgabe auf
+            die Zeilen, die zählen.
+          es: >
+            `rows=` limita la altura de la ventana (predeterminado 24) y el sobrante se corta por abajo.
+            Suba `rows=` para una captura completa, o recorte la salida a las líneas que importan.
+          fr: >
+            `rows=` plafonne la hauteur de la fenêtre (défaut 24) et le surplus est coupé par le bas.
+            Augmentez `rows=` pour une capture complète, ou taillez la sortie aux lignes qui comptent.
+          id: >
+            `rows=` membatasi tinggi jendela (bawaan 24) dan kelebihan dipotong dari bawah. Naikkan `rows=`
+            untuk cuplikan utuh, atau pangkas keluaran ke baris yang penting.
+          it: >
+            `rows=` limita l'altezza della finestra (predefinito 24) e l'eccesso è tagliato dal basso.
+            Alzate `rows=` per una cattura completa, oppure accorciate l'uscita alle righe che contano.
+          ja: >
+            `rows=` は窓の高さを頭打ちにします（既定は 24）。あふれた分は下から切られます。画面を全部残すなら `rows=` を上げるか、大事な行だけに出力を削ります。
+          ko: >
+            `rows=` 가 창 높이를 막습니다(기본값 24). 넘치는 부분은 아래에서 잘립니다. 화면을 다 남기려면 `rows=` 를 올리거나, 중요한 줄만 남기도록 출력을 다듬습니다.
+          pl: >
+            `rows=` ogranicza wysokość okna (domyślnie 24), a nadmiar jest ścinany od dołu. Podnieś `rows=`
+            dla pełnego zrzutu albo skróć wynik do wierszy, które się liczą.
+          pt-br: >
+            `rows=` limita a altura da janela (padrão 24) e o excesso é cortado de baixo. Aumente `rows=` para
+            uma captura completa, ou apare a saída nas linhas que importam.
+          pt-pt: >
+            `rows=` limita a altura da janela (predefinição 24) e o excesso é cortado por baixo.
+            Aumente-se `rows=` para uma captura completa, ou encurte-se a saída às linhas que interessam.
+          ro: >
+            `rows=` limitează înălțimea ferestrei (implicit 24), iar surplusul este tăiat de jos. Măriți
+            `rows=` pentru o captură completă, sau scurtați ieșirea la rândurile care contează.
+          ru: >
+            `rows=` ограничивает высоту окна (по умолчанию 24), и лишнее срезается снизу. Поднимите `rows=`
+            для полного снимка или укоротите вывод до строк, которые важны.
+          th: >
+            `rows=` จำกัดความสูงของหน้าต่าง (ค่าเริ่มต้น 24) และส่วนเกินถูกตัดจากด้านล่าง ถ้าต้องการภาพครบ
+            ให้เพิ่ม `rows=` หรือตัดผลลัพธ์เหลือบรรทัดที่สำคัญ
+          tr: >
+            `rows=` pencere yüksekliğini sınırlar (varsayılan 24) ve taşan alttan kesilir. Tam bir görüntü
+            için `rows=` değerini yükseltin ya da çıktıyı önemli satırlara indirin.
+          uk: >
+            `rows=` обмежує висоту вікна (типово 24), і зайве зрізається знизу. Підніміть `rows=` для повного
+            знімка або вкоротіть вивід до рядків, які важливі.
+          vi: >
+            `rows=` giới hạn chiều cao cửa sổ (mặc định 24) và phần dư bị cắt từ dưới. Tăng `rows=` để có ảnh
+            đầy đủ, hoặc xén đầu ra còn những dòng đáng giữ.
         confidence: 9
         reference:
           - docs/7-infographics/03-terminal/en.md

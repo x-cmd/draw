@@ -4,16 +4,99 @@ data:
   - name:
       en: Flowchart
       cn: 流程图
+      cs: "Vývojový diagram"
+      de: "Ablaufdiagramm"
+      es: "Diagrama de flujo"
+      fr: "Organigramme"
+      id: "Diagram alur"
+      it: "Diagramma di flusso"
+      ja: "フローチャート"
+      ko: "순서도"
+      pl: "Schemat blokowy"
+      pt-br: "Fluxograma"
+      pt-pt: "Diagrama de fluxo"
+      ro: "Diagramă de flux"
+      ru: "Блок-схема"
+      th: "ผังงาน"
+      tr: "Akış diyagramı"
+      uk: "Блок-схема"
+      vi: "Sơ đồ luồng"
     qa:
       - id: how-to-write
         question:
           en: "Do I need Mermaid installed?"
           cn: "要自己装 Mermaid 吗?"
+          cs: "Musím mít nainstalovaný Mermaid?"
+          de: "Muss Mermaid installiert sein?"
+          es: "¿Hay que tener Mermaid instalado?"
+          fr: "Faut-il installer Mermaid ?"
+          id: "Apakah Mermaid perlu dipasang?"
+          it: "Serve avere Mermaid installato?"
+          ja: "Mermaid を入れる必要はありますか?"
+          ko: "Mermaid 를 설치해야 합니까?"
+          pl: "Czy trzeba zainstalować Mermaid?"
+          pt-br: "Precisa instalar o Mermaid?"
+          pt-pt: "É preciso instalar o Mermaid?"
+          ro: "Trebuie instalat Mermaid?"
+          ru: "Нужно ли устанавливать Mermaid?"
+          th: "ต้องติดตั้ง Mermaid ไหม?"
+          tr: "Mermaid kurmak gerekir mi?"
+          uk: "Чи треба встановлювати Mermaid?"
+          vi: "Có cần cài Mermaid không?"
         answer:
           en: >
             No — you only write the syntax into `m=`. The service renders it and hands back an SVG, so there is no browser and no screenshot step.
           cn: >
             不用 —— 你只把语法写进 `m=`。服务端渲染好直接给你 SVG,没有浏览器、也没有截图这一步。
+          cs: >
+            Ne — syntaxe se jen zapíše do `m=`. Služba ji vykreslí a vrátí SVG, takže není prohlížeč
+            ani krok se snímkem obrazovky.
+          de: >
+            Nein — die Syntax wird nur in `m=` geschrieben. Der Dienst zeichnet sie und gibt ein SVG
+            zurück, also kein Browser und kein Schritt mit einem Bildschirmfoto.
+          es: >
+            No — solo se escribe la sintaxis en `m=`. El servicio la dibuja y devuelve un SVG, así
+            que no hay navegador ni paso de captura de pantalla.
+          fr: >
+            Non — on écrit seulement la syntaxe dans `m=`. Le service la dessine et renvoie un SVG,
+            donc pas de navigateur et pas d'étape de capture d'écran.
+          id: >
+            Tidak — sintaksis hanya ditulis ke `m=`. Layanan menggambarnya dan mengembalikan SVG, jadi
+            tidak ada peramban dan tidak ada langkah tangkapan layar.
+          it: >
+            No — si scrive solo la sintassi in `m=`. Il servizio la disegna e restituisce un SVG,
+            quindi niente browser e niente passo di cattura dello schermo.
+          ja: >
+            不要です。構文を `m=` に書くだけです。サービスが描いて SVG を返すので、ブラウザも画面キャプチャの手順もありません。
+          ko: >
+            아닙니다. 구문을 `m=` 에 쓰기만 하면 됩니다. 서비스가 그려 SVG 를 돌려주므로 브라우저도 없고 화면 캡처 단계도 없습니다.
+          pl: >
+            Nie — składnię zapisuje się tylko w `m=`. Usługa ją rysuje i oddaje SVG, więc nie ma
+            przeglądarki ani kroku ze zrzutem ekranu.
+          pt-br: >
+            Não — só se escreve a sintaxe em `m=`. O serviço desenha e devolve um SVG, então não há
+            navegador nem etapa de captura de tela.
+          pt-pt: >
+            Não — apenas se escreve a sintaxe em `m=`. O serviço desenha e devolve um SVG, pelo que
+            não há navegador nem passo de captura de ecrã.
+          ro: >
+            Nu — se scrie doar sintaxa în `m=`. Serviciul o desenează și înapoiază un SVG, deci nu
+            există navigator și nici pas de captură de ecran.
+          ru: >
+            Нет — синтаксис только записывают в `m=`. Служба рисует его и отдаёт SVG, так что нет ни
+            браузера, ни шага со снимком экрана.
+          th: >
+            ไม่ต้อง — เขียนไวยากรณ์ลง `m=` เท่านั้น. บริการวาดแล้วคืน SVG
+            จึงไม่มีเบราว์เซอร์และไม่มีขั้นจับภาพหน้าจอ
+          tr: >
+            Hayır — sözdizimi yalnızca `m=` içine yazılır. Hizmet onu çizer ve bir SVG geri verir,
+            bu yüzden tarayıcı da ekran görüntüsü adımı da yoktur.
+          uk: >
+            Ні — синтаксис лише записують у `m=`. Служба малює його й віддає SVG, тож немає ні
+            браузера, ні кроку зі знімком екрана.
+          vi: >
+            Không — chỉ viết cú pháp vào `m=`. Dịch vụ vẽ và trả về một SVG, nên không có trình
+            duyệt cũng không có bước chụp màn hình.
         confidence: 9
         reference:
           - docs/5-architecture/03-mermaid/en.md
@@ -21,16 +104,108 @@ data:
   - name:
       en: Supported syntax
       cn: 支持的语法
+      cs: "Podporovaná syntaxe"
+      de: "Unterstützte Syntax"
+      es: "Sintaxis admitida"
+      fr: "Syntaxe prise en charge"
+      id: "Sintaks yang didukung"
+      it: "Sintassi supportata"
+      ja: "対応する構文"
+      ko: "지원하는 구문"
+      pl: "Obsługiwana składnia"
+      pt-br: "Sintaxe com suporte"
+      pt-pt: "Sintaxe suportada"
+      ro: "Sintaxă acceptată"
+      ru: "Поддерживаемый синтаксис"
+      th: "ไวยากรณ์ที่รองรับ"
+      tr: "Desteklenen sözdizimi"
+      uk: "Підтримуваний синтаксис"
+      vi: "Cú pháp được hỗ trợ"
     qa:
       - id: subset
         question:
           en: "Is all of Mermaid supported?"
           cn: "Mermaid 全都支持吗?"
+          cs: "Je podporován celý Mermaid?"
+          de: "Wird ganz Mermaid unterstützt?"
+          es: "¿Se admite todo Mermaid?"
+          fr: "Tout Mermaid est-il pris en charge ?"
+          id: "Apakah seluruh Mermaid didukung?"
+          it: "È supportato tutto Mermaid?"
+          ja: "Mermaid は全部対応していますか?"
+          ko: "Mermaid 가 전부 지원됩니까?"
+          pl: "Czy cały Mermaid jest obsługiwany?"
+          pt-br: "O Mermaid inteiro tem suporte?"
+          pt-pt: "É suportado o Mermaid todo?"
+          ro: "Este acceptat tot Mermaid?"
+          ru: "Поддерживается ли весь Mermaid?"
+          th: "Mermaid รองรับทั้งหมดไหม?"
+          tr: "Mermaid'in tümü destekleniyor mu?"
+          uk: "Чи підтримується весь Mermaid?"
+          vi: "Mermaid có được hỗ trợ hết không?"
         answer:
           en: >
             No — only the flowchart subset: `graph` / `flowchart` with node shapes, edge styles and labels, and subgraphs. A `sequenceDiagram` or a `pieChart` is a 400.
           cn: >
             不全 —— 只支持流程图这一部分:`graph` / `flowchart`,带节点形状、连线样式和文字,以及 subgraph。`sequenceDiagram`、`pieChart` 这些会 400。
+          cs: >
+            Ne — jen podmnožina vývojového diagramu: `graph` / `flowchart` s tvary uzlů, styly hran
+            a popisky a se subgraph. `sequenceDiagram` nebo `pieChart` je 400.
+          de: >
+            Nein — nur die Teilmenge des Ablaufdiagramms: `graph` / `flowchart` mit Knotenformen,
+            Kantenstilen und Beschriftungen sowie subgraph. Ein `sequenceDiagram` oder ein
+            `pieChart` ist ein 400.
+          es: >
+            No — solo el subconjunto del diagrama de flujo: `graph` / `flowchart` con formas de
+            nodo, estilos de arista y etiquetas, y subgraph. Un `sequenceDiagram` o un `pieChart` es
+            un 400.
+          fr: >
+            Non — seulement le sous-ensemble de l'organigramme : `graph` / `flowchart` avec formes
+            de nœuds, styles d'arêtes et étiquettes, et subgraph. Un `sequenceDiagram` ou un
+            `pieChart` est un 400.
+          id: >
+            Tidak — hanya subset diagram alur: `graph` / `flowchart` dengan bentuk simpul, gaya tepi
+            dan label, serta subgraph. `sequenceDiagram` atau `pieChart` adalah 400.
+          it: >
+            No — solo il sottoinsieme del diagramma di flusso: `graph` / `flowchart` con forme dei
+            nodi, stili dei lati ed etichette, e subgraph. Un `sequenceDiagram` o un `pieChart` è un
+            400.
+          ja: >
+            いいえ。フローチャートの部分集合だけです。`graph` / `flowchart` にノードの形、辺のスタイルとラベル、そして
+            subgraph。`sequenceDiagram` や `pieChart` は 400 です。
+          ko: >
+            아닙니다. 순서도 부분집합만입니다. `graph` / `flowchart` 에 노드 모양, 변의 스타일과 꼬리표, 그리고 subgraph.
+            `sequenceDiagram` 이나 `pieChart` 는 400 입니다.
+          pl: >
+            Nie — tylko podzbiór schematu blokowego: `graph` / `flowchart` z kształtami węzłów,
+            stylami krawędzi i etykietami oraz subgraph. `sequenceDiagram` albo `pieChart` to 400.
+          pt-br: >
+            Não — só o subconjunto do fluxograma: `graph` / `flowchart` com formas de nó, estilos de
+            aresta e rótulos, e subgraph. Um `sequenceDiagram` ou um `pieChart` é um 400.
+          pt-pt: >
+            Não — apenas o subconjunto do diagrama de fluxo: `graph` / `flowchart` com formas de nó,
+            estilos de aresta e etiquetas, e subgraph. Um `sequenceDiagram` ou um `pieChart` é um
+            400.
+          ro: >
+            Nu — doar submulțimea diagramei de flux: `graph` / `flowchart` cu forme de noduri,
+            stiluri de muchii și etichete, și subgraph. Un `sequenceDiagram` sau un `pieChart` este
+            un 400.
+          ru: >
+            Нет — только подмножество блок-схемы: `graph` / `flowchart` с формами узлов, стилями
+            рёбер и подписями, и subgraph. `sequenceDiagram` или `pieChart` — это 400.
+          th: >
+            ไม่ใช่ — เฉพาะเซตย่อยของผังงาน: `graph` / `flowchart` พร้อมรูปโหนด สไตล์เส้นและป้าย และ
+            subgraph. `sequenceDiagram` หรือ `pieChart` เป็น 400
+          tr: >
+            Hayır — yalnızca akış diyagramı alt kümesi: düğüm biçimleri, kenar biçemleri ve
+            etiketlerle `graph` / `flowchart`, ve subgraph. Bir `sequenceDiagram` ya da bir
+            `pieChart` bir 400 olur.
+          uk: >
+            Ні — лише підмножина блок-схеми: `graph` / `flowchart` з формами вузлів, стилями ребер і
+            підписами, і subgraph. `sequenceDiagram` або `pieChart` — це 400.
+          vi: >
+            Không — chỉ tập con sơ đồ luồng: `graph` / `flowchart` với hình nút, kiểu cạnh và nhãn,
+            cùng subgraph. `sequenceDiagram` hoặc `pieChart` là một 400.
         confidence: 9
         reference:
           - docs/5-architecture/03-mermaid/en.md

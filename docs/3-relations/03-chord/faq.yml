@@ -4,11 +4,45 @@ data:
   - name:
       en: Chord diagram
       cn: 和弦图
+      cs: diagram tětiv
+      de: Sehnendiagramm
+      es: diagrama de cuerdas
+      fr: diagramme en cordes
+      id: diagram tali busur
+      it: diagramma a corde
+      ja: 弦図
+      ko: 현 다이어그램
+      pl: diagram cięciw
+      pt-br: diagrama de cordas
+      pt-pt: diagrama de cordas
+      ro: diagramă de corzi
+      ru: хордовая диаграмма
+      th: แผนภูมิคอร์ด
+      tr: kiriş diyagramı
+      uk: хордова діаграма
+      vi: biểu đồ dây cung
     qa:
       - id: links
         question:
           en: "How do I describe a chord diagram's data?"
           cn: "和弦图的数据怎么写?"
+          cs: "Jak popíšu data diagramu tětiv?"
+          de: "Wie beschreibe ich die Daten eines Sehnendiagramms?"
+          es: "¿Cómo describo los datos de un diagrama de cuerdas?"
+          fr: "Comment décrire les données d'un diagramme en cordes ?"
+          id: "Bagaimana cara menuliskan data diagram tali busur?"
+          it: "Come si descrivono i dati di un diagramma a corde?"
+          ja: "弦図のデータはどう書きますか?"
+          ko: "현 다이어그램의 데이터는 어떻게 쓰나요?"
+          pl: "Jak opisać dane diagramu cięciw?"
+          pt-br: "Como descrevo os dados de um diagrama de cordas?"
+          pt-pt: "Como se descrevem os dados de um diagrama de cordas?"
+          ro: "Cum descriu datele unei diagrame de corzi?"
+          ru: "Как описать данные хордовой диаграммы?"
+          th: "ข้อมูลของแผนภูมิคอร์ดเขียนอย่างไร?"
+          tr: "Kiriş diyagramının verisini nasıl yazarım?"
+          uk: "Як описати дані хордової діаграми?"
+          vi: "Dữ liệu biểu đồ dây cung viết thế nào?"
         answer:
           en: >
             One parameter: `links=from,to,value;from,to,value;…`. Every name that
@@ -19,6 +53,84 @@ data:
             一个参数:`links=源,目标,值;源,目标,值;…`。出现过的每个名字自动成为节点,
             不用单独写节点表。每个节点占一段弧(弧长 ∝ 进出总流量),
             每条连接在两端弧之间拉一条带子,宽度按值。
+          cs: >
+            Jeden parametr: `links=from,to,value;from,to,value;…`. Každé jméno, které se objeví, se
+            stane uzlem — samostatný seznam uzlů není. Každý uzel vlastní oblouk kruhu (délka ∝
+            celkový tok dovnitř + ven) a každé spojení táhne mezi oběma oblouky pás široký podle
+            hodnoty.
+          de: >
+            Ein Parameter: `links=from,to,value;from,to,value;…`. Jeder Name, der vorkommt, wird ein
+            Knoten — eine eigene Knotenliste gibt es nicht. Jeder Knoten besitzt einen Bogen des
+            Rings (Länge ∝ gesamter Fluss hinein + hinaus), und jede Verbindung zieht zwischen den
+            beiden Bögen ein Band, so breit wie der Wert.
+          es: >
+            Un parámetro: `links=from,to,value;from,to,value;…`. Cada nombre que aparece se vuelve
+            un nodo; no hay una lista de nodos aparte. Cada nodo posee un arco del anillo (longitud
+            ∝ su flujo total de entrada + salida), y cada enlace tira una banda entre sus dos arcos,
+            tan ancha como el valor.
+          fr: >
+            Un paramètre : `links=from,to,value;from,to,value;…`. Chaque nom qui apparaît devient un
+            nœud — il n'y a pas de liste de nœuds à part. Chaque nœud possède un arc de l'anneau
+            (longueur ∝ flux total entrant + sortant), et chaque lien tire une bande entre ses deux
+            arcs, aussi large que la valeur.
+          id: >
+            Satu parameter: `links=from,to,value;from,to,value;…`. Setiap nama yang muncul menjadi
+            simpul — tidak ada daftar simpul terpisah. Setiap simpul memiliki busur pada lingkaran
+            (panjang ∝ aliran masuk + keluar), dan tiap tautan menarik pita di antara dua busurnya,
+            selebar nilainya.
+          it: >
+            Un parametro: `links=from,to,value;from,to,value;…`. Ogni nome che compare diventa un
+            nodo — non c'è un elenco di nodi a parte. Ogni nodo possiede un arco dell'anello
+            (lunghezza ∝ flusso totale in entrata + in uscita), e ogni collegamento tira una banda
+            fra i due archi, larga quanto il valore.
+          ja: >
+            パラメータは一つです。`links=from,to,value;from,to,value;…`。現れた名前はすべてノードになります。ノード一覧を別に書くことはありません。各ノードは環の弧を持ち（長さ
+            ∝ 入りと出の合計流量）、各リンクは二つの弧の間に、値の幅の帯を引きます。
+          ko: >
+            매개변수는 하나입니다. `links=from,to,value;from,to,value;…`. 나타난 이름은 모두 노드가 됩니다. 노드 목록을 따로 두지
+            않습니다. 각 노드는 고리의 호를 갖고(길이 ∝ 들어옴과 나감의 합), 각 링크는 두 호 사이에 값만큼 넓은 띠를 긋습니다.
+          pl: >
+            Jeden parametr: `links=from,to,value;from,to,value;…`. Każda nazwa, która się pojawi,
+            staje się węzłem — osobnej listy węzłów nie ma. Każdy węzeł ma łuk pierścienia (długość
+            ∝ łączny przepływ w + z), a każde powiązanie ciągnie między dwoma łukami pas szeroki jak
+            wartość.
+          pt-br: >
+            Um parâmetro: `links=from,to,value;from,to,value;…`. Todo nome que aparece vira um nó —
+            não há lista de nós à parte. Cada nó tem um arco do anel (comprimento ∝ fluxo total de
+            entrada + saída), e cada elo puxa uma faixa entre os dois arcos, tão larga quanto o
+            valor.
+          pt-pt: >
+            Um parâmetro: `links=from,to,value;from,to,value;…`. Cada nome que surge torna-se um nó
+            — não existe uma lista de nós à parte. Cada nó detém um arco do anel (comprimento ∝
+            fluxo total de entrada + saída), e cada ligação puxa uma banda entre os dois arcos, tão
+            larga quanto o valor.
+          ro: >
+            Un parametru: `links=from,to,value;from,to,value;…`. Fiecare nume care apare devine un
+            nod — nu există o listă separată de noduri. Fiecare nod deține un arc al inelului
+            (lungime ∝ fluxul total intrare + ieșire), iar fiecare legătură trage o bandă între cele
+            două arce, lată cât valoarea.
+          ru: >
+            Один параметр: `links=from,to,value;from,to,value;…`. Каждое появившееся имя становится
+            узлом — отдельного списка узлов нет. У каждого узла своя дуга кольца (длина ∝ суммарный
+            поток внутрь + наружу), и каждая связь тянет между двумя дугами полосу шириной в
+            значение.
+          th: >
+            พารามิเตอร์เดียว: `links=from,to,value;from,to,value;…` ทุกชื่อที่ปรากฏกลายเป็นโหนด
+            ไม่มีรายการโหนดแยก แต่ละโหนดเป็นเจ้าของส่วนโค้งของวงแหวน (ความยาว ∝ กระแสเข้า + ออก)
+            และแต่ละลิงก์ดึงแถบระหว่างสองส่วนโค้ง กว้างตามค่า
+          tr: >
+            Tek parametre: `links=from,to,value;from,to,value;…`. Görünen her ad bir düğüm olur —
+            ayrı bir düğüm listesi yoktur. Her düğüm halkanın bir yayına sahiptir (uzunluk ∝ toplam
+            giriş + çıkış akışı) ve her bağ iki yay arasında değer kadar geniş bir şerit çeker.
+          uk: >
+            Один параметр: `links=from,to,value;from,to,value;…`. Кожне ім'я, що з'явилося, стає
+            вузлом — окремого списку вузлів немає. Кожен вузол має дугу кільця (довжина ∝ сумарний
+            потік усередину + назовні), і кожен зв'язок тягне між двома дугами смугу завширшки зі
+            значення.
+          vi: >
+            Một tham số: `links=from,to,value;from,to,value;…`. Mọi tên xuất hiện đều thành một nút
+            — không có danh sách nút riêng. Mỗi nút sở hữu một cung của vòng (độ dài ∝ tổng dòng vào
+            + ra), và mỗi liên kết kéo một dải giữa hai cung, rộng bằng giá trị.
         confidence: 9
         reference:
           - docs/3-relations/03-chord/en.md
@@ -27,6 +139,23 @@ data:
         question:
           en: "Chord or sankey — which one do I want?"
           cn: "和弦图和桑基图,该用哪个?"
+          cs: "Diagram tětiv, nebo sankey — který chci?"
+          de: "Sehne oder Sankey — welches will ich?"
+          es: "¿Cuerdas o sankey — cuál quiero?"
+          fr: "Cordes ou sankey — lequel me faut-il ?"
+          id: "Tali busur atau sankey — yang mana yang saya mau?"
+          it: "Corde o sankey — quale mi serve?"
+          ja: "弦図と sankey、どちらを使いますか?"
+          ko: "현 다이어그램과 sankey, 어느 쪽을 쓸까요?"
+          pl: "Diagram cięciw czy sankey — którego chcę?"
+          pt-br: "Cordas ou sankey — qual eu quero?"
+          pt-pt: "Cordas ou sankey — qual se pretende?"
+          ro: "Diagramă de corzi sau sankey — pe care o vreau?"
+          ru: "Хорда или sankey — что выбрать?"
+          th: "คอร์ดหรือ sankey — ควรใช้อันไหน?"
+          tr: "Kiriş mi sankey mi — hangisini isterim?"
+          uk: "Хорда чи sankey — що обрати?"
+          vi: "Dây cung hay sankey — nên dùng cái nào?"
         answer:
           en: >
             Chord for pairwise relations inside a group — symmetric, circular, who
@@ -37,6 +166,87 @@ data:
             一群实体「两两之间」的往来,用和弦图 —— 圆的、对称的、谁和谁都来往。
             有方向、有阶段的流动(转化漏斗、能源流、上下游),用桑基图 ——
             从左到右。节点超过 20 个和弦图开始挤,桑基图更能撑。
+          cs: >
+            Diagram tětiv pro párové vztahy uvnitř skupiny — souměrný, kruhový, kdo s kým jedná.
+            Sankey pro směrovaný tok se stupni — zleva doprava, konverzní trychtýře, toky energie,
+            cokoli s jasným proudem před a za. Za zhruba 20 uzly se tětivy tlačí; sankey se škáluje
+            lépe.
+          de: >
+            Die Sehne für paarweise Beziehungen in einer Gruppe — symmetrisch, kreisförmig, wer mit
+            wem zu tun hat. Sankey für gerichteten Fluss mit Stufen — von links nach rechts,
+            Konversionstrichter, Energieströme, alles mit klarem Vor- und Nachlauf. Ab etwa 20
+            Knoten wird die Sehne eng; ein Sankey skaliert besser.
+          es: >
+            Cuerdas para relaciones por pares dentro de un grupo — simétrico, circular, quién trata
+            con quién. Sankey para un flujo dirigido con etapas — de izquierda a derecha, embudos de
+            conversión, flujos de energía, cualquier cosa con un claro aguas arriba y aguas abajo.
+            Pasados unos 20 nodos las cuerdas se aprietan; un sankey escala mejor.
+          fr: >
+            Les cordes pour les relations deux à deux dans un groupe — symétrique, circulaire, qui
+            traite avec qui. Sankey pour un flux dirigé par étapes — de gauche à droite, entonnoirs
+            de conversion, flux d'énergie, tout ce qui a un amont et un aval nets. Au-delà d'environ
+            20 nœuds les cordes se tassent ; un sankey monte mieux en charge.
+          id: >
+            Tali busur untuk hubungan berpasangan di dalam kelompok — simetris, melingkar, siapa
+            berurusan dengan siapa. Sankey untuk aliran berarah bertahap — kiri ke kanan, corong
+            konversi, aliran energi, apa pun yang punya hulu dan hilir yang jelas. Lewat kira-kira
+            20 simpul, tali busur mulai sesak; sankey lebih mudah membesar.
+          it: >
+            Le corde per relazioni a coppie dentro un gruppo — simmetriche, circolari, chi ha a che
+            fare con chi. Sankey per un flusso diretto a stadi — da sinistra a destra, imbuti di
+            conversione, flussi di energia, tutto ciò che ha un monte e una valle chiari. Oltre una
+            ventina di nodi le corde si affollano; un sankey scala meglio.
+          ja: >
+            集団の中の対の関係には弦図です。対称で円形、誰が誰とやり取りするかが分かります。段階のある向きのある流れには sankey
+            です。左から右へ、コンバージョンのファネル、エネルギーの流れ、上流と下流がはっきりしたものです。ノードがおよそ 20 を超えると弦図は混み、sankey の方が伸びます。
+          ko: >
+            무리 안의 짝 관계에는 현 다이어그램입니다. 대칭이고 원형이며, 누가 누구와 거래하는지를 보여 줍니다. 단계가 있는 방향 흐름에는 sankey입니다. 왼쪽에서
+            오른쪽으로, 전환 깔때기, 에너지 흐름, 상류와 하류가 분명한 것입니다. 노드가 대략 20을 넘으면 현은 붐비고, sankey가 더 잘 늘어납니다.
+          pl: >
+            Diagram cięciw do relacji parami wewnątrz grupy — symetryczny, kolisty, kto z kim ma do
+            czynienia. Sankey do skierowanego przepływu ze stopniami — od lewej do prawej, lejki
+            konwersji, przepływy energii, wszystko z jasnym nurtem przed i za. Po około 20 węzłach
+            cięciwy się tłoczą; sankey skaluje się lepiej.
+          pt-br: >
+            Use cordas quando a relação é aos pares dentro de um grupo: simétrica, circular, quem
+            trata com quem. Use sankey quando o fluxo tem direção e etapas, da esquerda para a
+            direita: funil de conversão, fluxo de energia, qualquer coisa com montante e jusante
+            claros. Passados uns 20 nós o diagrama de cordas fica apertado na tela; o sankey aguenta
+            melhor.
+          pt-pt: >
+            As cordas servem relações a dois dentro de um grupo: simétricas, circulares, quem trata
+            com quem. O sankey serve um fluxo dirigido com etapas, da esquerda para a direita: funis
+            de conversão, fluxos de energia, tudo o que tenha montante e jusante nítidos. Para lá de
+            cerca de 20 nós as cordas apertam na área de desenho; um sankey escala melhor.
+          ro: >
+            Diagrama de corzi pentru relații pereche în interiorul unui grup — simetrică, circulară,
+            cine are de-a face cu cine. Sankey pentru un flux direcționat cu etape — de la stânga la
+            dreapta, pâlnii de conversie, fluxuri de energie, orice are un amonte și un aval clare.
+            Peste vreo 20 de noduri corzile se înghesuie; un sankey scalează mai bine.
+          ru: >
+            Хорда — для парных отношений внутри группы: симметрично, по кругу, кто с кем имеет дело.
+            Sankey — для направленного потока со ступенями: слева направо, воронки конверсии, потоки
+            энергии, всё с ясными верхом и низом течения. После примерно 20 узлов хорда теснится;
+            sankey масштабируется лучше.
+          th: >
+            คอร์ดสำหรับความสัมพันธ์เป็นคู่ในกลุ่ม — สมมาตร เป็นวง ใครติดต่อกับใคร Sankey
+            สำหรับกระแสมีทิศทางเป็นขั้น — จากซ้ายไปขวา กรวยแปลง กระแสพลังงาน
+            อะไรก็ตามที่มีต้นน้ำและปลายน้ำชัด เกินราว 20 โหนดคอร์ดเริ่มเบียด sankey ขยายได้ดีกว่า
+          tr: >
+            Kiriş, bir grup içindeki çift yönlü ilişkiler içindir — simetrik, dairesel, kimin
+            kiminle işi olduğunu gösterir. Sankey, aşamalı yönlü akış içindir — soldan sağa, dönüşüm
+            hunileri, enerji akışları, açık bir yukarı ve aşağı akışı olan her şey. Yaklaşık 20
+            düğümden sonra kiriş sıkışır; bir sankey daha iyi ölçeklenir.
+          uk: >
+            Хорда — для парних зв'язків усередині групи: симетрично, по колу, хто з ким має справу.
+            Sankey — для спрямованого потоку зі сходинками: зліва направо, лійки конверсії, потоки
+            енергії, усе з ясними верхом і низом течії. Після приблизно 20 вузлів хорда тісниться;
+            sankey масштабується краще.
+          vi: >
+            Dây cung cho quan hệ từng cặp trong một nhóm — đối xứng, tròn, ai giao dịch với ai.
+            Sankey cho dòng có hướng và có giai đoạn — từ trái sang phải, phễu chuyển đổi, dòng năng
+            lượng, mọi thứ có thượng nguồn và hạ nguồn rõ. Qua khoảng 20 nút, dây cung bắt đầu chật;
+            sankey chịu tải tốt hơn.
         confidence: 9
         reference:
           - docs/3-relations/03-chord/en.md
@@ -45,6 +255,23 @@ data:
         question:
           en: "Why did one of my links not draw?"
           cn: "为什么我有一条连接没画出来?"
+          cs: "Proč se jedno z mých spojení nevykreslilo?"
+          de: "Warum wurde eine meiner Verbindungen nicht gezeichnet?"
+          es: "¿Por qué no se dibujó uno de mis enlaces?"
+          fr: "Pourquoi l'un de mes liens ne s'est-il pas dessiné ?"
+          id: "Mengapa salah satu tautan saya tidak tergambar?"
+          it: "Perché uno dei miei collegamenti non si è disegnato?"
+          ja: "リンクの一つが描かれないのはなぜですか?"
+          ko: "링크 하나가 그려지지 않는 이유는 무엇인가요?"
+          pl: "Dlaczego jedno z powiązań się nie narysowało?"
+          pt-br: "Por que uma das minhas ligações não foi desenhada?"
+          pt-pt: "Porque é que uma das ligações não foi desenhada?"
+          ro: "De ce nu s-a desenat una dintre legăturile mele?"
+          ru: "Почему одна из связей не нарисовалась?"
+          th: "ทำไมลิงก์หนึ่งของฉันไม่ถูกวาด?"
+          tr: "Bağlarımdan biri neden çizilmedi?"
+          uk: "Чому один із зв'язків не намалювався?"
+          vi: "Vì sao một liên kết của tôi không được vẽ?"
         answer:
           en: >
             Most likely its value: entries with a zero, negative or non-numeric value
@@ -54,6 +281,73 @@ data:
             大概率是值的问题:值 ≤ 0 或不是数字的条会被静默跳过,不报错。
             再检查格式 —— 每条必须是 `源,目标,值` 三段,用逗号隔开;
             名字里不能带逗号。
+          cs: >
+            Nejpravděpodobněji jde o hodnotu: položky s nulou, zápornou nebo nečíselnou hodnotou se
+            potichu přeskočí. Zkontrolujte i tvar — každá položka musí být přesně `from,to,value`
+            oddělené čárkami; jména nesmějí obsahovat čárky.
+          de: >
+            Am ehesten der Wert: Einträge mit null, negativem oder nicht numerischem Wert werden
+            still übersprungen. Prüfen Sie auch die Form — jeder Eintrag muss genau `from,to,value`
+            sein, durch Kommas getrennt; Namen dürfen keine Kommas enthalten.
+          es: >
+            Lo más probable es el valor: las entradas con un valor cero, negativo o no numérico se
+            omiten en silencio. Revise también la forma — cada entrada debe ser exactamente
+            `from,to,value` separada por comas; los nombres no pueden contener comas.
+          fr: >
+            Le plus souvent, c'est la valeur : les entrées à valeur nulle, négative ou non numérique
+            sont ignorées sans message. Vérifiez aussi la forme — chaque entrée doit être exactement
+            `from,to,value`, séparée par des virgules ; les noms ne peuvent pas contenir de virgule.
+          id: >
+            Kemungkinan besar nilainya: entri dengan nilai nol, negatif, atau bukan angka dilewati
+            diam-diam. Periksa juga bentuknya — setiap entri harus tepat `from,to,value` dipisah
+            koma; nama tidak boleh berisi koma.
+          it: >
+            Molto probabilmente è il valore: le voci con valore zero, negativo o non numerico
+            vengono saltate in silenzio. Controlli anche la forma — ogni voce deve essere
+            esattamente `from,to,value` separata da virgole; i nomi non possono contenere virgole.
+          ja: >
+            たいてい値の問題です。ゼロ、負、または数値でない値の項目は、黙って飛ばされます。形も確認してください。各項目はちょうど `from,to,value`
+            で、カンマ区切りです。名前にカンマは入れられません。
+          ko: >
+            대개는 값 문제입니다. 값이 0이거나 음수이거나 숫자가 아닌 항목은 말없이 건너뜁니다. 형태도 확인하세요. 각 항목은 반드시 `from,to,value`이고
+            쉼표로 나뉩니다. 이름에 쉼표가 들어가면 안 됩니다.
+          pl: >
+            Najpewniej chodzi o wartość: wpisy z zerem, wartością ujemną albo nieliczbową są po
+            cichu pomijane. Sprawdź też kształt — każdy wpis musi być dokładnie `from,to,value`,
+            rozdzielone przecinkami; nazwy nie mogą zawierać przecinków.
+          pt-br: >
+            Na maior parte das vezes o valor é o problema: entrada com zero, número negativo ou
+            texto no lugar do número é pulada sem aviso. Olhe também o formato — cada entrada
+            precisa ser exatamente `from,to,value`, separada por vírgulas; nome não pode levar
+            vírgula.
+          pt-pt: >
+            Quase sempre a causa está no valor: uma entrada com zero, valor negativo ou não numérico
+            é omitida em silêncio, sem erro. Confira ainda a forma — cada entrada tem de ser
+            exatamente `from,to,value`, separada por vírgulas; os nomes não podem incluir vírgulas.
+          ro: >
+            Cel mai probabil este valoarea: intrările cu zero, o valoare negativă sau non-numerică
+            sunt sărite în tăcere. Verificați și forma — fiecare intrare trebuie să fie exact
+            `from,to,value`, separată prin virgule; numele nu pot conține virgule.
+          ru: >
+            Скорее всего, дело в значении: записи с нулём, отрицательным или нечисловым значением
+            молча пропускаются. Проверьте и форму — каждая запись должна быть ровно `from,to,value`
+            через запятые; в именах не может быть запятых.
+          th: >
+            ส่วนใหญ่เป็นที่ค่า: รายการที่มีค่าเป็นศูนย์ ติดลบ หรือไม่ใช่ตัวเลขจะถูกข้ามอย่างเงียบ ๆ
+            ตรวจรูปแบบด้วย — แต่ละรายการต้องเป็น `from,to,value` พอดี คั่นด้วยจุลภาค
+            ชื่อใส่จุลภาคไม่ได้
+          tr: >
+            Büyük olasılıkla değerdir: sıfır, negatif ya da sayı olmayan değerli girdiler sessizce
+            atlanır. Biçimi de kontrol edin — her girdi tam olarak `from,to,value` olmalı ve
+            virgülle ayrılmalıdır; adlar virgül içeremez.
+          uk: >
+            Найімовірніше, річ у значенні: записи з нулем, від'ємним або нечисловим значенням мовчки
+            пропускаються. Перевірте й форму — кожен запис має бути рівно `from,to,value` через
+            коми; в іменах не може бути ком.
+          vi: >
+            Nhiều khả năng là giá trị: mục có số không, số âm hoặc không phải số bị bỏ qua trong im
+            lặng. Kiểm tra cả dạng — mỗi mục phải đúng `from,to,value`, cách nhau bằng dấu phẩy; tên
+            không được chứa dấu phẩy.
         confidence: 8
         reference:
           - docs/3-relations/03-chord/en.md
