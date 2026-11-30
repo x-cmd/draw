@@ -23,6 +23,16 @@ import {
   type GlobeScene, type GlobeNode, type GlobeEdge, type GlobeLand,
 } from './globe3d.js';
 import { WORLD_COUNTRIES, type WorldCountry } from '../world-data.js';
+import {
+  globeStyle,
+  sphereAttrs, landAttrs, edgeAttrs, edgeLabelAttrs, haloAttrs, dotAttrs,
+  labelAttrs, labelPadAttrs, backAttrs,
+} from './globe-style.js';
+import { placeCityLabels } from './globe-labels.js';
+
+/** 这个球上陆地的颜色(正射地球那份是灰的 —— 两个球本来就长得不一样) */
+const LAND = '#2E6FA8';
+const LAND_STROKE = '#9BDCFF';
 
 /**
  * 全球统计那一档(data=gdp|pop):气泡的大小与颜色由值给。
@@ -235,13 +245,13 @@ export function renderGlobe(scene: GlobeScene, opts: GlobeOpts = {}): string {
   // 大气:球外面一圈很淡的蓝光(ECharts 的 globe-atmosphere 那个感觉)
   parts.push(`<circle class="g-atmo" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad * 1.14)}" fill="url(#g-atmo)"/>`);
   parts.push(`<circle class="g-glow" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="none" stroke="var(--d-link)" stroke-opacity="0.25" stroke-width="10"/>`);
-  parts.push(`<circle class="g-sphere" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="url(#g-grad)"/>`);
+  parts.push(`<circle class="g-sphere" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="url(#g-grad)"${sphereAttrs}/>`);
 
   // 大陆:地球才有 —— 一块淡的陆地,背面那半边更淡
   for (const l of p.land) {
     for (const ring of l.rings) {
       parts.push(
-        `<path class="g-land${l.back ? ' back' : ''}" d="${ring.map((q, i) => `${i === 0 ? 'M' : 'L'}${r2(q[0])} ${r2(q[1])}`).join('')}Z"/>`,
+        `<path class="g-land${l.back ? ' back' : ''}" d="${ring.map((q, i) => `${i === 0 ? 'M' : 'L'}${r2(q[0])} ${r2(q[1])}`).join('')}Z"${landAttrs(LAND, LAND_STROKE, 0.5, 0.45, l.back)}/>`,
       );
     }
   }
@@ -255,8 +265,8 @@ export function renderGlobe(scene: GlobeScene, opts: GlobeOpts = {}): string {
     parts.push(
       `<g class="g-edge${e.back ? ' back' : ''}"${ia}>` +
       // data-from/data-to 也要落在 path 上 —— explore 那套点击高亮找的是 path[data-from]
-      `<path d="${d}"${ia} fill="none"/>` +
-      (e.label ? `<text class="g-edge-label" x="${r2(e.lx)}" y="${r2(e.ly)}" font-size="20" text-anchor="middle">${esc(e.label)}</text>` : '') +
+      `<path d="${d}"${ia} fill="none"${edgeAttrs(e.back)}/>` +
+      (e.label ? `<text class="g-edge-label" x="${r2(e.lx)}" y="${r2(e.ly)}" font-size="20" text-anchor="middle"${edgeLabelAttrs}>${esc(e.label)}</text>` : '') +
       `</g>`
     );
   }
@@ -264,13 +274,28 @@ export function renderGlobe(scene: GlobeScene, opts: GlobeOpts = {}): string {
   // 点:背面小而淡,正面大而亮
   const order = [...p.nodes].sort((a, b) => b.depth - a.depth);
   const nodeOf = new Map(scene.nodes.map((n) => [n.id, n]));
+  // 城名摆在哪儿:两个球共用一份避让表 ✓(上海挨着东京 ⇒ 别叠成一团)
+  const LABEL_FS = 28;
+  const labels = placeCityLabels(
+    order.filter((n) => !nodeOf.get(n.id)!.bubble).map((n) => ({
+      id: n.id,
+      label: nodeOf.get(n.id)!.label,
+      x: n.x,
+      y: n.y,
+      r: nodeOf.get(n.id)!.hl ? 15 : 10,
+      hl: nodeOf.get(n.id)!.hl,
+    })),
+    LABEL_FS,
+    // 名字不许跑出画布
+    [vb.x, vb.y, vb.x + vb.w, vb.y + vb.h],
+  );
   for (const n of order) {
     const s = nodeOf.get(n.id)!;
     const ia = opts.interactive ? ` data-node="${esc(n.id)}" data-tip="${esc(tipOf(s))}" tabindex="0"` : '';
     // 数据气泡:实心圆 + 一圈淡边(背面淡一半)
     if (s.bubble) {
       parts.push(
-        `<g class="g-bubble${n.back ? ' back' : ''}"${ia}>` +
+        `<g class="g-bubble${n.back ? ' back' : ''}"${ia}${n.back ? backAttrs : ''}>` +
         `<circle cx="${r2(n.x)}" cy="${r2(n.y)}" r="${r2(s.bubble.r)}" fill="${s.color}" fill-opacity="0.5" stroke="${s.color}" stroke-width="1.4"/>` +
         `</g>`,
       );
@@ -278,12 +303,17 @@ export function renderGlobe(scene: GlobeScene, opts: GlobeOpts = {}): string {
     }
     // 高亮的城市:大一点 + 一圈圈(圈是「点名」的意思)
     const rad = s.hl ? 15 : 10;
+    const lab = labels.get(n.id);
     parts.push(
-      `<g class="g-node${n.back ? ' back' : ''}${s.hl ? ' hl' : ''}"${ia}>` +
+      `<g class="g-node${n.back ? ' back' : ''}${s.hl ? ' hl' : ''}"${ia}${n.back ? backAttrs : ''}>` +
       (s.hl ? `<circle class="g-ring" cx="${r2(n.x)}" cy="${r2(n.y)}" r="22" fill="none" stroke="${s.color}" stroke-width="2.5"/>` : '') +
-      `<circle class="g-dot-halo" cx="${r2(n.x)}" cy="${r2(n.y)}" r="24" fill="${s.color}"/>` +
-      `<circle class="g-dot" cx="${r2(n.x)}" cy="${r2(n.y)}" r="${rad}" fill="${s.color}"/>` +
-      `<text class="g-label" x="${r2(n.x)}" y="${r2(n.y - 26)}" font-size="28" text-anchor="middle">${esc(s.label)}</text>` +
+      `<circle class="g-dot-halo" cx="${r2(n.x)}" cy="${r2(n.y)}" r="24" fill="${s.color}"${haloAttrs(s.hl)}/>` +
+      `<circle class="g-dot" cx="${r2(n.x)}" cy="${r2(n.y)}" r="${rad}" fill="${s.color}"${dotAttrs}/>` +
+      // 名字:底下垫一块深色(house style:字不描边 ⇒ 垫色)
+      (lab
+        ? `<rect x="${r2(lab.pad[0])}" y="${r2(lab.pad[1])}" width="${r2(lab.pad[2] - lab.pad[0])}" height="${r2(lab.pad[3] - lab.pad[1])}" rx="4"${labelPadAttrs}/>` +
+          `<text class="g-label" x="${r2(lab.x)}" y="${r2(lab.y)}" font-size="${LABEL_FS}" text-anchor="${lab.anchor}"${labelAttrs(s.hl)}>${esc(s.label)}</text>`
+        : '') +
       `</g>`
     );
   }
@@ -326,39 +356,4 @@ function tipOf(n: GlobeNode): string {
   return n.sub ? `${n.label} · ${n.sub} · ${at}` : `${n.label} · ${at}`;
 }
 
-function globeStyle(): string {
-  return (
-    `<style>:root{color-scheme:dark;` +
-    `--d-s1:#34D399;--d-s2:#F87171;--d-s3:#A78BFA;--d-s4:#22D3EE;--d-s5:#60A5FA;--d-s6:#FB923C;` +
-    `--d-s7:#4ADE80;--d-s8:#FB7185;--d-s9:#F59E0B;--d-s10:#0EA5E9;` +
-    `--d-ink:#FAFAFA;--d-text:#D4D4D8;--d-muted:#A1A1AA;--d-faint:#71717A;--d-grid:#29292E;--d-card:#0E0F11;--d-link:#60A5FA;` +
-    `#am .g-sphere{fill-opacity:.92}` +
-    `#am .g-land{fill:#2E6FA8;fill-opacity:.5;stroke:#9BDCFF;stroke-opacity:.45;stroke-width:.9}` +
-    `#am .g-land.back{fill-opacity:.16;stroke-opacity:.12}` +
-    `#am .g-grid{stroke:#7DD3FC;stroke-opacity:.18;stroke-width:2}` +
-    `#am .g-edge path{stroke:#DBEAFE;stroke-opacity:.92;stroke-width:3}` +
-    `#am .g-edge.back path{stroke-opacity:.2}` +
-    `#am .g-edge-label{fill:#DBEAFE;fill-opacity:.9}` +
-    `#am .g-node .g-dot-halo{fill-opacity:.2}` +
-    `#am .g-node .g-dot{stroke:#050B1C;stroke-width:1.5}` +
-    `#am .g-node .g-label{fill:#F0F9FF;fill-opacity:.95;paint-order:stroke;stroke:#050B1C;stroke-width:3;stroke-opacity:.55}` +
-    `#am .g-node.back{opacity:.4}` +
-    `#am .g-node.hl .g-label{font-weight:600}` +
-    `#am .g-node.hl .g-dot-halo{fill-opacity:.3}` +
-    `#am g[data-node]{cursor:pointer;transition:filter .12s ease,opacity .15s ease}` +
-    `#am g[data-node]:hover,#am g[data-node]:focus-visible{filter:brightness(1.3)}` +
-    `#am g[data-node].on{filter:brightness(1.3)}` +
-    `#am.hl g[data-node]{opacity:.25}#am.hl g[data-node].on{opacity:1}` +
-    `#am.hl path[data-from]{opacity:.1}#am.hl path[data-from].on{opacity:1}` +
-    `}</style>` +
-    `<defs><radialGradient id="g-grad" cx="35%" cy="28%" r="78%">` +
-    `<stop offset="0%" stop-color="#1E3A8A"/><stop offset="55%" stop-color="#0C1E45"/><stop offset="100%" stop-color="#050B1C"/>` +
-    `</radialGradient>` +
-    // 大气:球外面那圈淡蓝
-    `<radialGradient id="g-atmo" cx="50%" cy="50%" r="50%">` +
-    `<stop offset="76%" stop-color="#60A5FA" stop-opacity="0"/>` +
-    `<stop offset="88%" stop-color="#60A5FA" stop-opacity="0.16"/>` +
-    `<stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>` +
-    `</radialGradient></defs>`
-  );
-}
+

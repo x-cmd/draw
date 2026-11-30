@@ -26,6 +26,12 @@ import {
   type GlobeView, type GlobeCountry,
 } from '@x-cmd/draw/globe';
 import { WORLD_COUNTRIES, type WorldCountry } from '../world-data.js';
+import {
+  globeStyle,
+  sphereAttrs, landAttrs, edgeAttrs, edgeLabelAttrs, haloAttrs, dotAttrs,
+  labelAttrs, labelPadAttrs,
+} from './globe-style.js';
+import { placeCityLabels } from './globe-labels.js';
 
 /** 转义(标签与名字要进 SVG ✓)—— 自己写一份,免得为它把整个库拖进来 ✓ */
 const esc = (v: string): string =>
@@ -387,11 +393,11 @@ export function renderEarthGlobe(scene: EarthScene, opts: EarthOpts = {}): strin
   // 大气圈的外沿**不超过球的半径** ✓ —— 伸到画布外会被切掉 ⇒ 看着像「地球超出画面」✗
   base.push(`<circle class="g-atmo" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="url(#g-atmo)"/>`);
   base.push(`<circle class="g-glow" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="none" stroke="var(--d-link)" stroke-opacity="0.25" stroke-width="10"/>`);
-  base.push(`<circle class="g-sphere" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="url(#g-grad)"/>`);
+  base.push(`<circle class="g-sphere" cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rad)}" fill="url(#g-grad)"${sphereAttrs}/>`);
 
   // 陆地:整个球面拼成一条(没有国界的接缝 ✓)
   const land = globeLandPath(width, height, view, { tolPx: TOL_PX });
-  if (land) base.push(`<path class="g-land" d="${land}"/>`);
+  if (land) base.push(`<path class="g-land" d="${land}"${landAttrs('#2A3444', '#7C8CA5', 0.75, 0.5)}/>`);
 
   // 有值的一块地:国土着色 ✓(量值越大越暖 ✓)
   // 分层(g-l-countries)—— 客户端转球时要把背面转过来的**补画**进去 ✓
@@ -425,11 +431,11 @@ export function renderEarthGlobe(scene: EarthScene, opts: EarthOpts = {}): strin
     edgeParts.push(
       `<g class="g-edge${manyEdges ? ' many' : ''}"${ia}>` +
       // 命中区:一条粗的透明线(2px 的线太细,悬停不着 ✗)
-      `<path class="g-edge-hit" d="${arc.d}" fill="none"/>` +
-      `<path d="${arc.d}"${ia}${tip} fill="none"/>` +
+      `<path class="g-edge-hit" d="${arc.d}" fill="none" stroke="transparent" stroke-width="12"/>` +
+      `<path d="${arc.d}"${ia}${tip} fill="none"${edgeAttrs(false, manyEdges)}/>` +
       // 标签摆在**弧的中点**(不是两端经纬度的平均 —— 那不在弧上 ✗)
       (e.label && showEdgeLabels && arc.mid
-        ? `<text class="g-edge-label" x="${r2(arc.mid.x)}" y="${r2(arc.mid.y - 12)}" font-size="20" text-anchor="middle">${esc(e.label)}</text>`
+        ? `<text class="g-edge-label" x="${r2(arc.mid.x)}" y="${r2(arc.mid.y - 12)}" font-size="20" text-anchor="middle"${edgeLabelAttrs}>${esc(e.label)}</text>`
         : '') +
       `</g>`,
     );
@@ -445,30 +451,35 @@ export function renderEarthGlobe(scene: EarthScene, opts: EarthOpts = {}): strin
     degree.set(e.to, (degree.get(e.to) ?? 0) + 1);
   }
   const nodeParts: string[] = [];
-  // 标签避让:两个城市挨得近时,两个名字会叠成一团糊字 ⇒
-  // 后来的那个**不画**(少一个名字好过糊成一团 —— 读者还能看图猜位置)
-  const labelBoxes: [number, number, number, number][] = [];
-  const hits = (b: [number, number, number, number]): boolean =>
-    labelBoxes.some((o) => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]));
+  // 城名摆在哪儿:两个球共用一份避让表 ✓(上海挨着东京 ⇒ 别叠成一团)
+  const LABEL_FS = 28;
+  const visible: { n: EarthNode; at: { x: number; y: number }; rr: number }[] = [];
   for (const n of scene.nodes) {
     const at = globePoint(n.lon, n.lat, width, height, view);
     if (!at) continue;                       // 背面 ⇒ 不画 ✓(转过来再补 ✓)
-    const ia = opts.interactive ? ` data-node="${esc(n.id)}" data-tip="${esc(tipOf(n))}" tabindex="0"` : '';
     const byVal = typeof n.value === 'number' && n.value > 0 ? 12 * Math.sqrt(n.value / maxVal) : 0;
     const byDeg = Math.min(7, (degree.get(n.id) ?? 0) * 0.9);
-    const rr = (n.hl ? 15 : 7) + byVal + byDeg;
+    visible.push({ n, at, rr: (n.hl ? 15 : 7) + byVal + byDeg });
+  }
+  const labels = placeCityLabels(
+    visible.map((v) => ({ id: v.n.id, label: v.n.label, x: v.at.x, y: v.at.y, r: v.rr, hl: v.n.hl })),
+    LABEL_FS,
+    // 名字不许跑出画布(球边上那些点,名字得往里放 ✓)
+    [0, 0, width, height],
+  );
+  for (const { n, at, rr } of visible) {
+    const ia = opts.interactive ? ` data-node="${esc(n.id)}" data-tip="${esc(tipOf(n))}" tabindex="0"` : '';
+    const lab = labels.get(n.id);
     nodeParts.push(
       `<g class="g-node${n.hl ? ' hl' : ''}"${ia}>` +
       (n.hl ? `<circle class="g-ring" cx="${r2(at.x)}" cy="${r2(at.y)}" r="${r2(rr + 8)}" fill="none" stroke="${n.color}" stroke-width="2.5"/>` : '') +
-      `<circle class="g-dot-halo" cx="${r2(at.x)}" cy="${r2(at.y)}" r="${r2(rr + 4)}" fill="${n.color}"/>` +
-      `<circle class="g-dot" cx="${r2(at.x)}" cy="${r2(at.y)}" r="${r2(rr)}" fill="${n.color}"/>` +
-      (() => {
-        const lw = Math.max(24, n.label.length * 15);
-        const box: [number, number, number, number] = [at.x - lw / 2, at.y - 52, at.x + lw / 2, at.y - 18];
-        if (hits(box)) return '';            // 跟旁边的名字撞上了 ⇒ 这一个不画
-        labelBoxes.push(box);
-        return `<text class="g-label" x="${r2(at.x)}" y="${r2(at.y - 26)}" font-size="28" text-anchor="middle">${esc(n.label)}</text>`;
-      })() +
+      `<circle class="g-dot-halo" cx="${r2(at.x)}" cy="${r2(at.y)}" r="${r2(rr + 4)}" fill="${n.color}"${haloAttrs(n.hl)}/>` +
+      `<circle class="g-dot" cx="${r2(at.x)}" cy="${r2(at.y)}" r="${r2(rr)}" fill="${n.color}"${dotAttrs}/>` +
+      // 名字:底下垫一块深色(house style:字不描边 ⇒ 垫色)
+      (lab
+        ? `<rect x="${r2(lab.pad[0])}" y="${r2(lab.pad[1])}" width="${r2(lab.pad[2] - lab.pad[0])}" height="${r2(lab.pad[3] - lab.pad[1])}" rx="4"${labelPadAttrs}/>` +
+          `<text class="g-label" x="${r2(lab.x)}" y="${r2(lab.y)}" font-size="${LABEL_FS}" text-anchor="${lab.anchor}"${labelAttrs(n.hl)}>${esc(n.label)}</text>`
+        : '') +
       `</g>`,
     );
   }
@@ -520,43 +531,4 @@ function tipOf(n: EarthNode): string {
   return n.sub ? `${n.label} · ${n.sub} · ${at}` : `${n.label} · ${at}`;
 }
 
-/** 球的样子(与 globe.ts 那份共用 ✓ —— 两张画才对得上 ✓) */
-function globeStyle(): string {
-  return (
-    `<style>:root{color-scheme:dark;` +
-    `--d-s1:#34D399;--d-s2:#F87171;--d-s3:#A78BFA;--d-s4:#22D3EE;--d-s5:#60A5FA;--d-s6:#FB923C;` +
-    `--d-s7:#4ADE80;--d-s8:#FB7185;--d-s9:#F59E0B;--d-s10:#0EA5E9;` +
-    `--d-ink:#FAFAFA;--d-text:#D4D4D8;--d-muted:#A1A1AA;--d-faint:#71717A;--d-grid:#29292E;--d-card:#0E0F11;--d-link:#60A5FA;` +
-    `#am .g-sphere{fill-opacity:.92}` +
-    `#am .g-land{fill:#2A3444;fill-opacity:.75;stroke:#7C8CA5;stroke-opacity:.5;stroke-width:.9}` +
-    `#am .g-land.back{fill-opacity:.16;stroke-opacity:.12}` +
-    `#am .g-grid{stroke:#7DD3FC;stroke-opacity:.18;stroke-width:2}` +
-    `#am .g-edge path{stroke:#DBEAFE;stroke-opacity:.92;stroke-width:3}` +
-    // 命中区:看不见的粗线 —— 弧太细悬停不着 ⇒ 给它一条 12px 的透明线接着 ✓
-    `#am .g-edge path.g-edge-hit{stroke:transparent;stroke-width:12;pointer-events:stroke}` +
-    // 边多 ⇒ 画细、画淡(不然三十多条白线把球糊住 ✗)
-    `#am .g-edge.many path{stroke-opacity:.8;stroke-width:2.4}` +
-    `#am .g-edge.back path{stroke-opacity:.2}` +
-    `#am .g-edge-label{fill:#DBEAFE;fill-opacity:.9}` +
-    `#am .g-node .g-dot-halo{fill-opacity:.2}` +
-    `#am .g-node .g-dot{stroke:#050B1C;stroke-width:1.5}` +
-    `#am .g-node .g-label{fill:#F0F9FF;fill-opacity:.95;paint-order:stroke;stroke:#050B1C;stroke-width:3;stroke-opacity:.55}` +
-    `#am .g-node.back{opacity:.4}` +
-    `#am .g-node.hl .g-label{font-weight:600}` +
-    `#am .g-node.hl .g-dot-halo{fill-opacity:.3}` +
-    `#am g[data-node]{cursor:pointer;transition:filter .12s ease,opacity .15s ease}` +
-    `#am g[data-node]:hover,#am g[data-node]:focus-visible{filter:brightness(1.3)}` +
-    `#am g[data-node].on{filter:brightness(1.3)}` +
-    `#am.hl g[data-node]{opacity:.25}#am.hl g[data-node].on{opacity:1}` +
-    `#am.hl path[data-from]{opacity:.1}#am.hl path[data-from].on{opacity:1}` +
-    `}</style>` +
-    `<defs><radialGradient id="g-grad" cx="35%" cy="28%" r="78%">` +
-    `<stop offset="0%" stop-color="#1E3A8A"/><stop offset="55%" stop-color="#0C1E45"/><stop offset="100%" stop-color="#050B1C"/>` +
-    `</radialGradient>` +
-    `<radialGradient id="g-atmo" cx="50%" cy="50%" r="50%">` +
-    `<stop offset="76%" stop-color="#60A5FA" stop-opacity="0"/>` +
-    `<stop offset="88%" stop-color="#60A5FA" stop-opacity="0.16"/>` +
-    `<stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>` +
-    `</radialGradient></defs>`
-  );
-}
+/** 球的样子 —— 与 globe.ts 那份**共用**(globe-style.ts)✓ 两张画才对得上 ✓ */

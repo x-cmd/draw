@@ -340,6 +340,8 @@ export type {
   EarthScene, EarthOpts, EarthNode, EarthLink,
 } from './render/globe-earth.js';
 export { projectScene, DEFAULT_CAMERA, type Camera, type Scene } from './render/scene3d.js';
+// 城名摆在哪儿(球面上的排版)—— 浏览器端那份球也用这一份 ✓ 免得两处各写一遍
+export { placeCityLabels, type GlobeCity, type PlacedLabel } from './render/globe-labels.js';
 export type { WorldCountry } from './world-data.js';
 
 export { parseAbc, beatsOf, pitchInfo, type AbcTune } from './render/abc-parse.js';
