@@ -193,6 +193,13 @@ export function headLayout(option: Obj): void {
     return option.xAxis !== undefined || option.yAxis !== undefined;
   };
 
+  // 副标题的行高:空串/非正数 ⇒ **拿掉**。
+  // echarts 拿这个值算副标题的位置 ⇒ 空值会让副标题**叠在标题上**(两行字糊成一团 ✗)。
+  // (用户手写的 option 里常见 `lineHeight: ""` 这种半成品值 ✓)
+  if (title && isObj(title.subtextStyle) && title.subtextStyle.lineHeight !== undefined) {
+    const lh = Number(title.subtextStyle.lineHeight);
+    if (!Number.isFinite(lh) || lh <= 0) delete title.subtextStyle.lineHeight;
+  }
   // 标题带:标题在底部(bottom)时不占顶部
   const titleText = title && typeof title.text === 'string' ? title.text.trim() : '';
   const titleAtBottom = title !== undefined && typeof title.bottom === 'number';
