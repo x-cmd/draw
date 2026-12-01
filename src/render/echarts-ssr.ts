@@ -638,8 +638,11 @@ const EXAMPLE_D = encodeURIComponent(
 export async function renderEchartsOption(user: Obj, params: URLSearchParams): Promise<DrawResult> {
   const v = resolveVersion(params.get('v'));
   const skin = resolveSkin('line', params.get('t'), schemeParam(params)); // echarts 无专属变体,借用 line 的家族注册表
-  let width = clampInt(params, 'w', ECHARTS_CANVAS.w, 200, 1600);
-  let height = clampInt(params, 'h', ECHARTS_CANVAS.h, 140, 1200);
+  // 缺省画布:**按内容算的那个**(类目多 ⇒ 宽一点 ✓)—— 不是所有图都该 16:9 ✓
+  // (「显卡天梯」那种行数多的图,固定尺寸根本放不下 ✓)
+  const sug = suggestCanvasSize(user);
+  let width = clampInt(params, 'w', sug.w, 200, 1600);
+  let height = clampInt(params, 'h', sug.h, 140, 1200);
   // **画布按 option 里那套坐标给**(调用方没给 w/h 时)
   // 两个轴都藏着、而且给了明确的 min/max ⇒ 那不是数据坐标,是**像素坐标**
   // (手写的「流程图/示意图」多半这么写:点直接摆在该在的位置上)
@@ -707,6 +710,64 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams): P
  * (浏览���端的缺省只是兜底 ✓ 实际尺寸从 SSR 那张图上读 ✓)
  */
 export const ECHARTS_CANVAS = { w: 960, h: 540 } as const;
+
+/**
+ * 这份 option **建议**多大画布 —— 依据是**内容**,不是拍脑袋:
+ *
+ * - 坐标是**像素**的那种(手写示意图)⇒ 就按它自己那个范围来 ✓
+ * - 横轴的类目多 ⇒ 宽一点(标签挤不下就重叠 ✗)
+ * - 系列多(图例一行放不下)⇒ 高一点
+ * - 有标题 ⇒ 上面留一条
+ *
+ * ⇒ 「显卡天梯」那种行数很多的图,建议出来的尺寸自然就高 ✓
+ * (不是所有图都该是 16:9 ✓)
+ */
+export function suggestCanvasSize(option: unknown): { w: number; h: number } {
+  const o = option as Obj | undefined;
+  const xr = pixelRange(o, 'xAxis');
+  const yr = pixelRange(o, 'yAxis');
+  if (xr && yr) {
+    // 像素坐标:画布就是它要的那个大小 ✓
+    return {
+      w: clampSize(Math.round(xr.max - xr.min), 200, 1600),
+      h: clampSize(Math.round(yr.max - yr.min), 140, 1200),
+    };
+  }
+  const series = Array.isArray(o?.series) ? (o?.series as Obj[]) : (isObj(o?.series) ? [o?.series as Obj] : []);
+  const cats = categoryCount(o);
+  const legendRows = legendRowCount(o, series);
+  const hasTitle = !!(firstObj(o?.title) && typeof (firstObj(o?.title) as Obj | undefined)?.text === 'string');
+  // 横轴:每个类目至少留 42px(标签才排得开 ✓);不够就从缺省宽度往上加
+  const w = clampSize(Math.max(ECHARTS_CANVAS.w, cats * 42), 560, 1600);
+  // 高:图例多出来的那几行 + 标题带
+  const h = clampSize(Math.round(ECHARTS_CANVAS.h + Math.max(0, legendRows - 1) * 26 + (hasTitle ? 24 : 0)), 320, 1200);
+  return { w, h };
+}
+
+function clampSize(n: number, lo: number, hi: number): number {
+  return Math.max(lo, Math.min(hi, Math.round(n)));
+}
+
+/** 横轴有几个类目 ✓ */
+function categoryCount(o: Obj | undefined): number {
+  const ax = firstObj(o?.xAxis);
+  if (!ax) return 0;
+  if (Array.isArray(ax.data)) return ax.data.length;
+  const s = (ax as { series?: { data?: unknown[] } }).series;
+  if (Array.isArray(s?.data)) return s.data.length;
+  return 0;
+}
+
+/** 图例要占几行 ✓(横排按项数估,竖排按项数估 ✓) */
+function legendRowCount(o: Obj | undefined, series: Obj[]): number {
+  const lg = firstObj(o?.legend);
+  if (lg && lg.show === false) return 0;
+  const items = Array.isArray(lg?.data) ? (lg?.data as unknown[]).length : series.length;
+  if (!items) return 0;
+  if (lg?.orient === 'vertical') return Math.min(items, 8);
+  // 横排:一行放不下的就折行(每项约 150px ✓)
+  return Math.max(1, Math.ceil(items / Math.max(1, Math.floor(960 / 150))));
+}
 
 /**
  * option 里的坐标是不是**像素坐标**?
