@@ -608,7 +608,16 @@ function cullOutsideCanvas(svg: string, w: number, h: number): string {
 function decorate(svg: string, skin: Skin, version: number, option: unknown): string {
   const m = /^<svg\b[^>]*>/.exec(svg);
   if (!m) return svg; // echarts 输出恒为 <svg ...> 开头,防御而已
-  const root = m[0].replace('<svg', `<svg role="img" aria-label="${esc(ariaOf(option as Obj))}" font-family="${FONT}"`);
+  // **viewBox 一定要有** ⇒ 这张图才能被 CSS **等比缩放** ✓
+  // (渲染尺寸 = 布局算出来的那个;展示尺寸 = 页面给的地方 ⇒ 两个分开 ✓
+  //  没有 viewBox ⇒ 缩放不了 ⇒ 只能按展示尺寸重排 ⇒ 一窄就挤在一起 ✗)
+  let svgTag = m[0];
+  if (!/\bviewBox=/.test(svgTag)) {
+    const w = /\swidth="([\d.]+)"/.exec(svgTag)?.[1];
+    const h = /\sheight="([\d.]+)"/.exec(svgTag)?.[1];
+    if (w && h) svgTag = svgTag.replace(/\s*>$/, ` viewBox="0 0 ${w} ${h}">`);
+  }
+  const root = svgTag.replace('<svg', `<svg role="img" aria-label="${esc(ariaOf(option as Obj))}" font-family="${FONT}"`);
   const wMatch = /width="(\d+)"/.exec(root);
   const w = wMatch ? +wMatch[1] : 560;
   const tagFs = Math.max(10, Math.min(18, Math.round(w / 55)));
