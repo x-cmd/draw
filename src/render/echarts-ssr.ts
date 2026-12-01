@@ -193,6 +193,11 @@ export function headLayout(option: Obj): void {
     return option.xAxis !== undefined || option.yAxis !== undefined;
   };
 
+  // 颜色被**双重编码**过("%23FAF8F4" ⇒ 本该是 "#FAF8F4")——
+  // 手写/AI 写的 option 常犯这个 ⇒ echarts 认不出来(当非法颜色丢掉)⇒
+  // 底色没了、字色没了 ⇒ 整张图看着像坏掉了 ✗
+  // 颜色不可能本来就以 "%23" 开头 ⇒ 认得出就还原 ✓
+  fixEncodedColors(option);
   // 副标题的行高:空串/非正数 ⇒ **拿掉**。
   // echarts 拿这个值算副标题的位置 ⇒ 空值会让副标题**叠在标题上**(两行字糊成一团 ✗)。
   // (用户手写的 option 里常见 `lineHeight: ""` 这种半成品值 ✓)
@@ -618,8 +623,20 @@ const EXAMPLE_D = encodeURIComponent(
 export async function renderEchartsOption(user: Obj, params: URLSearchParams): Promise<DrawResult> {
   const v = resolveVersion(params.get('v'));
   const skin = resolveSkin('line', params.get('t'), schemeParam(params)); // echarts 无专属变体,借用 line 的家族注册表
-  const width = clampInt(params, 'w', 560, 200, 1600);
+  let width = clampInt(params, 'w', 560, 200, 1600);
   let height = clampInt(params, 'h', 320, 140, 1200);
+  // **画布按 option 里那套坐标给**(调用方没给 w/h 时)
+  // 两个轴都藏着、而且给了明确的 min/max ⇒ 那不是数据坐标,是**像素坐标**
+  // (手写的「流程图/示意图」多半这么写:点直接摆在该在的位置上)
+  // ⇒ 画布不跟过来的话,整张图缩在左边一小块、或者糊成一团 ✗
+  if (!params.has('w') && !params.has('h')) {
+    const xr = pixelRange(user, 'xAxis');
+    const yr = pixelRange(user, 'yAxis');
+    if (xr && yr) {
+      width = Math.min(1600, Math.max(200, Math.round(xr.max - xr.min)));
+      height = Math.min(1200, Math.max(140, Math.round(yr.max - yr.min)));
+    }
+  }
   // 动态加载:核心 /draw 路径(含 Worker 冷启动)不为 echarts 付 ~1MB 的加载成本
   const echarts = await import('echarts');
   // 地图数据(US 各州 GeoJSON)同样按需载入:option 没用 map/geo 就不碰它;
@@ -666,6 +683,45 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams): P
     console.warn = origWarn;
     chart.dispose();
   }
+}
+
+/** 双重编码的颜色:"%23FAF8F4" ⇒ "#FAF8F4"(3/6/8 位十六进制 ✓) */
+const ENCODED_HEX = /^%23([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
+
+/**
+ * 把 option 里双重编码的颜色还原(就地改 ✓)——
+ * 服务器与浏览器端跑的是**同一份**(headLayout ✓)⇒ 两边一致 ✓
+ */
+function fixEncodedColors(o: unknown): void {
+  if (typeof o === 'string') return;                       // 字符串本身不改(调用方处理)
+  if (Array.isArray(o)) { o.forEach(fixEncodedColors); return; }
+  if (!o || typeof o !== 'object') return;
+  for (const [k, v] of Object.entries(o as Record<string, unknown>)) {
+    if (typeof v === 'string') {
+      const m = ENCODED_HEX.exec(v);
+      if (m) (o as Record<string, unknown>)[k] = '#' + m[1];
+    } else {
+      fixEncodedColors(v);
+    }
+  }
+}
+
+/**
+ * option 里的坐标是不是**像素坐标**?
+ *
+ * 判据:两个轴都**藏着**(`show:false`)、类型是 value、而且给了明确的 min/max
+ * ⇒ 数据是直接摆在该在的位置上的(流程图/示意图那类手写 option ✓)
+ * ⇒ 画布得按那个范围给,否则图缩成一小块 ✗
+ */
+function pixelRange(option: unknown, key: 'xAxis' | 'yAxis'): { min: number; max: number } | undefined {
+  const o = option as Obj | undefined;
+  if (!o) return undefined;
+  const ax = firstObj(o[key]);
+  if (!ax || ax.show !== false || ax.type !== 'value') return undefined;
+  const min = Number(ax.min);
+  const max = Number(ax.max);
+  if (!Number.isFinite(min) || !Number.isFinite(max) || max <= min) return undefined;
+  return { min, max };
 }
 
 /**
