@@ -197,7 +197,22 @@ export function headLayout(option: Obj): void {
   // 手写/AI 写的 option 常犯这个 ⇒ echarts 认不出来(当非法颜色丢掉)⇒
   // 底色没了、字色没了 ⇒ 整张图看着像坏掉了 ✗
   // 颜色不可能本来就以 "%23" 开头 ⇒ 认得出就还原 ✓
-  fixEncodedColors(option);
+  //
+  // ⚠️ 这个函数是**注入到浏览器端**跑的(源码注入 ✓)⇒ 必须**自包含**:
+  // 不能引用模块外的东西 ✓(否则浏览器端 ReferenceError ⇒ 整页图不画 ✗)
+  (function fixEncodedColors(o: unknown): void {
+    if (Array.isArray(o)) { o.forEach(fixEncodedColors); return; }
+    if (!o || typeof o !== 'object') return;
+    for (const k of Object.keys(o as Record<string, unknown>)) {
+      const v = (o as Record<string, unknown>)[k];
+      if (typeof v === 'string') {
+        const m = /^%23([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/.exec(v);
+        if (m) (o as Record<string, unknown>)[k] = '#' + m[1];
+      } else {
+        fixEncodedColors(v);
+      }
+    }
+  })(option);
   // 副标题的行高:空串/非正数 ⇒ **拿掉**。
   // echarts 拿这个值算副标题的位置 ⇒ 空值会让副标题**叠在标题上**(两行字糊成一团 ✗)。
   // (用户手写的 option 里常见 `lineHeight: ""` 这种半成品值 ✓)
@@ -682,27 +697,6 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams): P
   } finally {
     console.warn = origWarn;
     chart.dispose();
-  }
-}
-
-/** 双重编码的颜色:"%23FAF8F4" ⇒ "#FAF8F4"(3/6/8 位十六进制 ✓) */
-const ENCODED_HEX = /^%23([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
-
-/**
- * 把 option 里双重编码的颜色还原(就地改 ✓)——
- * 服务器与浏览器端跑的是**同一份**(headLayout ✓)⇒ 两边一致 ✓
- */
-function fixEncodedColors(o: unknown): void {
-  if (typeof o === 'string') return;                       // 字符串本身不改(调用方处理)
-  if (Array.isArray(o)) { o.forEach(fixEncodedColors); return; }
-  if (!o || typeof o !== 'object') return;
-  for (const [k, v] of Object.entries(o as Record<string, unknown>)) {
-    if (typeof v === 'string') {
-      const m = ENCODED_HEX.exec(v);
-      if (m) (o as Record<string, unknown>)[k] = '#' + m[1];
-    } else {
-      fixEncodedColors(v);
-    }
   }
 }
 
