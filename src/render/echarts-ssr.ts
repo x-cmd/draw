@@ -638,8 +638,8 @@ const EXAMPLE_D = encodeURIComponent(
 export async function renderEchartsOption(user: Obj, params: URLSearchParams): Promise<DrawResult> {
   const v = resolveVersion(params.get('v'));
   const skin = resolveSkin('line', params.get('t'), schemeParam(params)); // echarts 无专属变体,借用 line 的家族注册表
-  let width = clampInt(params, 'w', 560, 200, 1600);
-  let height = clampInt(params, 'h', 320, 140, 1200);
+  let width = clampInt(params, 'w', ECHARTS_CANVAS.w, 200, 1600);
+  let height = clampInt(params, 'h', ECHARTS_CANVAS.h, 140, 1200);
   // **画布按 option 里那套坐标给**(调用方没给 w/h 时)
   // 两个轴都藏着、而且给了明确的 min/max ⇒ 那不是数据坐标,是**像素坐标**
   // (手写的「流程图/示意图」多半这么写:点直接摆在该在的位置上)
@@ -699,6 +699,14 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams): P
     chart.dispose();
   }
 }
+
+/**
+ * echarts 的**缺省画布** —— 一处说了算 ✓
+ *
+ * 服务器(explore 页的 SSR ✓)、浏览器端(本地重画 ✓)、导出/PNG ✓ 都按它
+ * (浏览���端的缺省只是兜底 ✓ 实际尺寸从 SSR 那张图上读 ✓)
+ */
+export const ECHARTS_CANVAS = { w: 960, h: 540 } as const;
 
 /**
  * option 里的坐标是不是**像素坐标**?
