@@ -85,12 +85,15 @@ export function splitFields(v: string): string[] {
 }
 
 /**
- * 图标字段:provider:名字(aws:ec2 / azure:vm / gcp:gce / org:verisign)
+ * 图标字段:<分类>:<概念>(aws:ec2 / infra:server / twemoji:1st-place-medal)
+ *
+ * 分类不限 —— 库里 49 个分类(自绘的、云厂商的、品牌标识、emoji、图标包)。
+ * 只认形状、认不出就当没有 —— 图标键解析不了,顶多是那块空着。
  *
  * `org:` 是公司/机构图标 —— 那一族住在私有仓的内部图库里(商标图形不能公开分发),
- * 公开请求查不到就画组图标(见 render/orgicon.ts)。其余前缀是云服务图标,公开可用。
+ * 公开请求查不到就画组图标(见 render/orgicon.ts)。其余分类是公开可用的。
  */
-export const ICON_FIELD_RE = /^(?:aws|azure|gcp|org):[a-z0-9][a-z0-9-]*$/;
+export const ICON_FIELD_RE = /^[a-z][a-z0-9-]*:[a-z0-9][a-z0-9-]*$/;
 
 export function parseNodes(raw: string[]): ArchNode[] {
   return raw.map((v, i) => {
@@ -98,9 +101,13 @@ export function parseNodes(raw: string[]): ArchNode[] {
     const where = `"n=${v}" (#${i + 1})`;
     if (f.length < 3 || f.length > 6) bad(`${where}: expected id;type;label[;sublabel][;pos][;icon] fields`);
     const [id, type, label] = f;
-    // 图标按形状认(provider:name),拿掉之后剩下的还是「副标题 + 位置」的老规矩
-    const icon = f.slice(3).find((seg) => ICON_FIELD_RE.test(seg));
-    const rest = f.slice(3).filter((seg) => !ICON_FIELD_RE.test(seg));
+    // 图标按形状认(<分类>:<概念>),拿掉之后剩下的还是「副标题 + 位置」的老规矩。
+    // 文档里图标在最后一位 —— 先看最后一位,再回头扫(宽松:允许顺序不按规范)。
+    // 最后一位优先是有原因的:副标题可能长成 "note:hi" 这种带冒号的,
+    // 形状上跟图标键一模一样,扫全段就会把它当成图标。
+    const tail = f[f.length - 1] ?? '';
+    const icon = ICON_FIELD_RE.test(tail) ? tail : f.slice(3, -1).find((seg) => ICON_FIELD_RE.test(seg));
+    const rest = f.slice(3).filter((seg) => seg !== icon);
     let sub: string | undefined;
     let pos: string | undefined;
     if (rest.length === 1) {

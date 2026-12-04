@@ -1,12 +1,44 @@
 import { describe, it, expect } from 'vitest';
 import { draw } from '../src/lib.js';
-import { renderArchmapFromUrl } from '../src/render/archmap.js';
+import { renderArchmapFromUrl, ICON_FIELD_RE, parseNodes } from '../src/render/archmap.js';
 import { handleRequest } from '../src/handler.js';
 import { ApiError } from '../src/specs/index.js';
 import { pathSegments } from './path-points';
 
 // /draw/archmap(x-cmd-hub/draw#17/#20):网格拓扑图 — 解析/打包/路由/避让的确定性,
 // 以及三种入口(子路径 /draw/archmap、type=archmap 透传、CLI 同参)同输出。
+// 图标字段按形状认 —— 分类不限(库里有 49 个,不只是 aws/azure/gcp)
+// (iconbase/service#4:从只认四个前缀改成认全部分类)
+describe('archmap · 图标字段', () => {
+  it('认全部分类的图标键', () => {
+    for (const k of [
+      'aws:ec2',
+      'azure:vm',
+      'gcp:gce',
+      'org:verisign',
+      'infra:server',
+      'db:locked',
+      'twemoji:1st-place-medal',
+      'si:qt',
+      'brand:openai',
+      'vis:bar',
+    ]) {
+      expect(ICON_FIELD_RE.test(k), k).toBe(true);
+    }
+  });
+  it('不认不是图标键的段', () => {
+    for (const k of ['r0c1', 'Postgres', 'HTTP://x', 'a:b:c', ':x', 'x:']) {
+      expect(ICON_FIELD_RE.test(k), k).toBe(false);
+    }
+  });
+  it('副标题长成图标键的样子也不误认(最后一位优先)', () => {
+    // 图标字段在最后一位 —— 副标题是 "note:hi" 这种带冒号的,不该被当成图标
+    const out = parseNodes(['note;svc;Note;note:hi;r0c0;infra:server']);
+    expect(out[0].icon).toBe('infra:server');
+    expect(out[0].sub).toBe('note:hi');
+  });
+});
+
 const WEBAPP = [
   ['n', 'user;ext;User;;r0c0'],
   ['n', 'cdn;cloud;CDN;;r0c1'],
