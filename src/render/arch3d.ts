@@ -12,7 +12,6 @@
 
 import { parseNodes, parseEdges, parseBoundaries, type ArchNode, type ArchEdge, type ArchBoundary } from './archmap.js';
 import { esc } from './svg.js';
-import { iconOf } from './icons.js';
 import { buildScene, projectScene, DEFAULT_CAMERA, NODE_LABEL_FS, EDGE_LABEL_FS, GROUP_LABEL_FS, type Camera, type Scene, type ProjScene } from './scene3d.js';
 
 /** 语义类型 → 色板序号(跟库那套一致:ext 中性,其余各有各的色) */
@@ -90,9 +89,8 @@ export function sceneOf(nodes: ArchNode[], edges: ArchEdge[], groups: ArchBounda
   return buildScene({
     nodes: nodes.map((n) => {
       const t = tileOf(n);
-      // 图标:库里的图标库按名字取(公司/机构那族在私有仓,取不到就算了)
-      const icon = n.icon ? iconOf(n.icon) : undefined;
-      return { id: n.id, label: n.label, sub: n.sub, color: colorOf(n.type), icon, ...t };
+      // 图标:库里不再自带图标集 ⇒ 由调用方往场景里注入(站上给 iconbase 的 SVG ✓)
+      return { id: n.id, label: n.label, sub: n.sub, color: colorOf(n.type), ...t };
     }),
     edges: edges.map((e) => ({ from: e.from, to: e.to, label: e.label })),
     groups: groups.map((g) => ({ label: g.label, ids: g.ids })),

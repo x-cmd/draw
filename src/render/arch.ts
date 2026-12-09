@@ -22,7 +22,6 @@ import { resolveSkin } from '../styles/index.js';
 import { card } from '../theme.js';
 import { clampInt, dirParam, schemeParam, type DrawResult } from './query.js';
 import { esc, r2, roundedPath, svgDoc, textW, trunc} from './svg.js';
-import { iconOf } from './icons.js';
 import { groupIcon } from './orgicon.js';
 
 /**
@@ -948,11 +947,13 @@ function placeErdByRelation(nodes: ArchNode[], edges: ArchEdge[]): void {
 
 export function renderArchCore(o: ArchOpts): DrawResult {
   const types = o.types ?? ARCH_TYPES;
-  // 图标解析一次(渲染前填进节点):调用方注入的优先 —— 那是有权限的一方带进来的真 logo
-  // (比如私有仓里的公司图标库);否则查内置图标库。org: 前缀两处都没有 → 画组图标。
+  // 图标解析一次(渲染前填进节点):**只认调用方注入的** ✓
+  // —— 库里不再自带图标集(那套是 48×48 的 PNG,放大就糊 ✗)⇒ 图标由调用方给 ✓
+  //   (站上给的是 iconbase 的 SVG ⇒ 任意倍都锐 ✓)
+  // org: 前缀两处都没有 → 画组图标(见 render/orgicon.ts ✓)
   for (const n of o.nodes) {
     if (!n.icon) continue;
-    const hit = o.icons?.[n.icon] || iconOf(n.icon);
+    const hit = o.icons?.[n.icon];
     if (hit) n.iconData = hit;
   }
   const sizeOf = (n: ArchNode): { w: number; h: number } => v2Size(n, types);
