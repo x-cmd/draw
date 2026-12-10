@@ -20,6 +20,13 @@ if (!existsSync(MAP)) throw new Error(`先跑 scripts/gallery-templates-from-iss
 const map = JSON.parse(readFileSync(MAP, 'utf8'));
 /** 模板名 → 新参数 */
 const byName = new Map(map.map((m) => [m.name, m]));
+/** 解码后的 d= 值 → 名字(两边都得解码过才能比 ✓) */
+const byPayload = new Map();
+for (const m of map) {
+  const q = m.oldUrl.split('?', 2)[1] ?? '';
+  const raw = new URLSearchParams(q).get('d');
+  if (raw) byPayload.set(raw, m.name);
+}
 
 const comments = JSON.parse(
   execFileSync('gh', ['api', `repos/${REPO}/issues/${NUMBER}/comments`, '--paginate'], { encoding: 'utf8', maxBuffer: 1 << 26 }),
@@ -27,13 +34,10 @@ const comments = JSON.parse(
 
 /** 从一条 URL 里认出它是哪个例子(按旧的 d= 参数对一下 ✓) */
 function nameOf(url) {
-  const m = /[?&]d=([^&]*)/.exec(url);
-  if (!m) return null;
-  const raw = m[1];
-  for (const x of map) {
-    if (x.oldUrl.includes(raw) || raw === decodeURIComponent(raw)) return x.name;
-  }
-  return null;
+  const q = url.split('?', 2)[1] ?? '';
+  const raw = new URLSearchParams(q).get('d');
+  if (!raw) return null;
+  return byPayload.get(raw) ?? null;
 }
 
 /** 旧 URL → 新 URL(同路径、同 w/h/scheme,只把 d= 换成 tpl= + 参数 ✓) */
@@ -55,7 +59,7 @@ function rewrite(url, name) {
 /** 评论里的那些 URL —— **括号配平**(option 里有裸的 '(' ')' ⇒ 不能按空白截 ✗) */
 function urlsOf(body) {
   const out = [];
-  const re = /https:\/\/(?:www\.)?x-cmd\.com\/draw\/(?:explore\/)?echarts\?d=/g;
+  const re = /https:\/\/(?:www\.)?x-cmd\.com\/draw\/(?:explore\/)?echarts\?/g;
   let m;
   while ((m = re.exec(body))) {
     let k = m.index + m[0].length;
@@ -79,7 +83,7 @@ let changed = 0;
 let skipped = 0;
 for (const c of comments) {
   const body = c.body;
-  if (!body.includes('/draw/echarts?d=') && !body.includes('/draw/explore/echarts?d=')) continue;
+  if (!body.includes('/draw/echarts?') && !body.includes('/draw/explore/echarts?')) continue;
   let next = body;
   for (const u of urlsOf(body)) {
     const name = nameOf(u);
