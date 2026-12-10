@@ -3207,6 +3207,788 @@ export const ECHART_TEMPLATES = {
    ]
   }
  },
+ "diagram-price-attribution": {
+  "option": {
+   "backgroundColor": "#0C0F14",
+   "animation": false,
+   "graphic": [
+    {
+     "type": "rect",
+     "shape": {
+      "x": 0,
+      "y": 0,
+      "width": 750,
+      "height": 560
+     },
+     "style": {
+      "fill": {
+       "type": "linear",
+       "x": 0,
+       "y": 0,
+       "x2": 0,
+       "y2": 1,
+       "colorStops": [
+        {
+         "offset": 0,
+         "color": "#151A23"
+        },
+        {
+         "offset": 1,
+         "color": "#0C0F14"
+        }
+       ]
+      }
+     },
+     "z": 0
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "每百万付费 Token 综合均价的下降归因",
+      "fill": "#E9EDF4",
+      "fontSize": 30,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 40,
+      "y": 48,
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 60
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        40,
+        78
+       ],
+       [
+        710,
+        78
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1
+     },
+     "z": 2
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 28,
+      "y": 100,
+      "width": 694,
+      "height": 376,
+      "r": 12
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1,
+      "stroke": "#262E3A",
+      "lineWidth": 1
+     },
+     "z": 1
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        40,
+        140
+       ],
+       [
+        710,
+        140
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 1
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 56.85714285714286,
+      "y": 140,
+      "width": 62,
+      "height": 290,
+      "r": 3
+     },
+     "style": {
+      "fill": "#C9804F",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "$0.88",
+      "fill": "#C9804F",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 87.85714285714286,
+      "y": 126,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 152.57142857142856,
+      "y": 140,
+      "width": 62,
+      "height": 80.47499999999997,
+      "r": 3
+     },
+     "style": {
+      "fill": "#9FCDC1",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "−33%",
+      "fill": "#9FCDC1",
+      "fontSize": 32,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 183.57142857142856,
+      "y": 120,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 700
+     },
+     "z": 8
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        118.85714285714286,
+        140
+       ],
+       [
+        152.57142857142856,
+        140
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        214.57142857142856,
+        220.47499999999997
+       ],
+       [
+        248.28571428571428,
+        220.47499999999997
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 248.28571428571428,
+      "y": 220.47499999999997,
+      "width": 62,
+      "height": 68.28181818181821,
+      "r": 3
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "−28%",
+      "fill": "#E9EDF4",
+      "fontSize": 22,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 279.2857142857143,
+      "y": 206.47499999999997,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        214.57142857142856,
+        220.47499999999997
+       ],
+       [
+        248.28571428571428,
+        220.47499999999997
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        310.2857142857143,
+        288.7568181818182
+       ],
+       [
+        344,
+        288.7568181818182
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 344,
+      "y": 288.7568181818182,
+      "width": 62,
+      "height": 39.0181818181818,
+      "r": 3
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "−16%",
+      "fill": "#E9EDF4",
+      "fontSize": 22,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 375,
+      "y": 274.7568181818182,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        310.2857142857143,
+        288.7568181818182
+       ],
+       [
+        344,
+        288.7568181818182
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        406,
+        327.775
+       ],
+       [
+        439.71428571428567,
+        327.775
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 439.71428571428567,
+      "y": 327.775,
+      "width": 62,
+      "height": 7.315909090909145,
+      "r": 3
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "−3%",
+      "fill": "#E9EDF4",
+      "fontSize": 22,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 470.71428571428567,
+      "y": 313.775,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        406,
+        327.775
+       ],
+       [
+        439.71428571428567,
+        327.775
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        501.71428571428567,
+        335.0909090909091
+       ],
+       [
+        535.4285714285714,
+        335.0909090909091
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 535.4285714285714,
+      "y": 335.0909090909091,
+      "width": 62,
+      "height": 48.77272727272725,
+      "r": 3
+     },
+     "style": {
+      "fill": "#59636F",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "−20%",
+      "fill": "#E9EDF4",
+      "fontSize": 22,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 566.4285714285714,
+      "y": 321.0909090909091,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        501.71428571428567,
+        335.0909090909091
+       ],
+       [
+        535.4285714285714,
+        335.0909090909091
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        597.4285714285714,
+        383.8636363636364
+       ],
+       [
+        631.1428571428571,
+        383.8636363636364
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1,
+      "lineDash": [
+       4,
+       4
+      ]
+     },
+     "z": 3
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 631.1428571428571,
+      "y": 383.8636363636364,
+      "width": 62,
+      "height": 46.136363636363626,
+      "r": 3
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "z": 5
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "$0.14",
+      "fill": "#7CB5A8",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 662.1428571428571,
+      "y": 369.8636363636364,
+      "align": "center",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "1 月均价",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 87.85714285714286,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "缓存命中",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 183.57142857142856,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "开放权重",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 279.2857142857143,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "输入密集",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 375,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "新模型降价",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 470.71428571428567,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "其他结构项",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 566.4285714285714,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "11 月均价",
+      "fill": "#8E99A8",
+      "fontSize": 18,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 662.1428571428571,
+      "y": 456,
+      "align": "center",
+      "verticalAlign": "middle"
+     },
+     "z": 6
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        614,
+        142
+       ],
+       [
+        614,
+        381.8636363636364
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#59636F",
+      "lineWidth": 1.2,
+      "lineDash": [
+       5,
+       4
+      ]
+     },
+     "z": 4
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        608,
+        142
+       ],
+       [
+        620,
+        142
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#59636F",
+      "lineWidth": 1.2
+     },
+     "z": 4
+    },
+    {
+     "type": "polyline",
+     "shape": {
+      "points": [
+       [
+        608,
+        381.8636363636364
+       ],
+       [
+        620,
+        381.8636363636364
+       ]
+      ]
+     },
+     "style": {
+      "stroke": "#59636F",
+      "lineWidth": 1.2
+     },
+     "z": 4
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "−84%",
+      "fill": "#9FCDC1",
+      "fontSize": 34,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 628,
+      "y": 261.9318181818182,
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontWeight": 600
+     },
+     "z": 8
+    },
+    {
+     "type": "text",
+     "style": {
+      "text": "每百万付费 Token 综合均价，2026 年 1 月初至 11 月下旬",
+      "fill": "#8E99A8",
+      "fontSize": 15,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "x": 40,
+      "y": 516,
+      "align": "left",
+      "verticalAlign": "middle"
+     },
+     "z": 8
+    }
+   ]
+  },
+  "meta": {
+   "title": "",
+   "cat": "other",
+   "keywords": [
+    "diagram-price-attribution"
+   ],
+   "desc": "来自 x-cmd/gallery#19 的例子:。",
+   "content": [
+    "graphic[1].style.text",
+    "graphic[6].style.text",
+    "graphic[8].style.text",
+    "graphic[12].style.text",
+    "graphic[16].style.text",
+    "graphic[20].style.text",
+    "graphic[24].style.text",
+    "graphic[28].style.text",
+    "graphic[29].style.text",
+    "graphic[30].style.text",
+    "graphic[31].style.text",
+    "graphic[32].style.text",
+    "graphic[33].style.text",
+    "graphic[34].style.text",
+    "graphic[35].style.text",
+    "graphic[39].style.text",
+    "graphic[40].style.text"
+   ],
+   "source": "x-cmd/gallery#19 (comment 7552010585)"
+  }
+ },
  "funnel-convert": {
   "option": {
    "animation": false,

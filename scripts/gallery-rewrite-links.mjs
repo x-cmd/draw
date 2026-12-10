@@ -89,11 +89,21 @@ for (const c of comments) {
   }
   if (next === body) { skipped += 1; console.log(`   没改动的评论 ${c.id}(${c.user.login})`); continue; }
   changed += 1;
+  // 第一条改动的评论上留一句说明(别人也会看到这个改动 ⇒ 说清楚 ✓)
+  if (changed === 1) {
+    next += `\n\n> 这些链接换成了**模板版**:骨架(配色/网格/轴/系列结构)在服务端,链接里只留内容\n` +
+      `> —— 渲染出来一模一样,只是短了(这条从 ${body.length.toLocaleString('en-US')} 变成 ${next.length.toLocaleString('en-US')} 字符 ✓)。\n` +
+      `> 模板与参数怎么写: <https://www.x-cmd.com/draw/docs/datalink-templates/>`;
+  }
   const before = body.length;
   const after = next.length;
   console.log(`${c.id} ${String(c.user.login).padEnd(10)} ${String(before).padStart(6)} → ${String(after).padStart(6)} 字符`);
   if (DRY) continue;
-  execFileSync('gh', ['api', `--method PATCH`, `repos/${REPO}/issues/comments/${c.id}`, '-f', `body=${next}`], { encoding: 'utf8' });
+  // 评论正文很长 ⇒ 走 stdin(不是命令行参数 ✓)
+  execFileSync('gh', ['api', '-X', 'PATCH', `repos/${REPO}/issues/comments/${c.id}`, '--input', '-'], {
+    encoding: 'utf8',
+    input: JSON.stringify({ body: next }),
+  });
 }
 
 console.log(`\n改了 ${changed} 条评论${DRY ? '(dry —— 没真改)' : ''}${skipped ? ` · 跳过 ${skipped}` : ''}`);

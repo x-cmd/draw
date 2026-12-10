@@ -72,6 +72,7 @@ const KEYWORDS = {
 /** 少数几个例子的名字要人起(标题是中文 ⇒ 自动起的名没词 ✗)—— 按评论 id 记 ✓ */
 const NAME_OVERRIDE = {
   7552071265: 'timeline-riemann',
+  7552010585: 'diagram-price-attribution',
 };
 
 /* ── 取那些例子 ──────────────────────────────────────────────────────── */
@@ -220,9 +221,12 @@ function seriesDataPaths(s, i) {
 const cs = comments();
 const examples = [];
 for (const c of cs) {
+  // 图的链接与编辑器的链接都算(有的评论只贴了编辑器那个 ✗)
   const urls = [...new Set([
     ...grab(c.body, 'https://www.x-cmd.com/draw/echarts?d='),
     ...grab(c.body, 'https://x-cmd.com/draw/echarts?d='),
+    ...grab(c.body, 'https://www.x-cmd.com/draw/explore/echarts?d='),
+    ...grab(c.body, 'https://x-cmd.com/draw/explore/echarts?d='),
   ])];
   if (!urls.length) continue;
   const opt = decodeOption(urls[0]);
