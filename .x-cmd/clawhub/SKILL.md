@@ -81,20 +81,21 @@ Minimal options work (cartesian series get axes auto-injected); the shared `w/h/
 
 ## ECharts templates — the short way (`tpl=`)
 
-A whole ECharts option in the URL is 2–15 KB: too long to paste into an issue, a README or a chat message. So there is a **template** layer:
+A whole ECharts option in the URL is 2–15 KB: too long to paste into an issue, a README or a chat message. So the chart itself becomes a **template**, and the URL carries only what you changed:
 
 ```
-https://x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"Revenue","xAxis.data":["Q1","Q2"],"series[0].name":"Rev","series[0].type":"line","series[0].data":[120,168]}
+https://x-cmd.com/draw/echarts?tpl=trend-line
+https://x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"2025 营收","series[0].data":[180,240,210,260]}
 ```
 
-- `tpl=` picks the **skeleton** — palette, fonts, grid, axis styling, series structure. It lives server-side, not in the URL.
-- `d=` is then the **content**, as a flat map of *paths inside the option* → values. Paths are plain ECharts vocabulary (`title.text`, `xAxis.data`, `series[0].data`), so anything can be overridden.
+- `tpl=` picks the **template** — a complete chart: palette, fonts, grid, axis styling, series types, labels, legend *and the data*. Open it and that is the chart.
+- `d=` is the **parameters**, a flat map of *paths inside the option* → values. What it names is replaced; everything else stays as the template has it. Paths are plain ECharts vocabulary (`title.text`, `xAxis.data`, `series[0].data`), so anything can be replaced.
 
 What that buys:
 
-1. **Short** — a two-series trend's parameter set is ~290 characters (the whole link ~700) against ~1,400 as a bare option; a 36-point annotated series drops from ~8,000 characters of link to ~1,800.
-2. **Self-describing** — the link carries *every* visible string and *every* value, not one or two patched fields. Read it and you know exactly what the chart says — no image fetch, no vision token.
-3. **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source. One URL, no re-export.
+1. **Short** — a chart is a link of ~70 characters; the same chart as a bare option was 1,400–15,000.
+2. **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source. One URL, no re-export.
+3. **Self-describing, on request** — the *full* form (every content path, changed or not) is one click away in the editor, and it is what the index below carries: read it and you know the chart exactly — no image fetch, no vision token.
 
 **Find a template** — read the index shipped next to this file:
 
@@ -102,7 +103,7 @@ What that buys:
 .x-cmd/clawhub/gallery/index.tsv
 ```
 
-One row per template: `id`, `title`, `cat`, `keywords`, `styles`, `content` (the paths that hold content), `desc`, and a ready-made `example` payload. Pick a row, copy its `example`, put your own values in the same paths.
+One row per template: `id`, `title`, `cat`, `keywords`, `styles`, `content` (the paths that hold the content), `desc`, and a ready-made `example` payload — that example *is* the template's default data. To draw your own version, take the template and replace the paths you care about.
 
 Templates: `trend-line` `bar-compare` `bar-rank` `combo-bar-line` `radar-compare` `pie-share` `stacked-bar-share` `treemap-share` `scatter-labeled` `heatmap-matrix` `sankey-flow` `funnel-convert` `timeline-milestone` `gauge-kpi` `candlestick-price`. Style layers: `tpl=trend-line.compact`, `tpl=trend-line.labels` (composable).
 

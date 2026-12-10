@@ -32,75 +32,60 @@ README 徽章里 15 KB 的查询串能把渲染器撑坏。
 常见的补救是把链接缩短 —— 办法是把数据丢掉。可那样链接就不再**是**那张图了,
 它变成了指向图的指针。手里剩的是一张"数字的画像",数字本身没了。
 
-## 2. 拆开:骨架在后端,内容在链接里
+## 2. 拆开:模板带着那张图,链接带着你的改动
 
-一张图是两样东西穿了同一件外套:
+一个模板就是**一张完整的图** —— 配色、字体、网格、轴样式、系列类型、标签、图例,*还有数据*。
+打开它就是那张图:`?tpl=trend-line` 渲染出来正是它 ✓。
 
-- **骨架** —— 配色、字体、网格留白、坐标轴样式、系列类型、标签位置、图例位置。
-  体积大、重复,几千张图都长一个样。
-- **内容** —— 标题、副标题、轴上的类目、系列的名字、每一个数值、来源那一行。
-  体积小,而且是**读者真正需要的**部分。
-
-**模板**放骨架,**URL** 放内容。服务端每次请求时把两者拼回去。
+链接里于是只放**你改过的部分**:
 
 ```
-https://x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"季度营收",…}
+https://www.x-cmd.com/draw/echarts?tpl=trend-line&d={"series[0].data":[180,240,210,260]}
 ```
 
-`d=` 不再是"整份 option",而是**参数**:一张扁平的映射表 —— 键是 **option 里的路径**,值是那个位置该有的东西。
+整套机制就这些:
+
+- **模板是默认显示** ✓ 打开模板**本身就是一个例子** ✓ —— 一张现成的图,链接只有几十个字符 ✓
+- **参数负责替换** ✓ `d=` 是一张"路径 → 值"的扁平表:点到哪儿就替换哪儿,别的照模板 ✓
+- **路径就是 ECharts 的词汇**(`title.text` / `xAxis.data` / `series[0].data`)
+  ⇒ agent 不用学新语法 ✓ 人也能直接改 ✓
+- **任何属性能替换** ✓ 模板只是声明"内容在哪儿",不是把内容圈起来 ✓
+
+### 参数长什么样
 
 ```json
-{
-  "title.text": "季度营收",
-  "title.subtext": "单位:万元",
-  "xAxis.data": ["Q1", "Q2", "Q3", "Q4"],
-  "yAxis.name": "万元",
-  "series[0].name": "营收",
-  "series[0].type": "line",
-  "series[0].data": [120, 168, 145, 210],
-  "series[1].name": "成本",
-  "series[1].type": "line",
-  "series[1].data": [80, 96, 104, 118],
-  "graphic[0].style.text": "来源:示例数据"
-}
+{"title.text":"季度营收","title.subtext":"单位:万元","xAxis.data":["Q1","Q2","Q3","Q4"],
+ "yAxis.name":"万元","series[0].name":"营收","series[0].type":"line","series[0].data":[120,168,145,210],
+ "series[1].name":"成本","series[1].type":"line","series[1].data":[80,96,104,118],
+ "graphic[0].style.text":"来源:示例数据"}
 ```
 
-三件事因此成立 —— 这就是全部要点:
+两种形态,编辑器里都有 ✓:
 
-1. **链接短。** 那张图的参数是 292 个字符,整条链接 704 —— 同样的图写成裸 option 要 1398。图越大,差距越大:一个 36 个点、带注释的序列,从约 8000 字符的链接缩到约 1800。
-2. **链接自己说明自己。** 它带着**全部**可见文字与**每一个**数值 —— 不是只打一两个补丁。
-   agent 读链接就知道这张图画的是什么,不用去取图,也不用为一张图花一个 vision token。
-3. **链接可以改。** 改 `title.text` 就是翻译;改 `series[0].data` 就是勘误;
-   改 `graphic[0].style.text` 就是换个来源。别的都不用动。
-   路径用的是 ECharts 的词汇 ⇒ **任何属性都能覆盖** —— 模板只是声明"内容在哪儿",不是把内容圈起来。
+| 形态 | 带什么 | 链接多长 |
+|---|---|---|
+| **改动**(默认) | 只带跟模板不一样的那些 | 70 字符上下 |
+| **完整** | 内容那几条路径全都带(改没改都带) | 几百字符 |
 
-## 3. 六个值得读一读的链接
+完整那份是**自己说明自己**的:读链接就知道这张图画的是什么,不用再读模板 ✓
+改动那份是**短**的 ✓ 两者渲染出来是同一张图 ✓
 
-每一个都是一张完整的图。链接就是图;打开它、改一个数,图跟着动。
+## 3. 六张图,六条短链接
 
-**一条双序列的趋势。**
+每一个都是一条链接 ✓ 打开就是那张图 ✓ 改链接里的一个数,图跟着动 ✓
 
-[![季度营收](https://www.x-cmd.com/draw/echarts?tpl=trend-line&d=%7B%22title.text%22%3A%22%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B6%22%2C%22title.subtext%22%3A%22%E5%8D%95%E4%BD%8D%3A%E4%B8%87%E5%85%83%22%2C%22xAxis.data%22%3A%5B%22Q1%22%2C%22Q2%22%2C%22Q3%22%2C%22Q4%22%5D%2C%22yAxis.name%22%3A%22%E4%B8%87%E5%85%83%22%2C%22series%5B0%5D.name%22%3A%22%E8%90%A5%E6%94%B6%22%2C%22series%5B0%5D.type%22%3A%22line%22%2C%22series%5B0%5D.data%22%3A%5B120%2C168%2C145%2C210%5D%2C%22series%5B1%5D.name%22%3A%22%E6%88%90%E6%9C%AC%22%2C%22series%5B1%5D.type%22%3A%22line%22%2C%22series%5B1%5D.data%22%3A%5B80%2C96%2C104%2C118%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D&w=960&h=540&scheme=auto)](https://www.x-cmd.com/draw/explore/echarts?tpl=trend-line&d=%7B%22title.text%22%3A%22%E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B6%22%2C%22title.subtext%22%3A%22%E5%8D%95%E4%BD%8D%3A%E4%B8%87%E5%85%83%22%2C%22xAxis.data%22%3A%5B%22Q1%22%2C%22Q2%22%2C%22Q3%22%2C%22Q4%22%5D%2C%22yAxis.name%22%3A%22%E4%B8%87%E5%85%83%22%2C%22series%5B0%5D.name%22%3A%22%E8%90%A5%E6%94%B6%22%2C%22series%5B0%5D.type%22%3A%22line%22%2C%22series%5B0%5D.data%22%3A%5B120%2C168%2C145%2C210%5D%2C%22series%5B1%5D.name%22%3A%22%E6%88%90%E6%9C%AC%22%2C%22series%5B1%5D.type%22%3A%22line%22%2C%22series%5B1%5D.data%22%3A%5B80%2C96%2C104%2C118%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D)
+**双序列趋势** —— <https://www.x-cmd.com/draw/echarts?tpl=trend-line>
+**发版时段热力** —— <https://www.x-cmd.com/draw/echarts?tpl=heatmap-matrix>
+**柱线双轴** —— <https://www.x-cmd.com/draw/echarts?tpl=combo-bar-line>
+**带标注散点** —— <https://www.x-cmd.com/draw/echarts?tpl=scatter-labeled>
+**流向桑基** —— <https://www.x-cmd.com/draw/echarts?tpl=sankey-flow>
+**里程碑时间线** —— <https://www.x-cmd.com/draw/echarts?tpl=timeline-milestone>
 
-**一张发版时段热力图。**
+要改一份,点出那个路径就行:
 
-[![发版时段分布](https://www.x-cmd.com/draw/echarts?tpl=heatmap-matrix&d=%7B%22title.text%22%3A%22%E5%8F%91%E7%89%88%E6%97%B6%E6%AE%B5%E5%88%86%E5%B8%83%22%2C%22title.subtext%22%3A%22%E6%98%9F%E6%9C%9F%20%C3%97%20%E5%B0%8F%E6%97%B6%22%2C%22xAxis.data%22%3A%5B%22%E4%B8%80%22%2C%22%E4%BA%8C%22%2C%22%E4%B8%89%22%2C%22%E5%9B%9B%22%2C%22%E4%BA%94%22%5D%2C%22yAxis.data%22%3A%5B%2200%22%2C%2204%22%2C%2208%22%2C%2212%22%2C%2216%22%5D%2C%22series%5B0%5D.name%22%3A%22%E5%8F%91%E5%B8%83%E6%95%B0%22%2C%22series%5B0%5D.type%22%3A%22heatmap%22%2C%22series%5B0%5D.data%22%3A%5B%5B0%2C0%2C2%5D%2C%5B0%2C1%2C4%5D%2C%5B0%2C2%2C1%5D%2C%5B0%2C3%2C3%5D%2C%5B0%2C4%2C6%5D%2C%5B1%2C0%2C1%5D%2C%5B1%2C1%2C5%5D%2C%5B1%2C2%2C2%5D%2C%5B1%2C3%2C4%5D%2C%5B1%2C4%2C8%5D%2C%5B2%2C0%2C3%5D%2C%5B2%2C1%2C6%5D%2C%5B2%2C2%2C4%5D%2C%5B2%2C3%2C7%5D%2C%5B2%2C4%2C12%5D%2C%5B3%2C0%2C2%5D%2C%5B3%2C1%2C7%5D%2C%5B3%2C2%2C5%5D%2C%5B3%2C3%2C9%5D%2C%5B3%2C4%2C16%5D%2C%5B4%2C0%2C1%5D%2C%5B4%2C1%2C2%5D%2C%5B4%2C2%2C3%5D%2C%5B4%2C3%2C5%5D%2C%5B4%2C4%2C7%5D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D&w=960&h=540&scheme=auto)](https://www.x-cmd.com/draw/explore/echarts?tpl=heatmap-matrix&d=%7B%22title.text%22%3A%22%E5%8F%91%E7%89%88%E6%97%B6%E6%AE%B5%E5%88%86%E5%B8%83%22%2C%22title.subtext%22%3A%22%E6%98%9F%E6%9C%9F%20%C3%97%20%E5%B0%8F%E6%97%B6%22%2C%22xAxis.data%22%3A%5B%22%E4%B8%80%22%2C%22%E4%BA%8C%22%2C%22%E4%B8%89%22%2C%22%E5%9B%9B%22%2C%22%E4%BA%94%22%5D%2C%22yAxis.data%22%3A%5B%2200%22%2C%2204%22%2C%2208%22%2C%2212%22%2C%2216%22%5D%2C%22series%5B0%5D.name%22%3A%22%E5%8F%91%E5%B8%83%E6%95%B0%22%2C%22series%5B0%5D.type%22%3A%22heatmap%22%2C%22series%5B0%5D.data%22%3A%5B%5B0%2C0%2C2%5D%2C%5B0%2C1%2C4%5D%2C%5B0%2C2%2C1%5D%2C%5B0%2C3%2C3%5D%2C%5B0%2C4%2C6%5D%2C%5B1%2C0%2C1%5D%2C%5B1%2C1%2C5%5D%2C%5B1%2C2%2C2%5D%2C%5B1%2C3%2C4%5D%2C%5B1%2C4%2C8%5D%2C%5B2%2C0%2C3%5D%2C%5B2%2C1%2C6%5D%2C%5B2%2C2%2C4%5D%2C%5B2%2C3%2C7%5D%2C%5B2%2C4%2C12%5D%2C%5B3%2C0%2C2%5D%2C%5B3%2C1%2C7%5D%2C%5B3%2C2%2C5%5D%2C%5B3%2C3%2C9%5D%2C%5B3%2C4%2C16%5D%2C%5B4%2C0%2C1%5D%2C%5B4%2C1%2C2%5D%2C%5B4%2C2%2C3%5D%2C%5B4%2C3%2C5%5D%2C%5B4%2C4%2C7%5D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D)
-
-**双轴:柱 + 比率。**
-
-[![营收与利润率](https://www.x-cmd.com/draw/echarts?tpl=combo-bar-line&d=%7B%22title.text%22%3A%22%E8%90%A5%E6%94%B6%E4%B8%8E%E5%88%A9%E6%B6%A6%E7%8E%87%22%2C%22title.subtext%22%3A%22%E6%9F%B1%3A%E8%90%A5%E6%94%B6%20%C2%B7%20%E7%BA%BF%3A%E5%88%A9%E6%B6%A6%E7%8E%87%22%2C%22xAxis.data%22%3A%5B%22Q1%22%2C%22Q2%22%2C%22Q3%22%2C%22Q4%22%5D%2C%22yAxis%5B0%5D.name%22%3A%22%E4%B8%87%E5%85%83%22%2C%22yAxis%5B1%5D.name%22%3A%22%25%22%2C%22series%5B0%5D.name%22%3A%22%E8%90%A5%E6%94%B6%22%2C%22series%5B0%5D.type%22%3A%22bar%22%2C%22series%5B0%5D.data%22%3A%5B120%2C168%2C145%2C210%5D%2C%22series%5B1%5D.name%22%3A%22%E5%88%A9%E6%B6%A6%E7%8E%87%22%2C%22series%5B1%5D.type%22%3A%22line%22%2C%22series%5B1%5D.data%22%3A%5B12.5%2C14.2%2C13.1%2C16.8%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D&w=960&h=540&scheme=auto)](https://www.x-cmd.com/draw/explore/echarts?tpl=combo-bar-line&d=%7B%22title.text%22%3A%22%E8%90%A5%E6%94%B6%E4%B8%8E%E5%88%A9%E6%B6%A6%E7%8E%87%22%2C%22title.subtext%22%3A%22%E6%9F%B1%3A%E8%90%A5%E6%94%B6%20%C2%B7%20%E7%BA%BF%3A%E5%88%A9%E6%B6%A6%E7%8E%87%22%2C%22xAxis.data%22%3A%5B%22Q1%22%2C%22Q2%22%2C%22Q3%22%2C%22Q4%22%5D%2C%22yAxis%5B0%5D.name%22%3A%22%E4%B8%87%E5%85%83%22%2C%22yAxis%5B1%5D.name%22%3A%22%25%22%2C%22series%5B0%5D.name%22%3A%22%E8%90%A5%E6%94%B6%22%2C%22series%5B0%5D.type%22%3A%22bar%22%2C%22series%5B0%5D.data%22%3A%5B120%2C168%2C145%2C210%5D%2C%22series%5B1%5D.name%22%3A%22%E5%88%A9%E6%B6%A6%E7%8E%87%22%2C%22series%5B1%5D.type%22%3A%22line%22%2C%22series%5B1%5D.data%22%3A%5B12.5%2C14.2%2C13.1%2C16.8%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D)
-
-**带标注的散点。**
-
-[![终端模拟器评分](https://www.x-cmd.com/draw/echarts?tpl=scatter-labeled&d=%7B%22title.text%22%3A%22%E7%BB%88%E7%AB%AF%E6%A8%A1%E6%8B%9F%E5%99%A8%E8%AF%84%E5%88%86%22%2C%22title.subtext%22%3A%22%E6%A8%AA%E8%BD%B4%3A%E9%85%8D%E7%BD%AE%E5%88%86%20%C2%B7%20%E7%BA%B5%E8%BD%B4%3A%E6%98%93%E7%94%A8%E5%88%86%22%2C%22xAxis.name%22%3A%22%E9%85%8D%E7%BD%AE%E5%88%86%22%2C%22yAxis.name%22%3A%22%E6%98%93%E7%94%A8%E5%88%86%22%2C%22series%5B0%5D.name%22%3A%22%E7%BB%88%E7%AB%AF%22%2C%22series%5B0%5D.type%22%3A%22scatter%22%2C%22series%5B0%5D.data%22%3A%5B%7B%22name%22%3A%22Ghostty%22%2C%22value%22%3A%5B65%2C88%5D%7D%2C%7B%22name%22%3A%22Warp%22%2C%22value%22%3A%5B88%2C66%5D%7D%2C%7B%22name%22%3A%22iTerm2%22%2C%22value%22%3A%5B60%2C74%5D%7D%2C%7B%22name%22%3A%22Kitty%22%2C%22value%22%3A%5B35%2C70%5D%7D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D&w=960&h=540&scheme=auto)](https://www.x-cmd.com/draw/explore/echarts?tpl=scatter-labeled&d=%7B%22title.text%22%3A%22%E7%BB%88%E7%AB%AF%E6%A8%A1%E6%8B%9F%E5%99%A8%E8%AF%84%E5%88%86%22%2C%22title.subtext%22%3A%22%E6%A8%AA%E8%BD%B4%3A%E9%85%8D%E7%BD%AE%E5%88%86%20%C2%B7%20%E7%BA%B5%E8%BD%B4%3A%E6%98%93%E7%94%A8%E5%88%86%22%2C%22xAxis.name%22%3A%22%E9%85%8D%E7%BD%AE%E5%88%86%22%2C%22yAxis.name%22%3A%22%E6%98%93%E7%94%A8%E5%88%86%22%2C%22series%5B0%5D.name%22%3A%22%E7%BB%88%E7%AB%AF%22%2C%22series%5B0%5D.type%22%3A%22scatter%22%2C%22series%5B0%5D.data%22%3A%5B%7B%22name%22%3A%22Ghostty%22%2C%22value%22%3A%5B65%2C88%5D%7D%2C%7B%22name%22%3A%22Warp%22%2C%22value%22%3A%5B88%2C66%5D%7D%2C%7B%22name%22%3A%22iTerm2%22%2C%22value%22%3A%5B60%2C74%5D%7D%2C%7B%22name%22%3A%22Kitty%22%2C%22value%22%3A%5B35%2C70%5D%7D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D)
-
-**一张流向图。**
-
-[![流量去向](https://www.x-cmd.com/draw/echarts?tpl=sankey-flow&d=%7B%22title.text%22%3A%22%E6%B5%81%E9%87%8F%E5%8E%BB%E5%90%91%22%2C%22title.subtext%22%3A%22%E4%BB%8E%E6%9D%A5%E6%BA%90%E5%88%B0%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22series%5B0%5D.name%22%3A%22%E6%B5%81%E9%87%8F%22%2C%22series%5B0%5D.type%22%3A%22sankey%22%2C%22series%5B0%5D.data%22%3A%5B%7B%22name%22%3A%22%E5%B9%BF%E5%91%8A%22%7D%2C%7B%22name%22%3A%22%E8%87%AA%E7%84%B6%E6%90%9C%E7%B4%A2%22%7D%2C%7B%22name%22%3A%22%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%22%7D%2C%7B%22name%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%7D%2C%7B%22name%22%3A%22%E6%B3%A8%E5%86%8C%22%7D%5D%2C%22series%5B0%5D.links%22%3A%5B%7B%22source%22%3A%22%E5%B9%BF%E5%91%8A%22%2C%22target%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22value%22%3A30%7D%2C%7B%22source%22%3A%22%E8%87%AA%E7%84%B6%E6%90%9C%E7%B4%A2%22%2C%22target%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22value%22%3A45%7D%2C%7B%22source%22%3A%22%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%22%2C%22target%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22value%22%3A25%7D%2C%7B%22source%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22target%22%3A%22%E6%B3%A8%E5%86%8C%22%2C%22value%22%3A62%7D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D&w=960&h=540&scheme=auto)](https://www.x-cmd.com/draw/explore/echarts?tpl=sankey-flow&d=%7B%22title.text%22%3A%22%E6%B5%81%E9%87%8F%E5%8E%BB%E5%90%91%22%2C%22title.subtext%22%3A%22%E4%BB%8E%E6%9D%A5%E6%BA%90%E5%88%B0%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22series%5B0%5D.name%22%3A%22%E6%B5%81%E9%87%8F%22%2C%22series%5B0%5D.type%22%3A%22sankey%22%2C%22series%5B0%5D.data%22%3A%5B%7B%22name%22%3A%22%E5%B9%BF%E5%91%8A%22%7D%2C%7B%22name%22%3A%22%E8%87%AA%E7%84%B6%E6%90%9C%E7%B4%A2%22%7D%2C%7B%22name%22%3A%22%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%22%7D%2C%7B%22name%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%7D%2C%7B%22name%22%3A%22%E6%B3%A8%E5%86%8C%22%7D%5D%2C%22series%5B0%5D.links%22%3A%5B%7B%22source%22%3A%22%E5%B9%BF%E5%91%8A%22%2C%22target%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22value%22%3A30%7D%2C%7B%22source%22%3A%22%E8%87%AA%E7%84%B6%E6%90%9C%E7%B4%A2%22%2C%22target%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22value%22%3A45%7D%2C%7B%22source%22%3A%22%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%22%2C%22target%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22value%22%3A25%7D%2C%7B%22source%22%3A%22%E8%90%BD%E5%9C%B0%E9%A1%B5%22%2C%22target%22%3A%22%E6%B3%A8%E5%86%8C%22%2C%22value%22%3A62%7D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D)
-
-**一条里程碑时间线。**
-
-[![项目里程碑](https://www.x-cmd.com/draw/echarts?tpl=timeline-milestone&d=%7B%22title.text%22%3A%22%E9%A1%B9%E7%9B%AE%E9%87%8C%E7%A8%8B%E7%A2%91%22%2C%22title.subtext%22%3A%222019%20%E2%86%92%202024%22%2C%22xAxis.data%22%3A%5B%222019%22%2C%222020%22%2C%222021%22%2C%222022%22%2C%222023%22%2C%222024%22%5D%2C%22series%5B1%5D.name%22%3A%22%E8%8A%82%E7%82%B9%22%2C%22series%5B1%5D.type%22%3A%22scatter%22%2C%22series%5B1%5D.data%22%3A%5B%7B%22name%22%3A%222019%5Cn%E7%AB%8B%E9%A1%B9%22%2C%22value%22%3A%5B0%2C0%5D%7D%2C%7B%22name%22%3A%222020%5Cn%E9%A6%96%E4%B8%AA%E5%8E%9F%E5%9E%8B%22%2C%22value%22%3A%5B1%2C0%5D%7D%2C%7B%22name%22%3A%222021%5Cn%E5%86%85%E9%83%A8%E8%AF%95%E7%94%A8%22%2C%22value%22%3A%5B2%2C0%5D%7D%2C%7B%22name%22%3A%222022%5Cn%E5%85%AC%E5%BC%80%E5%8F%91%E5%B8%83%22%2C%22value%22%3A%5B3%2C0%5D%7D%2C%7B%22name%22%3A%222023%5Cn%E8%A7%84%E6%A8%A1%E5%8C%96%22%2C%22value%22%3A%5B4%2C0%5D%7D%2C%7B%22name%22%3A%222024%5Cn%E7%94%9F%E6%80%81%E5%BC%80%E6%94%BE%22%2C%22value%22%3A%5B5%2C0%5D%7D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D&w=960&h=320&scheme=auto)](https://www.x-cmd.com/draw/explore/echarts?tpl=timeline-milestone&d=%7B%22title.text%22%3A%22%E9%A1%B9%E7%9B%AE%E9%87%8C%E7%A8%8B%E7%A2%91%22%2C%22title.subtext%22%3A%222019%20%E2%86%92%202024%22%2C%22xAxis.data%22%3A%5B%222019%22%2C%222020%22%2C%222021%22%2C%222022%22%2C%222023%22%2C%222024%22%5D%2C%22series%5B1%5D.name%22%3A%22%E8%8A%82%E7%82%B9%22%2C%22series%5B1%5D.type%22%3A%22scatter%22%2C%22series%5B1%5D.data%22%3A%5B%7B%22name%22%3A%222019%5Cn%E7%AB%8B%E9%A1%B9%22%2C%22value%22%3A%5B0%2C0%5D%7D%2C%7B%22name%22%3A%222020%5Cn%E9%A6%96%E4%B8%AA%E5%8E%9F%E5%9E%8B%22%2C%22value%22%3A%5B1%2C0%5D%7D%2C%7B%22name%22%3A%222021%5Cn%E5%86%85%E9%83%A8%E8%AF%95%E7%94%A8%22%2C%22value%22%3A%5B2%2C0%5D%7D%2C%7B%22name%22%3A%222022%5Cn%E5%85%AC%E5%BC%80%E5%8F%91%E5%B8%83%22%2C%22value%22%3A%5B3%2C0%5D%7D%2C%7B%22name%22%3A%222023%5Cn%E8%A7%84%E6%A8%A1%E5%8C%96%22%2C%22value%22%3A%5B4%2C0%5D%7D%2C%7B%22name%22%3A%222024%5Cn%E7%94%9F%E6%80%81%E5%BC%80%E6%94%BE%22%2C%22value%22%3A%5B5%2C0%5D%7D%5D%2C%22graphic%5B0%5D.style.text%22%3A%22%E6%9D%A5%E6%BA%90%3A%E7%A4%BA%E4%BE%8B%E6%95%B0%E6%8D%AE%22%7D)
+```
+https://www.x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"2025 营收","series[0].data":[180,240,210,260]}
+```
 
 ## 4. 现在随包发布的模板
 
