@@ -63,7 +63,7 @@ That buys two things: the link is short enough to paste (~70 characters) and it 
 
 Templates live in [`.x-cmd/clawhub/gallery/echart/`](.x-cmd/clawhub/gallery/echart) — the same folder the agent skill ships from — with an index at `.x-cmd/clawhub/gallery/index.tsv`. Drop in a `<name>.echart.json` plus a `<name>.README.md` and open a PR; `npm run templates` regenerates the bundled copy and the index.
 
-Docs: <https://www.x-cmd.com/draw/docs/datalink-templates/> · The same idea from the link's side: <https://datalink.ac>
+Docs: <https://www.x-cmd.com/draw/docs/chart-templates/> · The same idea from the link's side: <https://datalink.ac>
 
 ## Not using an agent? Choose your workflow
 

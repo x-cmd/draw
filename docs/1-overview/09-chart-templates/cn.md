@@ -1,20 +1,20 @@
 ---
-x-title: Datalink 与图表模板 —— 短链接、可改的数据、可贡献的模板
-x-desc: 'Datalink 把数据本身装进链接:人看到图,agent 读到数。图表模板把体积大头(配色、网格、坐标轴、系列结构)放到服务端,URL 里只留内容 —— 标题、类目、系列名、每一个数值 —— 于是链接短、能翻译、能勘误,读到链接的人不用去取图、不用花 vision token。'
+x-title: 图表模板与参数替换 —— 短链接、可改的图、可贡献的模板
+x-desc: '一个图表模板就是一张完整的图 —— 配色、网格、坐标轴、系列类型、标签,还有数据。打开模板本身就是一个例子;链接里只带你改过的那部分,写法是「路径 → 值」的扁平表。于是链接短、能翻译、能勘误,而渲染出来始终是同一张图。'
 x-sidebar: 总览
 x-keywords: datalink, 模板, url, 短链接, 可改数据, 图表模板, x-cmd/draw, agent, ai 上下文
 x-json-ld:
   '@context': https://schema.org
   '@graph':
     - '@type': TechArticle
-      headline: 'Datalink 与图表模板 —— 短链接、可改的数据、可贡献的模板'
+      headline: '图表模板与参数替换 —— 短链接、可改的图、可贡献的模板'
       inLanguage: 'zh-CN'
-      about: 'x-cmd/draw 如何让图表链接既短又能自我说明,以及如何贡献一个模板'
+      about: 'x-cmd/draw 如何用图表模板让链接既短又能改,以及如何贡献一个模板'
 ---
 
-# Datalink 与图表模板
+# 图表模板与参数替换
 
-> **数据在链接里 —— 给 agent 当上下文,给人当画面。**
+> **模板带着那张图,链接带着你的改动。**
 > 同一个想法的另一种讲法见 [datalink.ac](https://datalink.ac)。
 
 ---

@@ -1,21 +1,21 @@
 ---
-x-title: Datalinks and chart templates — short links, editable data, contributable templates
-x-desc: 'A datalink carries the data itself: humans see the picture, agents read the numbers. Chart templates move the bulky part (palette, grid, axis, series structure) server-side so the URL keeps only the content — title, labels, series names, every value — short, translatable and easy to correct.'
+x-title: Chart templates and parameter replacement — short links, editable charts, contributable templates
+x-desc: 'A chart template is a complete chart — palette, grid, axis, series types, labels and data. Opening it is an example in itself; the URL then carries only what you changed, as a flat map of paths to values. Short links, editable charts, and the same picture either way.'
 x-sidebar: overview
 x-keywords: datalink, template, url, short link, editable data, chart template, x-cmd/draw, agent, ai context
 x-json-ld:
   '@context': https://schema.org
   '@graph':
     - '@type': TechArticle
-      headline: 'Datalinks and chart templates — short links, editable data, contributable templates'
+      headline: 'Chart templates and parameter replacement — short links, editable charts, contributable templates'
       inLanguage: 'en'
-      about: 'How x-cmd/draw keeps chart URLs short and self-describing, and how to contribute a template'
+      about: 'How x-cmd/draw keeps chart URLs short and editable with chart templates, and how to contribute one'
 ---
 
-# Datalinks and chart templates
+# Chart templates and parameter replacement
 
-> **Data in the link as context for agents, vision for humans.**
-> Also published at [datalink.ac](https://datalink.ac) — the same idea, told from the link's side.
+> **The template carries the picture; the link carries your change.**
+> The same idea, told from the link's side: [datalink.ac](https://datalink.ac).
 
 ---
 

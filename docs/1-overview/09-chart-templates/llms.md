@@ -1,6 +1,6 @@
 ---
-name: docs/1-overview/09-datalink-templates
-description: 'Datalink concept and chart templates in x-cmd/draw — the skeleton (palette, grid, axis, series structure) lives in a server-side template, the URL carries only the content (title, labels, series names, every value) as a path→value parameter set. tpl=<id>&d=<payload> keeps chart URLs short, self-describing and editable; templates live in .x-cmd/clawhub/gallery/echart/ and are indexed in .x-cmd/clawhub/gallery/index.tsv.'
+name: docs/1-overview/09-chart-templates
+description: 'Chart templates and parameter replacement in x-cmd/draw — a template is a complete chart (palette, grid, axis, series types, labels and data); opening it is an example in itself, and the URL carries only what you changed as a flat path→value parameter set. tpl=<id>&d=<patch> keeps chart URLs short and editable; templates live in .x-cmd/clawhub/gallery/echart/ and are indexed in .x-cmd/clawhub/gallery/index.tsv.'
 type: reference
 ---
 
@@ -8,9 +8,9 @@ type: reference
 
 core_features:
 
-  - `?tpl=<id>&d=<payload>` — `d=` becomes a **parameter set** (path → value) instead of the whole ECharts option
-  - Payload paths are **ECharts vocabulary** (`title.text`, `xAxis.data`, `series[0].data`) ⇒ any attribute can be overridden
-  - A template declares `content` — the paths whose values belong in the URL ⇒ the link carries *all* visible text and *every* value
+  - `?tpl=<id>` — the template alone renders that chart; `d=` is the **patch** (path → value) that replaces parts of it
+  - Patch paths are **ECharts vocabulary** (`title.text`, `xAxis.data`, `series[0].data`) ⇒ any attribute can be replaced
+  - The template holds the data — the link never repeats it ⇒ ~70 characters per chart
   - Style layers: `tpl=trend-line.compact`, `tpl=trend-line.labels`, composable (`trend-line.compact.labels`)
   - Templates ship in the repo at `.x-cmd/clawhub/gallery/echart/`; `.x-cmd/clawhub/gallery/index.tsv` is the generated index
   - `npm run templates` regenerates the bundled copy + index; `npm run templates:check` fails when stale
@@ -25,6 +25,7 @@ highlights:
   - **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source
   - **Backward compatible** — without `tpl=`, `d=` still means "the whole option", exactly as before
   - The rendered SVG's `<metadata>` carries `{template, payload}` instead of the whole option when a template is used
+  - Query strings keep their Chinese **unencoded** — the URL stays readable
 
 # Use Cases
 
