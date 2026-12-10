@@ -95,7 +95,10 @@ What that buys:
 
 1. **Short** — a chart is a link of ~70 characters; the same chart as a bare option was 1,400–15,000.
 2. **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source. One URL, no re-export.
-3. **Self-describing, on request** — the *full* form (every content path, changed or not) is one click away in the editor, and it is what the index below carries: read it and you know the chart exactly — no image fetch, no vision token.
+
+The template is always there — the editor shows it beside the chart — so the
+link never repeats the data. To read a chart without rendering it, read the
+template (the index below points at it) and the parameters.
 
 **Find a template** — read the index shipped next to this file:
 

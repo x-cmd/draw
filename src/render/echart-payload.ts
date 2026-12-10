@@ -182,10 +182,10 @@ function diffInto(base: unknown, cur: unknown, path: string, out: Record<string,
 }
 
 /**
- * 参数 = 改过的地方 ∪ 模板声明的**全部内容**。
+ * 这张图的**全部内容**(模板声明的那些路径上的值)。
  *
- * 光给"改过的地方"不行 —— 那链接就看不出这张图画的是什么(还得回头翻模板 ✗)
- * ⇒ 内容那几路**不管改没改都带上** ✓
+ * 链接本身只带**改动**(见 buildDelta ✓)—— 这一份是"这张图说了什么"的完整视图:
+ * 给索引、给文档、给人看 ✓
  */
 export function buildPayload(base: Obj, cur: Obj, content: string[]): Record<string, unknown> {
   const out: Record<string, unknown> = {};

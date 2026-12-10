@@ -68,16 +68,9 @@ That is the whole mechanism:
  "graphic[0].style.text":"source: sample data"}
 ```
 
-Two forms, and the editor offers both:
-
-| form | what it holds | link length |
-|---|---|---|
-| **change** (the default) | only what differs from the template | 70 characters |
-| **full** | every content path, whether changed or not | a few hundred |
-
-The full form is the self-describing one: read the link and you know the chart
-without reading the template. The change form is the short one. Both render the
-same picture.
+One form, one link: **the template plus what you changed.** The template is
+always there — the editor shows it in the panel next to the chart — so the link
+never has to repeat the data.
 
 ## 3. Six charts, six short links
 

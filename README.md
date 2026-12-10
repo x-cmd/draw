@@ -59,7 +59,7 @@ https://www.x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"2025 revenue"
 
 `tpl=` picks the **template** — a complete chart: palette, fonts, grid, axis styling, series types, labels, legend *and the data*. Open it and that is the chart; `d=` names the paths you want replaced (paths are plain ECharts vocabulary, so any attribute can be).
 
-That buys three things: the link is short enough to paste (~70 characters), it stays editable (change `title.text` to translate, `series[0].data` to correct a figure), and the *full* form — every visible string and every value — is one click away in the editor, so an agent can read the chart without fetching a picture.
+That buys two things: the link is short enough to paste (~70 characters) and it stays editable (change `title.text` to translate, `series[0].data` to correct a figure). The template is always there — the editor shows it beside the chart — so the link never repeats the data.
 
 Templates live in [`.x-cmd/clawhub/gallery/echart/`](.x-cmd/clawhub/gallery/echart) — the same folder the agent skill ships from — with an index at `.x-cmd/clawhub/gallery/index.tsv`. Drop in a `<name>.echart.json` plus a `<name>.README.md` and open a PR; `npm run templates` regenerates the bundled copy and the index.
 
