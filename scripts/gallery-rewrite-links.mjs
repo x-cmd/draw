@@ -42,7 +42,7 @@ function rewrite(url, name) {
   if (!x) return null;
   const u = new URL(url);
   const keep = [];
-  for (const k of ['w', 'h', 'scheme']) {
+  for (const k of ['w', 'h', 'scheme', 't', 'v']) {
     const v = u.searchParams.get(k);
     if (v !== null) keep.push(`${k}=${v}`);
   }

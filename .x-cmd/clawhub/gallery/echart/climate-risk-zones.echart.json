@@ -1,0 +1,433 @@
+{
+  "$tpl": {
+    "title": "2026/27 今冬明春中国气候风险分区（国家气候中心研判）",
+    "cat": "other",
+    "keywords": [
+      "climate-risk-zones"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:2026/27 今冬明春中国气候风险分区（国家气候中心研判）。",
+    "content": [
+      "title.text",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data[0].name",
+      "series[0].data[0].value",
+      "series[0].data[1].name",
+      "series[0].data[1].value",
+      "series[0].data[2].name",
+      "series[0].data[2].value",
+      "series[0].data[3].name",
+      "series[0].data[3].value",
+      "series[0].data[4].name",
+      "series[0].data[4].value",
+      "series[0].data[5].name",
+      "series[0].data[5].value",
+      "series[0].data[6].name",
+      "series[0].data[6].value",
+      "series[0].data[7].name",
+      "series[0].data[7].value",
+      "series[0].data[8].name",
+      "series[0].data[8].value",
+      "series[0].data[9].name",
+      "series[0].data[9].value",
+      "series[0].data[10].name",
+      "series[0].data[10].value",
+      "series[0].data[11].name",
+      "series[0].data[11].value",
+      "series[0].data[12].name",
+      "series[0].data[12].value",
+      "series[0].data[13].name",
+      "series[0].data[13].value",
+      "series[0].data[14].name",
+      "series[0].data[14].value",
+      "series[0].data[15].name",
+      "series[0].data[15].value",
+      "series[0].data[16].name",
+      "series[0].data[16].value",
+      "series[0].data[17].name",
+      "series[0].data[17].value",
+      "series[0].data[18].name",
+      "series[0].data[18].value",
+      "series[0].data[19].name",
+      "series[0].data[19].value",
+      "series[0].data[20].name",
+      "series[0].data[20].value",
+      "series[0].data[21].name",
+      "series[0].data[21].value",
+      "series[0].data[22].name",
+      "series[0].data[22].value",
+      "series[0].data[23].name",
+      "series[0].data[23].value",
+      "series[0].data[24].name",
+      "series[0].data[24].value",
+      "series[0].data[25].name",
+      "series[0].data[25].value",
+      "series[0].data[26].name",
+      "series[0].data[26].value",
+      "series[0].data[27].name",
+      "series[0].data[27].value",
+      "series[0].data[28].name",
+      "series[0].data[28].value",
+      "series[0].data[29].name",
+      "series[0].data[29].value",
+      "series[0].data[30].name",
+      "series[0].data[30].value",
+      "series[0].data[31].name",
+      "series[0].data[31].value",
+      "series[0].data[32].name",
+      "series[0].data[32].value",
+      "series[0].data[33].name",
+      "series[0].data[33].value",
+      "series[0].data[34].name",
+      "series[0].data[34].value"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552094669)"
+  },
+  "title": {
+    "text": "2026/27 今冬明春中国气候风险分区（国家气候中心研判）",
+    "textStyle": {
+      "color": "#F1F5F9"
+    }
+  },
+  "tooltip": {
+    "trigger": "item"
+  },
+  "visualMap": {
+    "type": "piecewise",
+    "orient": "horizontal",
+    "left": "center",
+    "bottom": 12,
+    "itemGap": 14,
+    "textStyle": {
+      "fontSize": 11,
+      "color": "#CBD5E1"
+    },
+    "pieces": [
+      {
+        "value": 4,
+        "label": "南方冻雨冰冻重点区",
+        "color": "#2563EB"
+      },
+      {
+        "value": 3,
+        "label": "偏冷与强降雪区",
+        "color": "#7C3AED"
+      },
+      {
+        "value": 2,
+        "label": "暴雪/静稳/凌汛区",
+        "color": "#D97706"
+      },
+      {
+        "value": 1,
+        "label": "总体偏暖为主",
+        "color": "#334155"
+      }
+    ]
+  },
+  "series": [
+    {
+      "type": "map",
+      "map": "CN",
+      "name": "今冬明春气候风险",
+      "roam": false,
+      "top": 56,
+      "bottom": 52,
+      "label": {
+        "show": true,
+        "fontSize": 10
+      },
+      "labelLayout": {
+        "hideOverlap": true
+      },
+      "itemStyle": {
+        "areaColor": "#334155",
+        "borderColor": "#161E2B",
+        "borderWidth": 0.7
+      },
+      "data": [
+        {
+          "name": "湖南",
+          "value": 4,
+          "label": {
+            "formatter": "湖南",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "湖北",
+          "value": 4,
+          "label": {
+            "formatter": "湖北",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "江西",
+          "value": 4,
+          "label": {
+            "formatter": "江西",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "贵州",
+          "value": 4,
+          "label": {
+            "formatter": "贵州",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "重庆",
+          "value": 4,
+          "label": {
+            "formatter": "重庆",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "重庆市",
+          "value": 4,
+          "label": {
+            "formatter": "重庆",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "安徽",
+          "value": 4,
+          "label": {
+            "formatter": "安徽",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "浙江",
+          "value": 4,
+          "label": {
+            "formatter": "浙江",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "广西",
+          "value": 4,
+          "label": {
+            "formatter": "广西",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "广东",
+          "value": 4,
+          "label": {
+            "formatter": "广东",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "福建",
+          "value": 4,
+          "label": {
+            "formatter": "福建",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "江苏",
+          "value": 4,
+          "label": {
+            "formatter": "江苏",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "上海",
+          "value": 4,
+          "label": {
+            "formatter": "上海",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "黑龙江",
+          "value": 3,
+          "label": {
+            "formatter": "黑龙江",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "内蒙古",
+          "value": 3,
+          "label": {
+            "formatter": "内蒙古",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "吉林",
+          "value": 3,
+          "label": {
+            "formatter": "吉林",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "北京",
+          "value": 2,
+          "label": {
+            "formatter": "北京",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "天津",
+          "value": 2,
+          "label": {
+            "formatter": "天津",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "河北",
+          "value": 2,
+          "label": {
+            "formatter": "河北",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "山西",
+          "value": 2,
+          "label": {
+            "formatter": "山西",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "山东",
+          "value": 2,
+          "label": {
+            "formatter": "山东",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "河南",
+          "value": 2,
+          "label": {
+            "formatter": "河南",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "陕西",
+          "value": 2,
+          "label": {
+            "formatter": "陕西",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "辽宁",
+          "value": 2,
+          "label": {
+            "formatter": "辽宁",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "宁夏",
+          "value": 2,
+          "label": {
+            "formatter": "宁夏",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "甘肃",
+          "value": 2,
+          "label": {
+            "formatter": "甘肃",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "四川",
+          "value": 1,
+          "label": {
+            "formatter": "四川",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "云南",
+          "value": 1,
+          "label": {
+            "formatter": "云南",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "海南",
+          "value": 1,
+          "label": {
+            "formatter": "海南",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "新疆",
+          "value": 1,
+          "label": {
+            "formatter": "新疆",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "青海",
+          "value": 1,
+          "label": {
+            "formatter": "青海",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "西藏",
+          "value": 1,
+          "label": {
+            "formatter": "西藏",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "香港",
+          "value": 1,
+          "label": {
+            "formatter": "香港",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "澳门",
+          "value": 1,
+          "label": {
+            "formatter": "澳门",
+            "color": "#F8FAFC"
+          }
+        },
+        {
+          "name": "台湾",
+          "value": 1,
+          "label": {
+            "formatter": "台湾",
+            "color": "#F8FAFC"
+          }
+        }
+      ]
+    }
+  ],
+  "backgroundColor": "#161E2B"
+}

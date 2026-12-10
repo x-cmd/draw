@@ -73,7 +73,33 @@ const KEYWORDS = {
 const NAME_OVERRIDE = {
   7552071265: 'timeline-riemann',
   7552010585: 'diagram-price-attribution',
+  7552094669: 'climate-risk-zones',
+  7552356971: 'map-latency-cn',
 };
+
+
+/** 评论里所有 echarts 的链接(参数顺序不限 ✓ 括号配平 ✓) */
+function echartsUrls(body) {
+  const out = [];
+  const re = /https:\/\/(?:www\.)?x-cmd\.com\/draw\/(?:explore\/)?echarts\?/g;
+  let m;
+  while ((m = re.exec(body))) {
+    let k = m.index + m[0].length;
+    let depth = 0;
+    while (k < body.length) {
+      const c = body[k];
+      if (c === '(') depth += 1;
+      else if (c === ')') {
+        if (depth === 0) break;
+        depth -= 1;
+      } else if (c === ' ' || c === '\n') break;
+      k += 1;
+    }
+    out.push(body.slice(m.index, k));
+    re.lastIndex = k;
+  }
+  return out;
+}
 
 /* ── 取那些例子 ──────────────────────────────────────────────────────── */
 
@@ -109,7 +135,7 @@ function grab(body, prefix) {
 /** 原链接上的画布与明暗 —— 新链接得跟着走(布局是按那个尺寸排的 ✓) */
 function extraParams(url) {
   const q = url.split('?', 2)[1] ?? '';
-  const keep = ['w', 'h', 'scheme'];
+  const keep = ['w', 'h', 'scheme', 't', 'v'];
   const parts = [];
   for (const key of keep) {
     const m = new RegExp(`(?:^|&)${key}=([^&]*)`).exec(q);
@@ -119,18 +145,14 @@ function extraParams(url) {
 }
 
 function decodeOption(url) {
-  let d = url.split('?d=', 2)[1] ?? '';
-  for (const cut of ['&w=', '&h=', '&scheme=']) {
-    const i = d.indexOf(cut);
-    if (i > 0) d = d.slice(0, i);
-  }
+  // 参数顺序不限 ⇒ 走 URLSearchParams(跟 server 那边一样 ✓ '+' 当空格 ✓)
+  const q = url.split('?', 2)[1] ?? '';
+  let d = new URLSearchParams(q).get('d') ?? '';
   for (let i = 0; i < 3; i += 1) {
     try {
-      // query 里的 '+' 是**编码过的空格**(server 那边就是当空格解的 ✓)
-      // ⇒ 这儿也得当空格 ⇒ 否则标题里会留着 "+" ✗
-      return JSON.parse(decodeURIComponent(d.replace(/\+/g, '%20')));
+      return JSON.parse(d);
     } catch {
-      d = decodeURIComponent(d.replace(/\+/g, '%20'));
+      d = decodeURIComponent(d);
     }
   }
   return null;
@@ -222,12 +244,9 @@ const cs = comments();
 const examples = [];
 for (const c of cs) {
   // 图的链接与编辑器的链接都算(有的评论只贴了编辑器那个 ✗)
-  const urls = [...new Set([
-    ...grab(c.body, 'https://www.x-cmd.com/draw/echarts?d='),
-    ...grab(c.body, 'https://x-cmd.com/draw/echarts?d='),
-    ...grab(c.body, 'https://www.x-cmd.com/draw/explore/echarts?d='),
-    ...grab(c.body, 'https://x-cmd.com/draw/explore/echarts?d='),
-  ])];
+  // **参数顺序不限**:有的链接是 ?w=720&h=650&d=… ✗
+  // 已经换成模板版的(tpl=)跳过 —— 它的 d= 是**参数**不是 option ✓
+  const urls = [...new Set(echartsUrls(c.body).filter((u) => !u.includes('tpl=')))];
   if (!urls.length) continue;
   const opt = decodeOption(urls[0]);
   if (!opt) continue;
