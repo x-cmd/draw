@@ -114,7 +114,17 @@ export function setPath(root: Obj, path: string, value: unknown): void {
  * ⇒ 可读性在浏览器里已经有了 ✓ 不必为了它把链接搞坏 ✓
  */
 export function qEncode(s: string): string {
-  return encodeURIComponent(s);
+  // 只编码**必须编码**的那些:
+  //   { }  —— 边缘直接 400(实测 ✓)· 空格非法 · & 会把参数切开 · # 是片段 ·
+  //   + 会被解成空格 · % 是转义 · **非 ASCII 边缘不收**(400 ✓)
+  // 逗号 / 冒号 / 方括号 / 引号在 query 里是**合法**的 ⇒ 留着
+  //   (编码它们每个要多花两个字符 —— 一份 11KB 的 JSON 光这些就多出 9KB ✗)
+  return encodeURIComponent(s)
+    .replace(/%2C/g, ',')
+    .replace(/%3A/g, ':')
+    .replace(/%5B/g, '[')
+    .replace(/%5D/g, ']')
+    .replace(/%22/g, '"');
 }
 
 
