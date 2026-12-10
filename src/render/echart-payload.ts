@@ -102,6 +102,26 @@ export function setPath(root: Obj, path: string, value: unknown): void {
   }
 }
 
+
+/**
+ * query 里的一段怎么编码。
+ *
+ * **中文留着原样** ✓ —— URL 本来就容得下非 ASCII(WHATWG 的 query 编码集里没有它们 ✓),
+ * 浏览器会按 UTF-8 发出去 ✓ 服务端解回来还是那个字 ✓
+ * ⇒ 链接**读得懂** ✓(「季度营收」比 %E5%AD%A3%E5%BA%A6%E8%90%A5%E6%94%B6 好读太多了 ✓)
+ *
+ * 只编码"必须编码"的那些:引号、空格、#、&、=、+、%、<、> ✓
+ * (那几个不编码就**坏事了**:& 会把参数切开 ✓ + 会被解成空格 ✓)
+ */
+export function qEncode(s: string): string {
+  let out = '';
+  for (const ch of s) {
+    // 按码点遍历 ⇒ 一个汉字是一个字符 ✓(不是三个字节 ✗)
+    out += ch.codePointAt(0)! > 0x7f ? ch : encodeURIComponent(ch);
+  }
+  return out;
+}
+
 /* ── 参数 ──────────────────────────────────────────────────────────────── */
 
 /**

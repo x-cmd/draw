@@ -71,7 +71,7 @@ export {
 export type { EchartTemplate, EchartTemplateEntry, EchartTemplateMeta } from './render/echart-templates.js';
 // 参数(payload)那一套是**纯函数** ⇒ 浏览器端也能直接 import(编辑器现算参数 ✓)
 // 单独一个入口 @x-cmd/draw/templates —— 别把整个渲染库拖进浏览器包 ✗
-export { applyPayload, buildPayload, buildDelta, getPath, setPath, parsePath } from './render/echart-payload.js';
+export { applyPayload, buildPayload, buildDelta, getPath, setPath, parsePath, qEncode } from './render/echart-payload.js';
 // archmap 拓扑图:同步,与 GET /draw/archmap 同参同输出(draw({type:'archmap', n:[...]}) 亦可)
 export { renderArchmapFromUrl, parseNodes, parseEdges, parseBoundaries } from './render/archmap.js';
 export type { ArchNode, ArchEdge, ArchBoundary, NodeType, EdgeVariant, Box, Side, Placed } from './render/archmap.js';

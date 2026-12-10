@@ -7,8 +7,12 @@
 //
 //   node scripts/gallery-rewrite-links.mjs            真改(逐条评论 PATCH)
 //   node scripts/gallery-rewrite-links.mjs --dry      只看会改成什么样
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
@@ -20,6 +24,23 @@ if (!existsSync(MAP)) throw new Error(`先跑 scripts/gallery-templates-from-iss
 const map = JSON.parse(readFileSync(MAP, 'utf8'));
 /** 模板名 → 新参数 */
 const byName = new Map(map.map((m) => [m.name, m]));
+
+/**
+ * 评论 id → 模板名。
+ *
+ * 模板文件里的 `$tpl.source` 记着它来自哪条评论 ✓ ⇒ 名字认评论 ✓
+ * (评论已经被改过一轮 ⇒ 旧链接不在评论里了 ✗ ⇒ 只能从模板那边认 ✓)
+ */
+const NAME_BY_COMMENT = new Map();
+{
+  const dir = join(ROOT, '.x-cmd', 'clawhub', 'gallery', 'echart');
+  for (const f of readdirSync(dir)) {
+    if (!f.endsWith('.echart.json')) continue;
+    const raw = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    const m = /comment (\d+)/.exec(raw?.$tpl?.source ?? '');
+    if (m) NAME_BY_COMMENT.set(m[1], f.replace('.echart.json', ''));
+  }
+}
 /** 解码后的 d= 值 → 名字(两边都得解码过才能比 ✓) */
 const byPayload = new Map();
 for (const m of map) {
@@ -33,26 +54,28 @@ const comments = JSON.parse(
 );
 
 /** 从一条 URL 里认出它是哪个例子(按旧的 d= 参数对一下 ✓) */
-function nameOf(url) {
+function nameOf(url, commentId) {
   const q = url.split('?', 2)[1] ?? '';
-  const raw = new URLSearchParams(q).get('d');
+  const params = new URLSearchParams(q);
+  const tpl = params.get('tpl');
+  if (tpl) return tpl;                       // 已经是模板版了 ✓
+  const raw = params.get('d');
   if (!raw) return null;
-  return byPayload.get(raw) ?? null;
+  return byPayload.get(raw) ?? NAME_BY_COMMENT.get(String(commentId)) ?? null;
 }
 
 /** 旧 URL → 新 URL(同路径、同 w/h/scheme,只把 d= 换成 tpl= + 参数 ✓) */
 function rewrite(url, name) {
-  const x = byName.get(name);
-  if (!x) return null;
   const u = new URL(url);
   const keep = [];
   for (const k of ['w', 'h', 'scheme', 't', 'v']) {
     const v = u.searchParams.get(k);
     if (v !== null) keep.push(`${k}=${v}`);
   }
-  const payload = encodeURIComponent(JSON.stringify(x.payload));
   const host = u.host; // 主机照旧(www. 与裸的各有几条 ✗ 别顺手改掉 ✓)
-  return `https://${host}${u.pathname}?tpl=${name}&d=${payload}${keep.length ? '&' + keep.join('&') : ''}`;
+  // **模板自带数据**(那是它的默认显示 ⇒ 打开模板本身就是一个例子 ✓)
+  // ⇒ 链接不必再带一遍数据 ⇒ 只剩模板名 + 画布/风格那几个参数 ✓
+  return `https://${host}${u.pathname}?tpl=${name}${keep.length ? '&' + keep.join('&') : ''}`;
 }
 
 
@@ -86,7 +109,7 @@ for (const c of comments) {
   if (!body.includes('/draw/echarts?') && !body.includes('/draw/explore/echarts?')) continue;
   let next = body;
   for (const u of urlsOf(body)) {
-    const name = nameOf(u);
+    const name = nameOf(u, c.id);
     if (!name) { skipped += 1; console.log(`   跳过一条认不出的:${u.slice(0, 120)}…`); continue; }
     const nu = rewrite(u, name);
     if (nu) next = next.split(u).join(nu);
