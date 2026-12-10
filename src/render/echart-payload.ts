@@ -94,7 +94,7 @@ export function setPath(root: Obj, path: string, value: unknown): void {
     const idx = typeof last === 'number' ? last : Number(last);
     if (!Number.isInteger(idx) || idx < 0) throw new Error(`bad path "${path}": array index must be a number`);
     while (cur.length <= idx) cur.push(undefined);
-    cur[idx] = value;
+    cur[idx] = mergeItems(cur[idx], value);
   } else if (isObj(cur)) {
     cur[String(last)] = value;
   } else {
@@ -122,6 +122,32 @@ export function qEncode(s: string): string {
   return out;
 }
 
+
+/**
+ * 一个值里的**文字与数值** —— 样式那些(itemStyle / label 的配色 / markLine /
+ * tooltip / visualMap …)留在模板里 ✓
+ *
+ * 链接是给人看内容、给 agent 读数的 ⇒ 样式跟着链接走没有意义,只会把它撑长 ✗
+ * 判据:**值是字符串/数字/一串原子 ⇒ 文字与数值,带上 ✓;值是对象 ⇒ 样式,丢掉 ✓**
+ */
+export function contentOnly(v: unknown): unknown {
+  if (Array.isArray(v)) {
+    // 一串原子(数字/字符串)⇒ 数值本身,整份带上 ✓
+    if (v.every((x) => x === null || typeof x !== 'object')) return v;
+    // 一串对象 ⇒ 逐项挑 ✓
+    return v.map((x) => (x && typeof x === 'object' && !Array.isArray(x) ? contentOnly(x) : x));
+  }
+  if (v && typeof v === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [k, x] of Object.entries(v)) {
+      if (x && typeof x === 'object' && !Array.isArray(x)) continue; // 对象 = 样式 ⇒ 不进链接 ✓
+      out[k] = contentOnly(x);
+    }
+    return out;
+  }
+  return v; // 字符串 / 数字 ⇒ 文字与数值 ✓
+}
+
 /* ── 参数 ──────────────────────────────────────────────────────────────── */
 
 /**
@@ -137,6 +163,24 @@ export function applyPayload(base: Obj, payload: unknown): Obj {
     setPath(out, k, v);
   }
   return out;
+}
+
+/**
+ * 一串对象贴在模板那串上 ⇒ **逐项合并**(模板里的样式留得住 ✓)
+ *
+ * 参数里只带**文字与数值** ✓ ⇒ 那些样式(itemStyle / label 的配色 / markLine …)
+ * 是模板给的 ⇒ 合并时模板那份留着 ✓(不然贴一次参数,图就变了样 ✗)
+ *
+ * 长度:**参数那份说了算**(参数里有几项就是几项 ⇒ 少写就是真的少 ✗)
+ */
+function mergeItems(template: unknown, patch: unknown): unknown {
+  if (!Array.isArray(template) || !Array.isArray(patch)) return patch;
+  if (!patch.every((x) => x && typeof x === 'object' && !Array.isArray(x))) return patch;
+  return patch.map((item, i) => {
+    const old = template[i];
+    if (!old || typeof old !== 'object' || Array.isArray(old)) return item;
+    return { ...old, ...(item as Record<string, unknown>) };
+  });
 }
 
 /** 深比较(不看键的顺序 ✓ —— 编辑器里手改过的 JSON 键序常常跟模板不一样) */
@@ -182,36 +226,16 @@ function diffInto(base: unknown, cur: unknown, path: string, out: Record<string,
 }
 
 /**
- * 这张图的**全部内容**(模板声明的那些路径上的值)。
+ * 参数 = 模板声明的那些**内容路径**上的值 —— **只带文字与数值** ✓
  *
- * 链接本身只带**改动**(见 buildDelta ✓)—— 这一份是"这张图说了什么"的完整视图:
- * 给索引、给文档、给人看 ✓
+ * 样式那些留在模板里(链接不放样式 ✓)⇒ 链接短、读得懂 ✓
+ * 而**内容全在链接里** ⇒ 光读链接就知道这张图画的是什么(agent 不用取图 ✓)
  */
 export function buildPayload(base: Obj, cur: Obj, content: string[]): Record<string, unknown> {
   const out: Record<string, unknown> = {};
-  diffInto(base, cur, '', out);
   for (const p of content) {
     const v = getPath(cur, p);
-    if (v !== undefined) out[p] = v;
+    if (v !== undefined) out[p] = contentOnly(v);
   }
-  // 内容那几路已经是整块了 ⇒ 差分里更细的那些(series[0].data[3].value 那种)删掉
-  for (const p of Object.keys(out)) {
-    if (content.some((c) => p !== c && (p.startsWith(`${c}.`) || p.startsWith(`${c}[`)))) delete out[p];
-  }
-  return out;
-}
-
-/**
- * 参数 = **只带改过的地方**。
- *
- * 模板自己就带着数据(那是它的默认显示 ✓)⇒ 没改过的那些**不必再写一遍** ✓
- * ⇒ 链接短到只剩"模板名 + 真正的改动" ✓
- *   (一张现成的图:`?tpl=trend-line` —— 几十个字符 ✓)
- *
- * 代价:光看链接看不出整张图(得把模板也读上 ⇒ skill 带着模板与索引 ✓ 读得到 ✓)
- */
-export function buildDelta(base: Obj, cur: Obj): Record<string, unknown> {
-  const out: Record<string, unknown> = {};
-  diffInto(base, cur, '', out);
   return out;
 }
