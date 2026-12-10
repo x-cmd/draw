@@ -291,9 +291,16 @@ export function headLayout(option: Obj): void {
 
 /** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
 export function echartsOption(user: Obj, skin: Skin, width: number, height: number): EChartsOption {
+  // 色板给**具体的色**,不给 var(--d-sN):
+  //   echarts 有些地方要**算**颜色(桑基的渐变、透明度、漏斗的深浅…)=> 它得 parse
+  //   ⇒ var() 它不认 ⇒ 那一块渲成黑的 ✗(桑基的节点就是黑的 ✗)
+  //   而直接写进 fill 的(var() 那种)echarts 原样透传 ✓
+  // ⇒ 渲染时给具体色,**出图后再换回 var(--d-sN)**(decorate 里那道工序 ✓)
+  //   ⇒ 主题切换(明暗、auto 的 media query)照样生效 ✓
+  const side = skin.scheme === 'dark' ? 'dark' : 'light';
   const option: Obj = {
     animation: false, // 静态 SVG:开动画只会输出第 0 帧
-    color: skin.series.map((_, i) => `var(--d-s${i + 1})`), // 皮肤系列色板(padSeries 已补足 10 色)
+    color: skin.series.map((d) => d[side]), // 皮肤系列色板(padSeries 已补足 10 色)
     textStyle: { fontFamily: FONT, color: 'var(--d-text)' },
     ...user,
   };
@@ -605,6 +612,35 @@ function cullOutsideCanvas(svg: string, w: number, h: number): string {
   });
 }
 
+/** #2F7DF6 ⇒ rgb(47,125,246) —— echarts 有时写 rgb() 形式 ⇒ 两种都得换 ✓ */
+function rgbForm(hex: string): string | null {
+  const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex.trim());
+  if (!m) return null;
+  const [r, g, b] = [m[1], m[2], m[3]].map((h) => parseInt(h, 16));
+  return `rgb(${r},${g},${b})`;
+}
+
+/**
+ * 把色板那几色换回 var(--d-sN) ✓
+ *
+ * 为什么:色板在 option 里是**具体的色**(echarts 要算颜色 ⇒ var() 它不认 ✗),
+ * 但出图后那几处应当跟其它颜色一样跟着主题走 ⇒ 换回变量 ✓
+ * (SVG 里那段 <style> 定义着这些变量 ✓ 换回去就等于"这条 SVG 自己会变色" ✓)
+ */
+function retheme(svg: string, skin: Skin): string {
+  const side = skin.scheme === 'dark' ? 'dark' : 'light';
+  let out = svg;
+  skin.series.forEach((d, i) => {
+    const hex = d[side];
+    if (!hex) return;
+    const v = `var(--d-s${i + 1})`;
+    out = out.split(hex).join(v);
+    const rgb = rgbForm(hex);
+    if (rgb) out = out.split(rgb).join(v);
+  });
+  return out;
+}
+
 // 后处理:根 svg 补 role/aria/font-family,内嵌皮肤变量(含 Inter 子集)+ metadata;
 // 注入 Edit @X-CMD 角标(#27,svgDoc 覆盖核心层,此处覆盖 echarts)
 //
@@ -640,7 +676,8 @@ function decorate(svg: string, skin: Skin, version: number, option: unknown, ext
   const metaSpec = extras?.template ? { template: extras.template, payload: extras.payload ?? {} } : option;
   // 标签必须在 </svg> 之前(之后的 XML 非法,img 严格解析失败)
   const body = cullOutsideCanvas(stripTextStrokes(svg.slice(m[0].length)), w, h).replace(/<\/svg>\s*$/, '');
-  return root + skinStyle(skin) + metaTag('echarts', version, metaSpec) + body + tag + '</svg>';
+  // 色板那几色换回 var(--d-sN) ⇒ 这张 SVG 自己会跟主题走 ✓
+  return root + skinStyle(skin) + metaTag('echarts', version, metaSpec) + retheme(body, skin) + tag + '</svg>';
 }
 
 const EXAMPLE_D = encodeURIComponent(

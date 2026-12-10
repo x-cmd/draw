@@ -1111,7 +1111,7 @@ export const ECHART_TEMPLATES = {
      "type": "sankey",
      "left": 16,
      "right": 110,
-     "top": 24,
+     "top": 56,
      "bottom": 24,
      "nodeWidth": 14,
      "nodeGap": 14,

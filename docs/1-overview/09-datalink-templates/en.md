@@ -74,7 +74,7 @@ from *paths inside the option* to values.
 
 Three properties fall out of this, and they are the whole point:
 
-1. **The link is short.** 292 characters for that chart instead of ~4,000.
+1. **The link is short.** The parameter set for that chart is 292 characters; the whole link is 704, against 1,398 for the same chart as a bare option. The bigger the chart, the bigger the gap: a 36-point series with annotations drops from ~8,000 characters of link to ~1,800.
 2. **The link is self-describing.** It carries *every* piece of visible text and
    *every* value — not one or two patched fields. An agent reading it knows
    exactly what the chart says, without fetching an image and without spending

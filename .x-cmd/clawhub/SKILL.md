@@ -92,7 +92,7 @@ https://x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"Revenue","xAxis.d
 
 What that buys:
 
-1. **Short** — a two-series trend is ~290 characters instead of ~4,000.
+1. **Short** — a two-series trend's parameter set is ~290 characters (the whole link ~700) against ~1,400 as a bare option; a 36-point annotated series drops from ~8,000 characters of link to ~1,800.
 2. **Self-describing** — the link carries *every* visible string and *every* value, not one or two patched fields. Read it and you know exactly what the chart says — no image fetch, no vision token.
 3. **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source. One URL, no re-export.
 
