@@ -1,0 +1,806 @@
+{
+  "$tpl": {
+    "title": "全球人类发展指数：2020 年后的分岔，与极高门槛被推迟的 30 年",
+    "cat": "trend",
+    "keywords": [
+      "人类发展指数",
+      "HDI",
+      "全球",
+      "外推",
+      "trend"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:全球人类发展指数：2020 年后的分岔，与极高门槛被推迟的 30 年。",
+    "content": [
+      "title.text",
+      "xAxis.data",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data",
+      "graphic[0].style.text",
+      "graphic[2].style.text",
+      "graphic[4].style.text",
+      "graphic[6].style.text",
+      "graphic[7].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552156368)"
+  },
+  "backgroundColor": "#0E141B",
+  "textStyle": {
+    "color": "#F1F5F9",
+    "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+  },
+  "animation": false,
+  "title": {
+    "text": "全球人类发展指数：2020 年后的分岔，与极高门槛被推迟的 30 年",
+    "left": 26,
+    "top": 8,
+    "textStyle": {
+      "color": "#F1F5F9",
+      "fontSize": 19,
+      "fontWeight": 600,
+      "lineHeight": 27
+    }
+  },
+  "grid": {
+    "left": 118,
+    "right": 104,
+    "top": 88,
+    "height": 306
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "1990",
+      "1991",
+      "1992",
+      "1993",
+      "1994",
+      "1995",
+      "1996",
+      "1997",
+      "1998",
+      "1999",
+      "2000",
+      "2001",
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032",
+      "2033",
+      "2034",
+      "2035",
+      "2036",
+      "2037",
+      "2038",
+      "2039",
+      "2040",
+      "2041",
+      "2042",
+      "2043",
+      "2044",
+      "2045",
+      "2046",
+      "2047",
+      "2048",
+      "2049",
+      "2050",
+      "2051",
+      "2052",
+      "2053",
+      "2054",
+      "2055",
+      "2056",
+      "2057",
+      "2058",
+      "2059",
+      "2060",
+      "2061",
+      "2062",
+      "2063",
+      "2064",
+      "2065"
+    ],
+    "boundaryGap": false,
+    "axisLabel": {
+      "color": "#8FA1B3",
+      "fontSize": 11.5,
+      "interval": 9
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "#243242"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0.58,
+    "max": 0.82,
+    "interval": 0.04,
+    "axisLabel": {
+      "color": "#8FA1B3",
+      "fontSize": 11.5,
+      "formatter": "{value}"
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "show": true,
+      "lineStyle": {
+        "color": "#243242",
+        "type": "dashed",
+        "width": 1
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "已观测",
+      "type": "line",
+      "data": [
+        [
+          0,
+          0.607
+        ],
+        [
+          1,
+          0.609
+        ],
+        [
+          2,
+          0.613
+        ],
+        [
+          3,
+          0.616
+        ],
+        [
+          4,
+          0.619
+        ],
+        [
+          5,
+          0.624
+        ],
+        [
+          6,
+          0.63
+        ],
+        [
+          7,
+          0.635
+        ],
+        [
+          8,
+          0.64
+        ],
+        [
+          9,
+          0.645
+        ],
+        [
+          10,
+          0.651
+        ],
+        [
+          11,
+          0.656
+        ],
+        [
+          12,
+          0.661
+        ],
+        [
+          13,
+          0.668
+        ],
+        [
+          14,
+          0.673
+        ],
+        [
+          15,
+          0.68
+        ],
+        [
+          16,
+          0.686
+        ],
+        [
+          17,
+          0.692
+        ],
+        [
+          18,
+          0.696
+        ],
+        [
+          19,
+          0.699
+        ],
+        [
+          20,
+          0.705
+        ],
+        [
+          21,
+          0.711
+        ],
+        [
+          22,
+          0.716
+        ],
+        [
+          23,
+          0.72
+        ],
+        [
+          24,
+          0.725
+        ],
+        [
+          25,
+          0.729
+        ],
+        [
+          26,
+          0.733
+        ],
+        [
+          27,
+          0.737
+        ],
+        [
+          28,
+          0.74
+        ],
+        [
+          29,
+          0.744
+        ],
+        [
+          30,
+          0.741
+        ],
+        [
+          31,
+          0.742
+        ],
+        [
+          32,
+          0.754
+        ],
+        [
+          33,
+          0.76
+        ],
+        [
+          34,
+          0.763
+        ],
+        [
+          35,
+          0.764
+        ]
+      ],
+      "symbol": "none",
+      "smooth": 0.15,
+      "z": 5,
+      "lineStyle": {
+        "width": 3.2,
+        "color": "#10B981"
+      },
+      "areaStyle": {
+        "color": "#10B981",
+        "opacity": 0.06
+      },
+      "markArea": {
+        "silent": true,
+        "itemStyle": {
+          "color": "#F59E0B",
+          "opacity": 0.1
+        },
+        "label": {
+          "show": false
+        },
+        "data": [
+          [
+            {
+              "xAxis": "2030",
+              "yAxis": 0.752
+            },
+            {
+              "xAxis": "2061",
+              "yAxis": 0.815
+            }
+          ]
+        ]
+      },
+      "markLine": {
+        "symbol": "none",
+        "silent": true,
+        "lineStyle": {
+          "color": "#F59E0B",
+          "width": 1.4,
+          "type": "dashed"
+        },
+        "label": {
+          "show": true,
+          "position": "insideStartBottom",
+          "color": "#F59E0B",
+          "fontSize": 11.5,
+          "formatter": "0.800 极高人类发展水平门槛"
+        },
+        "data": [
+          {
+            "xAxis": "1990",
+            "yAxis": 0.8
+          },
+          {
+            "xAxis": "2061",
+            "yAxis": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "name": "按 1999–2019 年趋势外推",
+      "type": "line",
+      "data": [
+        [
+          29,
+          0.744
+        ],
+        [
+          30,
+          0.749
+        ],
+        [
+          31,
+          0.7539
+        ],
+        [
+          32,
+          0.7589
+        ],
+        [
+          33,
+          0.7638
+        ],
+        [
+          34,
+          0.7688
+        ],
+        [
+          35,
+          0.7737
+        ],
+        [
+          36,
+          0.7786
+        ],
+        [
+          37,
+          0.7836
+        ],
+        [
+          38,
+          0.7885
+        ],
+        [
+          39,
+          0.7935
+        ],
+        [
+          40,
+          0.7984
+        ]
+      ],
+      "symbol": "none",
+      "z": 6,
+      "lineStyle": {
+        "width": 2.2,
+        "color": "#64748B",
+        "type": "dashed"
+      },
+      "markPoint": {
+        "symbol": "circle",
+        "symbolSize": 10,
+        "silent": true,
+        "z": 8,
+        "itemStyle": {
+          "color": "#0E141B",
+          "stroke": "#64748B",
+          "lineWidth": 2.5
+        },
+        "label": {
+          "show": true,
+          "position": "top",
+          "distance": 12,
+          "color": "#F1F5F9",
+          "fontSize": 12.5,
+          "fontWeight": 600,
+          "backgroundColor": "#0E141B",
+          "padding": [
+            3,
+            7
+          ],
+          "borderRadius": 4,
+          "formatter": "原预测 约 2030 年"
+        },
+        "data": [
+          {
+            "name": "x",
+            "coord": [
+              40,
+              0.7984
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "按当前速度推算",
+      "type": "line",
+      "data": [
+        [
+          30,
+          0.741
+        ],
+        [
+          31,
+          0.742
+        ],
+        [
+          32,
+          0.754
+        ],
+        [
+          33,
+          0.76
+        ],
+        [
+          34,
+          0.763
+        ],
+        [
+          35,
+          0.764
+        ],
+        [
+          36,
+          0.765
+        ],
+        [
+          37,
+          0.766
+        ],
+        [
+          38,
+          0.767
+        ],
+        [
+          39,
+          0.768
+        ],
+        [
+          40,
+          0.769
+        ],
+        [
+          41,
+          0.77
+        ],
+        [
+          42,
+          0.771
+        ],
+        [
+          43,
+          0.772
+        ],
+        [
+          44,
+          0.773
+        ],
+        [
+          45,
+          0.774
+        ],
+        [
+          46,
+          0.775
+        ],
+        [
+          47,
+          0.776
+        ],
+        [
+          48,
+          0.777
+        ],
+        [
+          49,
+          0.778
+        ],
+        [
+          50,
+          0.779
+        ],
+        [
+          51,
+          0.78
+        ],
+        [
+          52,
+          0.781
+        ],
+        [
+          53,
+          0.782
+        ],
+        [
+          54,
+          0.783
+        ],
+        [
+          55,
+          0.784
+        ],
+        [
+          56,
+          0.785
+        ],
+        [
+          57,
+          0.786
+        ],
+        [
+          58,
+          0.787
+        ],
+        [
+          59,
+          0.788
+        ],
+        [
+          60,
+          0.789
+        ],
+        [
+          61,
+          0.79
+        ],
+        [
+          62,
+          0.791
+        ],
+        [
+          63,
+          0.792
+        ],
+        [
+          64,
+          0.793
+        ],
+        [
+          65,
+          0.794
+        ],
+        [
+          66,
+          0.795
+        ],
+        [
+          67,
+          0.796
+        ],
+        [
+          68,
+          0.797
+        ],
+        [
+          69,
+          0.798
+        ],
+        [
+          70,
+          0.799
+        ],
+        [
+          71,
+          0.8
+        ]
+      ],
+      "symbol": "none",
+      "z": 6,
+      "lineStyle": {
+        "width": 2.2,
+        "color": "#F59E0B",
+        "type": "dashed"
+      },
+      "markPoint": {
+        "symbol": "circle",
+        "symbolSize": 10,
+        "silent": true,
+        "z": 8,
+        "itemStyle": {
+          "color": "#F59E0B"
+        },
+        "label": {
+          "show": true,
+          "position": "bottom",
+          "distance": 12,
+          "color": "#F59E0B",
+          "fontSize": 12.5,
+          "fontWeight": 700,
+          "backgroundColor": "#0E141B",
+          "padding": [
+            3,
+            7
+          ],
+          "borderRadius": 4,
+          "formatter": "当前速度 约 2060 年"
+        },
+        "data": [
+          {
+            "name": "x",
+            "coord": [
+              71,
+              0.8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 590,
+      "top": 92,
+      "style": {
+        "text": "推迟约 30 年",
+        "fill": "#F59E0B",
+        "fontSize": 14,
+        "fontWeight": 700,
+        "align": "center"
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 118,
+        "y": 440,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "#10B981"
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 139,
+      "top": 437,
+      "style": {
+        "text": "已观测全球 HDI",
+        "fill": "#F1F5F9",
+        "fontSize": 12
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 251.88,
+        "y": 440,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "#64748B"
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 272.88,
+      "top": 437,
+      "style": {
+        "text": "按 1999–2019 年趋势外推",
+        "fill": "#F1F5F9",
+        "fontSize": 12
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 444.79999999999995,
+        "y": 440,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "#F59E0B"
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 465.79999999999995,
+      "top": 437,
+      "style": {
+        "text": "按当前速度推算",
+        "fill": "#F1F5F9",
+        "fontSize": 12
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "bottom": 10,
+      "style": {
+        "text": "数据来源：UNDP《2026 年人类发展报告》统计附表与完整时间序列；全球 HDI 为世界口径",
+        "fill": "#8FA1B3",
+        "fontSize": 10.5
+      },
+      "silent": true,
+      "z": 40
+    }
+  ]
+}

@@ -1,0 +1,3564 @@
+{
+  "$tpl": {
+    "title": "一台香港 VPS，ping 全球要多久",
+    "cat": "relation",
+    "keywords": [
+      "延迟",
+      "全球",
+      "ping",
+      "map",
+      "latency"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:一台香港 VPS，ping 全球要多久。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "series[0].type",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data[0].value",
+      "series[1].data[0].name",
+      "series[1].data[1].value",
+      "series[1].data[1].name",
+      "series[1].data[2].value",
+      "series[1].data[2].name",
+      "series[1].data[3].value",
+      "series[1].data[3].name",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data[0].value",
+      "series[2].data[0].name",
+      "series[2].data[1].value",
+      "series[2].data[1].name",
+      "series[2].data[2].value",
+      "series[2].data[2].name",
+      "series[2].data[3].value",
+      "series[2].data[3].name",
+      "series[3].name",
+      "series[3].type",
+      "series[3].data[0].value",
+      "series[3].data[0].name",
+      "series[3].data[1].value",
+      "series[3].data[1].name",
+      "series[3].data[2].value",
+      "series[3].data[2].name",
+      "series[3].data[3].value",
+      "series[3].data[3].name",
+      "series[4].name",
+      "series[4].type",
+      "series[4].data",
+      "legend.data",
+      "graphic[48].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552323999)"
+  },
+  "backgroundColor": "#12161B",
+  "textStyle": {
+    "color": "#F1F5F9"
+  },
+  "title": {
+    "text": "一台香港 VPS，ping 全球要多久",
+    "subtext": "从香港出发的演示延迟 · 脱敏示例数据，点开可换成实测值",
+    "left": "center",
+    "top": 10,
+    "textStyle": {
+      "fontSize": 16.5,
+      "color": "#F1F5F9",
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#94A3B8"
+    }
+  },
+  "grid": {
+    "left": 18,
+    "right": 18,
+    "top": 64,
+    "bottom": 46
+  },
+  "xAxis": {
+    "type": "value",
+    "min": -180,
+    "max": 180,
+    "axisLabel": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLine": {
+      "show": false
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#28313D",
+        "type": "dashed"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": -58,
+    "max": 78,
+    "axisLabel": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLine": {
+      "show": false
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#28313D",
+        "type": "dashed"
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "lines",
+      "data": [
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              139.7,
+              35.7
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              127,
+              37.5
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              103.8,
+              1.4
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              100.5,
+              13.8
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              72.9,
+              19.1
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              55.3,
+              25.2
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              151.2,
+              -33.9
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              -118.2,
+              34.1
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              8.7,
+              50.1
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              -0.1,
+              51.5
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              28.1,
+              -26.2
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              114.2,
+              22.3
+            ],
+            [
+              -46.6,
+              -23.6
+            ]
+          ]
+        }
+      ],
+      "z": 2,
+      "silent": true,
+      "lineStyle": {
+        "color": "#5C7A8A",
+        "width": 1.1,
+        "opacity": 0.55,
+        "curveness": 0.2
+      },
+      "tooltip": {
+        "show": false
+      }
+    },
+    {
+      "type": "scatter",
+      "name": "< 60 ms",
+      "data": [
+        {
+          "value": [
+            139.7,
+            35.7
+          ],
+          "name": "东京 46ms",
+          "label": {
+            "position": "top",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            127,
+            37.5
+          ],
+          "name": "首尔 53ms",
+          "label": {
+            "position": "left",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            103.8,
+            1.4
+          ],
+          "name": "新加坡 39ms",
+          "label": {
+            "position": "bottom",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            100.5,
+            13.8
+          ],
+          "name": "曼谷 44ms",
+          "label": {
+            "position": "left",
+            "show": true,
+            "distance": 12
+          }
+        }
+      ],
+      "z": 3,
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#2DD4BF",
+        "opacity": 0.95,
+        "borderColor": "#12161B",
+        "borderWidth": 1
+      },
+      "label": {
+        "show": true,
+        "fontSize": 10.5,
+        "color": "#F1F5F9",
+        "textBorderColor": "#12161B",
+        "textBorderWidth": 2,
+        "formatter": "{b}"
+      },
+      "emphasis": {
+        "disabled": true
+      }
+    },
+    {
+      "type": "scatter",
+      "name": "60–150 ms",
+      "data": [
+        {
+          "value": [
+            72.9,
+            19.1
+          ],
+          "name": "孟买 78ms",
+          "label": {
+            "position": "left",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            55.3,
+            25.2
+          ],
+          "name": "迪拜 91ms",
+          "label": {
+            "position": "top",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            151.2,
+            -33.9
+          ],
+          "name": "悉尼 129ms",
+          "label": {
+            "position": "bottom",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            -118.2,
+            34.1
+          ],
+          "name": "洛杉矶 138ms",
+          "label": {
+            "position": "right",
+            "show": true
+          }
+        }
+      ],
+      "z": 3,
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#F59E0B",
+        "opacity": 0.95,
+        "borderColor": "#12161B",
+        "borderWidth": 1
+      },
+      "label": {
+        "show": true,
+        "fontSize": 10.5,
+        "color": "#F1F5F9",
+        "textBorderColor": "#12161B",
+        "textBorderWidth": 2,
+        "formatter": "{b}"
+      },
+      "emphasis": {
+        "disabled": true
+      }
+    },
+    {
+      "type": "scatter",
+      "name": "> 150 ms",
+      "data": [
+        {
+          "value": [
+            8.7,
+            50.1
+          ],
+          "name": "法兰克福 171ms",
+          "label": {
+            "position": "right",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            -0.1,
+            51.5
+          ],
+          "name": "伦敦 189ms",
+          "label": {
+            "position": "left",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            28.1,
+            -26.2
+          ],
+          "name": "约翰内斯堡 188ms",
+          "label": {
+            "position": "right",
+            "show": true
+          }
+        },
+        {
+          "value": [
+            -46.6,
+            -23.6
+          ],
+          "name": "圣保罗 226ms",
+          "label": {
+            "position": "right",
+            "show": true
+          }
+        }
+      ],
+      "z": 3,
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#F87171",
+        "opacity": 0.95,
+        "borderColor": "#12161B",
+        "borderWidth": 1
+      },
+      "label": {
+        "show": true,
+        "fontSize": 10.5,
+        "color": "#F1F5F9",
+        "textBorderColor": "#12161B",
+        "textBorderWidth": 2,
+        "formatter": "{b}"
+      },
+      "emphasis": {
+        "disabled": true
+      }
+    },
+    {
+      "type": "scatter",
+      "name": "香港（源点）",
+      "data": [
+        {
+          "value": [
+            114.2,
+            22.3
+          ]
+        }
+      ],
+      "z": 4,
+      "symbol": "diamond",
+      "symbolSize": 12,
+      "itemStyle": {
+        "color": "#F1F5F9",
+        "borderColor": "#12161B",
+        "borderWidth": 1
+      },
+      "label": {
+        "show": true,
+        "formatter": "香港（源点）",
+        "position": "right",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#F1F5F9",
+        "textBorderColor": "#12161B",
+        "textBorderWidth": 2
+      },
+      "emphasis": {
+        "disabled": true
+      }
+    }
+  ],
+  "legend": {
+    "bottom": 24,
+    "left": "center",
+    "itemWidth": 11,
+    "itemHeight": 11,
+    "itemGap": 20,
+    "textStyle": {
+      "color": "#94A3B8",
+      "fontSize": 11
+    },
+    "data": [
+      "< 60 ms",
+      "60–150 ms",
+      "> 150 ms",
+      "香港（源点）"
+    ]
+  },
+  "graphic": [
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            231,
+            375
+          ],
+          [
+            236,
+            377
+          ],
+          [
+            229,
+            377
+          ],
+          [
+            218,
+            372
+          ],
+          [
+            231,
+            372
+          ],
+          [
+            231,
+            375
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            636,
+            344
+          ],
+          [
+            641,
+            344
+          ],
+          [
+            637,
+            351
+          ],
+          [
+            636,
+            344
+          ],
+          [
+            636,
+            344
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            689,
+            344
+          ],
+          [
+            689,
+            351
+          ],
+          [
+            677,
+            356
+          ],
+          [
+            689,
+            342
+          ],
+          [
+            689,
+            344
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            692,
+            332
+          ],
+          [
+            700,
+            337
+          ],
+          [
+            692,
+            346
+          ],
+          [
+            689,
+            330
+          ],
+          [
+            691,
+            330
+          ],
+          [
+            692,
+            332
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            455,
+            280
+          ],
+          [
+            449,
+            306
+          ],
+          [
+            444,
+            304
+          ],
+          [
+            444,
+            285
+          ],
+          [
+            455,
+            278
+          ],
+          [
+            455,
+            280
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            634,
+            280
+          ],
+          [
+            653,
+            313
+          ],
+          [
+            645,
+            335
+          ],
+          [
+            637,
+            339
+          ],
+          [
+            628,
+            337
+          ],
+          [
+            622,
+            328
+          ],
+          [
+            620,
+            330
+          ],
+          [
+            622,
+            325
+          ],
+          [
+            618,
+            330
+          ],
+          [
+            609,
+            320
+          ],
+          [
+            582,
+            330
+          ],
+          [
+            575,
+            304
+          ],
+          [
+            577,
+            299
+          ],
+          [
+            590,
+            295
+          ],
+          [
+            599,
+            280
+          ],
+          [
+            607,
+            283
+          ],
+          [
+            611,
+            273
+          ],
+          [
+            618,
+            276
+          ],
+          [
+            618,
+            283
+          ],
+          [
+            626,
+            290
+          ],
+          [
+            630,
+            273
+          ],
+          [
+            634,
+            278
+          ],
+          [
+            634,
+            280
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            567,
+            264
+          ],
+          [
+            580,
+            266
+          ],
+          [
+            561,
+            264
+          ],
+          [
+            561,
+            262
+          ],
+          [
+            565,
+            262
+          ],
+          [
+            567,
+            264
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            649,
+            259
+          ],
+          [
+            641,
+            259
+          ],
+          [
+            649,
+            259
+          ],
+          [
+            649,
+            259
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            615,
+            250
+          ],
+          [
+            616,
+            255
+          ],
+          [
+            622,
+            252
+          ],
+          [
+            636,
+            257
+          ],
+          [
+            647,
+            271
+          ],
+          [
+            636,
+            266
+          ],
+          [
+            632,
+            269
+          ],
+          [
+            622,
+            266
+          ],
+          [
+            622,
+            259
+          ],
+          [
+            613,
+            257
+          ],
+          [
+            615,
+            252
+          ],
+          [
+            609,
+            250
+          ],
+          [
+            615,
+            250
+          ],
+          [
+            615,
+            250
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            598,
+            245
+          ],
+          [
+            588,
+            248
+          ],
+          [
+            594,
+            250
+          ],
+          [
+            592,
+            252
+          ],
+          [
+            594,
+            259
+          ],
+          [
+            590,
+            255
+          ],
+          [
+            586,
+            259
+          ],
+          [
+            588,
+            245
+          ],
+          [
+            598,
+            243
+          ],
+          [
+            598,
+            245
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            561,
+            262
+          ],
+          [
+            540,
+            236
+          ],
+          [
+            554,
+            245
+          ],
+          [
+            561,
+            257
+          ],
+          [
+            561,
+            262
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            584,
+            243
+          ],
+          [
+            586,
+            245
+          ],
+          [
+            578,
+            257
+          ],
+          [
+            569,
+            255
+          ],
+          [
+            567,
+            245
+          ],
+          [
+            582,
+            231
+          ],
+          [
+            586,
+            236
+          ],
+          [
+            584,
+            243
+          ],
+          [
+            584,
+            243
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            599,
+            229
+          ],
+          [
+            598,
+            233
+          ],
+          [
+            592,
+            231
+          ],
+          [
+            599,
+            226
+          ],
+          [
+            599,
+            229
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            514,
+            233
+          ],
+          [
+            512,
+            224
+          ],
+          [
+            516,
+            233
+          ],
+          [
+            514,
+            233
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            590,
+            203
+          ],
+          [
+            596,
+            217
+          ],
+          [
+            590,
+            215
+          ],
+          [
+            590,
+            203
+          ],
+          [
+            590,
+            203
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            221,
+            200
+          ],
+          [
+            231,
+            203
+          ],
+          [
+            225,
+            205
+          ],
+          [
+            219,
+            205
+          ],
+          [
+            223,
+            203
+          ],
+          [
+            221,
+            200
+          ],
+          [
+            221,
+            200
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            208,
+            193
+          ],
+          [
+            218,
+            200
+          ],
+          [
+            198,
+            196
+          ],
+          [
+            206,
+            193
+          ],
+          [
+            208,
+            193
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            616,
+            168
+          ],
+          [
+            613,
+            170
+          ],
+          [
+            615,
+            168
+          ],
+          [
+            616,
+            168
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            628,
+            160
+          ],
+          [
+            618,
+            170
+          ],
+          [
+            609,
+            168
+          ],
+          [
+            609,
+            175
+          ],
+          [
+            605,
+            170
+          ],
+          [
+            624,
+            158
+          ],
+          [
+            626,
+            151
+          ],
+          [
+            628,
+            158
+          ],
+          [
+            628,
+            160
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            634,
+            144
+          ],
+          [
+            637,
+            146
+          ],
+          [
+            626,
+            149
+          ],
+          [
+            630,
+            139
+          ],
+          [
+            632,
+            142
+          ],
+          [
+            634,
+            144
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            124,
+            132
+          ],
+          [
+            117,
+            130
+          ],
+          [
+            124,
+            132
+          ],
+          [
+            124,
+            132
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            254,
+            128
+          ],
+          [
+            259,
+            137
+          ],
+          [
+            248,
+            135
+          ],
+          [
+            254,
+            128
+          ],
+          [
+            254,
+            128
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            634,
+            128
+          ],
+          [
+            636,
+            132
+          ],
+          [
+            630,
+            139
+          ],
+          [
+            630,
+            123
+          ],
+          [
+            632,
+            120
+          ],
+          [
+            632,
+            125
+          ],
+          [
+            634,
+            128
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            347,
+            125
+          ],
+          [
+            341,
+            125
+          ],
+          [
+            341,
+            120
+          ],
+          [
+            347,
+            118
+          ],
+          [
+            349,
+            123
+          ],
+          [
+            347,
+            125
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            354,
+            109
+          ],
+          [
+            354,
+            116
+          ],
+          [
+            362,
+            128
+          ],
+          [
+            350,
+            130
+          ],
+          [
+            354,
+            120
+          ],
+          [
+            349,
+            113
+          ],
+          [
+            352,
+            109
+          ],
+          [
+            354,
+            109
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            198,
+            92
+          ],
+          [
+            208,
+            97
+          ],
+          [
+            197,
+            99
+          ],
+          [
+            195,
+            97
+          ],
+          [
+            197,
+            92
+          ],
+          [
+            198,
+            92
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            332,
+            92
+          ],
+          [
+            333,
+            95
+          ],
+          [
+            324,
+            99
+          ],
+          [
+            314,
+            92
+          ],
+          [
+            330,
+            90
+          ],
+          [
+            332,
+            92
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            28,
+            90
+          ],
+          [
+            37,
+            92
+          ],
+          [
+            31,
+            97
+          ],
+          [
+            18,
+            95
+          ],
+          [
+            18,
+            85
+          ],
+          [
+            28,
+            90
+          ],
+          [
+            28,
+            90
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            187,
+            85
+          ],
+          [
+            195,
+            90
+          ],
+          [
+            197,
+            83
+          ],
+          [
+            202,
+            83
+          ],
+          [
+            206,
+            88
+          ],
+          [
+            183,
+            102
+          ],
+          [
+            180,
+            109
+          ],
+          [
+            185,
+            113
+          ],
+          [
+            204,
+            118
+          ],
+          [
+            208,
+            128
+          ],
+          [
+            208,
+            118
+          ],
+          [
+            214,
+            113
+          ],
+          [
+            212,
+            102
+          ],
+          [
+            219,
+            102
+          ],
+          [
+            231,
+            111
+          ],
+          [
+            236,
+            106
+          ],
+          [
+            254,
+            125
+          ],
+          [
+            235,
+            130
+          ],
+          [
+            225,
+            137
+          ],
+          [
+            236,
+            132
+          ],
+          [
+            238,
+            139
+          ],
+          [
+            246,
+            139
+          ],
+          [
+            236,
+            144
+          ],
+          [
+            238,
+            142
+          ],
+          [
+            233,
+            142
+          ],
+          [
+            216,
+            156
+          ],
+          [
+            216,
+            160
+          ],
+          [
+            216,
+            156
+          ],
+          [
+            216,
+            163
+          ],
+          [
+            206,
+            175
+          ],
+          [
+            208,
+            189
+          ],
+          [
+            200,
+            177
+          ],
+          [
+            176,
+            182
+          ],
+          [
+            174,
+            196
+          ],
+          [
+            178,
+            203
+          ],
+          [
+            185,
+            203
+          ],
+          [
+            195,
+            196
+          ],
+          [
+            191,
+            210
+          ],
+          [
+            202,
+            212
+          ],
+          [
+            200,
+            222
+          ],
+          [
+            206,
+            226
+          ],
+          [
+            214,
+            226
+          ],
+          [
+            223,
+            219
+          ],
+          [
+            223,
+            226
+          ],
+          [
+            227,
+            219
+          ],
+          [
+            242,
+            222
+          ],
+          [
+            252,
+            233
+          ],
+          [
+            263,
+            238
+          ],
+          [
+            265,
+            248
+          ],
+          [
+            284,
+            255
+          ],
+          [
+            294,
+            264
+          ],
+          [
+            282,
+            299
+          ],
+          [
+            269,
+            306
+          ],
+          [
+            257,
+            328
+          ],
+          [
+            250,
+            328
+          ],
+          [
+            252,
+            335
+          ],
+          [
+            236,
+            344
+          ],
+          [
+            240,
+            349
+          ],
+          [
+            233,
+            356
+          ],
+          [
+            235,
+            360
+          ],
+          [
+            225,
+            375
+          ],
+          [
+            218,
+            370
+          ],
+          [
+            219,
+            358
+          ],
+          [
+            216,
+            358
+          ],
+          [
+            221,
+            346
+          ],
+          [
+            219,
+            349
+          ],
+          [
+            227,
+            295
+          ],
+          [
+            206,
+            262
+          ],
+          [
+            206,
+            250
+          ],
+          [
+            214,
+            238
+          ],
+          [
+            212,
+            229
+          ],
+          [
+            206,
+            231
+          ],
+          [
+            195,
+            217
+          ],
+          [
+            162,
+            205
+          ],
+          [
+            143,
+            172
+          ],
+          [
+            153,
+            193
+          ],
+          [
+            147,
+            189
+          ],
+          [
+            124,
+            153
+          ],
+          [
+            123,
+            135
+          ],
+          [
+            126,
+            137
+          ],
+          [
+            126,
+            132
+          ],
+          [
+            119,
+            128
+          ],
+          [
+            105,
+            111
+          ],
+          [
+            81,
+            104
+          ],
+          [
+            71,
+            109
+          ],
+          [
+            73,
+            104
+          ],
+          [
+            46,
+            120
+          ],
+          [
+            62,
+            109
+          ],
+          [
+            52,
+            109
+          ],
+          [
+            45,
+            102
+          ],
+          [
+            54,
+            95
+          ],
+          [
+            41,
+            92
+          ],
+          [
+            52,
+            92
+          ],
+          [
+            43,
+            88
+          ],
+          [
+            62,
+            80
+          ],
+          [
+            100,
+            85
+          ],
+          [
+            117,
+            83
+          ],
+          [
+            153,
+            90
+          ],
+          [
+            159,
+            85
+          ],
+          [
+            178,
+            90
+          ],
+          [
+            181,
+            85
+          ],
+          [
+            178,
+            83
+          ],
+          [
+            180,
+            78
+          ],
+          [
+            185,
+            83
+          ],
+          [
+            187,
+            85
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            143,
+            76
+          ],
+          [
+            155,
+            78
+          ],
+          [
+            157,
+            76
+          ],
+          [
+            168,
+            83
+          ],
+          [
+            145,
+            85
+          ],
+          [
+            138,
+            83
+          ],
+          [
+            147,
+            83
+          ],
+          [
+            134,
+            78
+          ],
+          [
+            142,
+            76
+          ],
+          [
+            143,
+            76
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            195,
+            76
+          ],
+          [
+            231,
+            83
+          ],
+          [
+            229,
+            85
+          ],
+          [
+            242,
+            90
+          ],
+          [
+            238,
+            95
+          ],
+          [
+            231,
+            92
+          ],
+          [
+            236,
+            99
+          ],
+          [
+            210,
+            95
+          ],
+          [
+            219,
+            95
+          ],
+          [
+            221,
+            88
+          ],
+          [
+            189,
+            80
+          ],
+          [
+            191,
+            76
+          ],
+          [
+            197,
+            73
+          ],
+          [
+            195,
+            76
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            170,
+            73
+          ],
+          [
+            176,
+            73
+          ],
+          [
+            176,
+            78
+          ],
+          [
+            166,
+            76
+          ],
+          [
+            170,
+            73
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            183,
+            76
+          ],
+          [
+            180,
+            78
+          ],
+          [
+            180,
+            73
+          ],
+          [
+            187,
+            73
+          ],
+          [
+            185,
+            76
+          ],
+          [
+            183,
+            76
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            132,
+            80
+          ],
+          [
+            121,
+            78
+          ],
+          [
+            123,
+            73
+          ],
+          [
+            128,
+            73
+          ],
+          [
+            140,
+            76
+          ],
+          [
+            132,
+            78
+          ],
+          [
+            132,
+            80
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            636,
+            69
+          ],
+          [
+            624,
+            71
+          ],
+          [
+            622,
+            69
+          ],
+          [
+            628,
+            69
+          ],
+          [
+            636,
+            69
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            174,
+            66
+          ],
+          [
+            174,
+            71
+          ],
+          [
+            164,
+            69
+          ],
+          [
+            172,
+            66
+          ],
+          [
+            174,
+            66
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            155,
+            69
+          ],
+          [
+            136,
+            71
+          ],
+          [
+            153,
+            66
+          ],
+          [
+            155,
+            69
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            470,
+            80
+          ],
+          [
+            459,
+            80
+          ],
+          [
+            466,
+            71
+          ],
+          [
+            489,
+            66
+          ],
+          [
+            470,
+            73
+          ],
+          [
+            466,
+            78
+          ],
+          [
+            470,
+            80
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            180,
+            66
+          ],
+          [
+            208,
+            71
+          ],
+          [
+            193,
+            73
+          ],
+          [
+            176,
+            66
+          ],
+          [
+            180,
+            66
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            563,
+            66
+          ],
+          [
+            577,
+            69
+          ],
+          [
+            567,
+            73
+          ],
+          [
+            601,
+            73
+          ],
+          [
+            609,
+            80
+          ],
+          [
+            626,
+            76
+          ],
+          [
+            666,
+            85
+          ],
+          [
+            700,
+            85
+          ],
+          [
+            702,
+            95
+          ],
+          [
+            696,
+            95
+          ],
+          [
+            700,
+            99
+          ],
+          [
+            672,
+            106
+          ],
+          [
+            668,
+            118
+          ],
+          [
+            658,
+            128
+          ],
+          [
+            656,
+            113
+          ],
+          [
+            672,
+            99
+          ],
+          [
+            658,
+            104
+          ],
+          [
+            654,
+            109
+          ],
+          [
+            630,
+            109
+          ],
+          [
+            616,
+            118
+          ],
+          [
+            628,
+            125
+          ],
+          [
+            622,
+            139
+          ],
+          [
+            603,
+            153
+          ],
+          [
+            605,
+            165
+          ],
+          [
+            599,
+            168
+          ],
+          [
+            598,
+            153
+          ],
+          [
+            590,
+            156
+          ],
+          [
+            592,
+            151
+          ],
+          [
+            584,
+            156
+          ],
+          [
+            592,
+            160
+          ],
+          [
+            586,
+            165
+          ],
+          [
+            592,
+            172
+          ],
+          [
+            592,
+            182
+          ],
+          [
+            580,
+            193
+          ],
+          [
+            561,
+            200
+          ],
+          [
+            567,
+            217
+          ],
+          [
+            560,
+            226
+          ],
+          [
+            550,
+            217
+          ],
+          [
+            548,
+            226
+          ],
+          [
+            558,
+            245
+          ],
+          [
+            546,
+            229
+          ],
+          [
+            544,
+            208
+          ],
+          [
+            539,
+            210
+          ],
+          [
+            533,
+            193
+          ],
+          [
+            512,
+            210
+          ],
+          [
+            508,
+            229
+          ],
+          [
+            499,
+            198
+          ],
+          [
+            493,
+            198
+          ],
+          [
+            485,
+            189
+          ],
+          [
+            468,
+            186
+          ],
+          [
+            451,
+            177
+          ],
+          [
+            459,
+            191
+          ],
+          [
+            466,
+            186
+          ],
+          [
+            474,
+            196
+          ],
+          [
+            464,
+            208
+          ],
+          [
+            442,
+            217
+          ],
+          [
+            426,
+            177
+          ],
+          [
+            425,
+            182
+          ],
+          [
+            421,
+            177
+          ],
+          [
+            442,
+            219
+          ],
+          [
+            457,
+            222
+          ],
+          [
+            434,
+            259
+          ],
+          [
+            438,
+            283
+          ],
+          [
+            426,
+            295
+          ],
+          [
+            426,
+            304
+          ],
+          [
+            413,
+            325
+          ],
+          [
+            398,
+            330
+          ],
+          [
+            383,
+            290
+          ],
+          [
+            387,
+            273
+          ],
+          [
+            377,
+            250
+          ],
+          [
+            377,
+            238
+          ],
+          [
+            368,
+            233
+          ],
+          [
+            343,
+            236
+          ],
+          [
+            328,
+            219
+          ],
+          [
+            328,
+            196
+          ],
+          [
+            349,
+            163
+          ],
+          [
+            379,
+            160
+          ],
+          [
+            381,
+            160
+          ],
+          [
+            379,
+            168
+          ],
+          [
+            396,
+            177
+          ],
+          [
+            402,
+            170
+          ],
+          [
+            425,
+            175
+          ],
+          [
+            428,
+            160
+          ],
+          [
+            413,
+            160
+          ],
+          [
+            409,
+            156
+          ],
+          [
+            440,
+            149
+          ],
+          [
+            430,
+            142
+          ],
+          [
+            434,
+            137
+          ],
+          [
+            425,
+            144
+          ],
+          [
+            419,
+            137
+          ],
+          [
+            413,
+            146
+          ],
+          [
+            415,
+            151
+          ],
+          [
+            404,
+            153
+          ],
+          [
+            406,
+            158
+          ],
+          [
+            402,
+            163
+          ],
+          [
+            398,
+            149
+          ],
+          [
+            385,
+            139
+          ],
+          [
+            385,
+            144
+          ],
+          [
+            394,
+            153
+          ],
+          [
+            390,
+            158
+          ],
+          [
+            377,
+            144
+          ],
+          [
+            366,
+            146
+          ],
+          [
+            356,
+            160
+          ],
+          [
+            343,
+            160
+          ],
+          [
+            343,
+            146
+          ],
+          [
+            358,
+            144
+          ],
+          [
+            350,
+            132
+          ],
+          [
+            375,
+            120
+          ],
+          [
+            377,
+            113
+          ],
+          [
+            381,
+            111
+          ],
+          [
+            381,
+            120
+          ],
+          [
+            398,
+            120
+          ],
+          [
+            402,
+            113
+          ],
+          [
+            406,
+            113
+          ],
+          [
+            404,
+            109
+          ],
+          [
+            415,
+            106
+          ],
+          [
+            400,
+            104
+          ],
+          [
+            402,
+            99
+          ],
+          [
+            408,
+            95
+          ],
+          [
+            402,
+            92
+          ],
+          [
+            394,
+            99
+          ],
+          [
+            396,
+            106
+          ],
+          [
+            390,
+            116
+          ],
+          [
+            385,
+            118
+          ],
+          [
+            379,
+            109
+          ],
+          [
+            371,
+            109
+          ],
+          [
+            369,
+            102
+          ],
+          [
+            408,
+            80
+          ],
+          [
+            436,
+            88
+          ],
+          [
+            436,
+            92
+          ],
+          [
+            423,
+            90
+          ],
+          [
+            430,
+            97
+          ],
+          [
+            444,
+            92
+          ],
+          [
+            442,
+            85
+          ],
+          [
+            447,
+            90
+          ],
+          [
+            474,
+            88
+          ],
+          [
+            476,
+            83
+          ],
+          [
+            491,
+            88
+          ],
+          [
+            487,
+            80
+          ],
+          [
+            499,
+            76
+          ],
+          [
+            497,
+            92
+          ],
+          [
+            502,
+            88
+          ],
+          [
+            499,
+            80
+          ],
+          [
+            502,
+            76
+          ],
+          [
+            516,
+            78
+          ],
+          [
+            514,
+            73
+          ],
+          [
+            560,
+            66
+          ],
+          [
+            563,
+            66
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            170,
+            64
+          ],
+          [
+            160,
+            64
+          ],
+          [
+            168,
+            62
+          ],
+          [
+            170,
+            64
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            560,
+            64
+          ],
+          [
+            548,
+            64
+          ],
+          [
+            560,
+            62
+          ],
+          [
+            560,
+            64
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            394,
+            59
+          ],
+          [
+            402,
+            62
+          ],
+          [
+            390,
+            66
+          ],
+          [
+            379,
+            59
+          ],
+          [
+            392,
+            59
+          ],
+          [
+            394,
+            59
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            457,
+            57
+          ],
+          [
+            446,
+            57
+          ],
+          [
+            459,
+            57
+          ],
+          [
+            457,
+            57
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            550,
+            62
+          ],
+          [
+            533,
+            59
+          ],
+          [
+            550,
+            59
+          ],
+          [
+            550,
+            62
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            195,
+            59
+          ],
+          [
+            187,
+            64
+          ],
+          [
+            176,
+            59
+          ],
+          [
+            193,
+            59
+          ],
+          [
+            195,
+            59
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            231,
+            52
+          ],
+          [
+            242,
+            55
+          ],
+          [
+            214,
+            62
+          ],
+          [
+            218,
+            62
+          ],
+          [
+            208,
+            66
+          ],
+          [
+            212,
+            66
+          ],
+          [
+            197,
+            69
+          ],
+          [
+            189,
+            66
+          ],
+          [
+            198,
+            64
+          ],
+          [
+            193,
+            64
+          ],
+          [
+            198,
+            62
+          ],
+          [
+            195,
+            59
+          ],
+          [
+            204,
+            59
+          ],
+          [
+            185,
+            55
+          ],
+          [
+            225,
+            52
+          ],
+          [
+            231,
+            52
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "polygon",
+      "silent": true,
+      "z": -10,
+      "shape": {
+        "points": [
+          [
+            309,
+            50
+          ],
+          [
+            320,
+            52
+          ],
+          [
+            301,
+            55
+          ],
+          [
+            337,
+            57
+          ],
+          [
+            322,
+            59
+          ],
+          [
+            326,
+            59
+          ],
+          [
+            322,
+            62
+          ],
+          [
+            326,
+            66
+          ],
+          [
+            318,
+            66
+          ],
+          [
+            324,
+            73
+          ],
+          [
+            312,
+            78
+          ],
+          [
+            318,
+            80
+          ],
+          [
+            311,
+            83
+          ],
+          [
+            318,
+            83
+          ],
+          [
+            284,
+            95
+          ],
+          [
+            274,
+            106
+          ],
+          [
+            261,
+            97
+          ],
+          [
+            257,
+            90
+          ],
+          [
+            263,
+            83
+          ],
+          [
+            256,
+            83
+          ],
+          [
+            263,
+            80
+          ],
+          [
+            254,
+            78
+          ],
+          [
+            256,
+            76
+          ],
+          [
+            252,
+            71
+          ],
+          [
+            221,
+            64
+          ],
+          [
+            240,
+            55
+          ],
+          [
+            294,
+            50
+          ],
+          [
+            309,
+            50
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#1A2027",
+        "stroke": "#2E3A4B",
+        "lineWidth": 1
+      }
+    },
+    {
+      "type": "text",
+      "left": "center",
+      "bottom": 4,
+      "style": {
+        "text": "脱敏演示数据 · 颜色与弧线仅表示空间节点与延迟量级，不代表实际海缆与骨干路由走向",
+        "fontSize": 9.5,
+        "fill": "#94A3B8"
+      }
+    }
+  ]
+}

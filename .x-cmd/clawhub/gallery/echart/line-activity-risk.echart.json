@@ -1,0 +1,240 @@
+{
+  "$tpl": {
+    "title": "每日累计剧烈活动时长四档对应的全因死亡风险降低幅度（%）",
+    "cat": "trend",
+    "keywords": [
+      "剧烈活动",
+      "死亡风险",
+      "activity",
+      "risk"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:每日累计剧烈活动时长四档对应的全因死亡风险降低幅度（%）。",
+    "content": [
+      "title.text",
+      "xAxis.data",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data[0].value",
+      "series[2].data[1].value",
+      "series[2].data[2].value",
+      "series[2].data[3].value",
+      "graphic[0].style.text",
+      "graphic[1].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552286198)"
+  },
+  "backgroundColor": "#FAF8F5",
+  "textStyle": {
+    "color": "#1F2421",
+    "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+  },
+  "title": {
+    "text": "每日累计剧烈活动时长四档对应的全因死亡风险降低幅度（%）",
+    "left": "center",
+    "top": 6,
+    "textStyle": {
+      "color": "#1F2421",
+      "fontSize": 18.5,
+      "fontWeight": 600,
+      "lineHeight": 26
+    }
+  },
+  "grid": {
+    "left": 92,
+    "right": 62,
+    "top": 100,
+    "bottom": 112
+  },
+  "animation": false,
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "几乎不动",
+      "1–<3 分/天",
+      "3–<5 分/天",
+      "5–<10 分/天"
+    ],
+    "axisLabel": {
+      "color": "#1F2421",
+      "fontSize": 12,
+      "interval": 0
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "#E6E2DC"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "axisLabel": {
+      "color": "#646D68",
+      "fontSize": 10.5
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#E6E2DC",
+        "type": "dashed"
+      }
+    },
+    "max": 70,
+    "min": 0,
+    "interval": 10
+  },
+  "series": [
+    {
+      "name": "置信下界",
+      "type": "line",
+      "stack": "band",
+      "data": [
+        0,
+        19,
+        31,
+        41
+      ],
+      "symbol": "none",
+      "smooth": 0.3,
+      "silent": true,
+      "z": 1,
+      "lineStyle": {
+        "opacity": 0
+      },
+      "areaStyle": {
+        "color": "transparent"
+      }
+    },
+    {
+      "name": "95% 置信区间",
+      "type": "line",
+      "stack": "band",
+      "data": [
+        0,
+        28,
+        23,
+        20
+      ],
+      "symbol": "none",
+      "smooth": 0.3,
+      "silent": true,
+      "z": 2,
+      "lineStyle": {
+        "opacity": 0
+      },
+      "areaStyle": {
+        "color": "#E3DDD3"
+      }
+    },
+    {
+      "name": "全因死亡风险降幅",
+      "type": "line",
+      "data": [
+        {
+          "value": 0,
+          "symbolSize": 12,
+          "itemStyle": {
+            "color": "#FAF8F5",
+            "borderColor": "#2A7B76",
+            "borderWidth": 2
+          },
+          "label": {
+            "show": false
+          }
+        },
+        {
+          "value": 34,
+          "symbolSize": 17,
+          "label": {
+            "show": true,
+            "position": "top",
+            "distance": 14,
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "color": "#1F2421",
+            "formatter": "34%"
+          }
+        },
+        {
+          "value": 44,
+          "symbolSize": 13,
+          "label": {
+            "show": true,
+            "position": "top",
+            "distance": 14,
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "color": "#1F2421",
+            "formatter": "44%"
+          }
+        },
+        {
+          "value": 52,
+          "symbolSize": 13,
+          "label": {
+            "show": true,
+            "position": "top",
+            "distance": 14,
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "color": "#1F2421",
+            "formatter": "52%"
+          }
+        }
+      ],
+      "smooth": 0.3,
+      "clip": false,
+      "z": 5,
+      "lineStyle": {
+        "width": 3.4,
+        "color": "#2A7B76"
+      },
+      "itemStyle": {
+        "color": "#2A7B76",
+        "borderColor": "#FAF8F5",
+        "borderWidth": 2.5
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 18,
+      "bottom": 26,
+      "style": {
+        "text": "参照组为每天不到 1 分钟；曲线按原文点估计连线，原文未发布连续曲线",
+        "fill": "#8C5A2B",
+        "fontSize": 11.5
+      }
+    },
+    {
+      "type": "text",
+      "left": 18,
+      "bottom": 6,
+      "style": {
+        "text": "数据源：Ahmadi MN 等，The Lancet Public Health 2023",
+        "fill": "#8C857B",
+        "fontSize": 10.5
+      }
+    }
+  ]
+}

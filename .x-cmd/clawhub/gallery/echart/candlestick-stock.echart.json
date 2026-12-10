@@ -1,0 +1,571 @@
+{
+  "$tpl": {
+    "title": "",
+    "cat": "finance",
+    "keywords": [
+      "K线",
+      "蜡烛图",
+      "股价",
+      "行情",
+      "candlestick",
+      "ohlc"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:。",
+    "content": [
+      "xAxis.data",
+      "series[0].type",
+      "series[0].data",
+      "graphic[0].style.text",
+      "graphic[1].style.text",
+      "graphic[4].style.text",
+      "graphic[5].style.text",
+      "graphic[6].style.text",
+      "graphic[7].style.text",
+      "graphic[8].style.text",
+      "graphic[9].style.text",
+      "graphic[10].style.text",
+      "graphic[11].style.text",
+      "graphic[12].style.text",
+      "graphic[15].style.text",
+      "graphic[16].style.text",
+      "graphic[19].style.text",
+      "graphic[20].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552167887)"
+  },
+  "backgroundColor": "#16191d",
+  "animation": false,
+  "grid": {
+    "left": "3%",
+    "right": "6%",
+    "top": "17%",
+    "bottom": "9%"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "09-10",
+      "09-11",
+      "09-14",
+      "09-15",
+      "09-16",
+      "09-17",
+      "09-18",
+      "09-21",
+      "09-22",
+      "09-23",
+      "09-24",
+      "09-25",
+      "09-28",
+      "09-29",
+      "09-30",
+      "10-01",
+      "10-02",
+      "10-05",
+      "10-06",
+      "10-07",
+      "10-08",
+      "10-09",
+      "10-12",
+      "10-13"
+    ],
+    "axisLine": {
+      "lineStyle": {
+        "color": "#3a3f45"
+      }
+    },
+    "axisLabel": {
+      "color": "#9aa0a6",
+      "fontSize": 11
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "position": "right",
+    "min": 88,
+    "max": 176,
+    "interval": 4,
+    "scale": true,
+    "axisLabel": {
+      "color": "#9aa0a6",
+      "fontSize": 11
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#242a30"
+      }
+    }
+  },
+  "graphic": [
+    {
+      "type": "text",
+      "left": "2%",
+      "top": "2.5%",
+      "style": {
+        "text": "10月8日警报条件出现，J Law开始减仓，第二天SOXL减得最多",
+        "fill": "#e8eaed",
+        "fontSize": 26,
+        "fontWeight": "bold",
+        "lineHeight": 33
+      }
+    },
+    {
+      "type": "text",
+      "left": "2%",
+      "top": "9%",
+      "style": {
+        "text": "SOXL 三倍做多芯片股 · 日线 · 2026年9月10日至10月13日",
+        "fill": "#9aa0a6",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "lineHeight": 21
+      }
+    },
+    {
+      "type": "rect",
+      "left": "2%",
+      "top": 112,
+      "shape": {
+        "width": 360,
+        "height": 150,
+        "r": 6
+      },
+      "style": {
+        "fill": "#1c2127"
+      }
+    },
+    {
+      "type": "rect",
+      "left": "2%",
+      "top": 122,
+      "shape": {
+        "width": 3,
+        "height": 130
+      },
+      "style": {
+        "fill": "#ffd54a"
+      }
+    },
+    {
+      "type": "text",
+      "left": "3.3%",
+      "top": "15%",
+      "style": {
+        "text": "OpenAI annualised revenues $20bn less\nthan previously signalled",
+        "fill": "#6ea8fe",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "lineHeight": 19
+      }
+    },
+    {
+      "type": "text",
+      "left": "3.3%",
+      "top": "22%",
+      "style": {
+        "text": "10月8日《金融时报》",
+        "fill": "#9aa0a6",
+        "fontSize": 13,
+        "fontWeight": "normal",
+        "lineHeight": 20
+      }
+    },
+    {
+      "type": "text",
+      "left": "3.3%",
+      "top": "26%",
+      "style": {
+        "text": "OpenAI的年化收入\n比之前透露的少200亿美元",
+        "fill": "#ffd54a",
+        "fontSize": 16,
+        "fontWeight": "normal",
+        "lineHeight": 23
+      }
+    },
+    {
+      "type": "text",
+      "left": "52%",
+      "top": "12%",
+      "style": {
+        "text": "10月5日收盘164.27\n这一段的最高收盘",
+        "fill": "#e8eaed",
+        "fontSize": 15,
+        "fontWeight": "normal",
+        "lineHeight": 22
+      }
+    },
+    {
+      "type": "text",
+      "left": "76%",
+      "top": "12%",
+      "style": {
+        "text": "10月9日 SOXL减得最多",
+        "fill": "#e8eaed",
+        "fontSize": 17,
+        "fontWeight": "bold",
+        "lineHeight": 24
+      }
+    },
+    {
+      "type": "text",
+      "left": "76%",
+      "top": "17%",
+      "style": {
+        "text": "前一天台积电，三星都出了好消息\nSOXX的30只芯片股全部收跌",
+        "fill": "#e8eaed",
+        "fontSize": 13,
+        "fontWeight": "normal",
+        "lineHeight": 20
+      }
+    },
+    {
+      "type": "text",
+      "left": "76%",
+      "top": "24%",
+      "style": {
+        "text": "整体仓位降到40%左右",
+        "fill": "#ff9a3c",
+        "fontSize": 17,
+        "fontWeight": "bold",
+        "lineHeight": 24
+      }
+    },
+    {
+      "type": "text",
+      "left": "58%",
+      "top": "58%",
+      "style": {
+        "text": "10月8日 条件出现，先减仓",
+        "fill": "#ffd54a",
+        "fontSize": 19,
+        "fontWeight": "normal",
+        "lineHeight": 26
+      }
+    },
+    {
+      "type": "text",
+      "left": "58%",
+      "top": "64%",
+      "style": {
+        "text": "利率降了，大盘却不反弹",
+        "fill": "#ffd54a",
+        "fontSize": 14,
+        "fontWeight": "normal",
+        "lineHeight": 21
+      }
+    },
+    {
+      "type": "rect",
+      "left": "22%",
+      "top": 626,
+      "shape": {
+        "width": 340,
+        "height": 108,
+        "r": 6
+      },
+      "style": {
+        "fill": "#1c2127"
+      }
+    },
+    {
+      "type": "rect",
+      "left": "22%",
+      "top": 636,
+      "shape": {
+        "width": 3,
+        "height": 88
+      },
+      "style": {
+        "fill": "#ffd54a"
+      }
+    },
+    {
+      "type": "text",
+      "left": "23.3%",
+      "top": "79.5%",
+      "style": {
+        "text": "10月8日上午，他先写下的警报条件",
+        "fill": "#9aa0a6",
+        "fontSize": 13,
+        "fontWeight": "normal",
+        "lineHeight": 20
+      }
+    },
+    {
+      "type": "text",
+      "left": "23.3%",
+      "top": "84%",
+      "style": {
+        "text": "利率降下来以后\n股票要是还涨不动，就要警惕",
+        "fill": "#ffd54a",
+        "fontSize": 17,
+        "fontWeight": "normal",
+        "lineHeight": 24
+      }
+    },
+    {
+      "type": "rect",
+      "left": "48%",
+      "top": 626,
+      "shape": {
+        "width": 360,
+        "height": 108,
+        "r": 6
+      },
+      "style": {
+        "fill": "#1c2127"
+      }
+    },
+    {
+      "type": "rect",
+      "left": "48%",
+      "top": 636,
+      "shape": {
+        "width": 3,
+        "height": 88
+      },
+      "style": {
+        "fill": "#ffd54a"
+      }
+    },
+    {
+      "type": "text",
+      "left": "49.3%",
+      "top": "79.5%",
+      "style": {
+        "text": "10月9日他在会员群贴的SOXL小时图",
+        "fill": "#9aa0a6",
+        "fontSize": 13,
+        "fontWeight": "normal",
+        "lineHeight": 20
+      }
+    },
+    {
+      "type": "text",
+      "left": "49.3%",
+      "top": "85%",
+      "style": {
+        "text": "夜盘反弹了一段，开盘后又跌回低点",
+        "fill": "#ffd54a",
+        "fontSize": 15,
+        "fontWeight": "normal",
+        "lineHeight": 22
+      }
+    }
+  ],
+  "series": [
+    {
+      "type": "candlestick",
+      "data": [
+        [
+          116,
+          116,
+          113.5,
+          119.1
+        ],
+        [
+          120.6,
+          121.6,
+          117.6,
+          124.3
+        ],
+        [
+          101.2,
+          101.2,
+          99.8,
+          105.2
+        ],
+        [
+          104.3,
+          102.1,
+          100.9,
+          105.7
+        ],
+        [
+          107.1,
+          103.7,
+          100.9,
+          109
+        ],
+        [
+          113.1,
+          114.5,
+          111.9,
+          115.2
+        ],
+        [
+          116.8,
+          123.5,
+          116.5,
+          123.7
+        ],
+        [
+          131.9,
+          141.7,
+          129.5,
+          143.6
+        ],
+        [
+          137.5,
+          151.7,
+          137.3,
+          152.4
+        ],
+        [
+          149.7,
+          146.1,
+          139.5,
+          150.8
+        ],
+        [
+          138.2,
+          146.1,
+          136.8,
+          146.9
+        ],
+        [
+          149,
+          151.2,
+          147.2,
+          153.8
+        ],
+        [
+          148,
+          142.1,
+          135,
+          149.7
+        ],
+        [
+          148.8,
+          146.8,
+          145.4,
+          149.4
+        ],
+        [
+          147.7,
+          147.7,
+          144.4,
+          150.6
+        ],
+        [
+          148.3,
+          153.5,
+          144.1,
+          156.4
+        ],
+        [
+          165.2,
+          163.6,
+          162.3,
+          169.5
+        ],
+        [
+          161.4,
+          164.27,
+          157.9,
+          164.3
+        ],
+        [
+          167,
+          164.1,
+          163.4,
+          169.7
+        ],
+        [
+          153.4,
+          158.7,
+          151.4,
+          159.2
+        ],
+        [
+          150.3,
+          142.4,
+          136.2,
+          155.2
+        ],
+        [
+          148,
+          139.6,
+          137.6,
+          150.9
+        ],
+        [
+          134.3,
+          128.3,
+          127.1,
+          134.4
+        ],
+        [
+          118.2,
+          127.4,
+          115.7,
+          127.7
+        ]
+      ],
+      "itemStyle": {
+        "color": "#26a69a",
+        "color0": "#ef5350",
+        "borderColor": "#26a69a",
+        "borderColor0": "#ef5350"
+      },
+      "markPoint": {
+        "data": [
+          {
+            "coord": [
+              "10-08",
+              160.5
+            ],
+            "symbol": "triangle",
+            "symbolRotate": 180,
+            "symbolSize": 16,
+            "itemStyle": {
+              "color": "#ef5350"
+            }
+          },
+          {
+            "coord": [
+              "10-09",
+              153.5
+            ],
+            "symbol": "triangle",
+            "symbolRotate": 180,
+            "symbolSize": 16,
+            "itemStyle": {
+              "color": "#ef5350"
+            }
+          }
+        ],
+        "label": {
+          "show": false
+        }
+      },
+      "markLine": {
+        "symbol": "none",
+        "silent": true,
+        "label": {
+          "show": false
+        },
+        "lineStyle": {
+          "type": "dashed",
+          "color": "#5f6670"
+        },
+        "data": [
+          [
+            {
+              "coord": [
+                "10-02",
+                164.27
+              ]
+            },
+            {
+              "coord": [
+                "10-06",
+                164.27
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1655 @@
+{
+  "$tpl": {
+    "title": "2019–2035 年七个生态的版本功能维护期与仅打补丁期占比",
+    "cat": "trend",
+    "keywords": [
+      "生命周期",
+      "维护期",
+      "生态",
+      "lifecycle",
+      "stack"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:2019–2035 年七个生态的版本功能维护期与仅打补丁期占比。",
+    "content": [
+      "title.text",
+      "xAxis[0].data",
+      "xAxis[1].data",
+      "xAxis[2].data",
+      "xAxis[3].data",
+      "xAxis[4].data",
+      "xAxis[5].data",
+      "xAxis[6].data",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data",
+      "series[3].name",
+      "series[3].type",
+      "series[3].data",
+      "series[4].name",
+      "series[4].type",
+      "series[4].data",
+      "series[5].name",
+      "series[5].type",
+      "series[5].data",
+      "series[6].name",
+      "series[6].type",
+      "series[6].data",
+      "series[7].name",
+      "series[7].type",
+      "series[7].data",
+      "series[8].name",
+      "series[8].type",
+      "series[8].data",
+      "series[9].name",
+      "series[9].type",
+      "series[9].data",
+      "series[10].name",
+      "series[10].type",
+      "series[10].data",
+      "series[11].name",
+      "series[11].type",
+      "series[11].data",
+      "series[12].name",
+      "series[12].type",
+      "series[12].data",
+      "series[13].name",
+      "series[13].type",
+      "series[13].data",
+      "graphic[0].style.text",
+      "graphic[1].style.text",
+      "graphic[2].style.text",
+      "graphic[3].style.text",
+      "graphic[4].style.text",
+      "graphic[5].style.text",
+      "graphic[6].style.text",
+      "graphic[8].style.text",
+      "graphic[10].style.text",
+      "graphic[11].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552278535)"
+  },
+  "backgroundColor": "#121619",
+  "textStyle": {
+    "color": "#ECEFF1",
+    "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+  },
+  "animation": false,
+  "title": {
+    "text": "2019–2035 年七个生态的版本功能维护期与仅打补丁期占比",
+    "left": 26,
+    "top": 6,
+    "textStyle": {
+      "color": "#ECEFF1",
+      "fontSize": 18,
+      "fontWeight": "bold",
+      "lineHeight": 26
+    }
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "grid": [
+    {
+      "left": 104,
+      "top": 46,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    },
+    {
+      "left": 104,
+      "top": 116,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    },
+    {
+      "left": 104,
+      "top": 186,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    },
+    {
+      "left": 104,
+      "top": 256,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    },
+    {
+      "left": 104,
+      "top": 326,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    },
+    {
+      "left": 104,
+      "top": 396,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    },
+    {
+      "left": 104,
+      "top": 466,
+      "width": 802,
+      "height": 66,
+      "show": false,
+      "borderColor": "#242C33"
+    }
+  ],
+  "xAxis": [
+    {
+      "gridIndex": 0,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    },
+    {
+      "gridIndex": 1,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    },
+    {
+      "gridIndex": 2,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    },
+    {
+      "gridIndex": 3,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    },
+    {
+      "gridIndex": 4,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    },
+    {
+      "gridIndex": 5,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    },
+    {
+      "gridIndex": 6,
+      "type": "category",
+      "data": [
+        "2019 上半年",
+        "2019 下半年",
+        "2020 上半年",
+        "2020 下半年",
+        "2021 上半年",
+        "2021 下半年",
+        "2022 上半年",
+        "2022 下半年",
+        "2023 上半年",
+        "2023 下半年",
+        "2024 上半年",
+        "2024 下半年",
+        "2025 上半年",
+        "2025 下半年",
+        "2026 上半年",
+        "2026 下半年",
+        "2027 上半年",
+        "2027 下半年",
+        "2028 上半年",
+        "2028 下半年",
+        "2029 上半年",
+        "2029 下半年",
+        "2030 上半年",
+        "2030 下半年",
+        "2031 上半年",
+        "2031 下半年",
+        "2032 上半年",
+        "2032 下半年",
+        "2033 上半年",
+        "2033 下半年",
+        "2034 上半年",
+        "2034 下半年",
+        "2035 上半年",
+        "2035 下半年"
+      ],
+      "boundaryGap": false,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": true,
+        "color": "#90A4AE",
+        "fontSize": 10,
+        "interval": 5,
+        "hideOverlap": true
+      },
+      "splitLine": {
+        "show": false
+      }
+    }
+  ],
+  "yAxis": [
+    {
+      "gridIndex": 0,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": true,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    },
+    {
+      "gridIndex": 1,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    },
+    {
+      "gridIndex": 2,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    },
+    {
+      "gridIndex": 3,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    },
+    {
+      "gridIndex": 4,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    },
+    {
+      "gridIndex": 5,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    },
+    {
+      "gridIndex": 6,
+      "type": "value",
+      "min": 0,
+      "max": 100,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false,
+        "color": "#90A4AE",
+        "fontSize": 9.5,
+        "formatter": "{value}%"
+      },
+      "splitLine": {
+        "show": true,
+        "lineStyle": {
+          "color": "#242C33"
+        }
+      }
+    }
+  ],
+  "series": [
+    {
+      "name": "PHP 功能维护期",
+      "type": "line",
+      "xAxisIndex": 0,
+      "yAxisIndex": 0,
+      "stack": "s0",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        50,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        33.3,
+        33.3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "PHP 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 0,
+      "yAxisIndex": 0,
+      "stack": "s0",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        50,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        66.7,
+        66.7,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Python 功能维护期",
+      "type": "line",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1,
+      "stack": "s1",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        80,
+        75,
+        80,
+        50,
+        50,
+        25,
+        50,
+        25,
+        40,
+        25,
+        40,
+        20,
+        40,
+        20,
+        40,
+        40,
+        40,
+        40,
+        25,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Python 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1,
+      "stack": "s1",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        20,
+        25,
+        20,
+        50,
+        50,
+        75,
+        50,
+        75,
+        60,
+        75,
+        60,
+        80,
+        60,
+        80,
+        60,
+        60,
+        60,
+        60,
+        75,
+        75,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Node.js 功能维护期",
+      "type": "line",
+      "xAxisIndex": 2,
+      "yAxisIndex": 2,
+      "stack": "s2",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        75,
+        66.7,
+        100,
+        66.7,
+        50,
+        66.7,
+        50,
+        66.7,
+        50,
+        66.7,
+        66.7,
+        66.7,
+        50,
+        66.7,
+        50,
+        66.7,
+        33.3,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Node.js 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 2,
+      "yAxisIndex": 2,
+      "stack": "s2",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        25,
+        33.3,
+        0,
+        33.3,
+        50,
+        33.3,
+        50,
+        33.3,
+        50,
+        33.3,
+        33.3,
+        33.3,
+        50,
+        33.3,
+        50,
+        33.3,
+        66.7,
+        50,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Debian 功能维护期",
+      "type": "line",
+      "xAxisIndex": 3,
+      "yAxisIndex": 3,
+      "stack": "s3",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        50,
+        50,
+        66.7,
+        100,
+        50,
+        50,
+        66.7,
+        66.7,
+        50,
+        66.7,
+        66.7,
+        100,
+        50,
+        50,
+        66.7,
+        66.7,
+        50,
+        50,
+        50,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Debian 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 3,
+      "yAxisIndex": 3,
+      "stack": "s3",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        50,
+        50,
+        33.3,
+        0,
+        50,
+        50,
+        33.3,
+        33.3,
+        50,
+        33.3,
+        33.3,
+        0,
+        50,
+        50,
+        33.3,
+        33.3,
+        50,
+        50,
+        50,
+        0,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "MySQL 功能维护期",
+      "type": "line",
+      "xAxisIndex": 4,
+      "yAxisIndex": 4,
+      "stack": "s4",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        66.7,
+        66.7,
+        66.7,
+        66.7,
+        33.3,
+        50,
+        50,
+        50,
+        50,
+        50,
+        100,
+        100,
+        100,
+        66.7,
+        66.7,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        50,
+        50,
+        50,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "MySQL 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 4,
+      "yAxisIndex": 4,
+      "stack": "s4",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        33.3,
+        33.3,
+        33.3,
+        33.3,
+        66.7,
+        50,
+        50,
+        50,
+        50,
+        50,
+        0,
+        0,
+        0,
+        33.3,
+        33.3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        50,
+        50,
+        50,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Redis 功能维护期",
+      "type": "line",
+      "xAxisIndex": 5,
+      "yAxisIndex": 5,
+      "stack": "s5",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        100,
+        100,
+        100,
+        50,
+        50,
+        33.3,
+        33.3,
+        50,
+        50,
+        50,
+        33.3,
+        33.3,
+        33.3,
+        25,
+        16.7,
+        12.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Redis 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 5,
+      "yAxisIndex": 5,
+      "stack": "s5",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        0,
+        0,
+        0,
+        50,
+        50,
+        66.7,
+        66.7,
+        50,
+        50,
+        50,
+        66.7,
+        66.7,
+        66.7,
+        75,
+        83.3,
+        87.5,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Kubernetes 功能维护期",
+      "type": "line",
+      "xAxisIndex": 6,
+      "yAxisIndex": 6,
+      "stack": "s6",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        75,
+        100,
+        75,
+        75,
+        75,
+        100,
+        75,
+        75,
+        75,
+        100,
+        66.7,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#38B2AC"
+      },
+      "areaStyle": {
+        "color": "#38B2AC"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    },
+    {
+      "name": "Kubernetes 仅打补丁期",
+      "type": "line",
+      "xAxisIndex": 6,
+      "yAxisIndex": 6,
+      "stack": "s6",
+      "smooth": 0.3,
+      "symbol": "none",
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25,
+        0,
+        25,
+        25,
+        25,
+        0,
+        25,
+        25,
+        25,
+        0,
+        33.3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lineStyle": {
+        "width": 0,
+        "color": "#E09F3E"
+      },
+      "areaStyle": {
+        "color": "#E09F3E"
+      },
+      "emphasis": {
+        "focus": "none"
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 26,
+      "top": 71,
+      "style": {
+        "text": "PHP",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 141,
+      "style": {
+        "text": "Python",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 211,
+      "style": {
+        "text": "Node.js",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 281,
+      "style": {
+        "text": "Debian",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 351,
+      "style": {
+        "text": "MySQL",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 421,
+      "style": {
+        "text": "Redis",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 491,
+      "style": {
+        "text": "Kubernetes",
+        "fill": "#ECEFF1",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 26,
+        "y": 624,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "#38B2AC"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 46,
+      "top": 621,
+      "style": {
+        "text": "功能维护期：还能加特性、修 bug",
+        "fill": "#ECEFF1",
+        "fontSize": 11.5
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 245.26,
+        "y": 624,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "#E09F3E"
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 265.26,
+      "top": 621,
+      "style": {
+        "text": "仅打补丁期：功能冻结，只发安全补丁",
+        "fill": "#ECEFF1",
+        "fontSize": 11.5
+      },
+      "silent": true,
+      "z": 20
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "bottom": 8,
+      "style": {
+        "text": "数据源：endoflife.date 官方生命周期 API（统计基准日：2026-11-30）",
+        "fill": "#64748B",
+        "fontSize": 10.5
+      },
+      "silent": true,
+      "z": 20
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "$tpl": {
+    "title": "8 项运动在低强度与高强度模式下的每小时热量消耗区间",
+    "cat": "compare",
+    "keywords": [
+      "热量",
+      "区间",
+      "运动",
+      "calorie",
+      "range"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:8 项运动在低强度与高强度模式下的每小时热量消耗区间。",
+    "content": [
+      "title.text",
+      "xAxis.name",
+      "yAxis.data",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data[0].value",
+      "series[2].data[1].value",
+      "series[2].data[2].value",
+      "series[2].data[3].value",
+      "series[2].data[4].value",
+      "series[2].data[5].value",
+      "series[2].data[6].value",
+      "series[2].data[7].value",
+      "series[3].name",
+      "series[3].type",
+      "series[3].data[0].value",
+      "series[3].data[1].value",
+      "series[3].data[2].value",
+      "series[3].data[3].value",
+      "series[3].data[4].value",
+      "series[3].data[5].value",
+      "series[3].data[6].value",
+      "series[3].data[7].value",
+      "series[4].name",
+      "series[4].type",
+      "series[4].data[0].value",
+      "series[4].data[1].value",
+      "series[4].data[2].value",
+      "series[4].data[3].value",
+      "series[4].data[4].value",
+      "series[4].data[5].value",
+      "series[4].data[6].value",
+      "series[4].data[7].value",
+      "graphic[0].style.text",
+      "graphic[1].style.text",
+      "graphic[2].style.text",
+      "graphic[3].style.text",
+      "graphic[4].style.text",
+      "graphic[5].style.text",
+      "graphic[6].style.text",
+      "graphic[7].style.text",
+      "graphic[8].style.text",
+      "graphic[10].style.text",
+      "graphic[12].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552207347)"
+  },
+  "backgroundColor": "#111615",
+  "textStyle": {
+    "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
+    "color": "#F0F5F3"
+  },
+  "title": {
+    "text": "8 项运动在低强度与高强度模式下的每小时热量消耗区间",
+    "left": "center",
+    "top": 16,
+    "textStyle": {
+      "color": "#F0F5F3",
+      "fontSize": 19,
+      "fontWeight": 600,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    }
+  },
+  "graphic": [
+    {
+      "type": "text",
+      "left": 111,
+      "top": 116,
+      "style": {
+        "text": "游泳",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 111,
+      "top": 168.5,
+      "style": {
+        "text": "跳绳",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 98.5,
+      "top": 221,
+      "style": {
+        "text": "划船机",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 98.5,
+      "top": 273.5,
+      "style": {
+        "text": "爬楼梯",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 111,
+      "top": 326,
+      "style": {
+        "text": "骑行",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 98.5,
+      "top": 378.5,
+      "style": {
+        "text": "羽毛球",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 98.5,
+      "top": 431,
+      "style": {
+        "text": "椭圆机",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 111,
+      "top": 483.5,
+      "style": {
+        "text": "瑜伽",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 20,
+      "bottom": 12,
+      "style": {
+        "text": "来源：2024 Adult Compendium of Physical Activities 标准 METs，按 70kg 体重换算",
+        "fill": "#8A9E99",
+        "fontSize": 10.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 330,
+        "cy": 560,
+        "r": 5
+      },
+      "style": {
+        "fill": "#10B981"
+      }
+    },
+    {
+      "type": "text",
+      "left": 340,
+      "top": 552,
+      "style": {
+        "text": "低强度模式",
+        "fill": "#8A9E99",
+        "fontSize": 11,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 510,
+        "cy": 560,
+        "r": 5
+      },
+      "style": {
+        "fill": "#38BDF8"
+      }
+    },
+    {
+      "type": "text",
+      "left": 520,
+      "top": 552,
+      "style": {
+        "text": "高强度模式",
+        "fill": "#8A9E99",
+        "fontSize": 11,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    }
+  ],
+  "grid": {
+    "left": 196,
+    "right": 96,
+    "top": 96,
+    "bottom": 104
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 1000,
+    "name": "千卡/小时",
+    "nameTextStyle": {
+      "color": "#8A9E99",
+      "fontSize": 11,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "#25322F"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "color": "#8A9E99",
+      "fontSize": 11,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#25322F",
+        "type": "dashed"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "inverse": true,
+    "data": [
+      "游泳",
+      "跳绳",
+      "划船机",
+      "爬楼梯",
+      "骑行",
+      "羽毛球",
+      "椭圆机",
+      "瑜伽"
+    ],
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "name": "base",
+      "type": "bar",
+      "stack": "r",
+      "data": [
+        371,
+        581,
+        350,
+        476,
+        280,
+        385,
+        350,
+        161
+      ],
+      "barWidth": 10,
+      "silent": true,
+      "itemStyle": {
+        "color": "transparent"
+      },
+      "emphasis": {
+        "disabled": true
+      },
+      "tooltip": {
+        "show": false
+      }
+    },
+    {
+      "name": "range",
+      "type": "bar",
+      "stack": "r",
+      "data": [
+        595,
+        280,
+        420,
+        175,
+        350,
+        245,
+        280,
+        119
+      ],
+      "barWidth": 10,
+      "silent": true,
+      "emphasis": {
+        "disabled": true
+      },
+      "itemStyle": {
+        "borderRadius": 5,
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 1,
+          "y2": 0,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(16,185,129,0.55)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(56,189,248,0.55)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "icons",
+      "type": "scatter",
+      "z": 4,
+      "silent": true,
+      "clip": false,
+      "data": [
+        {
+          "value": [
+            -52,
+            0
+          ],
+          "symbol": "path://M4 34L6.5 35.3514C8.1 36.2162 9.9 36.2162 11.5 35.3514C13.1 34.4865 14.9 34.4865 16.5 35.3514C18.1 36.2162 19.9 36.2162 21.5 35.3514C23.1 34.4865 24.9 34.4865 26.5 35.3514C28.1 36.2162 29.9 36.2162 31.5 35.3514C33.1 34.4865 34.9 34.4865 36.5 35.3514C38.1 36.2162 39.9 36.2162 41.5 35.3514L44 34M4 40L6.5 41.3514C8.1 42.2162 9.9 42.2162 11.5 41.3514C13.1 40.4865 14.9 40.4865 16.5 41.3514C18.1 42.2162 19.9 42.2162 21.5 41.3514C23.1 40.4865 24.9 40.4865 26.5 41.3514C28.1 42.2162 29.9 42.2162 31.5 41.3514C33.1 40.4865 34.9 40.4865 36.5 41.3514C38.1 42.2162 39.9 42.2162 41.5 41.3514L44 40M43.5877 28C44.3774 24.171 44.0475 20.0621 42.398 16.1932C38.0894 6.02588 26.343 1.27715 16.1861 5.596C7.28884 9.37498 2.5503 18.8325 4.38973 27.94M16 6C14.47 13.17 17.7899 20.11 23.9999 24M23.3896 28C23.7396 26.71 23.9496 25.37 23.9996 24M44 26.0002C38.55 21.0902 30.47 20.5602 24 24.0002M18 16C18 16 28.56 7.50998 41 14M13 28C10.01 24.73 7.26 20.29 7 14M34.3097 22.0898C34.3097 22.0898 34.5297 24.5898 33.9297 28.0398",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            1
+          ],
+          "symbol": "path://M10 32C10 32 10 14.866 10 11C10 7.13401 13.134 4 17 4C20.866 4 24 7.13401 24 11C24 11 24 33.134 24 37C24 40.866 27.134 44 31 44C34.866 44 38 40.866 38 37V16M41 4V16H35V4H41ZM32 16H35M44 16H41M41 16V4H35V16M41 16H35M7 44V32H13V44H7ZM16 32H13M4 32H7M7 32V44H13V32M7 32H13",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            2
+          ],
+          "symbol": "path://M30.0195 16C32.781 16 35.0195 13.7614 35.0195 11C35.0195 8.23858 32.781 6 30.0195 6C27.2581 6 25.0195 8.23858 25.0195 11C25.0195 13.7614 27.2581 16 30.0195 16ZM42 31L35 44M32.01 40L26 29L9 40L21 20L44 25M4 40H44",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            3
+          ],
+          "symbol": "path://M35 13L13 35H4V44H13L35 22H44V13H35ZM19 13L28 4M22 4H28V10M14 18L5 27M11 27H5V21",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            4
+          ],
+          "symbol": "path://M33 14C35.7614 14 38 11.7614 38 9C38 6.23858 35.7614 4 33 4C30.2386 4 28 6.23858 28 9C28 11.7614 30.2386 14 33 14ZM40.0002 22.9998H32.3702C31.8102 22.9998 31.2702 22.7598 30.8902 22.3498L25.5502 16.5698C24.9002 15.8598 23.8402 15.7098 23.0202 16.2098L15.5702 20.7898C14.9402 21.1798 14.9402 22.0998 15.5702 22.4898L23.0302 27.0598C23.6202 27.4198 23.9902 28.0698 23.9902 28.7698L24.0002 37.9998",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            5
+          ],
+          "symbol": "path://M19.5 44C21.99 44 24 41.99 24 39.5V19H20L15 39.5C15 41.99 17.01 44 19.5 44ZM20.0004 19H16.0004L6.68045 37.9C5.57045 40.51 7.16045 43.64 9.98045 43.97C10.1504 43.99 10.3204 44 10.5004 44C12.9904 44 15.0004 41.99 15.0004 39.5M28.5 44C26.01 44 24 41.99 24 39.5V19H28L33 39.5C33 41.99 30.99 44 28.5 44ZM28 19H32L41.32 37.9C42.43 40.51 40.84 43.64 38.02 43.97C37.85 43.99 37.68 44 37.5 44C35.01 44 33 41.99 33 39.5M16.06 13C16.02 12.67 16 12.34 16 12C16 7.58 19.58 4 24 4C28.42 4 32 7.58 32 12C32 12.34 31.98 12.67 31.94 13H16.06Z",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            6
+          ],
+          "symbol": "path://M39.75 44.0001H9.31C6.38 44.0001 4 41.6201 4 38.6901V33.2701C4 32.0601 5.06 31.1301 6.25 31.2801L40.27 35.5301C42.4 35.8001 44 37.6101 44 39.7501C44 42.1001 42.1 44.0001 39.75 44.0001ZM16 32L4 4H10.43M6 31L12 23M25 15H9",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -52,
+            7
+          ],
+          "symbol": "path://M41 8L29 17.5909V44M10.1111 23.25L19 18V28.9167L7 41",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#DCE7E2",
+            "borderWidth": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "低强度",
+      "type": "scatter",
+      "symbolSize": 11,
+      "z": 3,
+      "itemStyle": {
+        "color": "#10B981"
+      },
+      "silent": true,
+      "label": {
+        "show": true,
+        "position": "left",
+        "distance": 8,
+        "rich": {
+          "a": {
+            "fontSize": 11.5,
+            "color": "#F0F5F3",
+            "fontWeight": 600,
+            "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+          },
+          "b": {
+            "fontSize": 9.5,
+            "color": "#8A9E99",
+            "lineHeight": 13,
+            "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+          }
+        },
+        "backgroundColor": "#111615",
+        "padding": [
+          2,
+          3
+        ]
+      },
+      "data": [
+        {
+          "value": [
+            371,
+            0
+          ],
+          "label": {
+            "formatter": "{a|371}\n{b|休闲蛙泳}"
+          }
+        },
+        {
+          "value": [
+            581,
+            1
+          ],
+          "label": {
+            "formatter": "{a|581}\n{b|慢速 <100 次/分}"
+          }
+        },
+        {
+          "value": [
+            350,
+            2
+          ],
+          "label": {
+            "formatter": "{a|350}\n{b|<100W}"
+          }
+        },
+        {
+          "value": [
+            476,
+            3
+          ],
+          "label": {
+            "formatter": "{a|476}\n{b|一般速度}"
+          }
+        },
+        {
+          "value": [
+            280,
+            4
+          ],
+          "label": {
+            "formatter": "{a|280}\n{b|休闲骑 <10 mph}"
+          }
+        },
+        {
+          "value": [
+            385,
+            5
+          ],
+          "label": {
+            "formatter": "{a|385}\n{b|社交局}"
+          }
+        },
+        {
+          "value": [
+            350,
+            6
+          ],
+          "label": {
+            "formatter": "{a|350}\n{b|中等强度}"
+          }
+        },
+        {
+          "value": [
+            161,
+            7
+          ],
+          "label": {
+            "formatter": "{a|161}\n{b|哈他瑜伽}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "高强度",
+      "type": "scatter",
+      "symbolSize": 11,
+      "z": 3,
+      "itemStyle": {
+        "color": "#38BDF8"
+      },
+      "silent": true,
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 8,
+        "rich": {
+          "a": {
+            "fontSize": 11.5,
+            "color": "#F0F5F3",
+            "fontWeight": 600,
+            "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+          },
+          "b": {
+            "fontSize": 9.5,
+            "color": "#8A9E99",
+            "lineHeight": 13,
+            "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+          }
+        },
+        "backgroundColor": "#111615",
+        "padding": [
+          2,
+          3
+        ]
+      },
+      "data": [
+        {
+          "value": [
+            966,
+            0
+          ],
+          "label": {
+            "formatter": "{a|966}\n{b|蝶泳}"
+          }
+        },
+        {
+          "value": [
+            861,
+            1
+          ],
+          "label": {
+            "formatter": "{a|861}\n{b|快速 120–160 次/分}"
+          }
+        },
+        {
+          "value": [
+            770,
+            2
+          ],
+          "label": {
+            "formatter": "{a|770}\n{b|150–199W}"
+          }
+        },
+        {
+          "value": [
+            651,
+            3
+          ],
+          "label": {
+            "formatter": "{a|651}\n{b|快速}"
+          }
+        },
+        {
+          "value": [
+            630,
+            4
+          ],
+          "label": {
+            "formatter": "{a|630}\n{b|动感单车课}"
+          }
+        },
+        {
+          "value": [
+            630,
+            5
+          ],
+          "label": {
+            "formatter": "{a|630}\n{b|竞技比赛}"
+          }
+        },
+        {
+          "value": [
+            630,
+            6
+          ],
+          "label": {
+            "formatter": "{a|630}\n{b|高强度}"
+          }
+        },
+        {
+          "value": [
+            280,
+            7
+          ],
+          "label": {
+            "formatter": "{a|280}\n{b|力量瑜伽}"
+          }
+        }
+      ]
+    }
+  ]
+}

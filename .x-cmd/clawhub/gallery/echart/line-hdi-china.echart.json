@@ -1,0 +1,799 @@
+{
+  "$tpl": {
+    "title": "中国人类发展指数 35 年轨迹：从 0.492 走到 0.813",
+    "cat": "trend",
+    "keywords": [
+      "人类发展指数",
+      "HDI",
+      "中国",
+      "趋势",
+      "trend"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:中国人类发展指数 35 年轨迹：从 0.492 走到 0.813。",
+    "content": [
+      "title.text",
+      "xAxis.data",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data[0].value",
+      "series[2].data[1].value",
+      "series[2].data[2].value",
+      "series[2].data[3].value",
+      "series[2].data[4].value",
+      "graphic[1].style.text",
+      "graphic[2].style.text",
+      "graphic[3].style.text",
+      "graphic[4].style.text",
+      "graphic[5].style.text",
+      "graphic[6].style.text",
+      "graphic[8].style.text",
+      "graphic[10].style.text",
+      "graphic[11].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552153567)"
+  },
+  "backgroundColor": "%230E141B",
+  "textStyle": {
+    "color": "%23F1F5F9",
+    "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+  },
+  "animation": false,
+  "title": {
+    "text": "中国人类发展指数 35 年轨迹：从 0.492 走到 0.813",
+    "left": 26,
+    "top": 8,
+    "textStyle": {
+      "color": "%23F1F5F9",
+      "fontSize": 19,
+      "fontWeight": 600,
+      "lineHeight": 27
+    }
+  },
+  "grid": {
+    "left": 118,
+    "right": 104,
+    "top": 86,
+    "height": 300
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "1990",
+      "1991",
+      "1992",
+      "1993",
+      "1994",
+      "1995",
+      "1996",
+      "1997",
+      "1998",
+      "1999",
+      "2000",
+      "2001",
+      "2002",
+      "2003",
+      "2004",
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "boundaryGap": false,
+    "axisLabel": {
+      "color": "%238FA1B3",
+      "fontSize": 11.5,
+      "interval": 4
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "%23243242"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0.45,
+    "max": 0.86,
+    "interval": 0.05,
+    "axisLabel": {
+      "color": "%238FA1B3",
+      "fontSize": 11.5,
+      "formatter": "{value}"
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "show": true,
+      "lineStyle": {
+        "color": "%23243242",
+        "type": "dashed",
+        "width": 1
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "人类发展指数 HDI",
+      "type": "line",
+      "data": [
+        [
+          0,
+          0.492
+        ],
+        [
+          1,
+          0.501
+        ],
+        [
+          2,
+          0.512
+        ],
+        [
+          3,
+          0.523
+        ],
+        [
+          4,
+          0.533
+        ],
+        [
+          5,
+          0.544
+        ],
+        [
+          6,
+          0.556
+        ],
+        [
+          7,
+          0.567
+        ],
+        [
+          8,
+          0.578
+        ],
+        [
+          9,
+          0.588
+        ],
+        [
+          10,
+          0.599
+        ],
+        [
+          11,
+          0.609
+        ],
+        [
+          12,
+          0.62
+        ],
+        [
+          13,
+          0.631
+        ],
+        [
+          14,
+          0.643
+        ],
+        [
+          15,
+          0.654
+        ],
+        [
+          16,
+          0.666
+        ],
+        [
+          17,
+          0.679
+        ],
+        [
+          18,
+          0.689
+        ],
+        [
+          19,
+          0.7
+        ],
+        [
+          20,
+          0.709
+        ],
+        [
+          21,
+          0.717
+        ],
+        [
+          22,
+          0.724
+        ],
+        [
+          23,
+          0.732
+        ],
+        [
+          24,
+          0.741
+        ],
+        [
+          25,
+          0.749
+        ],
+        [
+          26,
+          0.757
+        ],
+        [
+          27,
+          0.764
+        ],
+        [
+          28,
+          0.773
+        ],
+        [
+          29,
+          0.781
+        ],
+        [
+          30,
+          0.786
+        ],
+        [
+          31,
+          0.794
+        ],
+        [
+          32,
+          0.8
+        ],
+        [
+          33,
+          0.806
+        ],
+        [
+          34,
+          0.809
+        ],
+        [
+          35,
+          0.813
+        ]
+      ],
+      "symbol": "none",
+      "smooth": 0.2,
+      "z": 4,
+      "lineStyle": {
+        "width": 3,
+        "color": "%2310B981"
+      },
+      "areaStyle": {
+        "color": "%2310B981",
+        "opacity": 0.06
+      },
+      "markArea": {
+        "silent": true,
+        "data": [
+          [
+            {
+              "yAxis": 0.8,
+              "itemStyle": {
+                "color": "%2317313B"
+              }
+            },
+            {
+              "yAxis": 0.86
+            }
+          ],
+          [
+            {
+              "yAxis": 0.7,
+              "itemStyle": {
+                "color": "%2315202B"
+              }
+            },
+            {
+              "yAxis": 0.8
+            }
+          ],
+          [
+            {
+              "yAxis": 0.55,
+              "itemStyle": {
+                "color": "%23131C26"
+              }
+            },
+            {
+              "yAxis": 0.7
+            }
+          ],
+          [
+            {
+              "yAxis": 0.45,
+              "itemStyle": {
+                "color": "%23111A23"
+              }
+            },
+            {
+              "yAxis": 0.55
+            }
+          ],
+          [
+            {
+              "xAxis": "2022",
+              "itemStyle": {
+                "color": "%2310B981",
+                "opacity": 0.09
+              }
+            },
+            {
+              "xAxis": "2025",
+              "yAxis": 0.86
+            }
+          ]
+        ]
+      },
+      "markLine": {
+        "symbol": "none",
+        "silent": true,
+        "lineStyle": {
+          "color": "%23F59E0B",
+          "width": 1.5,
+          "type": "dashed"
+        },
+        "label": {
+          "show": false
+        },
+        "data": [
+          {
+            "yAxis": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "name": "最近三年",
+      "type": "line",
+      "data": [
+        [
+          32,
+          0.8
+        ],
+        [
+          33,
+          0.806
+        ],
+        [
+          34,
+          0.809
+        ],
+        [
+          35,
+          0.813
+        ]
+      ],
+      "symbol": "none",
+      "smooth": 0.15,
+      "z": 5,
+      "lineStyle": {
+        "width": 5,
+        "color": "%2310B981"
+      }
+    },
+    {
+      "name": "关键节点",
+      "type": "scatter",
+      "data": [
+        {
+          "value": [
+            0,
+            0.492
+          ],
+          "symbol": "circle",
+          "symbolSize": 11,
+          "itemStyle": {
+            "color": "%2338BDF8",
+            "borderColor": "%23F1F5F9",
+            "borderWidth": 2.2
+          },
+          "label": {
+            "show": true,
+            "position": "right",
+            "distance": 12,
+            "color": "%23F1F5F9",
+            "fontSize": 13,
+            "fontWeight": 700,
+            "lineHeight": 20,
+            "backgroundColor": "%230E141B",
+            "padding": [
+              4,
+              8
+            ],
+            "borderRadius": 4,
+            "formatter": "0.492",
+            "rich": {
+              "a": {
+                "color": "%2310B981",
+                "fontSize": 17,
+                "fontWeight": 700,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              },
+              "b": {
+                "color": "%238FA1B3",
+                "fontSize": 11.5,
+                "fontWeight": 400,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              }
+            }
+          }
+        },
+        {
+          "value": [
+            10,
+            0.599
+          ],
+          "symbol": "circle",
+          "symbolSize": 11,
+          "itemStyle": {
+            "color": "%2338BDF8",
+            "borderColor": "%23F1F5F9",
+            "borderWidth": 2.2
+          },
+          "label": {
+            "show": true,
+            "position": "top",
+            "distance": 12,
+            "color": "%23F1F5F9",
+            "fontSize": 13,
+            "fontWeight": 700,
+            "lineHeight": 20,
+            "backgroundColor": "%230E141B",
+            "padding": [
+              4,
+              8
+            ],
+            "borderRadius": 4,
+            "formatter": "0.599",
+            "rich": {
+              "a": {
+                "color": "%2310B981",
+                "fontSize": 17,
+                "fontWeight": 700,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              },
+              "b": {
+                "color": "%238FA1B3",
+                "fontSize": 11.5,
+                "fontWeight": 400,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              }
+            }
+          }
+        },
+        {
+          "value": [
+            20,
+            0.709
+          ],
+          "symbol": "circle",
+          "symbolSize": 11,
+          "itemStyle": {
+            "color": "%2338BDF8",
+            "borderColor": "%23F1F5F9",
+            "borderWidth": 2.2
+          },
+          "label": {
+            "show": true,
+            "position": "bottom",
+            "distance": 12,
+            "color": "%23F1F5F9",
+            "fontSize": 13,
+            "fontWeight": 700,
+            "lineHeight": 20,
+            "backgroundColor": "%230E141B",
+            "padding": [
+              4,
+              8
+            ],
+            "borderRadius": 4,
+            "formatter": "0.709",
+            "rich": {
+              "a": {
+                "color": "%2310B981",
+                "fontSize": 17,
+                "fontWeight": 700,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              },
+              "b": {
+                "color": "%238FA1B3",
+                "fontSize": 11.5,
+                "fontWeight": 400,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              }
+            }
+          }
+        },
+        {
+          "value": [
+            32,
+            0.8
+          ],
+          "symbol": "circle",
+          "symbolSize": 11,
+          "itemStyle": {
+            "color": "%2338BDF8",
+            "borderColor": "%23F1F5F9",
+            "borderWidth": 2.2
+          },
+          "label": {
+            "show": true,
+            "position": "bottom",
+            "distance": 12,
+            "color": "%23F1F5F9",
+            "fontSize": 13,
+            "fontWeight": 700,
+            "lineHeight": 20,
+            "backgroundColor": "%230E141B",
+            "padding": [
+              4,
+              8
+            ],
+            "borderRadius": 4,
+            "formatter": "0.800",
+            "rich": {
+              "a": {
+                "color": "%2310B981",
+                "fontSize": 17,
+                "fontWeight": 700,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              },
+              "b": {
+                "color": "%238FA1B3",
+                "fontSize": 11.5,
+                "fontWeight": 400,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              }
+            }
+          }
+        },
+        {
+          "value": [
+            35,
+            0.813
+          ],
+          "symbol": "circle",
+          "symbolSize": 12,
+          "itemStyle": {
+            "color": "%2310B981",
+            "borderColor": "%23F1F5F9",
+            "borderWidth": 2.2
+          },
+          "label": {
+            "show": true,
+            "position": "top",
+            "distance": 12,
+            "color": "%2310B981",
+            "fontSize": 17,
+            "fontWeight": 700,
+            "lineHeight": 20,
+            "backgroundColor": "%230E141B",
+            "padding": [
+              4,
+              8
+            ],
+            "borderRadius": 4,
+            "formatter": "0.813",
+            "rich": {
+              "a": {
+                "color": "%2310B981",
+                "fontSize": 17,
+                "fontWeight": 700,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              },
+              "b": {
+                "color": "%238FA1B3",
+                "fontSize": 11.5,
+                "fontWeight": 400,
+                "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+              }
+            }
+          }
+        }
+      ],
+      "z": 8
+    }
+  ],
+  "graphic": [
+    {
+      "type": "rect",
+      "shape": {
+        "x": 548,
+        "y": 296,
+        "width": 184,
+        "height": 74
+      },
+      "style": {
+        "fill": "%23101820",
+        "opacity": 0.72,
+        "rx": 6
+      },
+      "silent": true,
+      "z": 39
+    },
+    {
+      "type": "text",
+      "left": 566,
+      "top": 306,
+      "style": {
+        "text": "1990–2025 累计增长",
+        "fill": "%238FA1B3",
+        "fontSize": 12.5
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 566,
+      "top": 324,
+      "style": {
+        "text": " 65.2%",
+        "fill": "%2310B981",
+        "fontSize": 30,
+        "fontWeight": 700
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 128,
+      "top": 92.00002749999999,
+      "style": {
+        "text": "极高人类发展水平 ≥0.800",
+        "fill": "%23F1F5F9",
+        "fontSize": 12.5,
+        "fontWeight": 700
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 128,
+      "top": 137.90246249999996,
+      "style": {
+        "text": "高人类发展水平",
+        "fill": "%238FA1B3",
+        "fontSize": 11,
+        "fontWeight": 400
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 128,
+      "top": 211.07318750000002,
+      "style": {
+        "text": "中等人类发展水平",
+        "fill": "%238FA1B3",
+        "fontSize": 11,
+        "fontWeight": 400
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 128,
+      "top": 318.82927499999994,
+      "style": {
+        "text": "低人类发展水平",
+        "fill": "%238FA1B3",
+        "fontSize": 11,
+        "fontWeight": 400
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 118,
+        "y": 432,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "%2310B981"
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 139,
+      "top": 429,
+      "style": {
+        "text": "人类发展指数 HDI",
+        "fill": "%23F1F5F9",
+        "fontSize": 12
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 263.88,
+        "y": 432,
+        "width": 14,
+        "height": 9
+      },
+      "style": {
+        "fill": "%2338BDF8"
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 284.88,
+      "top": 429,
+      "style": {
+        "text": "关键节点",
+        "fill": "%23F1F5F9",
+        "fontSize": 12
+      },
+      "silent": true,
+      "z": 40
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "bottom": 10,
+      "style": {
+        "text": "数据来源：UNDP《2026 年人类发展报告》统计附表（2025 年数据）；历史序列为报告修订后口径",
+        "fill": "%238FA1B3",
+        "fontSize": 10.5
+      },
+      "silent": true,
+      "z": 40
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "$tpl": {
+    "title": "阳光有多毒，臭氧就有多狂",
+    "cat": "relation",
+    "keywords": [
+      "臭氧",
+      "紫外线",
+      "ozone",
+      "boxplot"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:阳光有多毒，臭氧就有多狂。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data",
+      "graphic[0].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552462963)"
+  },
+  "backgroundColor": "%23F2EDE3",
+  "title": {
+    "text": "阳光有多毒，臭氧就有多狂",
+    "subtext": "四城全年 6—19 时逐小时 · 按紫外线指数分档的臭氧分布",
+    "left": "center",
+    "top": 10,
+    "textStyle": {
+      "color": "#1F2421",
+      "fontSize": 18,
+      "fontWeight": 600
+    },
+    "subtextStyle": {
+      "color": "#646D68",
+      "fontSize": 12
+    }
+  },
+  "textStyle": {
+    "color": "#1F2421",
+    "fontFamily": "ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Hiragino Sans','Yu Gothic','Meiryo','Noto Sans JP','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif"
+  },
+  "graphic": [
+    {
+      "type": "text",
+      "left": 24,
+      "top": 534,
+      "style": {
+        "text": "数据源：Open-Meteo Air Quality (CAMS) · 本地时间",
+        "fill": "#8C857B",
+        "fontSize": 11
+      }
+    }
+  ],
+  "legend": {
+    "bottom": 56,
+    "textStyle": {
+      "color": "#646D68"
+    }
+  },
+  "grid": {
+    "left": 64,
+    "right": 64,
+    "top": 92,
+    "bottom": 112
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "UV 0—2",
+      "UV 2—4",
+      "UV 4—6",
+      "UV 6—8",
+      "UV 8 "
+    ],
+    "axisLine": {
+      "lineStyle": {
+        "color": "#8C857B"
+      }
+    },
+    "axisTick": {
+      "show": false,
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "axisLabel": {
+      "color": "#646D68",
+      "interval": 0
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "var(--d-grid)"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "axisLine": {
+      "show": false,
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "axisLabel": {
+      "color": "#646D68"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#E0DACB",
+        "type": "dashed"
+      }
+    },
+    "name": "O₃ µg/m³",
+    "nameTextStyle": {
+      "color": "#646D68"
+    },
+    "max": 240,
+    "axisTick": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "箱体：Q25—Q75 · 上须：P90 高值",
+      "type": "boxplot",
+      "data": [
+        [
+          14,
+          14,
+          38,
+          72,
+          113
+        ],
+        [
+          51,
+          51,
+          75,
+          110,
+          155
+        ],
+        [
+          76,
+          76,
+          100,
+          132,
+          177
+        ],
+        [
+          98,
+          98,
+          124,
+          170,
+          215
+        ],
+        [
+          110,
+          110,
+          148,
+          183,
+          223.5
+        ]
+      ],
+      "boxWidth": "36%",
+      "itemStyle": {
+        "color": "rgba(59,110,156,0.72)",
+        "borderColor": "#3B6E9C"
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#B83A2D",
+          "type": "dashed",
+          "width": 1.5
+        },
+        "label": {
+          "color": "#B83A2D",
+          "fontSize": 11,
+          "formatter": "国标 8 小时限值 160",
+          "position": "insideStartTop"
+        },
+        "data": [
+          {
+            "yAxis": 160
+          }
+        ]
+      },
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "name": "中位数",
+      "type": "scatter",
+      "data": [
+        38,
+        75,
+        100,
+        124,
+        148
+      ],
+      "symbol": "circle",
+      "symbolSize": 8,
+      "itemStyle": {
+        "color": "#1F2421"
+      },
+      "z": 3,
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "name": "P90 高值",
+      "type": "scatter",
+      "data": [
+        113,
+        155,
+        177,
+        215,
+        223.5
+      ],
+      "symbol": "circle",
+      "symbolSize": 10,
+      "itemStyle": {
+        "color": "#F2EDE3",
+        "borderColor": "#3B6E9C",
+        "borderWidth": 2
+      },
+      "label": {
+        "show": true,
+        "position": "top",
+        "color": "#3B6E9C",
+        "fontSize": 11,
+        "textBorderWidth": 0
+      },
+      "z": 3
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "$tpl": {
+    "title": "34 项常见运动的疲劳评分与单次训练净消耗散点图",
+    "cat": "relation",
+    "keywords": [
+      "运动",
+      "疲劳",
+      "热量",
+      "exercise",
+      "scatter"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:34 项常见运动的疲劳评分与单次训练净消耗散点图。",
+    "content": [
+      "title.text",
+      "series[0].type",
+      "series[0].data[0].value",
+      "series[0].data[1].value",
+      "series[1].type",
+      "series[1].data[0].value",
+      "series[2].type",
+      "series[2].data[0].value",
+      "series[2].data[1].value",
+      "series[2].data[2].value",
+      "series[3].type",
+      "series[3].data[0].value",
+      "series[3].data[1].value",
+      "series[3].data[2].value",
+      "series[3].data[3].value",
+      "series[4].type",
+      "series[4].data[0].value",
+      "series[4].data[1].value",
+      "series[4].data[2].value",
+      "series[4].data[3].value",
+      "series[5].type",
+      "series[5].data[0].value",
+      "series[5].data[1].value",
+      "series[6].type",
+      "series[6].data[0].value",
+      "series[7].type",
+      "series[7].data[0].value",
+      "series[7].data[1].value",
+      "series[8].type",
+      "series[8].data[0].value",
+      "series[8].data[1].value",
+      "series[9].type",
+      "series[9].data[0].value",
+      "series[9].data[1].value",
+      "series[10].type",
+      "series[10].data[0].value",
+      "series[10].data[1].value",
+      "series[11].type",
+      "series[11].data[0].value",
+      "series[12].type",
+      "series[12].data[0].value",
+      "series[13].type",
+      "series[13].data[0].value",
+      "series[14].type",
+      "series[14].data[0].value",
+      "series[14].data[1].value",
+      "series[15].type",
+      "series[15].data[0].value",
+      "series[15].data[1].value",
+      "series[15].data[2].value",
+      "series[16].type",
+      "series[16].data[0].value",
+      "series[17].type",
+      "series[17].data",
+      "graphic[0].style.text",
+      "graphic[1].style.text",
+      "graphic[2].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552193393)"
+  },
+  "backgroundColor": "%23111615",
+  "textStyle": {
+    "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
+    "color": "%23F0F5F3"
+  },
+  "title": {
+    "text": "34 项常见运动的疲劳评分与单次训练净消耗散点图",
+    "left": "center",
+    "top": 14,
+    "textStyle": {
+      "color": "%23F0F5F3",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    }
+  },
+  "grid": {
+    "left": 66,
+    "right": 30,
+    "top": 100,
+    "bottom": 96
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 10,
+    "interval": 2,
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 440,
+    "interval": 100,
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "graphic": [
+    {
+      "type": "text",
+      "left": 20,
+      "bottom": 10,
+      "style": {
+        "text": "数据来源：2024 Adult Compendium of Physical Activities；单次净消耗 = METs × 70kg × 有效做功分钟",
+        "fill": "%238A9E99",
+        "fontSize": 10.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 20,
+      "top": 72,
+      "style": {
+        "text": "单次训练净消耗（千卡）",
+        "fill": "%238A9E99",
+        "fontSize": 11.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 483.6,
+      "top": 650,
+      "style": {
+        "text": "主观疲劳评分（0–10）",
+        "fill": "%238A9E99",
+        "fontSize": 11.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    }
+  ],
+  "series": [
+    {
+      "type": "scatter",
+      "symbol": "path://M19 8C20.7657 15.8788 21.7826 32.8365 13.3074 36.6184C12.8258 36.9335 11.1564 37.4693 7.68928 37.0911C5.68266 36.8722 3.40467 39.3542 6.56568 42.7639C7.34236 43.6016 9.06974 44.4657 13.3074 43.7093H21.0122C22.9384 43.7093 26.1166 41.3457 29.1985 35.6729C30.3221 34.0971 33.5324 30.8511 37.3848 30.4729C39.7926 30.3153 44.2228 28.3929 42.6819 21.9637C39.9259 15.5052 33.541 9.29458 32 4",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%2334D399"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            1,
+            196
+          ],
+          "label": {
+            "formatter": "散步",
+            "position": "right",
+            "distance": 8
+          }
+        },
+        {
+          "value": [
+            3,
+            224
+          ],
+          "label": {
+            "formatter": "快走",
+            "position": "left",
+            "distance": 8
+          },
+          "symbolOffset": [
+            -34,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M26 22.5C26 22.5 26 13 26 10C26 7 28 4 32 4C36 4 38 7 38 10C38 13 38 34 38 34M32.75 34H43.25L44 40H32L32.75 34ZM10 40H25.8864C25.9491 40 26 39.9491 26 39.8864V23.2546C26 15.9343 20.0657 10 12.7454 10V10C9.57228 10 7 12.5723 7 15.7454V29M14 10V29",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%23A78BFA"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            2,
+            122.5
+          ],
+          "label": {
+            "formatter": "家务",
+            "position": "left",
+            "distance": 8
+          },
+          "symbolOffset": [
+            -17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M41 8L29 17.5909V44M10.1111 23.25L19 18V28.9167L7 41",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%23A78BFA"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            2,
+            134.2
+          ],
+          "label": {
+            "formatter": "哈他瑜伽",
+            "position": "right",
+            "distance": 8
+          },
+          "symbolOffset": [
+            17,
+            0
+          ]
+        },
+        {
+          "value": [
+            3,
+            141.8
+          ],
+          "label": {
+            "formatter": "流瑜伽",
+            "position": "right",
+            "distance": 8
+          }
+        },
+        {
+          "value": [
+            4,
+            186.7
+          ],
+          "label": {
+            "formatter": "力量瑜伽",
+            "position": "top",
+            "distance": 6
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M33 14C35.7614 14 38 11.7614 38 9C38 6.23858 35.7614 4 33 4C30.2386 4 28 6.23858 28 9C28 11.7614 30.2386 14 33 14ZM40.0002 22.9998H32.3702C31.8102 22.9998 31.2702 22.7598 30.8902 22.3498L25.5502 16.5698C24.9002 15.8598 23.8402 15.7098 23.0202 16.2098L15.5702 20.7898C14.9402 21.1798 14.9402 22.0998 15.5702 22.4898L23.0302 27.0598C23.6202 27.4198 23.9902 28.0698 23.9902 28.7698L24.0002 37.9998",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            2,
+            280
+          ],
+          "label": {
+            "formatter": "骑行·休闲",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2334D399"
+          }
+        },
+        {
+          "value": [
+            4,
+            277.7
+          ],
+          "label": {
+            "formatter": "室内单车",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2334D399"
+          }
+        },
+        {
+          "value": [
+            4,
+            420
+          ],
+          "label": {
+            "formatter": "骑行·中速",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2334D399"
+          }
+        },
+        {
+          "value": [
+            6,
+            262.5
+          ],
+          "label": {
+            "formatter": "动感单车",
+            "position": "left",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2338BDF8"
+          },
+          "symbolOffset": [
+            -34,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M4 34L6.5 35.3514C8.1 36.2162 9.9 36.2162 11.5 35.3514C13.1 34.4865 14.9 34.4865 16.5 35.3514C18.1 36.2162 19.9 36.2162 21.5 35.3514C23.1 34.4865 24.9 34.4865 26.5 35.3514C28.1 36.2162 29.9 36.2162 31.5 35.3514C33.1 34.4865 34.9 34.4865 36.5 35.3514C38.1 36.2162 39.9 36.2162 41.5 35.3514L44 34M4 40L6.5 41.3514C8.1 42.2162 9.9 42.2162 11.5 41.3514C13.1 40.4865 14.9 40.4865 16.5 41.3514C18.1 42.2162 19.9 42.2162 21.5 41.3514C23.1 40.4865 24.9 40.4865 26.5 41.3514C28.1 42.2162 29.9 42.2162 31.5 41.3514C33.1 40.4865 34.9 40.4865 36.5 41.3514C38.1 42.2162 39.9 42.2162 41.5 41.3514L44 40M43.5877 28C44.3774 24.171 44.0475 20.0621 42.398 16.1932C38.0894 6.02588 26.343 1.27715 16.1861 5.596C7.28884 9.37498 2.5503 18.8325 4.38973 27.94M16 6C14.47 13.17 17.7899 20.11 23.9999 24M23.3896 28C23.7396 26.71 23.9496 25.37 23.9996 24M44 26.0002C38.55 21.0902 30.47 20.5602 24 24.0002M18 16C18 16 28.56 7.50998 41 14M13 28C10.01 24.73 7.26 20.29 7 14M34.3097 22.0898C34.3097 22.0898 34.5297 24.5898 33.9297 28.0398",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            3,
+            203
+          ],
+          "label": {
+            "formatter": "自由泳·慢",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2334D399"
+          }
+        },
+        {
+          "value": [
+            3,
+            247.3
+          ],
+          "label": {
+            "formatter": "蛙泳",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2334D399"
+          },
+          "symbolOffset": [
+            34,
+            0
+          ]
+        },
+        {
+          "value": [
+            5,
+            228.7
+          ],
+          "label": {
+            "formatter": "自由泳·快",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2334D399"
+          }
+        },
+        {
+          "value": [
+            6,
+            161
+          ],
+          "label": {
+            "formatter": "蝶泳",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23F59E0B"
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M39.75 44.0001H9.31C6.38 44.0001 4 41.6201 4 38.6901V33.2701C4 32.0601 5.06 31.1301 6.25 31.2801L40.27 35.5301C42.4 35.8001 44 37.6101 44 39.7501C44 42.1001 42.1 44.0001 39.75 44.0001ZM16 32L4 4H10.43M6 31L12 23M25 15H9",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%2334D399"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            3,
+            233.3
+          ],
+          "label": {
+            "formatter": "椭圆机·中",
+            "position": "top",
+            "distance": 28
+          }
+        },
+        {
+          "value": [
+            5,
+            210
+          ],
+          "label": {
+            "formatter": "椭圆机·高",
+            "position": "right",
+            "distance": 8
+          },
+          "symbolOffset": [
+            17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M43 25.9999C40.5466 24.992 36 21 28 26.9997C25.8971 25.8237 22 23 16 27.9997C15.299 25.1441 15.1588 18.6438 16 12.9997C16.3505 12.1598 17.7943 11.5652 22 15.9998L27 10.9999C26.6495 8.81612 24 6 16 6C13 6 10.2617 8.56527 9 12.9998C7.42284 17.5353 5 27.9998 5 33.9998C4.99999 35.8476 7.5 39.9999 17 39.9999C19 39.9999 24.8502 40.225 32 36.9998L38 41.9997",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%23A78BFA"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            4,
+            13.1
+          ],
+          "label": {
+            "formatter": "平板支撑",
+            "position": "right",
+            "distance": 8
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M30.0195 16C32.781 16 35.0195 13.7614 35.0195 11C35.0195 8.23858 32.781 6 30.0195 6C27.2581 6 25.0195 8.23858 25.0195 11C25.0195 13.7614 27.2581 16 30.0195 16ZM42 31L35 44M32.01 40L26 29L9 40L21 20L44 25M4 40H44",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            4,
+            145.8
+          ],
+          "label": {
+            "formatter": "划船机·中",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23A78BFA"
+          }
+        },
+        {
+          "value": [
+            6,
+            192.5
+          ],
+          "label": {
+            "formatter": "划船机·高",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23F59E0B"
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M24 27C26.7614 27 29 24.7614 29 22C29 19.2386 26.7614 17 24 17C21.2386 17 19 19.2386 19 22C19 24.7614 21.2386 27 24 27ZM4 9H44M4 4V14M44 4V14M11 9V26.1L24 34L37 26V9M24 34V44",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            5,
+            102.1
+          ],
+          "label": {
+            "formatter": "力量·中",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23A78BFA"
+          }
+        },
+        {
+          "value": [
+            7,
+            140
+          ],
+          "label": {
+            "formatter": "举铁",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23F59E0B"
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M19.5 44C21.99 44 24 41.99 24 39.5V19H20L15 39.5C15 41.99 17.01 44 19.5 44ZM20.0004 19H16.0004L6.68045 37.9C5.57045 40.51 7.16045 43.64 9.98045 43.97C10.1504 43.99 10.3204 44 10.5004 44C12.9904 44 15.0004 41.99 15.0004 39.5M28.5 44C26.01 44 24 41.99 24 39.5V19H28L33 39.5C33 41.99 30.99 44 28.5 44ZM28 19H32L41.32 37.9C42.43 40.51 40.84 43.64 38.02 43.97C37.85 43.99 37.68 44 37.5 44C35.01 44 33 41.99 33 39.5M16.06 13C16.02 12.67 16 12.34 16 12C16 7.58 19.58 4 24 4C28.42 4 32 7.58 32 12C32 12.34 31.98 12.67 31.94 13H16.06Z",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            5,
+            192.5
+          ],
+          "label": {
+            "formatter": "羽毛球·社交",
+            "position": "bottom",
+            "distance": 6
+          },
+          "itemStyle": {
+            "borderColor": "%23A78BFA"
+          },
+          "symbolOffset": [
+            -17,
+            0
+          ]
+        },
+        {
+          "value": [
+            7,
+            262.5
+          ],
+          "label": {
+            "formatter": "羽毛球·竞技",
+            "position": "bottom",
+            "distance": 6
+          },
+          "itemStyle": {
+            "borderColor": "%2338BDF8"
+          },
+          "symbolOffset": [
+            -17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M35 13L13 35H4V44H13L35 22H44V13H35ZM19 13L28 4M22 4H28V10M14 18L5 27M11 27H5V21",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%23F59E0B"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            6,
+            79.3
+          ],
+          "label": {
+            "formatter": "爬楼梯",
+            "position": "left",
+            "distance": 8
+          },
+          "symbolOffset": [
+            -17,
+            0
+          ]
+        },
+        {
+          "value": [
+            8,
+            86.8
+          ],
+          "label": {
+            "formatter": "爬楼梯·快",
+            "position": "right",
+            "distance": 8
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M13 10V38M44 24L4 24M35 10V38M7 14L7 34M41 14L41 34",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%23F59E0B"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            6,
+            87.5
+          ],
+          "label": {
+            "formatter": "深蹲/硬拉",
+            "position": "right",
+            "distance": 8
+          },
+          "symbolOffset": [
+            17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44ZM24 4C23.8991 10.6682 22.2619 15.6696 19.0884 19.0044C15.9148 22.3391 10.8853 24.0071 4 24.0083M43.9682 25.0052C37.4557 24.5585 32.4795 25.9505 29.0395 29.1812C25.5994 32.4119 23.9206 37.3515 24.0029 43.9999",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%2338BDF8"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            6,
+            280
+          ],
+          "label": {
+            "formatter": "网球",
+            "position": "top",
+            "distance": 6
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M24 22C26.7614 22 29 19.7614 29 17C29 14.2386 26.7614 12 24 12C21.2386 12 19 14.2386 19 17C19 19.7614 21.2386 22 24 22ZM23 29L21 36L12 34L7 44M21 36L23 44H34M7 22.9998L23 28.9998L35 26.9998L41.04 22.0298M12 3.99985C26 1.99985 36 5.99985 44 14.9998",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%2338BDF8"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            6,
+            280
+          ],
+          "label": {
+            "formatter": "有氧操",
+            "position": "top",
+            "distance": 6
+          },
+          "symbolOffset": [
+            34,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M36 15C38.7614 15 41 12.7614 41 10C41 7.23858 38.7614 5 36 5C33.2386 5 31 7.23858 31 10C31 12.7614 33.2386 15 36 15ZM12 16.7691L20.0031 13.998L31 19.2466L20.0031 27.4442L31 34.6834L24.0083 43.998M35.3203 21.6434L38.002 23.1018L44.0003 17.4658M16.849 31.5454L13.8793 35.4572L4.00391 40.9964",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%2338BDF8"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            6,
+            350
+          ],
+          "label": {
+            "formatter": "慢跑",
+            "position": "right",
+            "distance": 8
+          }
+        },
+        {
+          "value": [
+            7,
+            271.2
+          ],
+          "label": {
+            "formatter": "跑步6mph",
+            "position": "right",
+            "distance": 8
+          },
+          "symbolOffset": [
+            17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M10 32C10 32 10 14.866 10 11C10 7.13401 13.134 4 17 4C20.866 4 24 7.13401 24 11C24 11 24 33.134 24 37C24 40.866 27.134 44 31 44C34.866 44 38 40.866 38 37V16M41 4V16H35V4H41ZM32 16H35M44 16H41M41 16V4H35V16M41 16H35M7 44V32H13V44H7ZM16 32H13M4 32H7M7 32V44H13V32M7 32H13",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            7,
+            193.7
+          ],
+          "label": {
+            "formatter": "跳绳·慢",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23F59E0B"
+          }
+        },
+        {
+          "value": [
+            9,
+            143.5
+          ],
+          "label": {
+            "formatter": "跳绳·快",
+            "position": "left",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%23F59E0B"
+          },
+          "symbolOffset": [
+            -17,
+            0
+          ]
+        },
+        {
+          "value": [
+            9,
+            206.5
+          ],
+          "label": {
+            "formatter": "跳绳·中",
+            "position": "right",
+            "distance": 8
+          },
+          "itemStyle": {
+            "borderColor": "%2338BDF8"
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "path://M8 10L20 20.254V29.9683L10.8571 44M40 10L28 20.254V29.9683L37.1429 44",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderWidth": 1.6,
+        "borderColor": "%23F59E0B"
+      },
+      "label": {
+        "show": true,
+        "position": "bottom",
+        "distance": 8,
+        "fontSize": 10,
+        "color": "%23C9D6D2",
+        "backgroundColor": "%23111615",
+        "padding": [
+          1,
+          2
+        ]
+      },
+      "z": 4,
+      "data": [
+        {
+          "value": [
+            9,
+            154
+          ],
+          "label": {
+            "formatter": "波比HIIT",
+            "position": "right",
+            "distance": 8
+          },
+          "symbolOffset": [
+            17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "data": [],
+      "markLine": {
+        "symbol": [
+          "none",
+          "arrow"
+        ],
+        "symbolSize": [
+          7,
+          9
+        ],
+        "silent": true,
+        "lineStyle": {
+          "color": "%239FB3AC",
+          "width": 1.2,
+          "type": "solid"
+        },
+        "label": {
+          "show": false
+        },
+        "data": [
+          {
+            "xAxis": 5
+          },
+          {
+            "yAxis": 194.85
+          }
+        ]
+      },
+      "markPoint": {
+        "symbol": "circle",
+        "symbolSize": 1,
+        "itemStyle": {
+          "color": "rgba(0,0,0,0)"
+        },
+        "label": {
+          "show": true,
+          "position": "inside",
+          "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
+          "formatter": "{b}"
+        },
+        "data": [
+          {
+            "coord": [
+              0.4,
+              405
+            ],
+            "name": "低疲劳 · 消耗多",
+            "label": {
+              "position": "right",
+              "distance": 3,
+              "color": "%2334D399",
+              "fontSize": 10.5,
+              "backgroundColor": "%23111615",
+              "padding": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "coord": [
+              9.6,
+              405
+            ],
+            "name": "高疲劳 · 消耗多",
+            "label": {
+              "position": "left",
+              "distance": 3,
+              "color": "%2338BDF8",
+              "fontSize": 10.5,
+              "backgroundColor": "%23111615",
+              "padding": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "coord": [
+              0.4,
+              25
+            ],
+            "name": "低疲劳 · 消耗少",
+            "label": {
+              "position": "right",
+              "distance": 3,
+              "color": "%23A78BFA",
+              "fontSize": 10.5,
+              "backgroundColor": "%23111615",
+              "padding": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "coord": [
+              9.6,
+              25
+            ],
+            "name": "高疲劳 · 消耗少",
+            "label": {
+              "position": "left",
+              "distance": 3,
+              "color": "%23F59E0B",
+              "fontSize": 10.5,
+              "backgroundColor": "%23111615",
+              "padding": [
+                1,
+                2
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

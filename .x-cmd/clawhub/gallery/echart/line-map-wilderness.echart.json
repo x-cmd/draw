@@ -1,0 +1,238 @@
+{
+  "$tpl": {
+    "title": "GTA VI 的地图，七成是荒野",
+    "cat": "trend",
+    "keywords": [
+      "地图",
+      "荒野",
+      "GTA",
+      "map",
+      "wild"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:GTA VI 的地图，七成是荒野。",
+    "content": [
+      "title.text",
+      "xAxis.data",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552496821)"
+  },
+  "backgroundColor": {
+    "type": "linear",
+    "x": 0,
+    "y": 0,
+    "x2": 0,
+    "y2": 1,
+    "colorStops": [
+      {
+        "offset": 0,
+        "color": "#161030"
+      },
+      {
+        "offset": 0.6,
+        "color": "#0d0919"
+      },
+      {
+        "offset": 1,
+        "color": "#090710"
+      }
+    ]
+  },
+  "title": {
+    "text": "GTA VI 的地图，七成是荒野",
+    "left": "center",
+    "top": 25,
+    "textStyle": {
+      "color": "#ffffff",
+      "fontSize": 18,
+      "fontWeight": "bold"
+    }
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "top": 58,
+    "textStyle": {
+      "color": "#e6edf3"
+    }
+  },
+  "grid": {
+    "left": "8%",
+    "right": "8%",
+    "top": 95,
+    "bottom": 45,
+    "containLabel": true
+  },
+  "xAxis": {
+    "type": "category",
+    "boundaryGap": false,
+    "data": [
+      "GTA III\n(自由城)",
+      "Vice City\n(罪恶城)",
+      "GTA IV\n(自由城)",
+      "San Andreas\n(三城荒野)",
+      "GTA V\n(洛圣都)",
+      "GTA VI\n(Leonida州)"
+    ],
+    "axisLine": {
+      "lineStyle": {
+        "color": "#2a2342"
+      }
+    },
+    "axisLabel": {
+      "color": "#e6edf3",
+      "fontWeight": "bold",
+      "interval": 0,
+      "rotate": 18
+    },
+    "axisTick": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "var(--d-grid)"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "max": 100,
+    "name": "占比 (%)",
+    "nameTextStyle": {
+      "color": "#94a3b8"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#161224",
+        "type": "dashed"
+      }
+    },
+    "axisLabel": {
+      "color": "#94a3b8",
+      "formatter": "{value}%"
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "axisTick": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "城市建成区 (%)",
+      "type": "line",
+      "stack": "t",
+      "smooth": false,
+      "symbol": "circle",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#ff2a85"
+      },
+      "lineStyle": {
+        "width": 2.5,
+        "color": "#ff2a85"
+      },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(255, 106, 169, 0.75)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(255, 42, 133, 0.25)"
+            }
+          ]
+        }
+      },
+      "label": {
+        "show": true,
+        "position": "insideTop",
+        "distance": 6,
+        "color": "#ffffff",
+        "fontWeight": "bold",
+        "formatter": "{c}%",
+        "textBorderWidth": 0
+      },
+      "data": [
+        85,
+        72,
+        88,
+        45,
+        32,
+        28
+      ]
+    },
+    {
+      "name": "自然荒野 / 湿地 / 水域 (%)",
+      "type": "line",
+      "stack": "t",
+      "smooth": false,
+      "symbol": "circle",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#00f0ff"
+      },
+      "lineStyle": {
+        "width": 2.5,
+        "color": "#00f0ff"
+      },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(139, 247, 255, 0.8)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(0, 194, 216, 0.35)"
+            }
+          ]
+        }
+      },
+      "label": {
+        "show": false,
+        "position": "insideTop",
+        "distance": 6,
+        "color": "#062a30",
+        "fontWeight": "bold",
+        "formatter": "{c}%",
+        "textBorderWidth": 0
+      },
+      "data": [
+        15,
+        28,
+        12,
+        55,
+        68,
+        72
+      ]
+    }
+  ]
+}

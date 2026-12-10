@@ -1,0 +1,477 @@
+{
+  "$tpl": {
+    "title": "All models",
+    "cat": "relation",
+    "keywords": [
+      "agent",
+      "模型",
+      "成本",
+      "通过率",
+      "pareto",
+      "benchmark"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:All models。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.name",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data[0].name",
+      "series[1].data[0].value",
+      "series[1].data[1].name",
+      "series[1].data[1].value",
+      "series[1].data[2].name",
+      "series[1].data[2].value",
+      "series[1].data[3].name",
+      "series[1].data[3].value",
+      "series[1].data[4].name",
+      "series[1].data[4].value",
+      "series[1].data[5].name",
+      "series[1].data[5].value",
+      "series[1].data[6].name",
+      "series[1].data[6].value",
+      "series[1].data[7].name",
+      "series[1].data[7].value",
+      "series[1].data[8].name",
+      "series[1].data[8].value",
+      "series[1].data[9].name",
+      "series[1].data[9].value",
+      "series[1].data[10].name",
+      "series[1].data[10].value",
+      "series[1].data[11].name",
+      "series[1].data[11].value",
+      "series[1].data[12].name",
+      "series[1].data[12].value",
+      "series[1].data[13].name",
+      "series[1].data[13].value",
+      "series[1].data[14].name",
+      "series[1].data[14].value",
+      "series[1].data[15].name",
+      "series[1].data[15].value",
+      "series[1].data[16].name",
+      "series[1].data[16].value",
+      "series[1].data[17].name",
+      "series[1].data[17].value",
+      "series[1].data[18].name",
+      "series[1].data[18].value",
+      "series[1].data[19].name",
+      "series[1].data[19].value",
+      "series[1].data[20].name",
+      "series[1].data[20].value"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552017122)"
+  },
+  "backgroundColor": "#0b0d12",
+  "animation": false,
+  "title": {
+    "text": "All models",
+    "subtext": "FrontierHarness v1.1 · cost / pass rate",
+    "left": 18,
+    "top": 12,
+    "textStyle": {
+      "color": "#e6edf3",
+      "fontSize": 18
+    },
+    "subtextStyle": {
+      "color": "#8b949e",
+      "fontSize": 12
+    }
+  },
+  "grid": {
+    "left": 64,
+    "right": 190,
+    "top": 88,
+    "bottom": 64
+  },
+  "xAxis": {
+    "type": "value",
+    "name": "average cost per task →",
+    "nameLocation": "end",
+    "nameGap": 12,
+    "min": 0.5,
+    "max": 0.95,
+    "interval": 0.05,
+    "axisLabel": {
+      "formatter": "${value}",
+      "color": "#8b949e"
+    },
+    "nameTextStyle": {
+      "color": "#8b949e"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#22262d"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "↑ pass rate",
+    "nameLocation": "end",
+    "nameGap": 16,
+    "min": 50,
+    "max": 64,
+    "interval": 2,
+    "axisLabel": {
+      "formatter": "{value}%",
+      "color": "#8b949e"
+    },
+    "nameTextStyle": {
+      "color": "#8b949e"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#22262d"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "Pareto frontier",
+      "type": "line",
+      "data": [
+        [
+          0.563,
+          57.7
+        ],
+        [
+          0.573,
+          61.1
+        ],
+        [
+          0.659,
+          61.9
+        ]
+      ],
+      "showSymbol": false,
+      "lineStyle": {
+        "type": "dashed",
+        "color": "#6e7681",
+        "width": 1.5
+      },
+      "silent": true,
+      "z": 1
+    },
+    {
+      "name": "Harness",
+      "type": "scatter",
+      "symbolSize": 14,
+      "data": [
+        {
+          "name": "Codex CLI",
+          "value": [
+            0.573,
+            61.1
+          ],
+          "itemStyle": {
+            "color": "#39c5cf"
+          },
+          "label": {
+            "color": "#39c5cf",
+            "position": "left"
+          }
+        },
+        {
+          "name": "Pi",
+          "value": [
+            0.563,
+            57.7
+          ],
+          "itemStyle": {
+            "color": "#c678dd"
+          },
+          "label": {
+            "color": "#c678dd",
+            "position": "left"
+          }
+        },
+        {
+          "name": "Oh My Pi",
+          "value": [
+            0.564,
+            57.3
+          ],
+          "itemStyle": {
+            "color": "#a371f7"
+          },
+          "label": {
+            "color": "#a371f7",
+            "position": "bottom"
+          }
+        },
+        {
+          "name": "ZCode",
+          "value": [
+            0.659,
+            61.9
+          ],
+          "itemStyle": {
+            "color": "#d4b57e"
+          },
+          "label": {
+            "color": "#d4b57e",
+            "position": "right"
+          }
+        },
+        {
+          "name": "KimiCode",
+          "value": [
+            0.653,
+            60.2
+          ],
+          "itemStyle": {
+            "color": "#f778ba"
+          },
+          "label": {
+            "color": "#f778ba",
+            "position": "left"
+          }
+        },
+        {
+          "name": "OpenCode",
+          "value": [
+            0.646,
+            57.4
+          ],
+          "itemStyle": {
+            "color": "#e3b341"
+          },
+          "label": {
+            "color": "#e3b341",
+            "position": "left"
+          }
+        },
+        {
+          "name": "Maka",
+          "value": [
+            0.654,
+            57.7
+          ],
+          "itemStyle": {
+            "color": "#f0df72"
+          },
+          "label": {
+            "color": "#f0df72",
+            "position": "top"
+          }
+        },
+        {
+          "name": "MiniMax Code",
+          "value": [
+            0.647,
+            56.8
+          ],
+          "itemStyle": {
+            "color": "#ff7b72"
+          },
+          "label": {
+            "color": "#ff7b72",
+            "position": "bottom"
+          }
+        },
+        {
+          "name": "DeepSeek Harness: Minimal",
+          "value": [
+            0.661,
+            57.4
+          ],
+          "itemStyle": {
+            "color": "#79c0ff"
+          },
+          "label": {
+            "color": "#79c0ff",
+            "position": "right"
+          }
+        },
+        {
+          "name": "Hermes Agent",
+          "value": [
+            0.692,
+            59.9
+          ],
+          "itemStyle": {
+            "color": "#d2a8ff"
+          },
+          "label": {
+            "color": "#d2a8ff",
+            "position": "left"
+          }
+        },
+        {
+          "name": "Cline CLI",
+          "value": [
+            0.689,
+            57.7
+          ],
+          "itemStyle": {
+            "color": "#56d4dd"
+          },
+          "label": {
+            "color": "#56d4dd",
+            "position": "right"
+          }
+        },
+        {
+          "name": "Grok Build",
+          "value": [
+            0.723,
+            60
+          ],
+          "itemStyle": {
+            "color": "#e3b341"
+          },
+          "label": {
+            "color": "#e3b341",
+            "position": "right"
+          }
+        },
+        {
+          "name": "Alma",
+          "value": [
+            0.731,
+            59.7
+          ],
+          "itemStyle": {
+            "color": "#ffa657"
+          },
+          "label": {
+            "color": "#ffa657",
+            "position": "right"
+          }
+        },
+        {
+          "name": "DeepSeek Harness: Standard",
+          "value": [
+            0.697,
+            55
+          ],
+          "itemStyle": {
+            "color": "#a5d6ff"
+          },
+          "label": {
+            "color": "#a5d6ff",
+            "position": "left"
+          }
+        },
+        {
+          "name": "DeepSeek Harness: Creator",
+          "value": [
+            0.713,
+            56.1
+          ],
+          "itemStyle": {
+            "color": "#1f6feb"
+          },
+          "label": {
+            "color": "#1f6feb",
+            "position": "left"
+          }
+        },
+        {
+          "name": "mini-SWE-agent",
+          "value": [
+            0.757,
+            58.6
+          ],
+          "itemStyle": {
+            "color": "#8b949e"
+          },
+          "label": {
+            "color": "#8b949e",
+            "position": "right"
+          }
+        },
+        {
+          "name": "DeepSeek Harness: Code",
+          "value": [
+            0.732,
+            55.2
+          ],
+          "itemStyle": {
+            "color": "#56d4dd"
+          },
+          "label": {
+            "color": "#56d4dd",
+            "position": "bottom"
+          }
+        },
+        {
+          "name": "Exo",
+          "value": [
+            0.691,
+            50.6
+          ],
+          "itemStyle": {
+            "color": "#56d364"
+          },
+          "label": {
+            "color": "#56d364",
+            "position": "right"
+          }
+        },
+        {
+          "name": "GitHub Copilot CLI",
+          "value": [
+            0.787,
+            56.9
+          ],
+          "itemStyle": {
+            "color": "#d2a8ff"
+          },
+          "label": {
+            "color": "#d2a8ff",
+            "position": "right"
+          }
+        },
+        {
+          "name": "Claude Code",
+          "value": [
+            0.915,
+            58.9
+          ],
+          "itemStyle": {
+            "color": "#ff9e80"
+          },
+          "label": {
+            "color": "#ff9e80",
+            "position": "left"
+          }
+        },
+        {
+          "name": "Antigravity CLI",
+          "value": [
+            0.897,
+            55
+          ],
+          "itemStyle": {
+            "color": "#7ee787"
+          },
+          "label": {
+            "color": "#7ee787",
+            "position": "right"
+          }
+        }
+      ],
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "position": "right",
+        "fontSize": 11,
+        "distance": 8
+      },
+      "labelLayout": {
+        "moveOverlap": "shiftY"
+      },
+      "itemStyle": {
+        "borderColor": "#0b0d12",
+        "borderWidth": 2
+      },
+      "z": 3
+    }
+  ]
+}

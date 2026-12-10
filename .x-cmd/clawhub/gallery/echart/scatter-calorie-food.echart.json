@@ -1,0 +1,581 @@
+{
+  "$tpl": {
+    "title": "常见高热量饮食与慢跑单次热量消耗对比",
+    "cat": "relation",
+    "keywords": [
+      "热量",
+      "饮食",
+      "慢跑",
+      "calorie",
+      "food"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:常见高热量饮食与慢跑单次热量消耗对比。",
+    "content": [
+      "title.text",
+      "xAxis.name",
+      "yAxis.data",
+      "series[0].type",
+      "series[0].data[0].value",
+      "series[0].data[1].value",
+      "series[0].data[2].value",
+      "series[0].data[3].value",
+      "series[0].data[4].value",
+      "series[0].data[5].value",
+      "series[0].data[6].value",
+      "series[1].type",
+      "series[1].data[0].value",
+      "series[1].data[1].value",
+      "series[1].data[2].value",
+      "series[1].data[3].value",
+      "series[1].data[4].value",
+      "series[1].data[5].value",
+      "series[1].data[6].value",
+      "graphic[0].style.text",
+      "graphic[1].style.text",
+      "graphic[2].style.text",
+      "graphic[3].style.text",
+      "graphic[4].style.text",
+      "graphic[5].style.text",
+      "graphic[6].style.text",
+      "graphic[7].style.text",
+      "graphic[8].style.text",
+      "graphic[9].style.text",
+      "graphic[10].style.text",
+      "graphic[11].style.text",
+      "graphic[12].style.text",
+      "graphic[13].style.text",
+      "graphic[14].style.text",
+      "graphic[16].style.text",
+      "graphic[18].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552219218)"
+  },
+  "backgroundColor": "#111615",
+  "textStyle": {
+    "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
+    "color": "#F0F5F3"
+  },
+  "title": {
+    "text": "常见高热量饮食与慢跑单次热量消耗对比",
+    "left": "center",
+    "top": 16,
+    "textStyle": {
+      "color": "#F0F5F3",
+      "fontSize": 19,
+      "fontWeight": 600,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    }
+  },
+  "graphic": [
+    {
+      "type": "text",
+      "left": 26,
+      "top": 104.74,
+      "style": {
+        "text": "一份汉堡快餐套餐",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 121.74,
+      "style": {
+        "text": "≈ 86 分钟慢跑",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 158.45,
+      "style": {
+        "text": "60 分钟慢跑",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 175.45,
+      "style": {
+        "text": "7.5 METs × 60 分钟",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 212.17,
+      "style": {
+        "text": "一杯全糖奶茶",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 229.17,
+      "style": {
+        "text": "500ml，≈ 51 分钟慢跑",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 265.88,
+      "style": {
+        "text": "一块奶油蛋糕",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 282.88,
+      "style": {
+        "text": "≈ 40 分钟慢跑",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 319.59,
+      "style": {
+        "text": "一份中份薯条",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 336.59,
+      "style": {
+        "text": "≈ 39 分钟慢跑",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 373.31,
+      "style": {
+        "text": "30 分钟慢跑",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 390.31,
+      "style": {
+        "text": "7.5 METs × 30 分钟",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 427.02,
+      "style": {
+        "text": "一罐可乐",
+        "fill": "#F0F5F3",
+        "fontSize": 12.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 26,
+      "top": 444.02,
+      "style": {
+        "text": "330ml，≈ 16 分钟慢跑",
+        "fill": "#8A9E99",
+        "fontSize": 9.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 20,
+      "bottom": 12,
+      "style": {
+        "text": "来源：慢跑按 2024 Adult Compendium of Physical Activities METs 换算（70kg 体重）；饮食热量为常见食品包装与公开营养数据的典型值",
+        "fill": "#8A9E99",
+        "fontSize": 10.5,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 300,
+        "y": 522,
+        "width": 14,
+        "height": 9,
+        "r": 2
+      },
+      "style": {
+        "fill": "#10B981"
+      }
+    },
+    {
+      "type": "text",
+      "left": 320,
+      "top": 518,
+      "style": {
+        "text": "慢跑",
+        "fill": "#8A9E99",
+        "fontSize": 11,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 420,
+        "y": 522,
+        "width": 14,
+        "height": 9,
+        "r": 2
+      },
+      "style": {
+        "fill": "#F59E0B"
+      }
+    },
+    {
+      "type": "text",
+      "left": 440,
+      "top": 518,
+      "style": {
+        "text": "高热量饮食",
+        "fill": "#8A9E99",
+        "fontSize": 11,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    }
+  ],
+  "grid": {
+    "left": 210,
+    "right": 90,
+    "top": 88,
+    "bottom": 96
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 800,
+    "name": "千卡",
+    "nameTextStyle": {
+      "color": "#8A9E99",
+      "fontSize": 11,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "#25322F"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "color": "#8A9E99",
+      "fontSize": 11,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#25322F",
+        "type": "dashed"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "inverse": true,
+    "data": [
+      "一份汉堡快餐套餐",
+      "60 分钟慢跑",
+      "一杯全糖奶茶",
+      "一块奶油蛋糕",
+      "一份中份薯条",
+      "30 分钟慢跑",
+      "一罐可乐"
+    ],
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "z": 4,
+      "silent": true,
+      "clip": false,
+      "data": [
+        {
+          "value": [
+            -46,
+            0
+          ],
+          "symbol": "path://M44 22C44 12.0589 35.0457 4 24 4C12.9543 4 4 12.0589 4 22H44ZM4 28L9.45455 32L16.7273 28L24 32L31.2727 28L38.5455 32L44 28",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#F59E0B",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -46,
+            1
+          ],
+          "symbol": "path://M36 15C38.7614 15 41 12.7614 41 10C41 7.23858 38.7614 5 36 5C33.2386 5 31 7.23858 31 10C31 12.7614 33.2386 15 36 15ZM12 16.7691L20.0031 13.998L31 19.2466L20.0031 27.4442L31 34.6834L24.0083 43.998M35.3203 21.6434L38.002 23.1018L44.0003 17.4658M16.849 31.5454L13.8793 35.4572L4.00391 40.9964",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#10B981",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -46,
+            2
+          ],
+          "symbol": "path://M2 20C2 32.1503 8 42 20 42C32 42 38 32.1503 38 20H2ZM20 14V6M30 14V10M10 14V10M36.1904 30.6229C37.1802 28.039 37.764 25.1374 37.9417 22.0511C38.2868 22.0174 38.6402 22 39 22C42.866 22 46 24.0147 46 26.5C46 28.9853 42.866 31 39 31C38.0007 31 37.0504 30.8654 36.1904 30.6229Z",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#F59E0B",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -46,
+            3
+          ],
+          "symbol": "path://M24 12V17M8 27V40C8 41.1046 8.89543 42 10 42H38C39.1046 42 40 41.1046 40 40V27M4 21.9691C4 19.2247 6.22474 17 8.96909 17H39.0309C41.7753 17 44 19.2247 44 21.9691V22.2481C44 24.1115 42.8655 25.7871 41.1355 26.4791C40.3093 26.8096 39.3797 26.7613 38.5923 26.3468L38.25 26.1667C37.2589 25.645 36.0744 25.645 35.0833 26.1667C34.0922 26.6883 32.9078 26.6883 31.9167 26.1667C30.9256 25.645 29.7411 25.645 28.75 26.1667C27.7589 26.6883 26.5744 26.6883 25.5833 26.1667C24.5922 25.645 23.4078 25.645 22.4167 26.1667C21.4256 26.6883 20.2411 26.6883 19.25 26.1667C18.2589 25.645 17.0744 25.645 16.0833 26.1667C15.0922 26.6883 13.9078 26.6883 12.9167 26.1667C11.9256 25.645 10.7411 25.645 9.75 26.1667L9.40772 26.3468C8.62028 26.7613 7.69073 26.8096 6.86453 26.4791C5.13445 25.7871 4 24.1115 4 22.2481V21.9691ZM27 8C26.2 4 24.0001 4 24.0001 4C24.0001 4 21.8008 4 21.0008 8C20.0008 13 28 13 27 8Z",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#F59E0B",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -46,
+            4
+          ],
+          "symbol": "path://M21 22V12C21 10.8954 20.1046 10 19 10H16C14.8954 10 14 10.8954 14 12V21M35 21V14C35 12.8954 34.1046 12 33 12H30C28.8954 12 28 12.8954 28 14V22M28 22V6C28 4.89543 27.1046 4 26 4H23C21.8954 4 21 4.89543 21 6V22M7 18C7 18 14 23 24 23C34 23 41 18 41 18L36.1819 44H11.8182L7 18Z",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#F59E0B",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -46,
+            5
+          ],
+          "symbol": "path://M36 15C38.7614 15 41 12.7614 41 10C41 7.23858 38.7614 5 36 5C33.2386 5 31 7.23858 31 10C31 12.7614 33.2386 15 36 15ZM12 16.7691L20.0031 13.998L31 19.2466L20.0031 27.4442L31 34.6834L24.0083 43.998M35.3203 21.6434L38.002 23.1018L44.0003 17.4658M16.849 31.5454L13.8793 35.4572L4.00391 40.9964",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#10B981",
+            "borderWidth": 2
+          }
+        },
+        {
+          "value": [
+            -46,
+            6
+          ],
+          "symbol": "path://M36 37L33.2091 43.3997C33.0502 43.7643 32.6902 44 32.2925 44H15.7075C15.3098 44 14.9498 43.7643 14.7909 43.3997L12 37M12 11L14.7909 4.60027C14.9498 4.2357 15.3098 4 15.7075 4H32.2925C32.6902 4 33.0502 4.2357 33.2091 4.60027L36 11M12 12C12 10.8954 12.8954 10 14 10H34C35.1046 10 36 10.8954 36 12V36C36 37.1046 35.1046 38 34 38H14C12.8954 38 12 37.1046 12 36V12ZM13 22.5L19.3961 21.4901C21.4051 21.1729 23.2457 20.1798 24.6138 18.6748V18.6748C26.4382 16.668 29.0754 15.5985 31.7823 15.7676L35.5 16M12.5 32.5L18.053 32.2476C21.4281 32.0942 24.4704 30.167 26.0512 27.1811V27.1811C27.2938 24.834 29.4584 23.1111 32.0245 22.4268L35.5 21.5M36 12V32M12 16V36",
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "rgba(0,0,0,0)",
+            "borderColor": "#F59E0B",
+            "borderWidth": 2
+          }
+        }
+      ]
+    },
+    {
+      "type": "bar",
+      "barWidth": 15,
+      "silent": true,
+      "emphasis": {
+        "disabled": true
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 7,
+        "color": "#F0F5F3",
+        "fontSize": 11.5,
+        "fontWeight": 600,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      },
+      "data": [
+        {
+          "value": 750,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "750"
+          }
+        },
+        {
+          "value": 525,
+          "itemStyle": {
+            "color": "#10B981",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "525"
+          }
+        },
+        {
+          "value": 450,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "450"
+          }
+        },
+        {
+          "value": 350,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "350"
+          }
+        },
+        {
+          "value": 340,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "340"
+          }
+        },
+        {
+          "value": 263,
+          "itemStyle": {
+            "color": "#10B981",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "263"
+          }
+        },
+        {
+          "value": 140,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "opacity": 0.85,
+            "borderRadius": [
+              0,
+              3,
+              3,
+              0
+            ]
+          },
+          "label": {
+            "formatter": "140"
+          }
+        }
+      ]
+    }
+  ]
+}

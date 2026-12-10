@@ -1,0 +1,254 @@
+{
+  "$tpl": {
+    "title": "Compression: speed vs ratio",
+    "cat": "relation",
+    "keywords": [
+      "压缩",
+      "速度",
+      "比率",
+      "compression",
+      "benchmark"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:Compression: speed vs ratio。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.name",
+      "yAxis.name",
+      "series[0].type",
+      "series[0].data[0].name",
+      "series[0].data[0].value",
+      "series[0].data[1].name",
+      "series[0].data[1].value",
+      "series[0].data[2].name",
+      "series[0].data[2].value",
+      "series[0].data[3].name",
+      "series[0].data[3].value",
+      "series[0].data[4].name",
+      "series[0].data[4].value",
+      "series[0].data[5].name",
+      "series[0].data[5].value",
+      "series[0].data[6].name",
+      "series[0].data[6].value",
+      "series[0].data[7].name",
+      "series[0].data[7].value",
+      "series[0].data[8].name",
+      "series[0].data[8].value",
+      "series[0].data[9].name",
+      "series[0].data[9].value"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552033344)"
+  },
+  "backgroundColor": "#0f172a",
+  "title": {
+    "text": "Compression: speed vs ratio",
+    "subtext": "Silesia · i7-9700K · lzbench · bubble size = decompression speed",
+    "left": "center",
+    "textStyle": {
+      "color": "#f8fafc"
+    },
+    "subtextStyle": {
+      "color": "#94a3b8"
+    }
+  },
+  "grid": {
+    "left": 70,
+    "right": 40,
+    "top": 80,
+    "bottom": 60
+  },
+  "xAxis": {
+    "name": "Compression speed MB/s (faster →)",
+    "min": 0,
+    "max": 800,
+    "nameLocation": "middle",
+    "nameGap": 32,
+    "nameTextStyle": {
+      "color": "#94a3b8"
+    },
+    "axisLabel": {
+      "color": "#94a3b8"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#1e293b"
+      }
+    }
+  },
+  "yAxis": {
+    "name": "Ratio (smaller output ↑)",
+    "min": 1.9,
+    "max": 3,
+    "nameLocation": "middle",
+    "nameGap": 45,
+    "nameTextStyle": {
+      "color": "#94a3b8"
+    },
+    "axisLabel": {
+      "color": "#94a3b8"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#1e293b"
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "data": [
+        {
+          "name": "zstd -1",
+          "value": [
+            510,
+            2.896
+          ],
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#22d3ee"
+          },
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "zstd --fast=1",
+          "value": [
+            545,
+            2.439
+          ],
+          "symbolSize": 30,
+          "itemStyle": {
+            "color": "#22d3ee"
+          },
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "zstd --fast=4",
+          "value": [
+            665,
+            2.146
+          ],
+          "symbolSize": 31,
+          "itemStyle": {
+            "color": "#22d3ee"
+          },
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "brotli -1",
+          "value": [
+            290,
+            2.883
+          ],
+          "symbolSize": 21,
+          "itemStyle": {
+            "color": "#a78bfa"
+          },
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "zlib -1",
+          "value": [
+            105,
+            2.743
+          ],
+          "symbolSize": 20,
+          "itemStyle": {
+            "color": "#f87171"
+          },
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "lz4",
+          "value": [
+            675,
+            2.101
+          ],
+          "symbolSize": 38,
+          "itemStyle": {
+            "color": "#fbbf24"
+          },
+          "label": {
+            "position": "right"
+          }
+        },
+        {
+          "name": "lzo1x",
+          "value": [
+            650,
+            2.106
+          ],
+          "symbolSize": 24,
+          "itemStyle": {
+            "color": "#94a3b8"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "snappy",
+          "value": [
+            520,
+            2.089
+          ],
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#94a3b8"
+          },
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "name": "quicklz",
+          "value": [
+            520,
+            2.238
+          ],
+          "symbolSize": 23,
+          "itemStyle": {
+            "color": "#94a3b8"
+          },
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "lzf",
+          "value": [
+            410,
+            2.077
+          ],
+          "symbolSize": 24,
+          "itemStyle": {
+            "color": "#94a3b8"
+          },
+          "label": {
+            "position": "bottom"
+          }
+        }
+      ],
+      "itemStyle": {
+        "opacity": 0.85,
+        "borderColor": "#fff",
+        "borderWidth": 1
+      },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "color": "#e2e8f0",
+        "fontSize": 12
+      }
+    }
+  ]
+}

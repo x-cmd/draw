@@ -1,0 +1,195 @@
+{
+  "$tpl": {
+    "title": "不同推理模式下模型首答案等待时间分布（2026-12 实测，秒）",
+    "cat": "relation",
+    "keywords": [
+      "推理模式",
+      "分布",
+      "boxplot",
+      "inference"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:不同推理模式下模型首答案等待时间分布（2026-12 实测，秒）。",
+    "content": [
+      "title.text",
+      "xAxis.data",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data[0].value",
+      "series[0].data[1].value",
+      "series[0].data[2].value",
+      "legend.data",
+      "graphic[0].style.text",
+      "graphic[1].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552245661)"
+  },
+  "backgroundColor": "#11161D",
+  "textStyle": {
+    "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
+    "color": "#F0F4F8"
+  },
+  "title": {
+    "text": "不同推理模式下模型首答案等待时间分布（2026-12 实测，秒）",
+    "left": "center",
+    "top": 16,
+    "textStyle": {
+      "color": "#F0F4F8",
+      "fontSize": 20,
+      "fontWeight": 600,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    }
+  },
+  "graphic": [
+    {
+      "type": "text",
+      "left": "center",
+      "bottom": 10,
+      "style": {
+        "text": "数据来源：Artificial Analysis 基准实测（2026-12-01），n=各组模型配置数；纵轴对数刻度；箱体为中位数与四分位区间",
+        "fill": "#8B9BB0",
+        "fontSize": 12,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    },
+    {
+      "type": "text",
+      "left": 700,
+      "top": 130,
+      "style": {
+        "text": "最大 368s = Claude Opus 5.5 Max 档",
+        "fill": "#FB7185",
+        "fontSize": 12,
+        "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+      }
+    }
+  ],
+  "legend": {
+    "top": 52,
+    "left": "center",
+    "icon": "roundRect",
+    "itemWidth": 16,
+    "itemHeight": 9,
+    "itemGap": 22,
+    "textStyle": {
+      "color": "#8B9BB0",
+      "fontSize": 13,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "data": [
+      "首答案等待时间（箱体=四分位，须线=极值）"
+    ]
+  },
+  "grid": {
+    "left": 70,
+    "right": 60,
+    "top": 105,
+    "bottom": 60
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "非推理模型\n(n=34)",
+      "推理模型 Low/Medium 档\n(n=34)",
+      "推理模型 High/Max 档\n(n=55)"
+    ],
+    "axisLine": {
+      "lineStyle": {
+        "color": "#25303F"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "color": "#F0F4F8",
+      "fontSize": 12.5,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
+      "interval": 0
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "axisLine": {
+      "lineStyle": {
+        "color": "#25303F"
+      }
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "color": "#8B9BB0",
+      "fontSize": 12,
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#25303F",
+        "type": "dashed"
+      }
+    },
+    "type": "log",
+    "name": "首答案等待时间（秒，对数）",
+    "nameTextStyle": {
+      "color": "#8B9BB0",
+      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
+    },
+    "max": 500,
+    "min": 0.4
+  },
+  "series": [
+    {
+      "name": "首答案等待时间（箱体=四分位，须线=极值）",
+      "type": "boxplot",
+      "color": "#64748B",
+      "data": [
+        {
+          "value": [
+            0.52,
+            1.3,
+            1.71,
+            2.87,
+            5
+          ],
+          "itemStyle": {
+            "color": "rgba(45,212,191,0.25)",
+            "borderColor": "#2DD4BF"
+          }
+        },
+        {
+          "value": [
+            1.27,
+            4.65,
+            8.11,
+            12.48,
+            30.6
+          ],
+          "itemStyle": {
+            "color": "rgba(56,189,248,0.25)",
+            "borderColor": "#38BDF8"
+          }
+        },
+        {
+          "value": [
+            4.55,
+            16.95,
+            36.92,
+            68.03,
+            368.4
+          ],
+          "itemStyle": {
+            "color": "rgba(251,113,133,0.25)",
+            "borderColor": "#FB7185"
+          }
+        }
+      ],
+      "boxWidth": [
+        46,
+        46
+      ]
+    }
+  ]
+}

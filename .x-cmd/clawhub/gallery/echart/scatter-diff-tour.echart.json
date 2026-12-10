@@ -1,0 +1,1159 @@
+{
+  "$tpl": {
+    "title": "diff-tour 工作原理",
+    "cat": "relation",
+    "keywords": [
+      "diff",
+      "tour",
+      "走查",
+      "diff"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:diff-tour 工作原理。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "series[0].type",
+      "series[0].data[0].value",
+      "series[0].data[0].name",
+      "series[0].data[1].value",
+      "series[0].data[1].name",
+      "series[0].data[2].value",
+      "series[0].data[2].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].type",
+      "series[2].data",
+      "series[3].type",
+      "series[3].data",
+      "series[4].type",
+      "series[4].data",
+      "series[5].type",
+      "series[6].type",
+      "series[7].type",
+      "series[8].type",
+      "series[8].data",
+      "series[9].type",
+      "series[9].data",
+      "series[10].type",
+      "series[10].data",
+      "series[11].type",
+      "series[11].data",
+      "series[12].type",
+      "series[12].data",
+      "series[13].type",
+      "series[13].data",
+      "series[14].type",
+      "series[14].data",
+      "series[15].type",
+      "series[15].data",
+      "series[16].type",
+      "series[16].data",
+      "series[17].type",
+      "series[17].data[0].value",
+      "series[17].data[0].name",
+      "series[17].data[1].value",
+      "series[17].data[1].name",
+      "series[17].data[2].value",
+      "series[17].data[2].name"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552302325)"
+  },
+  "backgroundColor": "%23FAF8F4",
+  "animation": false,
+  "title": {
+    "text": "diff-tour 工作原理",
+    "subtext": "把一次 git 变更,变成一场资深工程师式的只读导览\n导出 → 撰写 → 校验 → 展示,全程不改你的任何文件",
+    "left": "center",
+    "top": 14,
+    "textStyle": {
+      "fontSize": 30,
+      "fontWeight": "bold",
+      "color": "%23262626"
+    },
+    "subtextStyle": {
+      "fontSize": 14,
+      "color": "%236F6A63",
+      "lineHeight": 22
+    }
+  },
+  "grid": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+  },
+  "xAxis": {
+    "show": false,
+    "type": "value",
+    "min": 0,
+    "max": 1560,
+    "axisLabel": {
+      "color": "var(--d-muted)"
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "axisTick": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "var(--d-grid)"
+      }
+    }
+  },
+  "yAxis": {
+    "show": false,
+    "type": "value",
+    "min": 0,
+    "max": 820,
+    "inverse": true,
+    "axisLabel": {
+      "color": "var(--d-muted)"
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "axisTick": {
+      "lineStyle": {
+        "color": "var(--d-baseline)"
+      }
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "var(--d-grid)"
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "symbol": "rect",
+      "z": 0,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)",
+        "borderColor": "%23D8D1C6",
+        "borderWidth": 1.5,
+        "borderType": "dashed"
+      },
+      "label": {
+        "show": true,
+        "position": "insideTopLeft",
+        "formatter": "{b}",
+        "fontSize": 13,
+        "fontWeight": "bold",
+        "padding": [
+          12,
+          0,
+          0,
+          16
+        ],
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      },
+      "data": [
+        {
+          "value": [
+            144,
+            358
+          ],
+          "symbolSize": [
+            236,
+            356
+          ],
+          "name": "你的仓库 · 只读",
+          "label": {
+            "color": "%23D9814C"
+          }
+        },
+        {
+          "value": [
+            605,
+            419
+          ],
+          "symbolSize": [
+            598,
+            478
+          ],
+          "name": "只读沙箱 · 写完即删",
+          "label": {
+            "color": "%23B3382E"
+          }
+        },
+        {
+          "value": [
+            1244,
+            390
+          ],
+          "symbolSize": [
+            576,
+            420
+          ],
+          "name": "tour 本体 · 无网络请求 · 无遥测",
+          "label": {
+            "color": "%234F8A86"
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "roundRect",
+      "z": 1,
+      "itemStyle": {
+        "color": "rgba(255,255,255,.55)",
+        "borderColor": "%23D8D1C6",
+        "borderWidth": 1.3
+      },
+      "label": {
+        "show": true,
+        "position": "inside",
+        "formatter": "{b}",
+        "rich": {
+          "o": {
+            "fontSize": 13,
+            "fontWeight": "bold",
+            "color": "%23D9814C"
+          },
+          "t": {
+            "fontSize": 13,
+            "fontWeight": "bold",
+            "color": "%234F8A86"
+          },
+          "r": {
+            "fontSize": 13,
+            "fontWeight": "bold",
+            "color": "%23B3382E"
+          },
+          "z": {
+            "fontSize": 14.5,
+            "fontWeight": "bold",
+            "color": "%23262626"
+          }
+        },
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      },
+      "data": [
+        {
+          "value": [
+            119,
+            135
+          ],
+          "symbolSize": [
+            150,
+            34
+          ],
+          "name": "{o|01}  {z|导出}  {o|EXPORT}"
+        },
+        {
+          "value": [
+            689,
+            135
+          ],
+          "symbolSize": [
+            150,
+            34
+          ],
+          "name": "{t|02}  {z|撰写}  {t|WRITE}"
+        },
+        {
+          "value": [
+            1049,
+            135
+          ],
+          "symbolSize": [
+            150,
+            34
+          ],
+          "name": "{r|03}  {z|校验}  {r|CHECK}"
+        },
+        {
+          "value": [
+            1349,
+            135
+          ],
+          "symbolSize": [
+            150,
+            34
+          ],
+          "name": "{t|04}  {z|展示}  {t|SHOW}"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "rect",
+      "z": 2,
+      "itemStyle": {
+        "color": "rgba(217,129,76,.13)",
+        "borderColor": "%23D9814C",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "inside",
+        "formatter": "{b}",
+        "rich": {
+          "t": {
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "color": "%23262626",
+            "lineHeight": 26
+          },
+          "s": {
+            "fontSize": 12,
+            "color": "%236F6A63",
+            "lineHeight": 18
+          }
+        },
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      },
+      "data": [
+        {
+          "value": [
+            144,
+            255
+          ],
+          "symbolSize": [
+            200,
+            80
+          ],
+          "name": "{t|git archive <base>}\n{s|变更前的文件}"
+        },
+        {
+          "value": [
+            144,
+            365
+          ],
+          "symbolSize": [
+            200,
+            80
+          ],
+          "name": "{t|git archive <head>}\n{s|变更后的文件}"
+        },
+        {
+          "value": [
+            144,
+            475
+          ],
+          "symbolSize": [
+            200,
+            80
+          ],
+          "name": "{t|git diff · git log}\n{s|change.diff · commits.txt}"
+        },
+        {
+          "value": [
+            144,
+            660
+          ],
+          "symbolSize": [
+            200,
+            80
+          ],
+          "name": "{t|内置 lessons}\n{s|资深工程师的审查经验}"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "rect",
+      "z": 2,
+      "itemStyle": {
+        "color": "rgba(79,138,134,.11)",
+        "borderColor": "%234F8A86",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "inside",
+        "formatter": "{b}",
+        "rich": {
+          "t": {
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "color": "%23262626",
+            "lineHeight": 26
+          },
+          "s": {
+            "fontSize": 12,
+            "color": "%236F6A63",
+            "lineHeight": 18
+          }
+        },
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      },
+      "data": [
+        {
+          "value": [
+            424,
+            450
+          ],
+          "symbolSize": [
+            200,
+            370
+          ],
+          "name": "{t|缓存导出目录}\n{s|base · head · diff\nlog · lessons}"
+        },
+        {
+          "value": [
+            749,
+            275
+          ],
+          "symbolSize": [
+            270,
+            150
+          ],
+          "name": "{t|LLM CLI 撰写导览}\n{s|Claude · Codex · Gemini\nOpenCode · Copilot}"
+        },
+        {
+          "value": [
+            1079,
+            255
+          ],
+          "symbolSize": [
+            210,
+            80
+          ],
+          "name": "{t|Tour JSON}\n{s|指向文件与行号}"
+        },
+        {
+          "value": [
+            1079,
+            515
+          ],
+          "symbolSize": [
+            210,
+            80
+          ],
+          "name": "{t|保存导览}\n{s|~/.cache/tour/tours/}"
+        },
+        {
+          "value": [
+            1394,
+            275
+          ],
+          "symbolSize": [
+            240,
+            150
+          ],
+          "name": "{t|TUI 逐步展示}\n{s|→ ← 翻页 · %3F 追问\no 开编辑器}"
+        },
+        {
+          "value": [
+            1394,
+            525
+          ],
+          "symbolSize": [
+            240,
+            110
+          ],
+          "name": "{t|从 git 读取真实代码}\n{s|绝不照抄 LLM 的回复}"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "rect",
+      "z": 2,
+      "itemStyle": {
+        "color": "rgba(179,56,46,.09)",
+        "borderColor": "%23B3382E",
+        "borderWidth": 1.6
+      },
+      "label": {
+        "show": true,
+        "position": "inside",
+        "formatter": "{b}",
+        "rich": {
+          "t": {
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "color": "%23262626",
+            "lineHeight": 26
+          },
+          "s": {
+            "fontSize": 12,
+            "color": "%236F6A63",
+            "lineHeight": 18
+          }
+        },
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      },
+      "data": [
+        {
+          "value": [
+            749,
+            530
+          ],
+          "symbolSize": [
+            270,
+            120
+          ],
+          "name": "{t|只读权限 · 启动参数强制}\n{s|仅 Read / Grep / Glob\n无网络 · 无 MCP}"
+        },
+        {
+          "value": [
+            1079,
+            385
+          ],
+          "symbolSize": [
+            210,
+            80
+          ],
+          "name": "{t|校验}\n{s|文件与行号是否真实存在}"
+        }
+      ]
+    },
+    {
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "polyline": true,
+      "z": 3,
+      "lineStyle": {
+        "color": "%239A9186",
+        "width": 1.6,
+        "opacity": 1
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              244,
+              255
+            ],
+            [
+              284,
+              255
+            ],
+            [
+              284,
+              300
+            ],
+            [
+              324,
+              300
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              244,
+              365
+            ],
+            [
+              324,
+              365
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              244,
+              475
+            ],
+            [
+              284,
+              475
+            ],
+            [
+              284,
+              430
+            ],
+            [
+              324,
+              430
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              244,
+              660
+            ],
+            [
+              284,
+              660
+            ],
+            [
+              284,
+              600
+            ],
+            [
+              324,
+              600
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              1079,
+              295
+            ],
+            [
+              1079,
+              345
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              1394,
+              470
+            ],
+            [
+              1394,
+              350
+            ]
+          ]
+        }
+      ],
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "polyline": true,
+      "z": 3,
+      "lineStyle": {
+        "color": "%234F8A86",
+        "width": 2.4,
+        "opacity": 1
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              524,
+              330
+            ],
+            [
+              569,
+              330
+            ],
+            [
+              569,
+              275
+            ],
+            [
+              614,
+              275
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              884,
+              255
+            ],
+            [
+              974,
+              255
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              1079,
+              425
+            ],
+            [
+              1079,
+              475
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              1184,
+              515
+            ],
+            [
+              1229,
+              515
+            ],
+            [
+              1229,
+              275
+            ],
+            [
+              1274,
+              275
+            ]
+          ]
+        }
+      ],
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "polyline": true,
+      "z": 3,
+      "lineStyle": {
+        "color": "%23B3382E",
+        "width": 1.8,
+        "opacity": 1,
+        "type": "dashed"
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              749,
+              470
+            ],
+            [
+              749,
+              350
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              974,
+              395
+            ],
+            [
+              929,
+              395
+            ],
+            [
+              929,
+              325
+            ],
+            [
+              884,
+              325
+            ]
+          ]
+        }
+      ],
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "type": "scatter",
+      "symbol": "triangle",
+      "symbolSize": [
+        11,
+        11
+      ],
+      "z": 4,
+      "itemStyle": {
+        "color": "%239A9186"
+      },
+      "data": [
+        {
+          "value": [
+            319,
+            300
+          ],
+          "symbolRotate": -90
+        },
+        {
+          "value": [
+            319,
+            365
+          ],
+          "symbolRotate": -90
+        },
+        {
+          "value": [
+            319,
+            430
+          ],
+          "symbolRotate": -90
+        },
+        {
+          "value": [
+            319,
+            600
+          ],
+          "symbolRotate": -90
+        },
+        {
+          "value": [
+            1079,
+            340
+          ],
+          "symbolRotate": 180
+        },
+        {
+          "value": [
+            1394,
+            355
+          ],
+          "symbolRotate": 0
+        }
+      ],
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "type": "scatter",
+      "symbol": "triangle",
+      "symbolSize": [
+        11,
+        11
+      ],
+      "z": 4,
+      "itemStyle": {
+        "color": "%234F8A86"
+      },
+      "data": [
+        {
+          "value": [
+            609,
+            275
+          ],
+          "symbolRotate": -90
+        },
+        {
+          "value": [
+            969,
+            255
+          ],
+          "symbolRotate": -90
+        },
+        {
+          "value": [
+            1079,
+            470
+          ],
+          "symbolRotate": 180
+        },
+        {
+          "value": [
+            1269,
+            275
+          ],
+          "symbolRotate": -90
+        }
+      ],
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "type": "scatter",
+      "symbol": "triangle",
+      "symbolSize": [
+        11,
+        11
+      ],
+      "z": 4,
+      "itemStyle": {
+        "color": "%23B3382E"
+      },
+      "data": [
+        {
+          "value": [
+            749,
+            355
+          ],
+          "symbolRotate": 0
+        },
+        {
+          "value": [
+            889,
+            325
+          ],
+          "symbolRotate": 90
+        }
+      ],
+      "label": {
+        "textBorderWidth": 0,
+        "color": "var(--d-text)"
+      }
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 1,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)"
+      },
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "inside",
+        "formatter": "{b}",
+        "color": "%238A5A2B",
+        "fontSize": 11.5,
+        "fontWeight": "bold",
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            264,
+            246
+          ],
+          "name": "导出"
+        },
+        {
+          "value": [
+            264,
+            356
+          ],
+          "name": "导出"
+        },
+        {
+          "value": [
+            264,
+            489
+          ],
+          "name": "导出"
+        },
+        {
+          "value": [
+            264,
+            651
+          ],
+          "name": "内置"
+        },
+        {
+          "value": [
+            569,
+            350
+          ],
+          "name": "在此目录启动"
+        },
+        {
+          "value": [
+            929,
+            243
+          ],
+          "name": "写出"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 1,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)"
+      },
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "right",
+        "formatter": "{b}",
+        "color": "%238A5A2B",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            1090,
+            452
+          ],
+          "name": "通过"
+        },
+        {
+          "value": [
+            1404,
+            412
+          ],
+          "name": "代码 / diff"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 1,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)"
+      },
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "inside",
+        "formatter": "{b}",
+        "color": "%23B3382E",
+        "fontSize": 11.5,
+        "fontWeight": "bold",
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            929,
+            413
+          ],
+          "name": "出错回传"
+        },
+        {
+          "value": [
+            929,
+            429
+          ],
+          "name": "最多 2 次"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 1,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)"
+      },
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "right",
+        "formatter": "{b}",
+        "color": "%23B3382E",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            780,
+            412
+          ],
+          "name": "约束"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 1,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)"
+      },
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "right",
+        "formatter": "{b}",
+        "color": "%238A5A2B",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            40,
+            775
+          ],
+          "name": "实线 = 数据流  ·  虚线 = 约束 / 出错回传"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 1,
+      "itemStyle": {
+        "color": "rgba(0,0,0,0)"
+      },
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "right",
+        "formatter": "{b}",
+        "color": "%236F6A63",
+        "fontSize": 12.5,
+        "fontWeight": "normal",
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            40,
+            803
+          ],
+          "name": "Source: github.com/init-co-jp/diff-tour  (README · How it works)"
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 12,
+      "z": 6,
+      "label": {
+        "show": true,
+        "position": "right",
+        "formatter": "{b}",
+        "color": "%236F6A63",
+        "fontSize": 13.5,
+        "distance": 8,
+        "textBorderWidth": 0
+      },
+      "data": [
+        {
+          "value": [
+            500,
+            735
+          ],
+          "name": "数据来源(git / 内置)",
+          "itemStyle": {
+            "color": "%23D9814C"
+          }
+        },
+        {
+          "value": [
+            730,
+            735
+          ],
+          "name": "处理与产出",
+          "itemStyle": {
+            "color": "%234F8A86"
+          }
+        },
+        {
+          "value": [
+            890,
+            735
+          ],
+          "name": "安全把关(权限 / 校验)",
+          "itemStyle": {
+            "color": "%23B3382E"
+          }
+        }
+      ]
+    }
+  ]
+}

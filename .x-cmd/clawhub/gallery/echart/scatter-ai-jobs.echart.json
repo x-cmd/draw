@@ -1,0 +1,849 @@
+{
+  "$tpl": {
+    "title": "你的工作会被 AI 抢走吗？",
+    "cat": "relation",
+    "keywords": [
+      "AI",
+      "职业",
+      "冲击",
+      "薪资",
+      "jobs",
+      "career"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:你的工作会被 AI 抢走吗？。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.name",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data[0].name",
+      "series[1].data[0].value",
+      "series[1].data[1].name",
+      "series[1].data[1].value",
+      "series[1].data[2].name",
+      "series[1].data[2].value",
+      "series[1].data[3].name",
+      "series[1].data[3].value",
+      "series[1].data[4].name",
+      "series[1].data[4].value",
+      "series[1].data[5].name",
+      "series[1].data[5].value",
+      "series[1].data[6].name",
+      "series[1].data[6].value",
+      "series[1].data[7].name",
+      "series[1].data[7].value",
+      "series[1].data[8].name",
+      "series[1].data[8].value",
+      "series[1].data[9].name",
+      "series[1].data[9].value",
+      "series[1].data[10].name",
+      "series[1].data[10].value",
+      "series[1].data[11].name",
+      "series[1].data[11].value",
+      "series[1].data[12].name",
+      "series[1].data[12].value",
+      "series[1].data[13].name",
+      "series[1].data[13].value",
+      "series[1].data[14].name",
+      "series[1].data[14].value",
+      "series[1].data[15].name",
+      "series[1].data[15].value",
+      "series[1].data[16].name",
+      "series[1].data[16].value",
+      "series[1].data[17].name",
+      "series[1].data[17].value",
+      "series[1].data[18].name",
+      "series[1].data[18].value",
+      "series[1].data[19].name",
+      "series[1].data[19].value",
+      "series[1].data[20].name",
+      "series[1].data[20].value",
+      "series[1].data[21].name",
+      "series[1].data[21].value",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data[0].name",
+      "series[2].data[0].value",
+      "series[2].data[1].name",
+      "series[2].data[1].value",
+      "series[2].data[2].name",
+      "series[2].data[2].value",
+      "series[2].data[3].name",
+      "series[2].data[3].value",
+      "series[2].data[4].name",
+      "series[2].data[4].value",
+      "series[2].data[5].name",
+      "series[2].data[5].value",
+      "series[2].data[6].name",
+      "series[2].data[6].value",
+      "series[2].data[7].name",
+      "series[2].data[7].value",
+      "series[2].data[8].name",
+      "series[2].data[8].value",
+      "series[2].data[9].name",
+      "series[2].data[9].value",
+      "series[2].data[10].name",
+      "series[2].data[10].value",
+      "series[2].data[11].name",
+      "series[2].data[11].value",
+      "series[2].data[12].name",
+      "series[2].data[12].value",
+      "series[2].data[13].name",
+      "series[2].data[13].value",
+      "series[2].data[14].name",
+      "series[2].data[14].value",
+      "series[2].data[15].name",
+      "series[2].data[15].value",
+      "series[2].data[16].name",
+      "series[2].data[16].value",
+      "series[2].data[17].name",
+      "series[2].data[17].value",
+      "series[2].data[18].name",
+      "series[2].data[18].value",
+      "series[2].data[19].name",
+      "series[2].data[19].value",
+      "series[2].data[20].name",
+      "series[2].data[20].value"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7551950179)"
+  },
+  "backgroundColor": "#282A36",
+  "animation": false,
+  "title": {
+    "text": "你的工作会被 AI 抢走吗？",
+    "subtext": "43个中国常见职业：纵轴=薪资，横轴=AI对职业的适用性",
+    "left": "center",
+    "top": 24,
+    "textStyle": {
+      "fontSize": 32,
+      "fontWeight": "bold",
+      "color": "#F8F8F2"
+    },
+    "subtextStyle": {
+      "fontSize": 14,
+      "color": "#A9ADC7",
+      "lineHeight": 20
+    }
+  },
+  "grid": {
+    "left": 86,
+    "right": 42,
+    "top": 124,
+    "bottom": 96
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 0.5,
+    "name": "AI 适用性评分 →",
+    "nameLocation": "end",
+    "nameTextStyle": {
+      "color": "#E6E6F0",
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "axisLabel": {
+      "color": "#A9ADC7",
+      "fontSize": 13
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "#44475A"
+      }
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#34374D",
+        "type": "dashed"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "log",
+    "min": 4,
+    "max": 45,
+    "name": "年薪 (万元)",
+    "nameTextStyle": {
+      "color": "#E6E6F0",
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "axisLabel": {
+      "show": false
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "#44475A"
+      }
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "#34374D",
+        "type": "dashed"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "y轴刻度",
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 3,
+      "z": 5,
+      "itemStyle": {
+        "color": "#44475A"
+      },
+      "label": {
+        "show": true,
+        "position": "left",
+        "distance": 8,
+        "fontSize": 12,
+        "color": "#A9ADC7",
+        "formatter": "{b}"
+      },
+      "data": [
+        {
+          "value": [
+            0,
+            40
+          ],
+          "name": "40"
+        },
+        {
+          "value": [
+            0,
+            35
+          ],
+          "name": "35"
+        },
+        {
+          "value": [
+            0,
+            30
+          ],
+          "name": "30"
+        },
+        {
+          "value": [
+            0,
+            25
+          ],
+          "name": "25"
+        },
+        {
+          "value": [
+            0,
+            20
+          ],
+          "name": "20"
+        },
+        {
+          "value": [
+            0,
+            15
+          ],
+          "name": "15"
+        },
+        {
+          "value": [
+            0,
+            13
+          ],
+          "name": "13"
+        },
+        {
+          "value": [
+            0,
+            11
+          ],
+          "name": "11"
+        },
+        {
+          "value": [
+            0,
+            10
+          ],
+          "name": "10"
+        },
+        {
+          "value": [
+            0,
+            9
+          ],
+          "name": "9"
+        },
+        {
+          "value": [
+            0,
+            8
+          ],
+          "name": "8"
+        },
+        {
+          "value": [
+            0,
+            7
+          ],
+          "name": "7"
+        },
+        {
+          "value": [
+            0,
+            6
+          ],
+          "name": "6"
+        },
+        {
+          "value": [
+            0,
+            5
+          ],
+          "name": "5"
+        },
+        {
+          "value": [
+            0,
+            4
+          ],
+          "name": "4"
+        }
+      ]
+    },
+    {
+      "name": "AI 冲击高",
+      "type": "scatter",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "#FF5555"
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 4,
+        "fontSize": 12.5,
+        "color": "#F8F8F2",
+        "formatter": "{b}",
+        "textBorderColor": "#282A36",
+        "textBorderWidth": 2.5
+      },
+      "data": [
+        {
+          "name": "券商投资",
+          "value": [
+            0.278,
+            25
+          ],
+          "symbol": "path://M0 0h2v30h30v2H0zm20 7a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v8a1 1 0 0 1-2 0V10l-7 9a1 1 0 0 1-1 .05L14 14l-7 10a1 1 0 0 1-2-1l8-11a1 1 0 0 1 2 .05l5 5L27 8H21a1 1 0 0 1-1-1"
+        },
+        {
+          "name": "程序员",
+          "value": [
+            0.31,
+            17.1
+          ],
+          "symbol": "path://M21 3a1 1 0 1 0-2-1l-8 26a1 1 0 0 0 2 1zM10 8a1 1 0 0 1 0 1L3 16l6 6a1 1 0 0 1-1 1l-7-7a1 1 0 0 1 0-1l7-7a1 1 0 0 1 1 0m13 0a1 1 0 0 0 0 1L29 16l-6 6a1 1 0 0 0 1 1l7-7a1 1 0 0 0 0-1l-7-7a1 1 0 0 0-1 0"
+        },
+        {
+          "name": "公务员",
+          "value": [
+            0.242,
+            16.3
+          ],
+          "symbol": "path://M13 4a1 1 0 0 0 0 2h6a1 1 0 0 0 0-2zM22 16a6 6 0 1 1-12 0 6 6 0 0 1 12 0M9 0A5 5 0 0 0 4 5V28a4 4 0 0 0 4 4h16a4 4 0 0 0 4-4V5A5 5 0 0 0 23 0zM6 5A3 3 0 0 1 9 2h14A3 3 0 0 1 26 5v22a8 8 0 0 0-2-1C23 25 20 24 16 24s-7 1-8 2a8 8 0 0 0-2 1z"
+        },
+        {
+          "name": "空乘",
+          "value": [
+            0.238,
+            14.1
+          ],
+          "symbol": "path://M31 15A7 7 0 1 0 17 15A7 7 0 1 0 31 15ZM24 22c-3 0-5-1-5-3h10c0 2-2 3-5 3ZM11 43c0-8 6-14 13-14s13 6 13 14zM19 29 24 37l5-8"
+        },
+        {
+          "name": "数据分析师",
+          "value": [
+            0.357,
+            13.9
+          ],
+          "symbol": "path://M2 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm10-8a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2zm10-10a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v24a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z",
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "记者",
+          "value": [
+            0.382,
+            13.8
+          ],
+          "symbol": "path://M0 5A3 3 0 0 1 3 2h22A3 3 0 0 1 28 5v21c0 1 .05 1 .05 2h1a1 1 0 0 0 1-1v-18a1 1 0 0 1 2 0v18a3 3 0 0 1-3 3H3A3 3 0 0 1 0 27zM24 28c1 0 1 .05 2-1 .05 .05 .05-1 .05-1V5a1 1 0 0 0-1-1h-22a1 1 0 0 0-1 1v22c0 1 .05 1 1 1zM4 6h20v4H4zm0 6h8v6H4zm0 8h8v2H4zm0 4h8v2H4zm10-12h4v2H14zm6 0h4v2h-4zM14 16h4v2H14zm6 0h4v2h-4zm-6 4h4v2H14zm6 0h4v2h-4zm-6 4h4v2H14zm6 0h4v2h-4z"
+        },
+        {
+          "name": "银行柜员",
+          "value": [
+            0.249,
+            12.7
+          ],
+          "symbol": "path://m16 0 13 6h2a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H30v14a1 1 0 0 1 1 1l1 4a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1l1-4A1 1 0 0 1 2 26V12H1a1 1 0 0 1-1-1v-4A1 1 0 0 1 1 6h2zM8 6h17L16 2zM4 12v14h2V12zm4 0v14h5V12zm7 0v14h2V12zm4 0v14H24V12zM26 12v14h2V12zm4-2V8H2v2zm-1 18H3l.05 2h27z"
+        },
+        {
+          "name": "平面设计",
+          "value": [
+            0.228,
+            12.7
+          ],
+          "symbol": "path://M25 20C28 21 32 22 32 16a16 16 0 1 0-16 16c4 0 4-3 3-6 .05-2-1-4 1-6 1-1 3 .05 5 .05M16 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6m9 6a3 3 0 1 1 0-6 3 3 0 0 1 0 6M10 13a3 3 0 1 1-6 0 3 3 0 0 1 6 0m1 13a3 3 0 1 1 0-6 3 3 0 0 1 0 6",
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "保险代理人",
+          "value": [
+            0.228,
+            11.5
+          ],
+          "symbol": "path://M16 0a1 1 0 0 1 1 1v1C25 2 32 8 32 16c0 0 0 1-1 1 .05 0-1 .05-1 .05l.05 .05 .05 .05a7 7 0 0 0-1-1A6 6 0 0 0 26 15c-1 0-2 .05-3 1a7 7 0 0 0-1 1l.05 .05 .05 .05s.05 .05-1 .05-1 .05-1 .05l.05 .05 .05 .05a7 7 0 0 0-1-1 7 7 0 0 0-2-1V27H16h1v.05l.05 .05a6 6 0 0 1-1 2 5 5 0 0 1-2 2C14 32 13 32 12 32s-2 .05-3-1a5 5 0 0 1-2-2 6 6 0 0 1-1-2v.05l.05 .05v.05s0 .05 1 .05h-1V26a1 1 0 0 1 2 0v1l.05 .05a4 4 0 0 0 .05 1c.05 .05 .05 1 1 1 .05 .05 1 .05 2 .05s1 .05 2 .05c.05 .05 1-1 1-1a4 4 0 0 0 .05-2V15a7 7 0 0 0-2 1 7 7 0 0 0-1 1l.05 .05S11 17 11 17s-1 .05-1 .05l.05 .05a7 7 0 0 0-1-1A6 6 0 0 0 6 15c-1 0-2 .05-3 1a7 7 0 0 0-1 1l.05 .05S1 17 1 17C0 17 0 16 0 16c0-8 7-14 15-14V1A1 1 0 0 1 16 0"
+        },
+        {
+          "name": "带货主播",
+          "value": [
+            0.309,
+            11.5
+          ],
+          "symbol": "path://M10 6a6 6 0 0 1 12 0v10a6 6 0 0 1-12 0zM7 13A1 1 0 0 1 8 14v2a8 8 0 0 0 16 0V14a1 1 0 0 1 2 0v2a10 10 0 0 1-9 10V30h6a1 1 0 0 1 0 2h-14a1 1 0 0 1 0-2h6v-4A10 10 0 0 1 6 16V14a1 1 0 0 1 1-1"
+        },
+        {
+          "name": "市场营销",
+          "value": [
+            0.349,
+            10.9
+          ],
+          "symbol": "path://M26 5a3 3 0 0 1 6 0v22a3 3 0 0 1-6 0v.05c-4-2-9-4-14-4l1 5A2 2 0 0 1 11 30h-1a2 2 0 0 1-2-1l-4-7 .05 .05A4 4 0 0 1 0 18V14a4 4 0 0 1 4-4 150 150 0 0 0 5 .05c6 .05 12-2 17-4zm2 0v22a1 1 0 0 0 2 0v-22a1 1 0 0 0-2 0m-2 3c-5 2-10 4-16 4v8q1 .05 1 .05c5 .05 10 1 15 4zm-18 12v-8a190 190 0 0 1-4 .05A2 2 0 0 0 2 14v4c0 1 1 2 2 2A122 122 0 0 1 8 20m-1 2 3 6 .05 .05h1l.05 .05-1-6a136 136 0 0 0-3 .05z"
+        },
+        {
+          "name": "摄影师",
+          "value": [
+            0.246,
+            10.1
+          ],
+          "symbol": "path://M10 14L38 14L43 19L43 35L38 40L10 40L5 35L5 19ZM17 14V10a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3V14M32 27A8 8 0 1 0 16 27A8 8 0 1 0 32 27ZM28 27A4 4 0 1 0 20 27A4 4 0 1 0 28 27Z"
+        },
+        {
+          "name": "外贸业务员",
+          "value": [
+            0.304,
+            9.1
+          ],
+          "symbol": "path://m16 0 1 .05A16 16 0 0 1 27 4a16 16 0 0 1 5 9 16 16 0 1 1-31 0 16 16 0 0 1 3-6A16 16 0 0 1 5 4 16 16 0 0 1 16 0m0 2a14 14 0 0 0-12 7C5 12 13 16 13 16c-1 1-2 2-2 3 .05 2 5 2 5 4 .05 2-2 6 0 6 3-1 8-6 8-10 .05-2-4-4-7-5-2-1-2 1-3 1S9 11 11 10s2 0 3 1c2 1 1-2 2-3 2-2 6-3 7-4A14 14 0 0 0 16 2",
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "新媒体小编",
+          "value": [
+            0.368,
+            9.6
+          ],
+          "symbol": "path://M16 30c9 0 16-6 16-14s-7-14-16-14-16 6-16 14c0 4 1 7 4 9 .05 2-1 4-2 6 .05 .05 .05 1 1 1 5-1 7-2 8-2A18 18 0 0 0 16 30"
+        },
+        {
+          "name": "HR",
+          "value": [
+            0.201,
+            9.6
+          ],
+          "symbol": "path://M14 28s-2 0-2-2 2-8 10-8 10 6 10 8-2 2-2 2zm8-12a6 6 0 1 0 0-12 6 6 0 0 0 0 12m-12 12A4 4 0 0 1 10 26c0-3 1-6 4-7A13 13 0 0 0 10 18c-8 0-10 6-10 8s2 2 2 2zM9 16a5 5 0 1 0 0-10 5 5 0 0 0 0 10"
+        },
+        {
+          "name": "房产中介",
+          "value": [
+            0.264,
+            8.5
+          ],
+          "symbol": "path://M17 3a2 2 0 0 0-3 0L1 16a1 1 0 0 0 1 1L16 4l13 13a1 1 0 0 0 1-1L26 12V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3zm16 7 12 12V27a3 3 0 0 1-3 3h-18A3 3 0 0 1 4 27V19z"
+        },
+        {
+          "name": "医药代表",
+          "value": [
+            0.313,
+            8.7
+          ],
+          "symbol": "path://M4 18 18 4a8 8 0 1 1 11 11l-14 14A8 8 0 1 1 4 18Zm18 2 6-6a6 6 0 1 0-8-8L13 11z"
+        },
+        {
+          "name": "翻译",
+          "value": [
+            0.492,
+            8.7
+          ],
+          "symbol": "path://M9 13 8 16H6l4-10h3L16 16H14l-1-3zm3-1L11 8h.05l-1 4zM0 4a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v6h6a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4v-6H4a4 4 0 0 1-4-4zm4-2a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm14 20q1 1 1 2c-1 1-3 2-6 3 .05 .05 1 1 1 2 2-1 4-2 6-3 2 1 3 2 6 3 .05-1 1-1 1-2-2-1-4-1-6-3 1-1 2-3 3-6H28V16h-6v2h2c-1 2-1 3-3 4a12 12 0 0 1-1-1 4 4 0 0 1-2 1"
+        },
+        {
+          "name": "客服/电销",
+          "value": [
+            0.408,
+            7.5
+          ],
+          "symbol": "path://M16 2a10 10 0 0 0-10 10v2h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V12a12 12 0 1 1 24 0v12a5 5 0 0 1-5 5H19a2 2 0 0 1-2 1h-2a2 2 0 1 1 0-4h2a2 2 0 0 1 2 1H23A3 3 0 0 0 26 24h-2a2 2 0 0 1-2-2V16a2 2 0 0 1 2-2h2V12a10 10 0 0 0-10-10"
+        },
+        {
+          "name": "门店导购",
+          "value": [
+            0.299,
+            5.4
+          ],
+          "symbol": "path://M0 3A1 1 0 0 1 1 2H4a1 1 0 0 1 1 1L6 6H29a1 1 0 0 1 1 1l-3 16A1 1 0 0 1 26 24H8a1 1 0 0 1-1-1L4 7 3 4H1a1 1 0 0 1-1-1M10 24a4 4 0 1 0 0 8 4 4 0 0 0 0-8m14 0a4 4 0 1 0 0 8 4 4 0 0 0 0-8m-14 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4m14 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4"
+        },
+        {
+          "name": "餐厅服务员",
+          "value": [
+            0.261,
+            5
+          ],
+          "symbol": "path://M7 23h34a17 17 0 0 1-34 0Z",
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "收银员",
+          "value": [
+            0.298,
+            4.8
+          ],
+          "symbol": "path://M11 19c.05 2 2 3 4 4V24h1v-1c3 .05 4-2 4-4 0-2-1-3-3-4l-1 .05V11c1 .05 2 1 2 2h2c.05-2-2-3-4-3V8h-1v1c-2 .05-4 2-4 4 0 2 1 3 3 3l1 .05v4c-1 .05-2-1-2-2zm4-4c-1 .05-2-1-2-2 0-1 1-2 2-2v4h.05zm1 2c1 .05 2 1 2 2 0 1-1 2-2 2V17zM16 30A14 14 0 1 1 16 2a14 14 0 0 1 0 28m0 2A16 16 0 1 0 16 0a16 16 0 0 0 0 32M16 27a11 11 0 1 1 0-22 11 11 0 0 1 0 22m0 1A12 12 0 1 0 16 4a12 12 0 0 0 0 24"
+        }
+      ],
+      "z": 4,
+      "markLine": {
+        "silent": true,
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#3A3D55",
+          "type": "dashed",
+          "width": 1.6
+        },
+        "label": {
+          "show": false
+        },
+        "data": [
+          {
+            "xAxis": 0.2
+          },
+          {
+            "yAxis": 8.75
+          }
+        ]
+      },
+      "markArea": {
+        "silent": true,
+        "data": [
+          [
+            {
+              "name": "钱多又稳",
+              "xAxis": 0,
+              "yAxis": 45,
+              "itemStyle": {
+                "color": "#50FA7B",
+                "opacity": 0.075
+              },
+              "label": {
+                "show": true,
+                "position": "insideTopLeft",
+                "color": "#50FA7B",
+                "fontSize": 17,
+                "fontWeight": "bold",
+                "textBorderColor": "#282A36",
+                "textBorderWidth": 3
+              }
+            },
+            {
+              "xAxis": 0.2,
+              "yAxis": 8.75
+            }
+          ],
+          [
+            {
+              "name": "钱多但危险",
+              "xAxis": 0.2,
+              "yAxis": 45,
+              "itemStyle": {
+                "color": "#FF5555",
+                "opacity": 0.075
+              },
+              "label": {
+                "show": true,
+                "position": "insideTopRight",
+                "color": "#FF5555",
+                "fontSize": 17,
+                "fontWeight": "bold",
+                "textBorderColor": "#282A36",
+                "textBorderWidth": 3
+              }
+            },
+            {
+              "xAxis": 0.5,
+              "yAxis": 8.75
+            }
+          ],
+          [
+            {
+              "name": "钱少但稳",
+              "xAxis": 0,
+              "yAxis": 8.75,
+              "itemStyle": {
+                "color": "#50FA7B",
+                "opacity": 0.05
+              },
+              "label": {
+                "show": true,
+                "position": "insideBottomLeft",
+                "color": "#50FA7B",
+                "fontSize": 17,
+                "fontWeight": "bold",
+                "textBorderColor": "#282A36",
+                "textBorderWidth": 3
+              }
+            },
+            {
+              "xAxis": 0.2,
+              "yAxis": 4
+            }
+          ],
+          [
+            {
+              "name": "钱少还危险",
+              "xAxis": 0.2,
+              "yAxis": 8.75,
+              "itemStyle": {
+                "color": "#FF5555",
+                "opacity": 0.05
+              },
+              "label": {
+                "show": true,
+                "position": "insideBottomRight",
+                "color": "#FF5555",
+                "fontSize": 17,
+                "fontWeight": "bold",
+                "textBorderColor": "#282A36",
+                "textBorderWidth": 3
+              }
+            },
+            {
+              "xAxis": 0.5,
+              "yAxis": 4
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "AI 冲击低",
+      "type": "scatter",
+      "symbolSize": 18,
+      "itemStyle": {
+        "color": "#50FA7B"
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 4,
+        "fontSize": 12.5,
+        "color": "#F8F8F2",
+        "formatter": "{b}",
+        "textBorderColor": "#282A36",
+        "textBorderWidth": 2.5
+      },
+      "data": [
+        {
+          "name": "飞行员",
+          "value": [
+            0.099,
+            40
+          ],
+          "symbol": "path://M24 4c2 0 3 2 4 4l1 10 14 8v4l-15-4 1 9 5 3v3L24 40l-10 2v-3l5-3 1-9-15 4v-4l14-8 1-10c.05-3 2-4 4-4Z"
+        },
+        {
+          "name": "企业总经理",
+          "value": [
+            0.155,
+            21.7
+          ],
+          "symbol": "path://M13 2A3 3 0 0 0 10 5V6H3A3 3 0 0 0 0 9v3l15 4a3 3 0 0 0 2 0L32 12V9A3 3 0 0 0 29 6H22v-1A3 3 0 0 0 19 2zm0 2h6a1 1 0 0 1 1 1V6H12v-1a1 1 0 0 1 1-1M0 25A3 3 0 0 0 3 28h26a3 3 0 0 0 3-3V14L16 18a1 1 0 0 1-1 0L0 14z"
+        },
+        {
+          "name": "医生护士",
+          "value": [
+            0.144,
+            19.4
+          ],
+          "symbol": "path://M3 18C5 22 10 26 16 30c6-4 11-8 13-12H24a1 1 0 0 1-1-1l-3-7-3 11a1 1 0 0 1-2 .05L12 13l-3 4A1 1 0 0 1 8 18zM2 16C-5 3 9-4 16 2q.05 .05 .05 .05a6 6 0 0 1 .05 .05C23-4 37 3 30 16h-6l-4-9a1 1 0 0 0-2 .05L16 18 13 11a1 1 0 0 0-2 .05L7 16z"
+        },
+        {
+          "name": "中小学老师",
+          "value": [
+            0.181,
+            16.5
+          ],
+          "symbol": "path://M8 7L40 7L43 10L43 27L40 30L8 30L5 27L5 10ZM14 33L34 33L35 34L35 35L34 37L14 37L13 35L13 34Z"
+        },
+        {
+          "name": "律师",
+          "value": [
+            0.18,
+            15.6
+          ],
+          "symbol": "path://M10 14H32C41 14 48 21 48 30V84C48 77 43 72 36 72H10V14ZM86 14H64C55 14 48 21 48 30V84C48 77 53 72 60 72H86V14Z",
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "建筑设计",
+          "value": [
+            0.175,
+            11.3
+          ],
+          "symbol": "path://M30 .05A1 1 0 0 1 30 1v30a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V28h-2v3a1 1 0 0 1-1 1h-18a1 1 0 0 1-1-1V20a1 1 0 0 1 1-1L12 15V9a1 1 0 0 1 1-1l16-8a1 1 0 0 1 1 .05M12 17 2 21V30h10zM14 30h4v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1V30h4V3l-14 7zM4 22h2v2H4zm4 0h2v2H8zm-4 4h2v2H4zm4 0h2v2H8zm8-8h2v2H16zm4 0h2v2h-2zm-4 4h2v2H16zm4 0h2v2h-2zm4-4h2v2h-2zm0 4h2v2h-2zM16 14h2v2H16zm4 0h2v2h-2zm4 0h2v2h-2zM16 10h2v2H16zm4 0h2v2h-2zm4 0h2v2h-2zm0-4h2v2h-2z"
+        },
+        {
+          "name": "会计",
+          "value": [
+            0.194,
+            8.8
+          ],
+          "symbol": "path://M13 5L35 5L39 9L39 39L35 43L13 43L9 39L9 9ZM15 10L33 10L34 12L34 17L33 19L15 19L14 17L14 12ZM20 26A3 3 0 1 0 14 26A3 3 0 1 0 20 26ZM27 26A3 3 0 1 0 21 26A3 3 0 1 0 27 26ZM34 26A3 3 0 1 0 28 26A3 3 0 1 0 34 26ZM20 35A3 3 0 1 0 14 35A3 3 0 1 0 20 35ZM27 35A3 3 0 1 0 21 35A3 3 0 1 0 27 35ZM30 32L33 32L34 33L34 37L33 38L30 38L28 37L28 33Z"
+        },
+        {
+          "name": "短视频剪辑",
+          "value": [
+            0.115,
+            8.4
+          ],
+          "symbol": "path://M0 2a2 2 0 0 1 2-2h28a2 2 0 0 1 2 2v28a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8 0v12h16V2zm16 16H8v12h16zM2 2v4h4V2zm4 6H2v4h4zM2 14v4h4V14zm4 6H2v4h4zm-4 6v4h4v-4zM30 2h-4v4h4zm-4 6v4h4V8zm4 6h-4v4h4zm-4 6v4h4v-4zm4 6h-4v4h4z"
+        },
+        {
+          "name": "焊工",
+          "value": [
+            0.075,
+            8.6
+          ],
+          "symbol": "path://M41 10a9 9 0 0 1-12 12L12 38a5 5 0 0 1-7-7l17-16a9 9 0 0 1 12-12l-6 6 3 3 6-6Z"
+        },
+        {
+          "name": "快递员",
+          "value": [
+            0.125,
+            7.8
+          ],
+          "symbol": "path://M7 14L23 14L26 17L26 29L23 32L7 32L4 29L4 17ZM26 20h8l8 7v5h-16zM18 35A4 4 0 1 0 9 35A4 4 0 1 0 18 35ZM38 35A4 4 0 1 0 29 35A4 4 0 1 0 38 35Z",
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "电工",
+          "value": [
+            0.151,
+            7.5
+          ],
+          "symbol": "path://M2 6a2 2 0 0 0-2 2v15A2 2 0 0 0 1 24L4 27a2 2 0 0 0 1 1h21a2 2 0 0 0 1-1L31 24a2 2 0 0 0 1-1V8a2 2 0 0 0-2-2zm5 6h18a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-18a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1",
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "网约车司机",
+          "value": [
+            0.16,
+            7.1
+          ],
+          "symbol": "path://M8 70V55C8 51 11 47 15 45L16 44L21 28C21 25 25 22 28 22H68C72 22 75 25 76 28L80 44L81 45C85 47 88 51 88 55V70C88 73 85 76 82 76H78V78C78 82 74 86 70 86C66 86 62 82 62 78V76H34V78C34 82 30 86 26 86C22 86 18 82 18 78V76H14C11 76 8 73 8 70ZM27 66C30 66 32 64 32 61C32 58 30 56 27 56C24 56 22 58 22 61C22 64 24 66 27 66ZM69 66C72 66 74 64 74 61C74 58 72 56 69 56C66 56 64 58 64 61C64 64 66 66 69 66Z"
+        },
+        {
+          "name": "养老护理员",
+          "value": [
+            0.051,
+            6.7
+          ],
+          "symbol": "path://M16 3C25-6 47 9 16 30-15 9 7-6 16 3"
+        },
+        {
+          "name": "工厂普工",
+          "value": [
+            0.115,
+            6.6
+          ],
+          "symbol": "path://M8 88V8H24V40L56 24V40L88 24V88H8ZM24 56L40 56L40 72L24 72ZM56 56L72 56L72 72L56 72Z"
+        },
+        {
+          "name": "厨师",
+          "value": [
+            0.173,
+            6.2
+          ],
+          "symbol": "path://M31 17A7 7 0 1 0 17 17A7 7 0 1 0 31 17ZM10 43c0-11 7-20 14-20s14 9 14 20zM17 7c0-3 2-6 5-6 1-2 5-2 6 0 2 0 5 2 5 6 0 2-2 4-4 4h-7c-2 0-4-2-4-4ZM20 10L28 10L30 11L30 11L28 13L20 13L18 11L18 11Z"
+        },
+        {
+          "name": "家政",
+          "value": [
+            0.008,
+            6.1
+          ],
+          "symbol": "path://M16 14C19 11 28 16 16 24 4 16 13 11 16 14M17 3a2 2 0 0 0-3 0L1 16a1 1 0 0 0 1 1L4 16V27A3 3 0 0 0 7 30h18a3 3 0 0 0 3-3V16l1 1a1 1 0 0 0 1-1L26 12V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3zM26 14V27a1 1 0 0 1-1 1h-18a1 1 0 0 1-1-1V14l10-10z",
+          "label": {
+            "position": "top"
+          }
+        },
+        {
+          "name": "建筑工人",
+          "value": [
+            0.03,
+            6.1
+          ],
+          "symbol": "path://M12 28C12 8 28 8 28 8V48H12C12 48 12 48 12 28ZM28 20L84 20L84 32L28 32ZM12 60H84C84 60 84 76 72 76C60 76 58 76 58 76L62 88H26L30 76H12V60Z"
+        },
+        {
+          "name": "理发师",
+          "value": [
+            0.069,
+            5.9
+          ],
+          "symbol": "path://M7 7c-1-2 .05-4 2-5L16 14 23 2c2 1 3 3 2 5L18 17l3 5a5 5 0 1 1-2 1L16 19l-3 4a5 5 0 1 1-2-1L14 17zm5 20a3 3 0 1 0-6 0 3 3 0 0 0 6 0m14 0a3 3 0 1 0-6 0 3 3 0 0 0 6 0"
+        },
+        {
+          "name": "保安",
+          "value": [
+            0.139,
+            5.4
+          ],
+          "symbol": "path://M10 1C12 1 15 0 16 0s4 1 6 1c2 1 4 1 6 2a3 3 0 0 1 2 3c1 9-2 16-5 20a24 24 0 0 1-5 5 14 14 0 0 1-2 1c-1 .05-1 .05-2 .05s-1 .05-2 .05a14 14 0 0 1-2-1 24 24 0 0 1-5-5C4 21 1 14 2 5A3 3 0 0 1 4 3 126 126 0 0 1 10 1"
+        },
+        {
+          "name": "外卖骑手",
+          "value": [
+            0.07,
+            4.2
+          ],
+          "symbol": "path://M8 9a1 1 0 0 1 1-1H12a1 1 0 0 1 0 2v1h8l1-2A1 1 0 0 1 22 8h2a1 1 0 0 1 0 2h-1l-1 2 2 3a6 6 0 1 1-2 1l-1-2-4 7A1 1 0 0 1 16 21H12a6 6 0 1 1-4-7L10 12V10h-1a1 1 0 0 1-1-1m3 5-1 2c1 1 2 2 2 3h2zM16 18 19 13H13zM10 19a4 4 0 0 0-1-2l-1 2zM7 16A4 4 0 1 0 10 21H6a1 1 0 0 1-1-2zm16 1a4 4 0 1 0 2-1l2 3a1 1 0 1 1-2 1z"
+        },
+        {
+          "name": "保洁",
+          "value": [
+            0.108,
+            4.3
+          ],
+          "symbol": "path://M38 34c-1-1-1-4 0-5L65 2C66 1 69 1 70 2c1 1 1 4 0 5L43 34c-1 1-4 1-5 0zM18 55l.05 .05c-2-2-2-5 0-7l17-17c2-2 5-2 7 0l.05 .05c2 2 2 5 0 7l-17 17c-2 2-5 2-7 0zM39 53c3-3 1-11-4-16s-12-7-16-4L0 52 20 72l19-19zM4 56l17-17 1 1L5 58zm3 3l17-17 1 1-17 17zm3 3L28 46l1 1-17 17zm3 3l17-17 1 1-17 17zM20 33c.05 .05 .05 .05 .05 .05L15 38l20 20 4-4c.05 .05 .05 .05 .05 .05L20 33zM18 36l.05-1 18 18-1 .05z"
+        }
+      ],
+      "z": 4
+    }
+  ]
+}

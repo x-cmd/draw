@@ -1,0 +1,802 @@
+{
+  "$tpl": {
+    "title": "哪款终端模拟器最适合 AI Builder？",
+    "cat": "relation",
+    "keywords": [
+      "终端",
+      "评分",
+      "terminal",
+      "scatter"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:哪款终端模拟器最适合 AI Builder？。",
+    "content": [
+      "title.text",
+      "series[0].type",
+      "series[0].data[0].name",
+      "series[0].data[0].value",
+      "series[0].data[1].name",
+      "series[0].data[1].value",
+      "series[0].data[2].name",
+      "series[0].data[2].value",
+      "series[0].data[3].name",
+      "series[0].data[3].value",
+      "series[0].data[4].name",
+      "series[0].data[4].value",
+      "series[0].data[5].name",
+      "series[0].data[5].value",
+      "series[0].data[6].name",
+      "series[0].data[6].value",
+      "series[0].data[7].name",
+      "series[0].data[7].value",
+      "series[0].data[8].name",
+      "series[0].data[8].value",
+      "series[0].data[9].name",
+      "series[0].data[9].value",
+      "series[0].data[10].name",
+      "series[0].data[10].value",
+      "series[0].data[11].name",
+      "series[0].data[11].value",
+      "series[0].data[12].name",
+      "series[0].data[12].value",
+      "series[0].data[13].name",
+      "series[0].data[13].value",
+      "series[0].data[14].name",
+      "series[0].data[14].value",
+      "series[0].data[15].name",
+      "series[0].data[15].value",
+      "series[0].data[16].name",
+      "series[0].data[16].value",
+      "series[0].data[17].name",
+      "series[0].data[17].value",
+      "series[0].data[18].name",
+      "series[0].data[18].value",
+      "series[0].data[19].name",
+      "series[0].data[19].value",
+      "series[0].data[20].name",
+      "series[0].data[20].value",
+      "series[0].data[21].name",
+      "series[0].data[21].value",
+      "series[0].data[22].name",
+      "series[0].data[22].value",
+      "graphic[12].style.text",
+      "graphic[13].style.text",
+      "graphic[14].style.text",
+      "graphic[15].style.text",
+      "graphic[16].style.text",
+      "graphic[17].style.text",
+      "graphic[19].style.text",
+      "graphic[21].style.text",
+      "graphic[23].style.text",
+      "graphic[25].style.text",
+      "graphic[26].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552261027)"
+  },
+  "backgroundColor": "#0A0C12",
+  "animation": false,
+  "title": {
+    "text": "哪款终端模拟器最适合 AI Builder？",
+    "left": "center",
+    "top": 22,
+    "textStyle": {
+      "fontSize": 34,
+      "fontWeight": "bold",
+      "color": "#E6EDF3"
+    }
+  },
+  "grid": {
+    "left": 50,
+    "right": 50,
+    "top": 148,
+    "bottom": 110
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 100,
+    "show": false
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 10,
+    "max": 95,
+    "show": false
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "symbol": "circle",
+      "symbolSize": 14,
+      "itemStyle": {
+        "borderColor": "#0A0C12",
+        "borderWidth": 2
+      },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "position": "right",
+        "distance": 6,
+        "fontSize": 16,
+        "color": "#E6EDF3",
+        "textBorderColor": "#0A0C12",
+        "textBorderWidth": 3
+      },
+      "data": [
+        {
+          "name": "Ghostty",
+          "value": [
+            65,
+            88
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "cmux",
+          "value": [
+            78,
+            80
+          ],
+          "itemStyle": {
+            "color": "#9B5CFF"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Rex",
+          "value": [
+            58,
+            80
+          ],
+          "itemStyle": {
+            "color": "#9B5CFF"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "iTerm2",
+          "value": [
+            60,
+            74
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "WezTerm",
+          "value": [
+            20,
+            72
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Kitty",
+          "value": [
+            35,
+            70
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Windows Terminal",
+          "value": [
+            82,
+            68
+          ],
+          "itemStyle": {
+            "color": "#8FE829"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Warp",
+          "value": [
+            88,
+            66
+          ],
+          "itemStyle": {
+            "color": "#9B5CFF"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Wave Terminal",
+          "value": [
+            75,
+            62
+          ],
+          "itemStyle": {
+            "color": "#9B5CFF"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Rio",
+          "value": [
+            54.6,
+            58
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Alacritty",
+          "value": [
+            24.599999999999994,
+            55
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Tabby",
+          "value": [
+            70,
+            52
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          },
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "name": "Ptyxis",
+          "value": [
+            92,
+            50
+          ],
+          "itemStyle": {
+            "color": "#8FE829"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Contour",
+          "value": [
+            40,
+            49
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          }
+        },
+        {
+          "name": "Ratty",
+          "value": [
+            38,
+            40
+          ],
+          "itemStyle": {
+            "color": "#9B5CFF"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "zt",
+          "value": [
+            42,
+            41
+          ],
+          "itemStyle": {
+            "color": "#FF2E88"
+          }
+        },
+        {
+          "name": "Terminal.app",
+          "value": [
+            95.7,
+            38
+          ],
+          "itemStyle": {
+            "color": "#8FE829"
+          },
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "name": "st",
+          "value": [
+            2,
+            36
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          }
+        },
+        {
+          "name": "xfce4-terminal",
+          "value": [
+            88.2,
+            34
+          ],
+          "itemStyle": {
+            "color": "#8FE829"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Bobcat",
+          "value": [
+            50,
+            31.5
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "xterm",
+          "value": [
+            15,
+            30
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "Hyper",
+          "value": [
+            64.6,
+            30
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "name": "PuTTY",
+          "value": [
+            70,
+            23
+          ],
+          "itemStyle": {
+            "color": "#00D5E6"
+          },
+          "label": {
+            "position": "left"
+          }
+        }
+      ]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "rect",
+      "left": 50,
+      "top": 148,
+      "shape": {
+        "width": 550,
+        "height": 311
+      },
+      "style": {
+        "fill": "#00D5E6",
+        "opacity": 0.05
+      }
+    },
+    {
+      "type": "rect",
+      "left": 600,
+      "top": 148,
+      "shape": {
+        "width": 550,
+        "height": 311
+      },
+      "style": {
+        "fill": "#8FE829",
+        "opacity": 0.05
+      }
+    },
+    {
+      "type": "rect",
+      "left": 50,
+      "top": 459,
+      "shape": {
+        "width": 550,
+        "height": 311
+      },
+      "style": {
+        "fill": "#FF2E88",
+        "opacity": 0.05
+      }
+    },
+    {
+      "type": "rect",
+      "left": 600,
+      "top": 459,
+      "shape": {
+        "width": 550,
+        "height": 311
+      },
+      "style": {
+        "fill": "#9B5CFF",
+        "opacity": 0.05
+      }
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 325,
+        "y1": 148,
+        "x2": 325,
+        "y2": 770
+      },
+      "style": {
+        "stroke": "#1B2230",
+        "lineWidth": 1.2,
+        "lineDash": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 50,
+        "y1": 660.2352941176471,
+        "x2": 1150,
+        "y2": 660.2352941176471
+      },
+      "style": {
+        "stroke": "#1B2230",
+        "lineWidth": 1.2,
+        "lineDash": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 875,
+        "y1": 148,
+        "x2": 875,
+        "y2": 770
+      },
+      "style": {
+        "stroke": "#1B2230",
+        "lineWidth": 1.2,
+        "lineDash": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 50,
+        "y1": 294.3529411764706,
+        "x2": 1150,
+        "y2": 294.3529411764706
+      },
+      "style": {
+        "stroke": "#1B2230",
+        "lineWidth": 1.2,
+        "lineDash": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "type": "rect",
+      "left": 599,
+      "top": 148,
+      "shape": {
+        "width": 2,
+        "height": 622
+      },
+      "style": {
+        "fill": "#6E7B89"
+      }
+    },
+    {
+      "type": "polygon",
+      "left": 592,
+      "top": 133,
+      "shape": {
+        "points": [
+          [
+            600,
+            133
+          ],
+          [
+            592,
+            149
+          ],
+          [
+            608,
+            149
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#8B98A5"
+      }
+    },
+    {
+      "type": "rect",
+      "left": 50,
+      "top": 458,
+      "shape": {
+        "width": 1100,
+        "height": 2
+      },
+      "style": {
+        "fill": "#6E7B89"
+      }
+    },
+    {
+      "type": "polygon",
+      "left": 1134,
+      "top": 451,
+      "shape": {
+        "points": [
+          [
+            1150,
+            459
+          ],
+          [
+            1134,
+            451
+          ],
+          [
+            1134,
+            467
+          ]
+        ]
+      },
+      "style": {
+        "fill": "#8B98A5"
+      }
+    },
+    {
+      "type": "text",
+      "left": 575,
+      "top": 102,
+      "style": {
+        "text": "使用体验",
+        "fill": "#B8C4CF",
+        "fontSize": 18,
+        "align": "left",
+        "verticalAlign": "middle",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 1078,
+      "top": 423,
+      "style": {
+        "text": "开箱即用",
+        "fill": "#B8C4CF",
+        "fontSize": 18,
+        "align": "left",
+        "verticalAlign": "middle",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 68,
+      "top": 164,
+      "style": {
+        "text": "折腾但值得",
+        "fill": "#00D5E6",
+        "fontSize": 15,
+        "align": "left",
+        "verticalAlign": "middle",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 1072,
+      "top": 164,
+      "style": {
+        "text": "省心好用",
+        "fill": "#8FE829",
+        "fontSize": 15,
+        "align": "left",
+        "verticalAlign": "middle",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 68,
+      "top": 740,
+      "style": {
+        "text": "折腾还不好用",
+        "fill": "#FF2E88",
+        "fontSize": 15,
+        "align": "left",
+        "verticalAlign": "middle",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 1057,
+      "top": 740,
+      "style": {
+        "text": "省心但平庸",
+        "fill": "#9B5CFF",
+        "fontSize": 15,
+        "align": "left",
+        "verticalAlign": "middle",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "circle",
+      "left": 391.04999999999995,
+      "top": 828,
+      "shape": {
+        "cx": 6,
+        "cy": 6,
+        "r": 6
+      },
+      "style": {
+        "fill": "#9B5CFF"
+      }
+    },
+    {
+      "type": "text",
+      "left": 407.04999999999995,
+      "top": 827,
+      "style": {
+        "text": "集成AI",
+        "fill": "#8B98A5",
+        "fontSize": 14,
+        "align": "left",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "type": "circle",
+      "left": 480.44999999999993,
+      "top": 828,
+      "shape": {
+        "cx": 6,
+        "cy": 6,
+        "r": 6
+      },
+      "style": {
+        "fill": "#FF2E88"
+      }
+    },
+    {
+      "type": "text",
+      "left": 496.44999999999993,
+      "top": 827,
+      "style": {
+        "text": "现代 GPU 派",
+        "fill": "#8B98A5",
+        "fontSize": 14,
+        "align": "left",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "type": "circle",
+      "left": 606.9499999999999,
+      "top": 828,
+      "shape": {
+        "cx": 6,
+        "cy": 6,
+        "r": 6
+      },
+      "style": {
+        "fill": "#8FE829"
+      }
+    },
+    {
+      "type": "text",
+      "left": 622.9499999999999,
+      "top": 827,
+      "style": {
+        "text": "桌面系统自带",
+        "fill": "#8B98A5",
+        "fontSize": 14,
+        "align": "left",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "type": "circle",
+      "left": 736.9499999999999,
+      "top": 828,
+      "shape": {
+        "cx": 6,
+        "cy": 6,
+        "r": 6
+      },
+      "style": {
+        "fill": "#00D5E6"
+      }
+    },
+    {
+      "type": "text",
+      "left": 752.9499999999999,
+      "top": 827,
+      "style": {
+        "text": "经典终端",
+        "fill": "#8B98A5",
+        "fontSize": 14,
+        "align": "left",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "type": "text",
+      "left": 50,
+      "top": 843,
+      "style": {
+        "text": "作者主观评分，仅供参考",
+        "fill": "#8B98A5",
+        "fontSize": 13,
+        "align": "left",
+        "verticalAlign": "middle"
+      }
+    }
+  ]
+}
