@@ -14,6 +14,10 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
+// 参数(payload)那一套是**纯函数** —— 直接用库里那份(先 npm run build ✓)
+// (浏览器端、服务端、脚本三处同一套 ⇒ 不会走偏 ✓)
+const { buildPayload, qEncode } = await import(join(ROOT, 'dist/render/echart-payload.js'));
+
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
 const MAP = '/tmp/gallery19-map.json';
@@ -32,13 +36,18 @@ const byName = new Map(map.map((m) => [m.name, m]));
  * (评论已经被改过一轮 ⇒ 旧链接不在评论里了 ✗ ⇒ 只能从模板那边认 ✓)
  */
 const NAME_BY_COMMENT = new Map();
+/** 模板名 → 模板本身(算参数要用 ✓) */
+const TEMPLATES = new Map();
 {
   const dir = join(ROOT, '.x-cmd', 'clawhub', 'gallery', 'echart');
   for (const f of readdirSync(dir)) {
     if (!f.endsWith('.echart.json')) continue;
     const raw = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    const name = f.replace('.echart.json', '');
+    const { $tpl, ...option } = raw;
+    TEMPLATES.set(name, { option, meta: $tpl ?? {} });
     const m = /comment (\d+)/.exec(raw?.$tpl?.source ?? '');
-    if (m) NAME_BY_COMMENT.set(m[1], f.replace('.echart.json', ''));
+    if (m) NAME_BY_COMMENT.set(m[1], name);
   }
 }
 /** 解码后的 d= 值 → 名字(两边都得解码过才能比 ✓) */
@@ -73,9 +82,11 @@ function rewrite(url, name) {
     if (v !== null) keep.push(`${k}=${v}`);
   }
   const host = u.host; // 主机照旧(www. 与裸的各有几条 ✗ 别顺手改掉 ✓)
-  // **模板自带数据**(那是它的默认显示 ⇒ 打开模板本身就是一个例子 ✓)
-  // ⇒ 链接不必再带一遍数据 ⇒ 只剩模板名 + 画布/风格那几个参数 ✓
-  return `https://${host}${u.pathname}?tpl=${name}${keep.length ? '&' + keep.join('&') : ''}`;
+  // 链接 = 模板 + **内容(文字与数值)** ✓ 样式那些不进链接 ✓
+  const tpl = TEMPLATES.get(name);
+  const content = tpl ? buildPayload(tpl.option, tpl.option, tpl.meta?.content ?? []) : {};
+  const d = Object.keys(content).length ? '&d=' + qEncode(JSON.stringify(content)) : '';
+  return `https://${host}${u.pathname}?tpl=${name}${d}${keep.length ? '&' + keep.join('&') : ''}`;
 }
 
 

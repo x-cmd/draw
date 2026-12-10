@@ -25,7 +25,7 @@ highlights:
   - **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source
   - **Backward compatible** — without `tpl=`, `d=` still means "the whole option", exactly as before
   - The rendered SVG's `<metadata>` carries `{template, payload}` instead of the whole option when a template is used
-  - Query strings keep their Chinese **unencoded** — the URL stays readable
+  - Query strings are percent-encoded (the edge rejects raw non-ASCII with a 400); the browser's address bar shows the decoded Chinese anyway
 
 # Use Cases
 
