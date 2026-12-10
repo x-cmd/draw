@@ -180,3 +180,18 @@ export function buildPayload(base: Obj, cur: Obj, content: string[]): Record<str
   }
   return out;
 }
+
+/**
+ * 参数 = **只带改过的地方**。
+ *
+ * 模板自己就带着数据(那是它的默认显示 ✓)⇒ 没改过的那些**不必再写一遍** ✓
+ * ⇒ 链接短到只剩"模板名 + 真正的改动" ✓
+ *   (一张现成的图:`?tpl=trend-line` —— 几十个字符 ✓)
+ *
+ * 代价:光看链接看不出整张图(得把模板也读上 ⇒ skill 带着模板与索引 ✓ 读得到 ✓)
+ */
+export function buildDelta(base: Obj, cur: Obj): Record<string, unknown> {
+  const out: Record<string, unknown> = {};
+  diffInto(base, cur, '', out);
+  return out;
+}
