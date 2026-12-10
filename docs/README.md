@@ -21,6 +21,7 @@ Folder names carry a numeric prefix for ordering — the prefix is dropped when 
 | [Deploy it yourself](1-overview/05-self-hosting/en.md) | Cloudflare Workers, a local Node server, the npm library, short links |
 | [Parameters](1-overview/07-params/en.md) | one parameter set across URL / CLI / npm, the encoding rules, which endpoint each kind uses |
 | [Diagram URLs](1-overview/06-diagram-urls/en.md) | one grammar for the diagrams — `n=` / `e=` / `b=`, positions, the type table per kind |
+| [Datalinks and templates](1-overview/09-datalink-templates/en.md) | the skeleton in the template, the content in the URL — short links, editable data, and how to contribute a template |
 
 ## 2 · Data charts 数据图
 

@@ -1,0 +1,52 @@
+{
+  "$tpl": {
+    "title": "柱线双轴",
+    "cat": "compare",
+    "keywords": ["组合图", "双轴", "柱线", "比率", "combo", "dual axis", "bar line"],
+    "desc": "柱+线双轴组合图:左轴柱子(绝对量)、右轴折线(比率/增速)。适合量与率一起看。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "yAxis[0].name",
+      "yAxis[1].name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "营收与利润率", "subtext": "柱:营收 · 线:利润率", "left": 16, "top": 12 },
+  "grid": { "left": 62, "right": 64, "top": 76, "bottom": 66 },
+  "legend": { "bottom": 26, "left": "center", "itemWidth": 14, "itemHeight": 9, "itemGap": 18 },
+  "tooltip": { "trigger": "axis" },
+  "xAxis": { "type": "category", "data": ["Q1", "Q2", "Q3", "Q4"] },
+  "yAxis": [
+    { "type": "value", "name": "万元" },
+    { "type": "value", "name": "%", "position": "right", "splitLine": { "show": false } }
+  ],
+  "series": [
+    { "name": "营收", "type": "bar", "barMaxWidth": 38, "data": [120, 168, 145, 210] },
+    {
+      "name": "利润率",
+      "type": "line",
+      "yAxisIndex": 1,
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "data": [12.5, 14.2, 13.1, 16.8]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

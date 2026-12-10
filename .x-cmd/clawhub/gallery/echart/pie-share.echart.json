@@ -1,0 +1,43 @@
+{
+  "$tpl": {
+    "title": "占比环图",
+    "cat": "part",
+    "keywords": ["饼图", "环图", "占比", "份额", "比例", "pie", "donut", "share", "percent"],
+    "desc": "环形占比图:每块标名字与百分比,右侧图例。适合构成占比(不超过 5~6 块)。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "市场份额", "subtext": "按语言", "left": 16, "top": 12 },
+  "legend": { "orient": "vertical", "right": 20, "top": "middle", "itemWidth": 12, "itemHeight": 9, "itemGap": 14 },
+  "tooltip": { "trigger": "item", "formatter": "{b}: {c} ({d}%)" },
+  "series": [
+    {
+      "name": "占比",
+      "type": "pie",
+      "radius": ["38%", "66%"],
+      "center": ["38%", "54%"],
+      "label": { "show": true, "formatter": "{b}\n{d}%" },
+      "data": [
+        { "name": "TypeScript", "value": 4821 },
+        { "name": "Python", "value": 2312 },
+        { "name": "Go", "value": 980 },
+        { "name": "Rust", "value": 645 }
+      ]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

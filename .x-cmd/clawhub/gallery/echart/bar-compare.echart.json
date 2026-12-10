@@ -1,0 +1,41 @@
+{
+  "$tpl": {
+    "title": "分组对比柱",
+    "cat": "compare",
+    "keywords": ["柱状图", "对比", "比较", "分组", "bar", "compare", "grouped"],
+    "desc": "分组柱状图:每个类目两串并排的柱子 + 顶部数值 + 图例。适合逐年/逐项对比。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "graphic[0].style.text"
+    ],
+    "styles": ["labels"]
+  },
+  "animation": false,
+  "title": { "text": "各季度营收", "subtext": "单位:万元", "left": 16, "top": 12 },
+  "grid": { "left": 62, "right": 28, "top": 76, "bottom": 68 },
+  "legend": { "bottom": 26, "left": "center", "itemWidth": 14, "itemHeight": 9, "itemGap": 18 },
+  "tooltip": { "trigger": "axis" },
+  "xAxis": { "type": "category", "data": ["Q1", "Q2", "Q3", "Q4"] },
+  "yAxis": { "type": "value", "name": "万元" },
+  "series": [
+    { "name": "2024", "type": "bar", "barMaxWidth": 34, "data": [120, 168, 145, 210] },
+    { "name": "2025", "type": "bar", "barMaxWidth": 34, "data": [132, 150, 171, 196] }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

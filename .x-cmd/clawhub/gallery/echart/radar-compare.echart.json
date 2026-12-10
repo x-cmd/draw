@@ -1,0 +1,48 @@
+{
+  "$tpl": {
+    "title": "多维雷达",
+    "cat": "compare",
+    "keywords": ["雷达图", "多维", "画像", "能力", "radar", "spider", "profile"],
+    "desc": "雷达图:几条曲线在若干维度上对比。适合能力画像、多维评分(3~6 个维度为宜)。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "radar.indicator",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "能力雷达", "subtext": "五个维度", "left": 16, "top": 12 },
+  "legend": { "bottom": 26, "left": "center", "itemWidth": 14, "itemHeight": 9, "itemGap": 18 },
+  "tooltip": {},
+  "radar": {
+    "radius": "62%",
+    "center": ["50%", "52%"],
+    "axisName": { "fontSize": 12 },
+    "indicator": [
+      { "name": "速度", "max": 100 },
+      { "name": "生态", "max": 100 },
+      { "name": "稳定", "max": 100 },
+      { "name": "易用", "max": 100 },
+      { "name": "成本", "max": 100 }
+    ]
+  },
+  "series": [
+    { "name": "产品 A", "type": "radar", "data": [{ "name": "产品 A", "value": [82, 74, 90, 68, 55] }] },
+    { "name": "产品 B", "type": "radar", "data": [{ "name": "产品 B", "value": [70, 88, 72, 84, 79] }] }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

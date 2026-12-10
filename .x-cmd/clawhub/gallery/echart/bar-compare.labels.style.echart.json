@@ -1,0 +1,6 @@
+{
+  "series[0].label.show": true,
+  "series[0].label.position": "top",
+  "series[1].label.show": true,
+  "series[1].label.position": "top"
+}

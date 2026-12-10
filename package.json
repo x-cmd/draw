@@ -34,6 +34,10 @@
       "types": "./dist/core.d.ts",
       "default": "./dist/core.js"
     },
+    "./templates": {
+      "types": "./dist/render/echart-payload.d.ts",
+      "default": "./dist/render/echart-payload.js"
+    },
     "./node": {
       "types": "./dist/node/cmd.d.ts",
       "default": "./dist/node/cmd.js"
@@ -81,6 +85,8 @@
     "vendor:countries": "node scripts/vendor-countries.mjs",
     "test": "vitest run",
     "diagrams": "node scripts/diagrams.mjs",
+    "templates": "node scripts/gallery-templates.mjs",
+    "templates:check": "node scripts/gallery-templates.mjs --check",
     "diagrams:check": "node scripts/diagrams.mjs --check",
     "release-notes": "node scripts/release-notes.mjs",
     "prepublishOnly": "npm run build",

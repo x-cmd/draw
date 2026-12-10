@@ -1,0 +1,55 @@
+{
+  "$tpl": {
+    "title": "趋势折线",
+    "cat": "trend",
+    "keywords": ["折线", "趋势", "时间序列", "走势", "折线图", "line", "trend", "timeseries"],
+    "desc": "多序列折线趋势图:类目横轴 + 数值纵轴 + 图例 + 脚注来源。适合营收走势、KPI 变化、多方对比。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "graphic[0].style.text"
+    ],
+    "styles": ["compact", "labels"]
+  },
+  "animation": false,
+  "title": { "text": "季度营收", "subtext": "单位:万元", "left": 16, "top": 12 },
+  "grid": { "left": 62, "right": 28, "top": 76, "bottom": 72 },
+  "legend": { "bottom": 28, "left": "center", "itemWidth": 14, "itemHeight": 9, "itemGap": 18 },
+  "tooltip": { "trigger": "axis" },
+  "xAxis": { "type": "category", "boundaryGap": false, "data": ["Q1", "Q2", "Q3", "Q4"] },
+  "yAxis": { "type": "value", "name": "万元" },
+  "series": [
+    {
+      "name": "营收",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "data": [120, 168, 145, 210]
+    },
+    {
+      "name": "成本",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "data": [80, 96, 104, 118]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$tpl": {
+    "title": "带标注散点",
+    "cat": "relation",
+    "keywords": ["散点", "相关", "象限", "标注", "scatter", "bubble", "quadrant"],
+    "desc": "散点图:每个点带名字标签,两轴各一个量纲。适合两个指标的相关性、四象限定位。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.name",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "终端模拟器评分", "subtext": "横轴:配置分 · 纵轴:易用分", "left": 16, "top": 12 },
+  "grid": { "left": 62, "right": 44, "top": 76, "bottom": 56 },
+  "tooltip": { "trigger": "item" },
+  "xAxis": { "type": "value", "name": "配置分", "nameLocation": "end" },
+  "yAxis": { "type": "value", "name": "易用分" },
+  "series": [
+    {
+      "name": "终端",
+      "type": "scatter",
+      "symbolSize": 14,
+      "label": { "show": true, "position": "right", "formatter": "{b}" },
+      "data": [
+        { "name": "Ghostty", "value": [65, 88] },
+        { "name": "Warp", "value": [88, 66] },
+        { "name": "iTerm2", "value": [60, 74] },
+        { "name": "Kitty", "value": [35, 70] }
+      ]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

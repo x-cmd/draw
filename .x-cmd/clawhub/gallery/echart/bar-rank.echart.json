@@ -1,0 +1,45 @@
+{
+  "$tpl": {
+    "title": "横向排行柱",
+    "cat": "compare",
+    "keywords": ["排行", "排名", "top", "横向", "条形图", "rank", "hbar", "leaderboard"],
+    "desc": "横向排行条形图:类目在纵轴、数值在横轴、条尾直接标数值。适合 Top-N 与长名字的类目。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "yAxis.data",
+      "xAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "下载量排行", "subtext": "前 8 名", "left": 16, "top": 12 },
+  "grid": { "left": 108, "right": 64, "top": 72, "bottom": 44 },
+  "tooltip": { "trigger": "axis", "axisPointer": { "type": "shadow" } },
+  "xAxis": { "type": "value", "name": "次" },
+  "yAxis": {
+    "type": "category",
+    "inverse": true,
+    "data": ["TypeScript", "Python", "Go", "Rust", "Java", "C++", "Ruby", "Elixir"]
+  },
+  "series": [
+    {
+      "name": "下载量",
+      "type": "bar",
+      "barMaxWidth": 18,
+      "label": { "show": true, "position": "right" },
+      "data": [4821, 2312, 980, 760, 640, 520, 410, 300]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 4,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

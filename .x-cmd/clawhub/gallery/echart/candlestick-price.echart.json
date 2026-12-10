@@ -1,0 +1,49 @@
+{
+  "$tpl": {
+    "title": "价格 K 线",
+    "cat": "finance",
+    "keywords": ["k线", "蜡烛图", "股价", "行情", "candlestick", "ohlc", "stock", "price"],
+    "desc": "日 K 线:开高低收四价 + 缩放条。适合行情、标的走势。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "标的价格", "subtext": "日 K", "left": 16, "top": 12 },
+  "grid": { "left": 58, "right": 24, "top": 72, "bottom": 76 },
+  "tooltip": { "trigger": "axis", "axisPointer": { "type": "cross" } },
+  "xAxis": { "type": "category", "data": ["09-10", "09-11", "09-14", "09-15", "09-16", "09-17"] },
+  "yAxis": { "type": "value", "scale": true },
+  "dataZoom": [
+    { "type": "inside" },
+    { "type": "slider", "height": 16, "bottom": 26 }
+  ],
+  "series": [
+    {
+      "name": "价格",
+      "type": "candlestick",
+      "data": [
+        [116, 119, 113, 116],
+        [120, 124, 117, 121],
+        [101, 105, 99, 102],
+        [104, 105, 100, 102],
+        [107, 109, 100, 103],
+        [113, 115, 111, 114]
+      ]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 4,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

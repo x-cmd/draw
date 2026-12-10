@@ -1,0 +1,47 @@
+{
+  "$tpl": {
+    "title": "转化漏斗",
+    "cat": "flow",
+    "keywords": ["漏斗", "转化", "转化率", "funnel", "conversion", "funnel chart"],
+    "desc": "漏斗图:逐级收窄的转化。适合注册/激活/付费这类流程的流失。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "转化漏斗", "subtext": "从访问到付费", "left": 16, "top": 12 },
+  "tooltip": { "trigger": "item" },
+  "series": [
+    {
+      "name": "人数",
+      "type": "funnel",
+      "left": "8%",
+      "top": 20,
+      "bottom": 20,
+      "width": "84%",
+      "minSize": "16%",
+      "gap": 3,
+      "sort": "descending",
+      "label": { "show": true, "position": "inside" },
+      "data": [
+        { "name": "访问", "value": 5200 },
+        { "name": "注册", "value": 1800 },
+        { "name": "激活", "value": 760 },
+        { "name": "付费", "value": 240 }
+      ]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

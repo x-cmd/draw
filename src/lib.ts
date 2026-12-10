@@ -61,6 +61,17 @@ import { renderFromUrl, type DrawResult } from './render/query.js';
 export { renderFromUrl, renderStoredFromUrl, checkSlotColors, refParams as refLinesParam } from './render/query.js';
 // echarts 覆盖层:异步(SSR 引擎按需加载),与 GET /draw/echarts 同参同输出
 export { renderEchartsFromUrl, renderEchartsOption, mapLayout, mapCanvasHeight, headLayout, HEAD_RULES, MAP_BANDS, ECHARTS_CANVAS, suggestCanvasSize } from './render/echarts-ssr.js';
+export type { EchartExtras } from './render/echarts-ssr.js';
+// ECharts 模板 + 参数替换:骨架走模板,URL 里只留内容 ⇒ 链接短、光读 URL 就知道图画的是什么
+export {
+  resolveEchartTemplate,
+  echartTemplateCatalog,
+  hasEchartTemplate,
+} from './render/echart-templates.js';
+export type { EchartTemplate, EchartTemplateEntry, EchartTemplateMeta } from './render/echart-templates.js';
+// 参数(payload)那一套是**纯函数** ⇒ 浏览器端也能直接 import(编辑器现算参数 ✓)
+// 单独一个入口 @x-cmd/draw/templates —— 别把整个渲染库拖进浏览器包 ✗
+export { applyPayload, buildPayload, getPath, setPath, parsePath } from './render/echart-payload.js';
 // archmap 拓扑图:同步,与 GET /draw/archmap 同参同输出(draw({type:'archmap', n:[...]}) 亦可)
 export { renderArchmapFromUrl, parseNodes, parseEdges, parseBoundaries } from './render/archmap.js';
 export type { ArchNode, ArchEdge, ArchBoundary, NodeType, EdgeVariant, Box, Side, Placed } from './render/archmap.js';

@@ -14,6 +14,8 @@ import { FONT } from '../theme.js';
 import { esc, metaTag, skinStyle, editTag } from './svg.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
 import { mapAspect, mapNamesOf, registerMaps, worldWrapLayout } from './maps.js';
+import { applyPayload } from './echart-payload.js';
+import { resolveEchartTemplate } from './echart-templates.js';
 import type { EChartsOption } from 'echarts';
 
 // ?d= 上限:再大就撞各端 URL 长度红线(Workers/代理 ~16KB);超限直接拒绝,
@@ -605,7 +607,11 @@ function cullOutsideCanvas(svg: string, w: number, h: number): string {
 
 // 后处理:根 svg 补 role/aria/font-family,内嵌皮肤变量(含 Inter 子集)+ metadata;
 // 注入 Edit @X-CMD 角标(#27,svgDoc 覆盖核心层,此处覆盖 echarts)
-function decorate(svg: string, skin: Skin, version: number, option: unknown): string {
+//
+// **走模板的时候**(extras 有模板)⇒ 两处都换成"短"的那一份:
+//   - metadata 里写 {template, payload} 而不是整份 option(整份可能十几 KB ✗)
+//   - 角标链到模板 URL(点进去还是模板 + 参数,不是几万字的 d= ✓)
+function decorate(svg: string, skin: Skin, version: number, option: unknown, extras?: EchartExtras): string {
   const m = /^<svg\b[^>]*>/.exec(svg);
   if (!m) return svg; // echarts 输出恒为 <svg ...> 开头,防御而已
   // **viewBox 一定要有** ⇒ 这张图才能被 CSS **等比缩放** ✓
@@ -625,16 +631,33 @@ function decorate(svg: string, skin: Skin, version: number, option: unknown): st
   const h = hMatch ? +hMatch[1] : 320;
   const opt = option as Obj | undefined;
   // 可点击(#13):链到 echarts explore,?d= 携带完整 option,点击即得可编辑副本
-  const tagHref = `https://x-cmd.com/draw/explore/echarts?d=${encodeURIComponent(JSON.stringify(option))}`;
+  // (走模板时链到模板 URL —— 那个短 ✓ 而且改完还是模板 ✓)
+  const tagHref = extras?.template
+    ? `https://x-cmd.com/draw/explore/echarts?tpl=${encodeURIComponent(extras.template)}&d=${encodeURIComponent(JSON.stringify(extras.payload ?? {}))}`
+    : `https://x-cmd.com/draw/explore/echarts?d=${encodeURIComponent(JSON.stringify(option))}`;
   const tag = editTag(tagHref, w, 54, tagFs);
+  // metadata:走模板时写"模板 + 参数"(整份 option 可能十几 KB ⇒ metadata 撑爆 SVG ✗)
+  const metaSpec = extras?.template ? { template: extras.template, payload: extras.payload ?? {} } : option;
   // 标签必须在 </svg> 之前(之后的 XML 非法,img 严格解析失败)
   const body = cullOutsideCanvas(stripTextStrokes(svg.slice(m[0].length)), w, h).replace(/<\/svg>\s*$/, '');
-  return root + skinStyle(skin) + metaTag('echarts', version, option) + body + tag + '</svg>';
+  return root + skinStyle(skin) + metaTag('echarts', version, metaSpec) + body + tag + '</svg>';
 }
 
 const EXAMPLE_D = encodeURIComponent(
   JSON.stringify({ xAxis: { type: 'category', data: ['A', 'B'] }, yAxis: { type: 'value' }, series: [{ type: 'bar', data: [1, 2] }] }),
 );
+
+/**
+ * 走模板时多带的两样东西:模板 id 与那份参数。
+ *
+ * 有了它们,metadata 与角标都不用整份 option 了(那份可能十几 KB)✓
+ */
+export interface EchartExtras {
+  /** 模板 id(如 "trend-line.compact") */
+  template?: string;
+  /** 参数(路径 → 值) */
+  payload?: unknown;
+}
 
 /**
  * Render a parsed ECharts option object to a skinned SVG — shared by the HTTP
@@ -644,7 +667,7 @@ const EXAMPLE_D = encodeURIComponent(
  *
  * @throws ApiError(400) if echarts rejects the option
  */
-export async function renderEchartsOption(user: Obj, params: URLSearchParams): Promise<DrawResult> {
+export async function renderEchartsOption(user: Obj, params: URLSearchParams, extras?: EchartExtras): Promise<DrawResult> {
   const v = resolveVersion(params.get('v'));
   const skin = resolveSkin('line', params.get('t'), schemeParam(params)); // echarts 无专属变体,借用 line 的家族注册表
   // 缺省画布:**按内容算的那个**(类目多 ⇒ 宽一点 ✓)—— 不是所有图都该 16:9 ✓
@@ -702,7 +725,7 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams): P
   try {
     chart.setOption(option);
     const svg = chart.renderToSVGString();
-    return { svg: decorate(svg, skin, v.version, user), version: v.version, cacheControl: v.cacheControl };
+    return { svg: decorate(svg, skin, v.version, user, extras), version: v.version, cacheControl: v.cacheControl };
   } catch (e) {
     const extra = warned.length > 0 ? `; echarts warnings: ${clip(warned.slice(0, 3).join(' | '), 300)}` : '';
     throw new ApiError(400, `echarts could not render this option: ${clip(e instanceof Error ? e.message : String(e), 200)}${extra}`);
@@ -802,10 +825,40 @@ function pixelRange(option: unknown, key: 'xAxis' | 'yAxis'): { min: number; max
  * `scheme`/`v` params. Style defaults (palette, fonts, neutral axis colors)
  * are injected only where the option leaves them unset.
  *
+ * **带 `tpl=` 的时候**`d=` 不再是整份 option,而是**参数**(路径 → 值):
+ *   /draw/echarts?tpl=trend-line&d={"title.text":"…","series[0].data":[…]}
+ * ⇒ 骨架(配色/网格/轴/系列结构)走模板,URL 里只留内容 ⇒ 链接短 ✓
+ *   (没有 tpl= 时,d= 还是老规矩:整份 option ✓ 向后兼容 ✓)
+ *
  * @throws ApiError(400) with a corrective example on bad input
  */
 export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
   const raw = url.searchParams.get('d');
+  const tplId = url.searchParams.get('tpl');
+  if (tplId) {
+    // 模板 + 参数 ⇒ 合成整份 option
+    const tpl = resolveEchartTemplate(tplId);
+    let payload: unknown = {};
+    if (raw !== null && raw !== '') {
+      if (raw.length > D_MAX) {
+        throw new ApiError(400, `"d" is too long for URL rendering (max ${D_MAX} chars); trim the parameters`);
+      }
+      try {
+        payload = JSON.parse(raw);
+      } catch (e) {
+        throw new ApiError(400, `"d" is not valid JSON (${e instanceof Error ? e.message : 'parse error'}); with tpl= it holds the template parameters, e.g. d={"title.text":"…"}`);
+      }
+    }
+    const user = applyPayload(tpl.option, payload);
+    // 模板可以给个建议画布(时间线那种天生扁的图 ✓)—— URL 没给 w/h 才用
+    const params = new URLSearchParams(url.searchParams);
+    const size = tpl.meta.size;
+    if (size) {
+      if (!params.has('w')) params.set('w', String(size[0]));
+      if (!params.has('h')) params.set('h', String(size[1]));
+    }
+    return renderEchartsOption(user, params, { template: tplId, payload });
+  }
   if (raw === null || raw === '') {
     throw new ApiError(400, `"d" is required: the urlencoded ECharts option JSON, e.g. /draw/echarts?d=${EXAMPLE_D}`);
   }

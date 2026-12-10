@@ -1,7 +1,7 @@
 ---
 name: draw
 description: Build a URL, get an SVG chart — pie, bar, line, radar, gauge, sankey, QR, any ECharts chart, from x-cmd.com/draw. No install, no key, no stored data. Embed as [![chart]](/draw/explore) — click to explore/edit. The URL is the data — humans see the story, agents get exact numbers. No vision tokens.
-version: 1.0.1
+version: 1.1.0
 metadata:
   openclaw:
     emoji: 📊
@@ -13,6 +13,8 @@ metadata:
 `https://x-cmd.com/draw?type=pie&labels=TS,Py,Go&values=4821,2312,980&title=Stars` — open it and you get an SVG chart. No install, no key, no state: **the URL is the data**, so links are self-describing, shareable, and cacheable forever. Always build URLs on **`https://x-cmd.com/draw`**.
 
 Rendering is **stateless**: every chart is derived from the URL alone — no database, no server-side data retention (edge caches hold finished responses briefly, like any CDN).
+
+**The link is the data.** A human opens it and sees the picture; an agent reads the same link and gets the numbers — no image, no OCR, no vision token. For long charts, `tpl=` moves the styling server-side so the URL keeps only the content (see *ECharts templates* below). The same idea, told from the link's side: <https://datalink.ac>.
 
 ## The embed pattern — READMEs, issues, PRs, blogs & chat
 
@@ -76,6 +78,37 @@ https://x-cmd.com/draw/echarts?d=%7B%22xAxis%22%3A%7B%22type%22%3A%22category%22
 ```
 
 Minimal options work (cartesian series get axes auto-injected); the shared `w/h/t/scheme/v` params apply; the option may not exceed 16,000 chars. Charts come back in the same house style — palette, fonts, light/dark — because style tokens are injected as defaults your option can override.
+
+## ECharts templates — the short way (`tpl=`)
+
+A whole ECharts option in the URL is 2–15 KB: too long to paste into an issue, a README or a chat message. So there is a **template** layer:
+
+```
+https://x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"Revenue","xAxis.data":["Q1","Q2"],"series[0].name":"Rev","series[0].type":"line","series[0].data":[120,168]}
+```
+
+- `tpl=` picks the **skeleton** — palette, fonts, grid, axis styling, series structure. It lives server-side, not in the URL.
+- `d=` is then the **content**, as a flat map of *paths inside the option* → values. Paths are plain ECharts vocabulary (`title.text`, `xAxis.data`, `series[0].data`), so anything can be overridden.
+
+What that buys:
+
+1. **Short** — a two-series trend is ~290 characters instead of ~4,000.
+2. **Self-describing** — the link carries *every* visible string and *every* value, not one or two patched fields. Read it and you know exactly what the chart says — no image fetch, no vision token.
+3. **Editable** — change `title.text` to translate, `series[0].data` to correct a figure, `graphic[0].style.text` to re-source. One URL, no re-export.
+
+**Find a template** — read the index shipped next to this file:
+
+```
+.x-cmd/clawhub/gallery/index.tsv
+```
+
+One row per template: `id`, `title`, `cat`, `keywords`, `styles`, `content` (the paths that hold content), `desc`, and a ready-made `example` payload. Pick a row, copy its `example`, put your own values in the same paths.
+
+Templates: `trend-line` `bar-compare` `bar-rank` `combo-bar-line` `radar-compare` `pie-share` `stacked-bar-share` `treemap-share` `scatter-labeled` `heatmap-matrix` `sankey-flow` `funnel-convert` `timeline-milestone` `gauge-kpi` `candlestick-price`. Style layers: `tpl=trend-line.compact`, `tpl=trend-line.labels` (composable).
+
+Each template's own README (`.x-cmd/clawhub/gallery/echart/<id>.README.md`) lists every content path and shows a full example payload.
+
+The idea, from the link's side: <https://datalink.ac> — *data in the link as context for agents, vision for humans*.
 
 ## Errors
 

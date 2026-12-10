@@ -1,0 +1,66 @@
+{
+  "$tpl": {
+    "title": "里程碑时间线",
+    "cat": "flow",
+    "keywords": ["时间线", "里程碑", "大事记", "timeline", "milestone", "history"],
+    "desc": "横向时间线:一条轴上一串节点,每个节点带一段说明。适合大事记、版本演进、方案沿革。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "graphic[0].style.text"
+    ],
+    "size": [960, 320]
+  },
+  "animation": false,
+  "title": { "text": "项目里程碑", "subtext": "2019 → 2024", "left": 16, "top": 12 },
+  "grid": { "left": "4%", "right": "4%", "top": 64, "bottom": 44 },
+  "tooltip": { "trigger": "item" },
+  "xAxis": { "type": "category", "axisLabel": { "fontSize": 11 }, "data": ["2019", "2020", "2021", "2022", "2023", "2024"] },
+  "yAxis": {
+    "type": "value",
+    "min": -0.6,
+    "max": 0.4,
+    "axisLabel": { "show": false },
+    "axisLine": { "show": false },
+    "splitLine": { "show": false }
+  },
+  "series": [
+    {
+      "name": "轴",
+      "type": "line",
+      "data": [[0, 0], [5, 0]],
+      "symbol": "none",
+      "lineStyle": { "width": 2, "color": "var(--d-baseline)" },
+      "tooltip": { "show": false },
+      "silent": true,
+      "z": 1
+    },
+    {
+      "name": "节点",
+      "type": "scatter",
+      "symbolSize": 13,
+      "z": 2,
+      "label": { "show": true, "position": "top", "distance": 10, "formatter": "{b}", "fontSize": 12 },
+      "data": [
+        { "name": "2019\n立项", "value": [0, 0] },
+        { "name": "2020\n首个原型", "value": [1, 0] },
+        { "name": "2021\n内部试用", "value": [2, 0] },
+        { "name": "2022\n公开发布", "value": [3, 0] },
+        { "name": "2023\n规模化", "value": [4, 0] },
+        { "name": "2024\n生态开放", "value": [5, 0] }
+      ]
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}

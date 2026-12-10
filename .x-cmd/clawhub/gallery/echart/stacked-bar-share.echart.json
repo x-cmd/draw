@@ -1,0 +1,44 @@
+{
+  "$tpl": {
+    "title": "占比堆叠条",
+    "cat": "part",
+    "keywords": ["堆叠", "占比", "构成", "百分比", "stacked", "share", "composition"],
+    "desc": "百分比堆叠柱:每一根柱子切成几段,段与段比的是构成。适合构成随时间怎么变。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "xAxis.data",
+      "yAxis.name",
+      "series[0].name",
+      "series[0].type",
+      "series[0].data",
+      "series[1].name",
+      "series[1].type",
+      "series[1].data",
+      "series[2].name",
+      "series[2].type",
+      "series[2].data",
+      "graphic[0].style.text"
+    ]
+  },
+  "animation": false,
+  "title": { "text": "营收构成", "subtext": "各渠道占比(%)", "left": 16, "top": 12 },
+  "grid": { "left": 56, "right": 28, "top": 76, "bottom": 68 },
+  "legend": { "bottom": 26, "left": "center", "itemWidth": 14, "itemHeight": 9, "itemGap": 18 },
+  "tooltip": { "trigger": "axis", "axisPointer": { "type": "shadow" } },
+  "xAxis": { "type": "category", "data": ["Q1", "Q2", "Q3", "Q4"] },
+  "yAxis": { "type": "value", "max": 100, "name": "%" },
+  "series": [
+    { "name": "线上", "type": "bar", "stack": "s", "barMaxWidth": 40, "data": [30, 28, 35, 31] },
+    { "name": "门店", "type": "bar", "stack": "s", "barMaxWidth": 40, "data": [45, 50, 42, 48] },
+    { "name": "其他", "type": "bar", "stack": "s", "barMaxWidth": 40, "data": [25, 22, 23, 21] }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "left": 16,
+      "bottom": 6,
+      "style": { "text": "来源:示例数据", "fill": "var(--d-muted)", "fontSize": 11 }
+    }
+  ]
+}
