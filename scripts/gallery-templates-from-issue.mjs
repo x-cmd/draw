@@ -11,7 +11,7 @@
 //   node scripts/gallery-templates-from-issue.mjs --map out  只打印映射(改评论时用)
 //
 // 源:github.com/x-cmd/gallery 的 issue #19(逐条评论里的图)
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -67,6 +67,11 @@ const KEYWORDS = {
   'line-photochemistry': ['光化学', '接力', 'photochemistry'],
   'heatmap-city-breath': ['城市', '呼吸', '热力图', 'breath', 'heatmap'],
   'line-map-wilderness': ['地图', '荒野', 'GTA', 'map', 'wild'],
+};
+
+/** 少数几个例子的名字要人起(标题是中文 ⇒ 自动起的名没词 ✗)—— 按评论 id 记 ✓ */
+const NAME_OVERRIDE = {
+  7552071265: 'timeline-riemann',
 };
 
 /* ── 取那些例子 ──────────────────────────────────────────────────────── */
@@ -215,20 +220,64 @@ function seriesDataPaths(s, i) {
 const cs = comments();
 const examples = [];
 for (const c of cs) {
-  const urls = [...new Set(grab(c.body, 'https://www.x-cmd.com/draw/echarts?d='))];
+  const urls = [...new Set([
+    ...grab(c.body, 'https://www.x-cmd.com/draw/echarts?d='),
+    ...grab(c.body, 'https://x-cmd.com/draw/echarts?d='),
+  ])];
   if (!urls.length) continue;
   const opt = decodeOption(urls[0]);
   if (!opt) continue;
-  examples.push({ commentId: c.id, url: urls[0], opt });
+  const key = JSON.stringify(opt);
+  const seen = examples.find((e) => e.key === key);
+  if (seen) { seen.commentIds.push(c.id); seen.url = urls[0]; continue; }
+  examples.push({ commentId: c.id, commentIds: [c.id], url: urls[0], opt, key });
 }
 
 if (!examples.length) throw new Error('一个例子都没取到');
 
+// 名字按**评论 id**记 —— 例子收集的顺序会变(同一张图在两条评论里各贴一次 ⇒ 去重后变了 ✓)
+// 按下标取名字会把名字张冠李戴 ✗ ⇒ 名字得认评论 id ✓
+const NAME_BY_COMMENT = new Map();
+{
+  // 已有模板里带着它来自哪条评论(§ 里的 source ✓)⇒ 先把老名字捡回来 ✓
+  const dir = OUT;
+  if (existsSync(dir)) {
+    for (const f of readdirSync(dir)) {
+      if (!f.endsWith('.echart.json')) continue;
+      const raw = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+      const src = raw?.$tpl?.source ?? '';
+      const m = /comment (\d+)/.exec(src);
+      if (m) NAME_BY_COMMENT.set(m[1], f.replace('.echart.json', ''));
+    }
+  }
+  // 新出现的评论 ⇒ 按标题起个名(取不到就按序号 ✗ 但至少不重名 ✓)
+  let seq = 0;
+  for (const ex of examples) {
+    for (const cid of ex.commentIds) {
+      if (NAME_OVERRIDE[cid]) { NAME_BY_COMMENT.set(String(cid), NAME_OVERRIDE[cid]); continue; }
+      if (NAME_BY_COMMENT.has(String(cid))) continue;
+      const t = ex.opt.title && typeof ex.opt.title === 'object' ? String(ex.opt.title.text ?? '') : '';
+      const slug = t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24);
+      NAME_BY_COMMENT.set(String(cid), slug ? `chart-${slug}` : `chart-${String(seq).padStart(2, '0')}`);
+      seq += 1;
+    }
+  }
+}
+
 const map = [];
-examples.forEach((ex, i) => {
-  const name = NAMES[i];
-  if (!name) throw new Error(`例子 ${i + 1} 没有名字`);
-  const content = contentPaths(ex.opt);
+examples.forEach((ex) => {
+  const name = NAME_BY_COMMENT.get(String(ex.commentIds[0]));
+  if (!name) throw new Error(`例子 ${ex.commentIds[0]} 没有名字`);
+  // 只留**option 里真有的**那些路径(有的路径指向的位置不存在 ✗ ⇒ 留着会让参数指向虚空 ✓)
+  const content = contentPaths(ex.opt).filter((p) => {
+    const segs = p.replace(/\[(\d+)\]/g, '.$1').split('.');
+    let cur = ex.opt;
+    for (const seg of segs) {
+      if (cur === null || cur === undefined || typeof cur !== 'object') return false;
+      cur = cur[seg];
+    }
+    return cur !== undefined;
+  });
   if (!content.length) throw new Error(`${name}: 一条内容路径都没找出来`);
   const title = ex.opt.title && typeof ex.opt.title === 'object' ? ex.opt.title.text : '';
   const cat = CATS[Object.keys(CATS).find((k) => name.startsWith(k)) ?? ''] ?? 'other';
@@ -260,6 +309,7 @@ examples.forEach((ex, i) => {
   map.push({
     name,
     commentId: ex.commentId,
+    commentIds: ex.commentIds,
     title: typeof title === 'string' ? title : name,
     oldUrl: ex.url,
     oldLen: ex.url.length,

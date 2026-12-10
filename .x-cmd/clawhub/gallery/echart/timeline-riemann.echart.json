@@ -1,0 +1,554 @@
+{
+  "$tpl": {
+    "title": "黎曼猜想时间线",
+    "cat": "other",
+    "keywords": [
+      "timeline-riemann"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:黎曼猜想时间线。",
+    "content": [
+      "title.text",
+      "title.subtext",
+      "series[0].type",
+      "series[0].data",
+      "series[1].type",
+      "series[1].data",
+      "series[2].type",
+      "series[2].data",
+      "series[3].type",
+      "series[3].data",
+      "series[4].type",
+      "series[4].data",
+      "series[5].type",
+      "series[5].data",
+      "series[6].type",
+      "series[6].data",
+      "series[7].type",
+      "series[7].data",
+      "series[8].type",
+      "series[8].data[0].value",
+      "series[8].data[1].value",
+      "series[8].data[2].value",
+      "series[8].data[3].value",
+      "series[8].data[4].value",
+      "series[8].data[5].value",
+      "series[8].data[6].value",
+      "series[9].type",
+      "series[9].data[0].value",
+      "series[9].data[1].value",
+      "series[9].data[2].value",
+      "series[9].data[3].value",
+      "series[9].data[4].value",
+      "series[9].data[5].value",
+      "series[9].data[6].value",
+      "series[10].type",
+      "series[10].data"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552071265)"
+  },
+  "backgroundColor": "#fdf8ec",
+  "title": {
+    "text": "黎曼猜想时间线",
+    "subtext": "示意，非等比 · 线上为相邻节点的实际间隔",
+    "left": "center",
+    "top": 14,
+    "textStyle": {
+      "color": "#2b3440",
+      "fontSize": 26,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "color": "#6b7385",
+      "fontSize": 13
+    }
+  },
+  "grid": {
+    "left": 20,
+    "right": 20,
+    "top": 100,
+    "bottom": 55
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0.2,
+    "max": 7.8,
+    "show": false
+  },
+  "yAxis": {
+    "type": "value",
+    "min": -3.2,
+    "max": 3.2,
+    "show": false
+  },
+  "series": [
+    {
+      "type": "line",
+      "z": 1,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#c79a3b",
+        "width": 6
+      },
+      "data": [
+        [
+          0.45,
+          0
+        ],
+        [
+          7.55,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#8a5a2f",
+        "width": 3
+      },
+      "data": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0.9
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#8a5a2f",
+        "width": 3
+      },
+      "data": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          -0.9
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#8a5a2f",
+        "width": 3
+      },
+      "data": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0.9
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#3f7360",
+        "width": 3
+      },
+      "data": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          -0.9
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#3f7360",
+        "width": 3
+      },
+      "data": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0.9
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#b5322a",
+        "width": 3
+      },
+      "data": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          -0.9
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "z": 2,
+      "symbol": "none",
+      "lineStyle": {
+        "color": "#6b7385",
+        "width": 3
+      },
+      "data": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0.9
+        ]
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbolSize": 24,
+      "data": [
+        {
+          "value": [
+            1,
+            0
+          ],
+          "itemStyle": {
+            "color": "#8a5a2f",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        },
+        {
+          "value": [
+            2,
+            0
+          ],
+          "itemStyle": {
+            "color": "#8a5a2f",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        },
+        {
+          "value": [
+            3,
+            0
+          ],
+          "itemStyle": {
+            "color": "#8a5a2f",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        },
+        {
+          "value": [
+            4,
+            0
+          ],
+          "itemStyle": {
+            "color": "#3f7360",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        },
+        {
+          "value": [
+            5,
+            0
+          ],
+          "itemStyle": {
+            "color": "#3f7360",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        },
+        {
+          "value": [
+            6,
+            0
+          ],
+          "itemStyle": {
+            "color": "#b5322a",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        },
+        {
+          "value": [
+            7,
+            0
+          ],
+          "itemStyle": {
+            "color": "#6b7385",
+            "borderColor": "#fff",
+            "borderWidth": 3
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "symbolSize": 1,
+      "data": [
+        {
+          "value": [
+            1,
+            0.9
+          ],
+          "label": {
+            "position": "top",
+            "formatter": "{d1|1793}\n{t|高斯的起点}\n{s|16 岁开始研究素数分布}\n{s|发现素数出现频率逐渐降低}",
+            "borderColor": "#8a5a2f"
+          }
+        },
+        {
+          "value": [
+            2,
+            -0.9
+          ],
+          "label": {
+            "position": "bottom",
+            "formatter": "{d2|1859}\n{t|黎曼提出猜想}\n{s|把素数计数误差转化为}\n{s|Zeta 函数零点的位置问题}",
+            "borderColor": "#8a5a2f"
+          }
+        },
+        {
+          "value": [
+            3,
+            0.9
+          ],
+          "label": {
+            "position": "top",
+            "formatter": "{d3|2000}\n{t|Clay 千禧年难题}\n{s|七大千禧年数学难题之一}\n{s|悬赏奖金 100 万美元}",
+            "borderColor": "#8a5a2f"
+          }
+        },
+        {
+          "value": [
+            4,
+            -0.9
+          ],
+          "label": {
+            "position": "bottom",
+            "formatter": "{d4|2026 年 8 月}\n{t|Claude 刷新下限}\n{s|临界线上零点比例下限}\n{s|41.6% → 67.2%，且为简单零点}",
+            "borderColor": "#3f7360"
+          }
+        },
+        {
+          "value": [
+            5,
+            0.9
+          ],
+          "label": {
+            "position": "top",
+            "formatter": "{d5|2026 年 9 月}\n{t|Lamzouri 新证明}\n{s|arXiv 上给出同一结果}\n{s|概念上更简洁的证明}",
+            "borderColor": "#3f7360"
+          }
+        },
+        {
+          "value": [
+            6,
+            -0.9
+          ],
+          "label": {
+            "position": "bottom",
+            "formatter": "{d6|2026-11-20}\n{t|Alpöge 宣称证出}\n{s|与 Claude 找到完整证明}\n{s|14 个 Lean 包，可推广到 GRH}",
+            "borderColor": "#b5322a"
+          }
+        },
+        {
+          "value": [
+            7,
+            0.9
+          ],
+          "label": {
+            "position": "top",
+            "formatter": "{d7|目前}\n{t|独立验证进行中}\n{s|陶哲轩：仍需验证与整理}\n{s|尚无人类可读的正式论文}",
+            "borderColor": "#6b7385"
+          }
+        }
+      ],
+      "label": {
+        "show": true,
+        "distance": 0,
+        "backgroundColor": "#fff",
+        "borderWidth": 1.6,
+        "borderRadius": 10,
+        "padding": [
+          10,
+          12
+        ],
+        "rich": {
+          "d1": {
+            "width": 176,
+            "align": "center",
+            "color": "#8a5a2f",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "d2": {
+            "width": 176,
+            "align": "center",
+            "color": "#8a5a2f",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "d3": {
+            "width": 176,
+            "align": "center",
+            "color": "#8a5a2f",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "d4": {
+            "width": 176,
+            "align": "center",
+            "color": "#3f7360",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "d5": {
+            "width": 176,
+            "align": "center",
+            "color": "#3f7360",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "d6": {
+            "width": 176,
+            "align": "center",
+            "color": "#b5322a",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "d7": {
+            "width": 176,
+            "align": "center",
+            "color": "#6b7385",
+            "fontSize": 16,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "t": {
+            "width": 176,
+            "align": "center",
+            "color": "#2b3440",
+            "fontSize": 15,
+            "fontWeight": "bold",
+            "lineHeight": 24
+          },
+          "s": {
+            "width": 176,
+            "align": "center",
+            "color": "#4a5568",
+            "fontSize": 13,
+            "lineHeight": 21
+          }
+        }
+      }
+    },
+    {
+      "type": "scatter",
+      "symbolSize": 1,
+      "data": [
+        {
+          "name": "66 年",
+          "value": [
+            1.5,
+            0
+          ]
+        },
+        {
+          "name": "141 年",
+          "value": [
+            2.5,
+            0
+          ]
+        },
+        {
+          "name": "约 26 年",
+          "value": [
+            3.5,
+            0
+          ]
+        },
+        {
+          "name": "约 1 个月",
+          "value": [
+            4.5,
+            0
+          ]
+        },
+        {
+          "name": "两个多月",
+          "value": [
+            5.5,
+            0
+          ]
+        },
+        {
+          "name": "进行中",
+          "value": [
+            6.5,
+            0
+          ]
+        }
+      ],
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "position": "top",
+        "distance": 10,
+        "color": "#8a6a2a",
+        "fontSize": 13,
+        "fontWeight": "bold"
+      }
+    }
+  ],
+  "graphic": {
+    "type": "text",
+    "left": "center",
+    "bottom": 12,
+    "style": {
+      "text": "来源：Anthropic 声明、arXiv、陶哲轩博客与克雷数学研究所（据本文整理）｜状态：宣称，尚未经数学界独立审查",
+      "fill": "#6b7385",
+      "fontSize": 12
+    }
+  }
+}
