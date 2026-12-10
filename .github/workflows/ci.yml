@@ -24,3 +24,6 @@ jobs:
       # README 里那三张图是 scripts/diagrams.mjs 生成的:代码结构改了要重新生成,
       # 否则 README 和代码就对不上了
       - run: node scripts/diagrams.mjs --check
+      # 模板那两份产物(库内那份 + index.tsv)是生成的:模板改了要重新生成,
+      # 否则库里那份与 .x-cmd/clawhub/gallery/echart/ 就对不上了
+      - run: npm run templates:check

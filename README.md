@@ -48,6 +48,22 @@ For regular use, install [`SKILL.md`](skills/x-cmd-draw/SKILL.md) in an agent th
 - **🖱️ Interactive editing**: Open an example in the interactive editor to inspect data, adjust parameters and styles, and copy the updated chart link.
 - **🚀 Open and self-hostable**: Built with TypeScript and licensed under Apache-2.0, with a hosted service, CLI, npm / JSR libraries, and Cloudflare Workers deployment.
 
+## Chart templates — the short way
+
+A whole ECharts option in the URL runs 2–15 KB: too long to paste into an issue, a README or a chat message. So the bulky half moves server-side and the URL keeps the content:
+
+```
+https://www.x-cmd.com/draw/echarts?tpl=trend-line&d={"title.text":"Quarterly revenue","xAxis.data":["Q1","Q2"],"series[0].name":"Rev","series[0].type":"line","series[0].data":[120,168]}
+```
+
+`tpl=` picks the **skeleton** (palette, fonts, grid, axis styling, series structure); `d=` is the **content**, as a flat map of *paths inside the option* → values. Paths are plain ECharts vocabulary, so any attribute can be overridden, and the template declares which paths hold content — those always travel in the link.
+
+That buys three things: the link stays short enough to paste, it carries every visible string and every value (so an agent reads the chart without fetching a picture), and it stays editable (change `title.text` to translate, `series[0].data` to correct a figure).
+
+Templates live in [`.x-cmd/clawhub/gallery/echart/`](.x-cmd/clawhub/gallery/echart) — the same folder the agent skill ships from — with an index at `.x-cmd/clawhub/gallery/index.tsv`. Drop in a `<name>.echart.json` plus a `<name>.README.md` and open a PR; `npm run templates` regenerates the bundled copy and the index.
+
+Docs: <https://www.x-cmd.com/draw/docs/datalink-templates/> · The same idea from the link's side: <https://datalink.ac>
+
 ## Not using an agent? Choose your workflow
 
 ### Make a quick chart: use a URL

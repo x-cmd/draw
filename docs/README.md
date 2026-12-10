@@ -4,7 +4,7 @@ One endpoint, every chart is a URL you can paste anywhere.
 `https://x-cmd.com/draw?type=pie&labels=A,B,C&values=1,2,3` returns an SVG; the same URL with `/explore`
 in front of it opens the interactive app, where you can hover the data, tweak the parameters and edit the values.
 
-The 59 articles are available in 19 languages, including Brazilian Portuguese
+The 60 articles are available in 19 languages, including Brazilian Portuguese
 (`pt-br`) and European Portuguese (`pt-pt`). The 58 available `faq.yml` files
 provide questions and answers in the same set of languages.
 
