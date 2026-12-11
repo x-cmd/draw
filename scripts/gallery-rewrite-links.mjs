@@ -22,6 +22,8 @@ const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
 const MAP = '/tmp/gallery19-map.json';
 const DRY = process.argv.includes('--dry');
+/** 链接长度上限(x-cmd/draw 的 lint 就查这个 ✓) */
+const LIMIT = 3000;
 
 if (!existsSync(MAP)) throw new Error(`先跑 scripts/gallery-templates-from-issue.mjs --map ${MAP}`);
 
@@ -86,13 +88,14 @@ function rewrite(url, name) {
   const tpl = TEMPLATES.get(name);
   const content = tpl ? buildPayload(tpl.option, tpl.option, tpl.meta?.content ?? []) : {};
   const d = Object.keys(content).length ? '&d=' + qEncode(JSON.stringify(content)) : '';
-  // **图**的那条:**只要模板名** ✓ —— 模板里就是这份数据 ✓
-  //   (带上整份数据 ⇒ 几 KB~几十 KB 的 URL ⇒ 抓图的代理根本取不动 ✗)
-  const imgLink = `https://${host}${u.pathname}?tpl=${name}${keep.length ? '&' + keep.join('&') : ''}`;
-  // **跳过去**的那条:带上内容 ⇒ 光读链接就知道这张图画的是什么 ✓
-  //   显示用可读形态 ⇒ 浏览器自己会编码 ✓ 粘到哪儿都读得懂 ✓
-  const jumpLink = `https://${host}${u.pathname}?tpl=${name}${d}${keep.length ? '&' + keep.join('&') : ''}`;
-  return u.pathname.includes('/explore/') ? readableUrl(jumpLink) : imgLink;
+  // **链接有 3K 的上限** ✓(x-cmd/draw 的 lint 就查这个 ✓)
+  // ⇒ 带得下就带上内容(光读链接就知道这张图画的是什么 ✓)
+  // ⇒ 带不下就只留模板名 —— 数据在模板里(仓里 ✓ 索引里 ✓)照样在 ✓
+  const tail = keep.length ? '&' + keep.join('&') : '';
+  const withData = `https://${host}${u.pathname}?tpl=${name}${d}${tail}`;
+  const link = withData.length <= LIMIT ? withData : `https://${host}${u.pathname}?tpl=${name}${tail}`;
+  // 显示用可读形态 ⇒ 浏览器自己会编码 ✓ 粘到哪儿都读得懂 ✓
+  return u.pathname.includes('/explore/') ? readableUrl(link) : link;
 }
 
 

@@ -18,6 +18,8 @@ const { qEncode, readableUrl } = await import(join(ROOT, 'dist/render/echart-pay
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
 const DRY = process.argv.includes('--dry');
+/** 链接长度上限(x-cmd/draw 的 lint 就查这个 ✓) */
+const LIMIT = 3000;
 const MARK = '<!-- mobile -->';
 
 const comments = JSON.parse(
@@ -52,10 +54,11 @@ for (const c of comments) {
   if (!img || !jump) continue;
 
   // 图:只要模板名 ✓(模板里就是这份数据 ✓ 抓图才拉得动 ✓) + m=1 ⇒ 竖版 ✓
-  // 跳转:带上内容(可读形态 ✓)+ m=1 ⇒ 竖版 ✓
+  // 跳转:同样 3K 上限 ✓ 带得下就带内容 ✓
   const strip = (u) => u.replace(/&w=\d+/, '').replace(/&h=\d+/, '');
   const imgMobile = strip(img).replace(/([?&])d=[^&]*/, '$1m=1');
-  const jumpMobile = strip(jump) + '&m=1';
+  const jumpRaw = strip(jump);
+  const jumpMobile = jumpRaw.length <= LIMIT ? jumpRaw + '&m=1' : jumpRaw.replace(/([?&])d=[^&]*/, '$1m=1');
   const add = `\n\n${MARK}\n手机版(竖排、字大):\n\n[![phone](${imgMobile})](${readableUrl(jumpMobile)})\n`;
 
   const next = body.trimEnd() + add;
