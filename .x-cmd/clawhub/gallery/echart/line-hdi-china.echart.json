@@ -42,9 +42,9 @@
       500
     ]
   },
-  "backgroundColor": "%230E141B",
+  "backgroundColor": "#0E141B",
   "textStyle": {
-    "color": "%23F1F5F9",
+    "color": "#F1F5F9",
     "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
   },
   "animation": false,
@@ -53,7 +53,7 @@
     "left": 26,
     "top": 8,
     "textStyle": {
-      "color": "%23F1F5F9",
+      "color": "#F1F5F9",
       "fontSize": 19,
       "fontWeight": 600,
       "lineHeight": 27
@@ -107,13 +107,13 @@
     ],
     "boundaryGap": false,
     "axisLabel": {
-      "color": "%238FA1B3",
+      "color": "#8FA1B3",
       "fontSize": 11.5,
       "interval": 4
     },
     "axisLine": {
       "lineStyle": {
-        "color": "%23243242"
+        "color": "#243242"
       }
     },
     "axisTick": {
@@ -129,7 +129,7 @@
     "max": 0.86,
     "interval": 0.05,
     "axisLabel": {
-      "color": "%238FA1B3",
+      "color": "#8FA1B3",
       "fontSize": 11.5,
       "formatter": "{value}"
     },
@@ -142,7 +142,7 @@
     "splitLine": {
       "show": true,
       "lineStyle": {
-        "color": "%23243242",
+        "color": "#243242",
         "type": "dashed",
         "width": 1
       }
@@ -303,10 +303,10 @@
       "z": 4,
       "lineStyle": {
         "width": 3,
-        "color": "%2310B981"
+        "color": "#10B981"
       },
       "areaStyle": {
-        "color": "%2310B981",
+        "color": "#10B981",
         "opacity": 0.06
       },
       "markArea": {
@@ -316,7 +316,7 @@
             {
               "yAxis": 0.8,
               "itemStyle": {
-                "color": "%2317313B"
+                "color": "#17313B"
               }
             },
             {
@@ -327,7 +327,7 @@
             {
               "yAxis": 0.7,
               "itemStyle": {
-                "color": "%2315202B"
+                "color": "#15202B"
               }
             },
             {
@@ -338,7 +338,7 @@
             {
               "yAxis": 0.55,
               "itemStyle": {
-                "color": "%23131C26"
+                "color": "#131C26"
               }
             },
             {
@@ -349,7 +349,7 @@
             {
               "yAxis": 0.45,
               "itemStyle": {
-                "color": "%23111A23"
+                "color": "#111A23"
               }
             },
             {
@@ -360,7 +360,7 @@
             {
               "xAxis": "2022",
               "itemStyle": {
-                "color": "%2310B981",
+                "color": "#10B981",
                 "opacity": 0.09
               }
             },
@@ -375,7 +375,7 @@
         "symbol": "none",
         "silent": true,
         "lineStyle": {
-          "color": "%23F59E0B",
+          "color": "#F59E0B",
           "width": 1.5,
           "type": "dashed"
         },
@@ -415,7 +415,7 @@
       "z": 5,
       "lineStyle": {
         "width": 5,
-        "color": "%2310B981"
+        "color": "#10B981"
       }
     },
     {
@@ -430,19 +430,19 @@
           "symbol": "circle",
           "symbolSize": 11,
           "itemStyle": {
-            "color": "%2338BDF8",
-            "borderColor": "%23F1F5F9",
+            "color": "#38BDF8",
+            "borderColor": "#F1F5F9",
             "borderWidth": 2.2
           },
           "label": {
             "show": true,
             "position": "right",
             "distance": 12,
-            "color": "%23F1F5F9",
+            "color": "#F1F5F9",
             "fontSize": 13,
             "fontWeight": 700,
             "lineHeight": 20,
-            "backgroundColor": "%230E141B",
+            "backgroundColor": "#0E141B",
             "padding": [
               4,
               8
@@ -451,13 +451,13 @@
             "formatter": "0.492",
             "rich": {
               "a": {
-                "color": "%2310B981",
+                "color": "#10B981",
                 "fontSize": 17,
                 "fontWeight": 700,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
               },
               "b": {
-                "color": "%238FA1B3",
+                "color": "#8FA1B3",
                 "fontSize": 11.5,
                 "fontWeight": 400,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -473,19 +473,19 @@
           "symbol": "circle",
           "symbolSize": 11,
           "itemStyle": {
-            "color": "%2338BDF8",
-            "borderColor": "%23F1F5F9",
+            "color": "#38BDF8",
+            "borderColor": "#F1F5F9",
             "borderWidth": 2.2
           },
           "label": {
             "show": true,
             "position": "top",
             "distance": 12,
-            "color": "%23F1F5F9",
+            "color": "#F1F5F9",
             "fontSize": 13,
             "fontWeight": 700,
             "lineHeight": 20,
-            "backgroundColor": "%230E141B",
+            "backgroundColor": "#0E141B",
             "padding": [
               4,
               8
@@ -494,13 +494,13 @@
             "formatter": "0.599",
             "rich": {
               "a": {
-                "color": "%2310B981",
+                "color": "#10B981",
                 "fontSize": 17,
                 "fontWeight": 700,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
               },
               "b": {
-                "color": "%238FA1B3",
+                "color": "#8FA1B3",
                 "fontSize": 11.5,
                 "fontWeight": 400,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -516,19 +516,19 @@
           "symbol": "circle",
           "symbolSize": 11,
           "itemStyle": {
-            "color": "%2338BDF8",
-            "borderColor": "%23F1F5F9",
+            "color": "#38BDF8",
+            "borderColor": "#F1F5F9",
             "borderWidth": 2.2
           },
           "label": {
             "show": true,
             "position": "bottom",
             "distance": 12,
-            "color": "%23F1F5F9",
+            "color": "#F1F5F9",
             "fontSize": 13,
             "fontWeight": 700,
             "lineHeight": 20,
-            "backgroundColor": "%230E141B",
+            "backgroundColor": "#0E141B",
             "padding": [
               4,
               8
@@ -537,13 +537,13 @@
             "formatter": "0.709",
             "rich": {
               "a": {
-                "color": "%2310B981",
+                "color": "#10B981",
                 "fontSize": 17,
                 "fontWeight": 700,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
               },
               "b": {
-                "color": "%238FA1B3",
+                "color": "#8FA1B3",
                 "fontSize": 11.5,
                 "fontWeight": 400,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -559,19 +559,19 @@
           "symbol": "circle",
           "symbolSize": 11,
           "itemStyle": {
-            "color": "%2338BDF8",
-            "borderColor": "%23F1F5F9",
+            "color": "#38BDF8",
+            "borderColor": "#F1F5F9",
             "borderWidth": 2.2
           },
           "label": {
             "show": true,
             "position": "bottom",
             "distance": 12,
-            "color": "%23F1F5F9",
+            "color": "#F1F5F9",
             "fontSize": 13,
             "fontWeight": 700,
             "lineHeight": 20,
-            "backgroundColor": "%230E141B",
+            "backgroundColor": "#0E141B",
             "padding": [
               4,
               8
@@ -580,13 +580,13 @@
             "formatter": "0.800",
             "rich": {
               "a": {
-                "color": "%2310B981",
+                "color": "#10B981",
                 "fontSize": 17,
                 "fontWeight": 700,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
               },
               "b": {
-                "color": "%238FA1B3",
+                "color": "#8FA1B3",
                 "fontSize": 11.5,
                 "fontWeight": 400,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -602,19 +602,19 @@
           "symbol": "circle",
           "symbolSize": 12,
           "itemStyle": {
-            "color": "%2310B981",
-            "borderColor": "%23F1F5F9",
+            "color": "#10B981",
+            "borderColor": "#F1F5F9",
             "borderWidth": 2.2
           },
           "label": {
             "show": true,
             "position": "top",
             "distance": 12,
-            "color": "%2310B981",
+            "color": "#10B981",
             "fontSize": 17,
             "fontWeight": 700,
             "lineHeight": 20,
-            "backgroundColor": "%230E141B",
+            "backgroundColor": "#0E141B",
             "padding": [
               4,
               8
@@ -623,13 +623,13 @@
             "formatter": "0.813",
             "rich": {
               "a": {
-                "color": "%2310B981",
+                "color": "#10B981",
                 "fontSize": 17,
                 "fontWeight": 700,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
               },
               "b": {
-                "color": "%238FA1B3",
+                "color": "#8FA1B3",
                 "fontSize": 11.5,
                 "fontWeight": 400,
                 "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -651,7 +651,7 @@
         "height": 74
       },
       "style": {
-        "fill": "%23101820",
+        "fill": "#101820",
         "opacity": 0.72,
         "rx": 6
       },
@@ -664,7 +664,7 @@
       "top": 306,
       "style": {
         "text": "1990–2025 累计增长",
-        "fill": "%238FA1B3",
+        "fill": "#8FA1B3",
         "fontSize": 12.5
       },
       "silent": true,
@@ -676,7 +676,7 @@
       "top": 324,
       "style": {
         "text": " 65.2%",
-        "fill": "%2310B981",
+        "fill": "#10B981",
         "fontSize": 30,
         "fontWeight": 700
       },
@@ -689,7 +689,7 @@
       "top": 92.00002749999999,
       "style": {
         "text": "极高人类发展水平 ≥0.800",
-        "fill": "%23F1F5F9",
+        "fill": "#F1F5F9",
         "fontSize": 12.5,
         "fontWeight": 700
       },
@@ -702,7 +702,7 @@
       "top": 137.90246249999996,
       "style": {
         "text": "高人类发展水平",
-        "fill": "%238FA1B3",
+        "fill": "#8FA1B3",
         "fontSize": 11,
         "fontWeight": 400
       },
@@ -715,7 +715,7 @@
       "top": 211.07318750000002,
       "style": {
         "text": "中等人类发展水平",
-        "fill": "%238FA1B3",
+        "fill": "#8FA1B3",
         "fontSize": 11,
         "fontWeight": 400
       },
@@ -728,7 +728,7 @@
       "top": 318.82927499999994,
       "style": {
         "text": "低人类发展水平",
-        "fill": "%238FA1B3",
+        "fill": "#8FA1B3",
         "fontSize": 11,
         "fontWeight": 400
       },
@@ -744,7 +744,7 @@
         "height": 9
       },
       "style": {
-        "fill": "%2310B981"
+        "fill": "#10B981"
       },
       "silent": true,
       "z": 40
@@ -755,7 +755,7 @@
       "top": 429,
       "style": {
         "text": "人类发展指数 HDI",
-        "fill": "%23F1F5F9",
+        "fill": "#F1F5F9",
         "fontSize": 12
       },
       "silent": true,
@@ -770,7 +770,7 @@
         "height": 9
       },
       "style": {
-        "fill": "%2338BDF8"
+        "fill": "#38BDF8"
       },
       "silent": true,
       "z": 40
@@ -781,7 +781,7 @@
       "top": 429,
       "style": {
         "text": "关键节点",
-        "fill": "%23F1F5F9",
+        "fill": "#F1F5F9",
         "fontSize": 12
       },
       "silent": true,
@@ -793,7 +793,7 @@
       "bottom": 10,
       "style": {
         "text": "数据来源：UNDP《2026 年人类发展报告》统计附表（2025 年数据）；历史序列为报告修订后口径",
-        "fill": "%238FA1B3",
+        "fill": "#8FA1B3",
         "fontSize": 10.5
       },
       "silent": true,

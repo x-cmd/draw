@@ -22,7 +22,7 @@
     ],
     "source": "x-cmd/gallery#19 (comment 7552480508)"
   },
-  "backgroundColor": "%23FAF8F5",
+  "backgroundColor": "#FAF8F5",
   "title": {
     "text": "上海 24×7 呼吸热力图",
     "subtext": "2026.10.19–11.15 · 逐小时 NO₂ 周均值（μg/m³）",
@@ -157,10 +157,10 @@
     },
     "inRange": {
       "color": [
-        "%23F3EFEA",
-        "%238FC1B5",
-        "%23E8A86B",
-        "%23C85228"
+        "#F3EFEA",
+        "#8FC1B5",
+        "#E8A86B",
+        "#C85228"
       ]
     },
     "itemHeight": 220

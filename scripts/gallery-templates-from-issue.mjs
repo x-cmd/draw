@@ -16,6 +16,9 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 
+// 参数(payload)那一套是**纯函数** —— 直接用库里那份 ✓
+const { repairEncoded } = await import(join(dirname(fileURLToPath(import.meta.url)), '..', 'dist/render/echart-payload.js'));
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '.x-cmd', 'clawhub', 'gallery', 'echart');
 const ISSUE = 'x-cmd/gallery';
@@ -150,7 +153,13 @@ function decodeOption(url) {
   let d = new URLSearchParams(q).get('d') ?? '';
   for (let i = 0; i < 3; i += 1) {
     try {
-      return JSON.parse(d);
+      const obj = JSON.parse(d);
+      // ⚠️ JSON 能 parse **不代表**解干净了 ✓
+      //   链接被编码过两遍时(那批例子里就有 ✓)解一层之后 JSON 照样成立 ✓
+      //   但值里还留着 "%230E141B"(该是 "#0E141B" ✓)、"%3F"(该是 "?" ✓)
+      //   ⇒ 颜色认不出来(底色没了 ✓)、文字里冒出 %3F ⇒ **看着就是乱码** ✓
+      // ⇒ 解到"不再变"为止 ✓
+      return repairEncoded(obj);
     } catch {
       d = decodeURIComponent(d);
     }

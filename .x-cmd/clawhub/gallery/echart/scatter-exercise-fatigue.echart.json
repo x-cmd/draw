@@ -71,17 +71,17 @@
     ],
     "source": "x-cmd/gallery#19 (comment 7552193393)"
   },
-  "backgroundColor": "%23111615",
+  "backgroundColor": "#111615",
   "textStyle": {
     "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
-    "color": "%23F0F5F3"
+    "color": "#F0F5F3"
   },
   "title": {
     "text": "34 项常见运动的疲劳评分与单次训练净消耗散点图",
     "left": "center",
     "top": 14,
     "textStyle": {
-      "color": "%23F0F5F3",
+      "color": "#F0F5F3",
       "fontSize": 18,
       "fontWeight": 600,
       "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
@@ -136,7 +136,7 @@
       "bottom": 10,
       "style": {
         "text": "数据来源：2024 Adult Compendium of Physical Activities；单次净消耗 = METs × 70kg × 有效做功分钟",
-        "fill": "%238A9E99",
+        "fill": "#8A9E99",
         "fontSize": 10.5,
         "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
       }
@@ -147,7 +147,7 @@
       "top": 72,
       "style": {
         "text": "单次训练净消耗（千卡）",
-        "fill": "%238A9E99",
+        "fill": "#8A9E99",
         "fontSize": 11.5,
         "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
       }
@@ -158,7 +158,7 @@
       "top": 650,
       "style": {
         "text": "主观疲劳评分（0–10）",
-        "fill": "%238A9E99",
+        "fill": "#8A9E99",
         "fontSize": 11.5,
         "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
       }
@@ -172,15 +172,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -223,15 +223,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%23A78BFA"
+        "borderColor": "#A78BFA"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -263,15 +263,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%23A78BFA"
+        "borderColor": "#A78BFA"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -331,8 +331,8 @@
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -351,7 +351,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2334D399"
+            "borderColor": "#34D399"
           }
         },
         {
@@ -365,7 +365,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2334D399"
+            "borderColor": "#34D399"
           }
         },
         {
@@ -379,7 +379,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2334D399"
+            "borderColor": "#34D399"
           }
         },
         {
@@ -393,7 +393,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2338BDF8"
+            "borderColor": "#38BDF8"
           },
           "symbolOffset": [
             -34,
@@ -415,8 +415,8 @@
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -435,7 +435,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2334D399"
+            "borderColor": "#34D399"
           }
         },
         {
@@ -449,7 +449,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2334D399"
+            "borderColor": "#34D399"
           },
           "symbolOffset": [
             34,
@@ -467,7 +467,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2334D399"
+            "borderColor": "#34D399"
           }
         },
         {
@@ -481,7 +481,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23F59E0B"
+            "borderColor": "#F59E0B"
           }
         }
       ]
@@ -493,15 +493,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -544,15 +544,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%23A78BFA"
+        "borderColor": "#A78BFA"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -586,8 +586,8 @@
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -606,7 +606,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23A78BFA"
+            "borderColor": "#A78BFA"
           }
         },
         {
@@ -620,7 +620,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23F59E0B"
+            "borderColor": "#F59E0B"
           }
         }
       ]
@@ -638,8 +638,8 @@
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -658,7 +658,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23A78BFA"
+            "borderColor": "#A78BFA"
           }
         },
         {
@@ -672,7 +672,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23F59E0B"
+            "borderColor": "#F59E0B"
           }
         }
       ]
@@ -690,8 +690,8 @@
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -710,7 +710,7 @@
             "distance": 6
           },
           "itemStyle": {
-            "borderColor": "%23A78BFA"
+            "borderColor": "#A78BFA"
           },
           "symbolOffset": [
             -17,
@@ -728,7 +728,7 @@
             "distance": 6
           },
           "itemStyle": {
-            "borderColor": "%2338BDF8"
+            "borderColor": "#38BDF8"
           },
           "symbolOffset": [
             -17,
@@ -744,15 +744,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -795,15 +795,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -835,15 +835,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%2338BDF8"
+        "borderColor": "#38BDF8"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -871,15 +871,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%2338BDF8"
+        "borderColor": "#38BDF8"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -911,15 +911,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%2338BDF8"
+        "borderColor": "#38BDF8"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -968,8 +968,8 @@
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -988,7 +988,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23F59E0B"
+            "borderColor": "#F59E0B"
           }
         },
         {
@@ -1002,7 +1002,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%23F59E0B"
+            "borderColor": "#F59E0B"
           },
           "symbolOffset": [
             -17,
@@ -1020,7 +1020,7 @@
             "distance": 8
           },
           "itemStyle": {
-            "borderColor": "%2338BDF8"
+            "borderColor": "#38BDF8"
           }
         }
       ]
@@ -1032,15 +1032,15 @@
       "itemStyle": {
         "color": "rgba(0,0,0,0)",
         "borderWidth": 1.6,
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
       },
       "label": {
         "show": true,
         "position": "bottom",
         "distance": 8,
         "fontSize": 10,
-        "color": "%23C9D6D2",
-        "backgroundColor": "%23111615",
+        "color": "#C9D6D2",
+        "backgroundColor": "#111615",
         "padding": [
           1,
           2
@@ -1079,7 +1079,7 @@
         ],
         "silent": true,
         "lineStyle": {
-          "color": "%239FB3AC",
+          "color": "#9FB3AC",
           "width": 1.2,
           "type": "solid"
         },
@@ -1117,9 +1117,9 @@
             "label": {
               "position": "right",
               "distance": 3,
-              "color": "%2334D399",
+              "color": "#34D399",
               "fontSize": 10.5,
-              "backgroundColor": "%23111615",
+              "backgroundColor": "#111615",
               "padding": [
                 1,
                 2
@@ -1135,9 +1135,9 @@
             "label": {
               "position": "left",
               "distance": 3,
-              "color": "%2338BDF8",
+              "color": "#38BDF8",
               "fontSize": 10.5,
-              "backgroundColor": "%23111615",
+              "backgroundColor": "#111615",
               "padding": [
                 1,
                 2
@@ -1153,9 +1153,9 @@
             "label": {
               "position": "right",
               "distance": 3,
-              "color": "%23A78BFA",
+              "color": "#A78BFA",
               "fontSize": 10.5,
-              "backgroundColor": "%23111615",
+              "backgroundColor": "#111615",
               "padding": [
                 1,
                 2
@@ -1171,9 +1171,9 @@
             "label": {
               "position": "left",
               "distance": 3,
-              "color": "%23F59E0B",
+              "color": "#F59E0B",
               "fontSize": 10.5,
-              "backgroundColor": "%23111615",
+              "backgroundColor": "#111615",
               "padding": [
                 1,
                 2

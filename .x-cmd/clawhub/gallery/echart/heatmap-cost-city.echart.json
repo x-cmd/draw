@@ -22,7 +22,7 @@
     ],
     "source": "x-cmd/gallery#19 (comment 7552426342)"
   },
-  "backgroundColor": "%23F6F0E2",
+  "backgroundColor": "#F6F0E2",
   "textStyle": {
     "color": "#1F2421",
     "fontFamily": "ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Hiragino Sans','Yu Gothic','Meiryo','Noto Sans JP','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif"
@@ -159,12 +159,12 @@
     },
     "inRange": {
       "color": [
-        "%23F1EFE9",
-        "%23CBE2D8",
-        "%238FC1B5",
-        "%23E9C793",
-        "%23E19A5B",
-        "%23C85228"
+        "#F1EFE9",
+        "#CBE2D8",
+        "#8FC1B5",
+        "#E9C793",
+        "#E19A5B",
+        "#C85228"
       ]
     }
   },

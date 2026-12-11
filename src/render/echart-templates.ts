@@ -21,7 +21,7 @@
 // 参数(payload)那一套在 ./echart-payload.ts(纯函数 ✓ 浏览器端也能用 ✓)
 import { ApiError } from '../specs/index.js';
 import { ECHART_TEMPLATES, ECHART_TEMPLATE_STYLES } from './vendor/echart-templates.js';
-import { applyPayload } from './echart-payload.js';
+import { applyPayload, repairEncoded } from './echart-payload.js';
 
 type Obj = Record<string, unknown>;
 
@@ -94,7 +94,11 @@ export function resolveEchartTemplate(id: string): EchartTemplate {
     const names = Object.keys(REGISTRY).slice(0, 12).join(', ');
     throw new ApiError(400, `unknown template "${id}"; known templates: ${names}`);
   }
-  const option = structuredClone(base.option);
+  // 模板里的值可能带着**双重编码**的痕迹("%230E141B" ⇒ 本该是 "#0E141B" ✓)
+  //   —— 那批例子的链接被编码过两遍 ⇒ 解一层之后还留着 %XX ⇒
+  //   颜色认不出来、文字里冒出 %3F ⇒ **看着就是乱码** ✓
+  // ⇒ 还原了再用 ✓(样式层叠上来之前 ✓)
+  const option = repairEncoded(structuredClone(base.option)) as Obj;
   // 样式层逐层叠:base.s1、base.s1.s2 …… 有一层就叠一层 ✓
   let hit = false;
   for (let i = 1; i < parts.length; i += 1) {

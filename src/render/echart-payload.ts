@@ -172,29 +172,70 @@ export function contentOnly(v: unknown): unknown {
  * ⇒ 我们生成的链接**默认编码**(任何客户端都能用 ✓);
  *   **给人看的那一份**(分享菜单、issue 里的链接)用这个函数还原 ✓
  *
- * 保留 %26(那个 & 是参数里的字面量,还原了就会把 query 切开 ✗)
+ * ⚠️ 还原要**还原到底** —— 半吊子的还原等于没还原:
+ *   以前解完又把空格/括号/方括号编码回去 ⇒ 满屏 %20 %5B ⇒ **看着就是乱码** ✗
+ *   (issue 里那些链接就是这么变成一串看不懂的东西的 ✓)
+ *   ⇒ 空格、括号、方括号、引号、中文 —— **全部还原** ✓
+ *   ⇒ 唯一留着的是 %26(参数里的字面量 &,还原了就把 query 切开 ✗)
+ *
+ * 还原之后**空格**会让 markdown 的链接目标断掉 ⇒ 那种场合用 mdTarget() ✓
  */
 export function readableUrl(u: string): string {
   // 一串 %XX 可能是**一个** UTF-8 字符(中文)⇒ 得整串一起解(逐个解会散架 ✗)
   // (整串解 ⇒ 结构上的 %22 %7B … 也一并还原了 ⇒ 读起来就是一段 JSON ✓)
-  const out = u.replace(/(?:%[0-9A-Fa-f]{2})+/g, (m) => {
+  return u.replace(/(?:%[0-9A-Fa-f]{2})+/g, (m) => {
     // %26 那个 & 是参数里的**字面量** ⇒ 还原了就把 query 切开 ✗ ⇒ 留着 ✓
     if (/%26/i.test(m)) return m;
     try { return decodeURIComponent(m); } catch { return m; }
   });
-  // **空格 / 圆括号 / 方括号 / 尖括号留着编码** ✓
-  //   空格会把 markdown 的链接目标切断 ✗(「[文字](…a b…)」不是一条链接 ✗)
-  //   圆括号同理(收尾的 ) 会被当成目标的结束 ✗)—— 链接里的 "Non-reasoning" 这种就会断 ✗
-  //   方括号 curl 干脆拒绝发 ✗ ⇒ 留着 ✓
-  return out
-    .replace(/%20/g, ' ')
-    .replace(/%28/g, '(').replace(/%29/g, ')')
-    .replace(/%5B/g, '[').replace(/%5D/g, ']')
-    .replace(/%3C/g, '<').replace(/%3E/g, '>')
-    .replace(/ /g, '%20')
-    .replace(/\(/g, '%28').replace(/\)/g, '%29')
-    .replace(/\[/g, '%5B').replace(/\]/g, '%5D')
-    .replace(/</g, '%3C').replace(/>/g, '%3E');
+}
+
+/**
+ * markdown 的链接目标 —— **能带空格的那种** ✓
+ *
+ * `[文字](a b)` 不是一条链接 ✗(空格把目标切断了 ✓)
+ * `[文字](<a b>)` 才是 ✓(CommonMark 的尖括号形式 ✓ GitHub 认 ✓)
+ *   —— 实测:尖括号里的空格、中文、引号、大括号 GitHub 全都正确编码 ✓
+ *
+ * ⇒ 链接要"人能读"又要"能贴进 markdown" ⇒ 用这个 ✓
+ */
+export function mdTarget(u: string): string {
+  // 尖括号形式里 < > 本身非法 ⇒ 编码掉 ✓(别的都留原样 ⇒ 可读 ✓)
+  return '<' + readableUrl(u).replace(/</g, '%3C').replace(/>/g, '%3E') + '>';
+}
+
+
+/**
+ * 值里**还留着百分号编码** —— 双重编码的痕迹 ✓
+ *
+ * 链接被编码过两遍时(生成链接的那一步多编了一次 ✓)解一层之后,
+ * 值里还留着 `%23`(颜色里的 `#` ✓)、`%3F`(问号 ✓)、`%E6%AF%8F`(中文 ✓)……
+ * ⇒ ECharts 拿到的就是这些字面量 ⇒ 颜色认不出来(底色没了 ✓)、
+ *   文字里冒出 `%3F` 这种 ⇒ **看着就是乱码** ✓
+ *
+ * ⇒ 把值里的 `%XX` 还原 ✓
+ *   (只认**成串**的 `%XX` ⇒ "50% off"、"100%" 这种不受影响 ✓)
+ */
+export function repairEncoded(v: unknown): unknown {
+  if (typeof v === 'string') {
+    let out = v;
+    // 多编了两三遍就多解几遍 ⇒ 每一遍都到"不再变"为止 ✓
+    for (let i = 0; i < 3; i += 1) {
+      const next = out.replace(/(?:%[0-9A-Fa-f]{2})+/g, (m) => {
+        try { return decodeURIComponent(m); } catch { return m; }
+      });
+      if (next === out) break;
+      out = next;
+    }
+    return out;
+  }
+  if (Array.isArray(v)) return v.map(repairEncoded);
+  if (v && typeof v === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [k, x] of Object.entries(v as Record<string, unknown>)) out[k] = repairEncoded(x);
+    return out;
+  }
+  return v;
 }
 
 /* ── 参数 ──────────────────────────────────────────────────────────────── */
@@ -209,7 +250,8 @@ export function applyPayload(base: Obj, payload: unknown): Obj {
   if (payload === null || payload === undefined) return out;
   if (!isObj(payload)) throw new Error('the template payload must be a JSON object of "path": value pairs');
   for (const [k, v] of Object.entries(payload)) {
-    setPath(out, k, v);
+    // 值里可能还留着**双重编码**的痕迹 ⇒ 顺手还原 ✓(颜色/文字才认得出来 ✓)
+    setPath(out, k, repairEncoded(v));
   }
   return out;
 }

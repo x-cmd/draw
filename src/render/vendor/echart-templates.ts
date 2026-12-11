@@ -2138,7 +2138,7 @@ export const ECHART_TEMPLATES = {
  },
  "boxplot-ozone": {
   "option": {
-   "backgroundColor": "%23F2EDE3",
+   "backgroundColor": "#F2EDE3",
    "title": {
     "text": "阳光有多毒，臭氧就有多狂",
     "subtext": "四城全年 6—19 时逐小时 · 按紫外线指数分档的臭氧分布",
@@ -5857,7 +5857,7 @@ export const ECHART_TEMPLATES = {
  },
  "heatmap-city-breath": {
   "option": {
-   "backgroundColor": "%23FAF8F5",
+   "backgroundColor": "#FAF8F5",
    "title": {
     "text": "上海 24×7 呼吸热力图",
     "subtext": "2026.10.19–11.15 · 逐小时 NO₂ 周均值（μg/m³）",
@@ -5992,10 +5992,10 @@ export const ECHART_TEMPLATES = {
     },
     "inRange": {
      "color": [
-      "%23F3EFEA",
-      "%238FC1B5",
-      "%23E8A86B",
-      "%23C85228"
+      "#F3EFEA",
+      "#8FC1B5",
+      "#E8A86B",
+      "#C85228"
      ]
     },
     "itemHeight": 220
@@ -6890,7 +6890,7 @@ export const ECHART_TEMPLATES = {
  },
  "heatmap-cost-city": {
   "option": {
-   "backgroundColor": "%23F6F0E2",
+   "backgroundColor": "#F6F0E2",
    "textStyle": {
     "color": "#1F2421",
     "fontFamily": "ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Hiragino Sans','Yu Gothic','Meiryo','Noto Sans JP','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif"
@@ -7027,12 +7027,12 @@ export const ECHART_TEMPLATES = {
     },
     "inRange": {
      "color": [
-      "%23F1EFE9",
-      "%23CBE2D8",
-      "%238FC1B5",
-      "%23E9C793",
-      "%23E19A5B",
-      "%23C85228"
+      "#F1EFE9",
+      "#CBE2D8",
+      "#8FC1B5",
+      "#E9C793",
+      "#E19A5B",
+      "#C85228"
      ]
     }
    },
@@ -9857,9 +9857,9 @@ export const ECHART_TEMPLATES = {
  },
  "line-hdi-china": {
   "option": {
-   "backgroundColor": "%230E141B",
+   "backgroundColor": "#0E141B",
    "textStyle": {
-    "color": "%23F1F5F9",
+    "color": "#F1F5F9",
     "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
    },
    "animation": false,
@@ -9868,7 +9868,7 @@ export const ECHART_TEMPLATES = {
     "left": 26,
     "top": 8,
     "textStyle": {
-     "color": "%23F1F5F9",
+     "color": "#F1F5F9",
      "fontSize": 19,
      "fontWeight": 600,
      "lineHeight": 27
@@ -9922,13 +9922,13 @@ export const ECHART_TEMPLATES = {
     ],
     "boundaryGap": false,
     "axisLabel": {
-     "color": "%238FA1B3",
+     "color": "#8FA1B3",
      "fontSize": 11.5,
      "interval": 4
     },
     "axisLine": {
      "lineStyle": {
-      "color": "%23243242"
+      "color": "#243242"
      }
     },
     "axisTick": {
@@ -9944,7 +9944,7 @@ export const ECHART_TEMPLATES = {
     "max": 0.86,
     "interval": 0.05,
     "axisLabel": {
-     "color": "%238FA1B3",
+     "color": "#8FA1B3",
      "fontSize": 11.5,
      "formatter": "{value}"
     },
@@ -9957,7 +9957,7 @@ export const ECHART_TEMPLATES = {
     "splitLine": {
      "show": true,
      "lineStyle": {
-      "color": "%23243242",
+      "color": "#243242",
       "type": "dashed",
       "width": 1
      }
@@ -10118,10 +10118,10 @@ export const ECHART_TEMPLATES = {
      "z": 4,
      "lineStyle": {
       "width": 3,
-      "color": "%2310B981"
+      "color": "#10B981"
      },
      "areaStyle": {
-      "color": "%2310B981",
+      "color": "#10B981",
       "opacity": 0.06
      },
      "markArea": {
@@ -10131,7 +10131,7 @@ export const ECHART_TEMPLATES = {
         {
          "yAxis": 0.8,
          "itemStyle": {
-          "color": "%2317313B"
+          "color": "#17313B"
          }
         },
         {
@@ -10142,7 +10142,7 @@ export const ECHART_TEMPLATES = {
         {
          "yAxis": 0.7,
          "itemStyle": {
-          "color": "%2315202B"
+          "color": "#15202B"
          }
         },
         {
@@ -10153,7 +10153,7 @@ export const ECHART_TEMPLATES = {
         {
          "yAxis": 0.55,
          "itemStyle": {
-          "color": "%23131C26"
+          "color": "#131C26"
          }
         },
         {
@@ -10164,7 +10164,7 @@ export const ECHART_TEMPLATES = {
         {
          "yAxis": 0.45,
          "itemStyle": {
-          "color": "%23111A23"
+          "color": "#111A23"
          }
         },
         {
@@ -10175,7 +10175,7 @@ export const ECHART_TEMPLATES = {
         {
          "xAxis": "2022",
          "itemStyle": {
-          "color": "%2310B981",
+          "color": "#10B981",
           "opacity": 0.09
          }
         },
@@ -10190,7 +10190,7 @@ export const ECHART_TEMPLATES = {
       "symbol": "none",
       "silent": true,
       "lineStyle": {
-       "color": "%23F59E0B",
+       "color": "#F59E0B",
        "width": 1.5,
        "type": "dashed"
       },
@@ -10230,7 +10230,7 @@ export const ECHART_TEMPLATES = {
      "z": 5,
      "lineStyle": {
       "width": 5,
-      "color": "%2310B981"
+      "color": "#10B981"
      }
     },
     {
@@ -10245,19 +10245,19 @@ export const ECHART_TEMPLATES = {
        "symbol": "circle",
        "symbolSize": 11,
        "itemStyle": {
-        "color": "%2338BDF8",
-        "borderColor": "%23F1F5F9",
+        "color": "#38BDF8",
+        "borderColor": "#F1F5F9",
         "borderWidth": 2.2
        },
        "label": {
         "show": true,
         "position": "right",
         "distance": 12,
-        "color": "%23F1F5F9",
+        "color": "#F1F5F9",
         "fontSize": 13,
         "fontWeight": 700,
         "lineHeight": 20,
-        "backgroundColor": "%230E141B",
+        "backgroundColor": "#0E141B",
         "padding": [
          4,
          8
@@ -10266,13 +10266,13 @@ export const ECHART_TEMPLATES = {
         "formatter": "0.492",
         "rich": {
          "a": {
-          "color": "%2310B981",
+          "color": "#10B981",
           "fontSize": 17,
           "fontWeight": 700,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
          },
          "b": {
-          "color": "%238FA1B3",
+          "color": "#8FA1B3",
           "fontSize": 11.5,
           "fontWeight": 400,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -10288,19 +10288,19 @@ export const ECHART_TEMPLATES = {
        "symbol": "circle",
        "symbolSize": 11,
        "itemStyle": {
-        "color": "%2338BDF8",
-        "borderColor": "%23F1F5F9",
+        "color": "#38BDF8",
+        "borderColor": "#F1F5F9",
         "borderWidth": 2.2
        },
        "label": {
         "show": true,
         "position": "top",
         "distance": 12,
-        "color": "%23F1F5F9",
+        "color": "#F1F5F9",
         "fontSize": 13,
         "fontWeight": 700,
         "lineHeight": 20,
-        "backgroundColor": "%230E141B",
+        "backgroundColor": "#0E141B",
         "padding": [
          4,
          8
@@ -10309,13 +10309,13 @@ export const ECHART_TEMPLATES = {
         "formatter": "0.599",
         "rich": {
          "a": {
-          "color": "%2310B981",
+          "color": "#10B981",
           "fontSize": 17,
           "fontWeight": 700,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
          },
          "b": {
-          "color": "%238FA1B3",
+          "color": "#8FA1B3",
           "fontSize": 11.5,
           "fontWeight": 400,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -10331,19 +10331,19 @@ export const ECHART_TEMPLATES = {
        "symbol": "circle",
        "symbolSize": 11,
        "itemStyle": {
-        "color": "%2338BDF8",
-        "borderColor": "%23F1F5F9",
+        "color": "#38BDF8",
+        "borderColor": "#F1F5F9",
         "borderWidth": 2.2
        },
        "label": {
         "show": true,
         "position": "bottom",
         "distance": 12,
-        "color": "%23F1F5F9",
+        "color": "#F1F5F9",
         "fontSize": 13,
         "fontWeight": 700,
         "lineHeight": 20,
-        "backgroundColor": "%230E141B",
+        "backgroundColor": "#0E141B",
         "padding": [
          4,
          8
@@ -10352,13 +10352,13 @@ export const ECHART_TEMPLATES = {
         "formatter": "0.709",
         "rich": {
          "a": {
-          "color": "%2310B981",
+          "color": "#10B981",
           "fontSize": 17,
           "fontWeight": 700,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
          },
          "b": {
-          "color": "%238FA1B3",
+          "color": "#8FA1B3",
           "fontSize": 11.5,
           "fontWeight": 400,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -10374,19 +10374,19 @@ export const ECHART_TEMPLATES = {
        "symbol": "circle",
        "symbolSize": 11,
        "itemStyle": {
-        "color": "%2338BDF8",
-        "borderColor": "%23F1F5F9",
+        "color": "#38BDF8",
+        "borderColor": "#F1F5F9",
         "borderWidth": 2.2
        },
        "label": {
         "show": true,
         "position": "bottom",
         "distance": 12,
-        "color": "%23F1F5F9",
+        "color": "#F1F5F9",
         "fontSize": 13,
         "fontWeight": 700,
         "lineHeight": 20,
-        "backgroundColor": "%230E141B",
+        "backgroundColor": "#0E141B",
         "padding": [
          4,
          8
@@ -10395,13 +10395,13 @@ export const ECHART_TEMPLATES = {
         "formatter": "0.800",
         "rich": {
          "a": {
-          "color": "%2310B981",
+          "color": "#10B981",
           "fontSize": 17,
           "fontWeight": 700,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
          },
          "b": {
-          "color": "%238FA1B3",
+          "color": "#8FA1B3",
           "fontSize": 11.5,
           "fontWeight": 400,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -10417,19 +10417,19 @@ export const ECHART_TEMPLATES = {
        "symbol": "circle",
        "symbolSize": 12,
        "itemStyle": {
-        "color": "%2310B981",
-        "borderColor": "%23F1F5F9",
+        "color": "#10B981",
+        "borderColor": "#F1F5F9",
         "borderWidth": 2.2
        },
        "label": {
         "show": true,
         "position": "top",
         "distance": 12,
-        "color": "%2310B981",
+        "color": "#10B981",
         "fontSize": 17,
         "fontWeight": 700,
         "lineHeight": 20,
-        "backgroundColor": "%230E141B",
+        "backgroundColor": "#0E141B",
         "padding": [
          4,
          8
@@ -10438,13 +10438,13 @@ export const ECHART_TEMPLATES = {
         "formatter": "0.813",
         "rich": {
          "a": {
-          "color": "%2310B981",
+          "color": "#10B981",
           "fontSize": 17,
           "fontWeight": 700,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
          },
          "b": {
-          "color": "%238FA1B3",
+          "color": "#8FA1B3",
           "fontSize": 11.5,
           "fontWeight": 400,
           "fontFamily": "'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
@@ -10466,7 +10466,7 @@ export const ECHART_TEMPLATES = {
       "height": 74
      },
      "style": {
-      "fill": "%23101820",
+      "fill": "#101820",
       "opacity": 0.72,
       "rx": 6
      },
@@ -10479,7 +10479,7 @@ export const ECHART_TEMPLATES = {
      "top": 306,
      "style": {
       "text": "1990–2025 累计增长",
-      "fill": "%238FA1B3",
+      "fill": "#8FA1B3",
       "fontSize": 12.5
      },
      "silent": true,
@@ -10491,7 +10491,7 @@ export const ECHART_TEMPLATES = {
      "top": 324,
      "style": {
       "text": " 65.2%",
-      "fill": "%2310B981",
+      "fill": "#10B981",
       "fontSize": 30,
       "fontWeight": 700
      },
@@ -10504,7 +10504,7 @@ export const ECHART_TEMPLATES = {
      "top": 92.00002749999999,
      "style": {
       "text": "极高人类发展水平 ≥0.800",
-      "fill": "%23F1F5F9",
+      "fill": "#F1F5F9",
       "fontSize": 12.5,
       "fontWeight": 700
      },
@@ -10517,7 +10517,7 @@ export const ECHART_TEMPLATES = {
      "top": 137.90246249999996,
      "style": {
       "text": "高人类发展水平",
-      "fill": "%238FA1B3",
+      "fill": "#8FA1B3",
       "fontSize": 11,
       "fontWeight": 400
      },
@@ -10530,7 +10530,7 @@ export const ECHART_TEMPLATES = {
      "top": 211.07318750000002,
      "style": {
       "text": "中等人类发展水平",
-      "fill": "%238FA1B3",
+      "fill": "#8FA1B3",
       "fontSize": 11,
       "fontWeight": 400
      },
@@ -10543,7 +10543,7 @@ export const ECHART_TEMPLATES = {
      "top": 318.82927499999994,
      "style": {
       "text": "低人类发展水平",
-      "fill": "%238FA1B3",
+      "fill": "#8FA1B3",
       "fontSize": 11,
       "fontWeight": 400
      },
@@ -10559,7 +10559,7 @@ export const ECHART_TEMPLATES = {
       "height": 9
      },
      "style": {
-      "fill": "%2310B981"
+      "fill": "#10B981"
      },
      "silent": true,
      "z": 40
@@ -10570,7 +10570,7 @@ export const ECHART_TEMPLATES = {
      "top": 429,
      "style": {
       "text": "人类发展指数 HDI",
-      "fill": "%23F1F5F9",
+      "fill": "#F1F5F9",
       "fontSize": 12
      },
      "silent": true,
@@ -10585,7 +10585,7 @@ export const ECHART_TEMPLATES = {
       "height": 9
      },
      "style": {
-      "fill": "%2338BDF8"
+      "fill": "#38BDF8"
      },
      "silent": true,
      "z": 40
@@ -10596,7 +10596,7 @@ export const ECHART_TEMPLATES = {
      "top": 429,
      "style": {
       "text": "关键节点",
-      "fill": "%23F1F5F9",
+      "fill": "#F1F5F9",
       "fontSize": 12
      },
      "silent": true,
@@ -10608,7 +10608,7 @@ export const ECHART_TEMPLATES = {
      "bottom": 10,
      "style": {
       "text": "数据来源：UNDP《2026 年人类发展报告》统计附表（2025 年数据）；历史序列为报告修订后口径",
-      "fill": "%238FA1B3",
+      "fill": "#8FA1B3",
       "fontSize": 10.5
      },
      "silent": true,
@@ -11714,7 +11714,7 @@ export const ECHART_TEMPLATES = {
  },
  "line-photochemistry": {
   "option": {
-   "backgroundColor": "%23F2EDE3",
+   "backgroundColor": "#F2EDE3",
    "title": {
     "text": "盛夏晴天的“光化学接力赛”",
     "subtext": "上海 2026.7.13—7.19 晴热 7 天 · 逐小时均值",
@@ -28559,7 +28559,7 @@ export const ECHART_TEMPLATES = {
  },
  "scatter-diff-tour": {
   "option": {
-   "backgroundColor": "%23FAF8F4",
+   "backgroundColor": "#FAF8F4",
    "animation": false,
    "title": {
     "text": "diff-tour 工作原理",
@@ -28569,11 +28569,11 @@ export const ECHART_TEMPLATES = {
     "textStyle": {
      "fontSize": 30,
      "fontWeight": "bold",
-     "color": "%23262626"
+     "color": "#262626"
     },
     "subtextStyle": {
      "fontSize": 14,
-     "color": "%236F6A63",
+     "color": "#6F6A63",
      "lineHeight": 22
     }
    },
@@ -28639,7 +28639,7 @@ export const ECHART_TEMPLATES = {
      "z": 0,
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
-      "borderColor": "%23D8D1C6",
+      "borderColor": "#D8D1C6",
       "borderWidth": 1.5,
       "borderType": "dashed"
      },
@@ -28670,7 +28670,7 @@ export const ECHART_TEMPLATES = {
        ],
        "name": "你的仓库 · 只读",
        "label": {
-        "color": "%23D9814C"
+        "color": "#D9814C"
        }
       },
       {
@@ -28684,7 +28684,7 @@ export const ECHART_TEMPLATES = {
        ],
        "name": "只读沙箱 · 写完即删",
        "label": {
-        "color": "%23B3382E"
+        "color": "#B3382E"
        }
       },
       {
@@ -28698,7 +28698,7 @@ export const ECHART_TEMPLATES = {
        ],
        "name": "tour 本体 · 无网络请求 · 无遥测",
        "label": {
-        "color": "%234F8A86"
+        "color": "#4F8A86"
        }
       }
      ]
@@ -28709,7 +28709,7 @@ export const ECHART_TEMPLATES = {
      "z": 1,
      "itemStyle": {
       "color": "rgba(255,255,255,.55)",
-      "borderColor": "%23D8D1C6",
+      "borderColor": "#D8D1C6",
       "borderWidth": 1.3
      },
      "label": {
@@ -28720,22 +28720,22 @@ export const ECHART_TEMPLATES = {
        "o": {
         "fontSize": 13,
         "fontWeight": "bold",
-        "color": "%23D9814C"
+        "color": "#D9814C"
        },
        "t": {
         "fontSize": 13,
         "fontWeight": "bold",
-        "color": "%234F8A86"
+        "color": "#4F8A86"
        },
        "r": {
         "fontSize": 13,
         "fontWeight": "bold",
-        "color": "%23B3382E"
+        "color": "#B3382E"
        },
        "z": {
         "fontSize": 14.5,
         "fontWeight": "bold",
-        "color": "%23262626"
+        "color": "#262626"
        }
       },
       "textBorderWidth": 0,
@@ -28794,7 +28794,7 @@ export const ECHART_TEMPLATES = {
      "z": 2,
      "itemStyle": {
       "color": "rgba(217,129,76,.13)",
-      "borderColor": "%23D9814C",
+      "borderColor": "#D9814C",
       "borderWidth": 1.6
      },
      "label": {
@@ -28805,12 +28805,12 @@ export const ECHART_TEMPLATES = {
        "t": {
         "fontSize": 16,
         "fontWeight": "bold",
-        "color": "%23262626",
+        "color": "#262626",
         "lineHeight": 26
        },
        "s": {
         "fontSize": 12,
-        "color": "%236F6A63",
+        "color": "#6F6A63",
         "lineHeight": 18
        }
       },
@@ -28870,7 +28870,7 @@ export const ECHART_TEMPLATES = {
      "z": 2,
      "itemStyle": {
       "color": "rgba(79,138,134,.11)",
-      "borderColor": "%234F8A86",
+      "borderColor": "#4F8A86",
       "borderWidth": 1.6
      },
      "label": {
@@ -28881,12 +28881,12 @@ export const ECHART_TEMPLATES = {
        "t": {
         "fontSize": 16,
         "fontWeight": "bold",
-        "color": "%23262626",
+        "color": "#262626",
         "lineHeight": 26
        },
        "s": {
         "fontSize": 12,
-        "color": "%236F6A63",
+        "color": "#6F6A63",
         "lineHeight": 18
        }
       },
@@ -28947,7 +28947,7 @@ export const ECHART_TEMPLATES = {
         240,
         150
        ],
-       "name": "{t|TUI 逐步展示}\n{s|→ ← 翻页 · %3F 追问\no 开编辑器}"
+       "name": "{t|TUI 逐步展示}\n{s|→ ← 翻页 · ? 追问\no 开编辑器}"
       },
       {
        "value": [
@@ -28968,7 +28968,7 @@ export const ECHART_TEMPLATES = {
      "z": 2,
      "itemStyle": {
       "color": "rgba(179,56,46,.09)",
-      "borderColor": "%23B3382E",
+      "borderColor": "#B3382E",
       "borderWidth": 1.6
      },
      "label": {
@@ -28979,12 +28979,12 @@ export const ECHART_TEMPLATES = {
        "t": {
         "fontSize": 16,
         "fontWeight": "bold",
-        "color": "%23262626",
+        "color": "#262626",
         "lineHeight": 26
        },
        "s": {
         "fontSize": 12,
-        "color": "%236F6A63",
+        "color": "#6F6A63",
         "lineHeight": 18
        }
       },
@@ -29022,7 +29022,7 @@ export const ECHART_TEMPLATES = {
      "polyline": true,
      "z": 3,
      "lineStyle": {
-      "color": "%239A9186",
+      "color": "#9A9186",
       "width": 1.6,
       "opacity": 1
      },
@@ -29135,7 +29135,7 @@ export const ECHART_TEMPLATES = {
      "polyline": true,
      "z": 3,
      "lineStyle": {
-      "color": "%234F8A86",
+      "color": "#4F8A86",
       "width": 2.4,
       "opacity": 1
      },
@@ -29216,7 +29216,7 @@ export const ECHART_TEMPLATES = {
      "polyline": true,
      "z": 3,
      "lineStyle": {
-      "color": "%23B3382E",
+      "color": "#B3382E",
       "width": 1.8,
       "opacity": 1,
       "type": "dashed"
@@ -29269,7 +29269,7 @@ export const ECHART_TEMPLATES = {
      ],
      "z": 4,
      "itemStyle": {
-      "color": "%239A9186"
+      "color": "#9A9186"
      },
      "data": [
       {
@@ -29329,7 +29329,7 @@ export const ECHART_TEMPLATES = {
      ],
      "z": 4,
      "itemStyle": {
-      "color": "%234F8A86"
+      "color": "#4F8A86"
      },
      "data": [
       {
@@ -29375,7 +29375,7 @@ export const ECHART_TEMPLATES = {
      ],
      "z": 4,
      "itemStyle": {
-      "color": "%23B3382E"
+      "color": "#B3382E"
      },
      "data": [
       {
@@ -29410,7 +29410,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "inside",
       "formatter": "{b}",
-      "color": "%238A5A2B",
+      "color": "#8A5A2B",
       "fontSize": 11.5,
       "fontWeight": "bold",
       "textBorderWidth": 0
@@ -29472,7 +29472,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "right",
       "formatter": "{b}",
-      "color": "%238A5A2B",
+      "color": "#8A5A2B",
       "fontSize": 12,
       "fontWeight": "bold",
       "textBorderWidth": 0
@@ -29506,7 +29506,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "inside",
       "formatter": "{b}",
-      "color": "%23B3382E",
+      "color": "#B3382E",
       "fontSize": 11.5,
       "fontWeight": "bold",
       "textBorderWidth": 0
@@ -29540,7 +29540,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "right",
       "formatter": "{b}",
-      "color": "%23B3382E",
+      "color": "#B3382E",
       "fontSize": 12,
       "fontWeight": "bold",
       "textBorderWidth": 0
@@ -29567,7 +29567,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "right",
       "formatter": "{b}",
-      "color": "%238A5A2B",
+      "color": "#8A5A2B",
       "fontSize": 14,
       "fontWeight": "bold",
       "textBorderWidth": 0
@@ -29594,7 +29594,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "right",
       "formatter": "{b}",
-      "color": "%236F6A63",
+      "color": "#6F6A63",
       "fontSize": 12.5,
       "fontWeight": "normal",
       "textBorderWidth": 0
@@ -29618,7 +29618,7 @@ export const ECHART_TEMPLATES = {
       "show": true,
       "position": "right",
       "formatter": "{b}",
-      "color": "%236F6A63",
+      "color": "#6F6A63",
       "fontSize": 13.5,
       "distance": 8,
       "textBorderWidth": 0
@@ -29631,7 +29631,7 @@ export const ECHART_TEMPLATES = {
        ],
        "name": "数据来源(git / 内置)",
        "itemStyle": {
-        "color": "%23D9814C"
+        "color": "#D9814C"
        }
       },
       {
@@ -29641,7 +29641,7 @@ export const ECHART_TEMPLATES = {
        ],
        "name": "处理与产出",
        "itemStyle": {
-        "color": "%234F8A86"
+        "color": "#4F8A86"
        }
       },
       {
@@ -29651,7 +29651,7 @@ export const ECHART_TEMPLATES = {
        ],
        "name": "安全把关(权限 / 校验)",
        "itemStyle": {
-        "color": "%23B3382E"
+        "color": "#B3382E"
        }
       }
      ]
@@ -29720,17 +29720,17 @@ export const ECHART_TEMPLATES = {
  },
  "scatter-exercise-fatigue": {
   "option": {
-   "backgroundColor": "%23111615",
+   "backgroundColor": "#111615",
    "textStyle": {
     "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif",
-    "color": "%23F0F5F3"
+    "color": "#F0F5F3"
    },
    "title": {
     "text": "34 项常见运动的疲劳评分与单次训练净消耗散点图",
     "left": "center",
     "top": 14,
     "textStyle": {
-     "color": "%23F0F5F3",
+     "color": "#F0F5F3",
      "fontSize": 18,
      "fontWeight": 600,
      "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
@@ -29785,7 +29785,7 @@ export const ECHART_TEMPLATES = {
      "bottom": 10,
      "style": {
       "text": "数据来源：2024 Adult Compendium of Physical Activities；单次净消耗 = METs × 70kg × 有效做功分钟",
-      "fill": "%238A9E99",
+      "fill": "#8A9E99",
       "fontSize": 10.5,
       "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
      }
@@ -29796,7 +29796,7 @@ export const ECHART_TEMPLATES = {
      "top": 72,
      "style": {
       "text": "单次训练净消耗（千卡）",
-      "fill": "%238A9E99",
+      "fill": "#8A9E99",
       "fontSize": 11.5,
       "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
      }
@@ -29807,7 +29807,7 @@ export const ECHART_TEMPLATES = {
      "top": 650,
      "style": {
       "text": "主观疲劳评分（0–10）",
-      "fill": "%238A9E99",
+      "fill": "#8A9E99",
       "fontSize": 11.5,
       "fontFamily": "Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"
      }
@@ -29821,15 +29821,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%2334D399"
+      "borderColor": "#34D399"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -29872,15 +29872,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%23A78BFA"
+      "borderColor": "#A78BFA"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -29912,15 +29912,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%23A78BFA"
+      "borderColor": "#A78BFA"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -29980,8 +29980,8 @@ export const ECHART_TEMPLATES = {
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30000,7 +30000,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
        }
       },
       {
@@ -30014,7 +30014,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
        }
       },
       {
@@ -30028,7 +30028,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
        }
       },
       {
@@ -30042,7 +30042,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2338BDF8"
+        "borderColor": "#38BDF8"
        },
        "symbolOffset": [
         -34,
@@ -30064,8 +30064,8 @@ export const ECHART_TEMPLATES = {
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30084,7 +30084,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
        }
       },
       {
@@ -30098,7 +30098,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
        },
        "symbolOffset": [
         34,
@@ -30116,7 +30116,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2334D399"
+        "borderColor": "#34D399"
        }
       },
       {
@@ -30130,7 +30130,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
        }
       }
      ]
@@ -30142,15 +30142,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%2334D399"
+      "borderColor": "#34D399"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30193,15 +30193,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%23A78BFA"
+      "borderColor": "#A78BFA"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30235,8 +30235,8 @@ export const ECHART_TEMPLATES = {
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30255,7 +30255,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23A78BFA"
+        "borderColor": "#A78BFA"
        }
       },
       {
@@ -30269,7 +30269,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
        }
       }
      ]
@@ -30287,8 +30287,8 @@ export const ECHART_TEMPLATES = {
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30307,7 +30307,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23A78BFA"
+        "borderColor": "#A78BFA"
        }
       },
       {
@@ -30321,7 +30321,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
        }
       }
      ]
@@ -30339,8 +30339,8 @@ export const ECHART_TEMPLATES = {
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30359,7 +30359,7 @@ export const ECHART_TEMPLATES = {
         "distance": 6
        },
        "itemStyle": {
-        "borderColor": "%23A78BFA"
+        "borderColor": "#A78BFA"
        },
        "symbolOffset": [
         -17,
@@ -30377,7 +30377,7 @@ export const ECHART_TEMPLATES = {
         "distance": 6
        },
        "itemStyle": {
-        "borderColor": "%2338BDF8"
+        "borderColor": "#38BDF8"
        },
        "symbolOffset": [
         -17,
@@ -30393,15 +30393,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%23F59E0B"
+      "borderColor": "#F59E0B"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30444,15 +30444,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%23F59E0B"
+      "borderColor": "#F59E0B"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30484,15 +30484,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%2338BDF8"
+      "borderColor": "#38BDF8"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30520,15 +30520,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%2338BDF8"
+      "borderColor": "#38BDF8"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30560,15 +30560,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%2338BDF8"
+      "borderColor": "#38BDF8"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30617,8 +30617,8 @@ export const ECHART_TEMPLATES = {
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30637,7 +30637,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
        }
       },
       {
@@ -30651,7 +30651,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%23F59E0B"
+        "borderColor": "#F59E0B"
        },
        "symbolOffset": [
         -17,
@@ -30669,7 +30669,7 @@ export const ECHART_TEMPLATES = {
         "distance": 8
        },
        "itemStyle": {
-        "borderColor": "%2338BDF8"
+        "borderColor": "#38BDF8"
        }
       }
      ]
@@ -30681,15 +30681,15 @@ export const ECHART_TEMPLATES = {
      "itemStyle": {
       "color": "rgba(0,0,0,0)",
       "borderWidth": 1.6,
-      "borderColor": "%23F59E0B"
+      "borderColor": "#F59E0B"
      },
      "label": {
       "show": true,
       "position": "bottom",
       "distance": 8,
       "fontSize": 10,
-      "color": "%23C9D6D2",
-      "backgroundColor": "%23111615",
+      "color": "#C9D6D2",
+      "backgroundColor": "#111615",
       "padding": [
        1,
        2
@@ -30728,7 +30728,7 @@ export const ECHART_TEMPLATES = {
       ],
       "silent": true,
       "lineStyle": {
-       "color": "%239FB3AC",
+       "color": "#9FB3AC",
        "width": 1.2,
        "type": "solid"
       },
@@ -30766,9 +30766,9 @@ export const ECHART_TEMPLATES = {
         "label": {
          "position": "right",
          "distance": 3,
-         "color": "%2334D399",
+         "color": "#34D399",
          "fontSize": 10.5,
-         "backgroundColor": "%23111615",
+         "backgroundColor": "#111615",
          "padding": [
           1,
           2
@@ -30784,9 +30784,9 @@ export const ECHART_TEMPLATES = {
         "label": {
          "position": "left",
          "distance": 3,
-         "color": "%2338BDF8",
+         "color": "#38BDF8",
          "fontSize": 10.5,
-         "backgroundColor": "%23111615",
+         "backgroundColor": "#111615",
          "padding": [
           1,
           2
@@ -30802,9 +30802,9 @@ export const ECHART_TEMPLATES = {
         "label": {
          "position": "right",
          "distance": 3,
-         "color": "%23A78BFA",
+         "color": "#A78BFA",
          "fontSize": 10.5,
-         "backgroundColor": "%23111615",
+         "backgroundColor": "#111615",
          "padding": [
           1,
           2
@@ -30820,9 +30820,9 @@ export const ECHART_TEMPLATES = {
         "label": {
          "position": "left",
          "distance": 3,
-         "color": "%23F59E0B",
+         "color": "#F59E0B",
          "fontSize": 10.5,
-         "backgroundColor": "%23111615",
+         "backgroundColor": "#111615",
          "padding": [
           1,
           2
