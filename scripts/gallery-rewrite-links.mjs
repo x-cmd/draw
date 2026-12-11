@@ -16,7 +16,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // 参数(payload)那一套是**纯函数** —— 直接用库里那份(先 npm run build ✓)
 // (浏览器端、服务端、脚本三处同一套 ⇒ 不会走偏 ✓)
-const { buildPayload, qEncode } = await import(join(ROOT, 'dist/render/echart-payload.js'));
+const { buildPayload, qEncode, readableUrl } = await import(join(ROOT, 'dist/render/echart-payload.js'));
 
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
@@ -86,7 +86,10 @@ function rewrite(url, name) {
   const tpl = TEMPLATES.get(name);
   const content = tpl ? buildPayload(tpl.option, tpl.option, tpl.meta?.content ?? []) : {};
   const d = Object.keys(content).length ? '&d=' + qEncode(JSON.stringify(content)) : '';
-  return `https://${host}${u.pathname}?tpl=${name}${d}${keep.length ? '&' + keep.join('&') : ''}`;
+  const link = `https://${host}${u.pathname}?tpl=${name}${d}${keep.length ? '&' + keep.join('&') : ''}`;
+  // **图**的那条要编码 ⇒ 它是**服务端去取**的(代理抓图 ✗ 原始中文它不收 ✓)
+  // **跳过去**的那条用可读形态 ⇒ 浏览器自己会编码 ✓ 粘到哪儿都读得懂 ✓
+  return u.pathname.includes('/explore/') ? readableUrl(link) : link;
 }
 
 
