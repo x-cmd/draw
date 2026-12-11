@@ -51,11 +51,11 @@ for (const c of comments) {
   const jump = urls.find((u) => u.includes('/explore/echarts?'));
   if (!img || !jump) continue;
 
-  // 图(编码)+ 跳转(可读),各加 m=1 ⇒ 竖版 + 字大 ✓
-  // (w/h 去掉 —— m=1 自己给画布 ✓;字符串 surgery ⇒ 可读那份不会被重新编码 ✓)
-  const toMobile = (u) => u.replace(/&w=\d+/, '').replace(/&h=\d+/, '') + '&m=1';
-  const imgMobile = toMobile(img);
-  const jumpMobile = toMobile(jump);
+  // 图:只要模板名 ✓(模板里就是这份数据 ✓ 抓图才拉得动 ✓) + m=1 ⇒ 竖版 ✓
+  // 跳转:带上内容(可读形态 ✓)+ m=1 ⇒ 竖版 ✓
+  const strip = (u) => u.replace(/&w=\d+/, '').replace(/&h=\d+/, '');
+  const imgMobile = strip(img).replace(/([?&])d=[^&]*/, '$1m=1');
+  const jumpMobile = strip(jump) + '&m=1';
   const add = `\n\n${MARK}\n手机版(竖排、字大):\n\n[![phone](${imgMobile})](${readableUrl(jumpMobile)})\n`;
 
   const next = body.trimEnd() + add;

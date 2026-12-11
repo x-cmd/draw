@@ -30,6 +30,44 @@ const D_MAX = 16000;
  */
 export const PORTRAIT = { w: 900, h: 1020, fontScale: 1.6 } as const;
 
+
+/**
+ * 竖版(手机优先)的**排版** ✓
+ *
+ * 只是把画布拉长是不够的 ✗ —— 那些按像素写死的位置(grid 的 height、图例的 bottom)
+ * 会留在原处 ⇒ 底下空一大片、图例压在轴标签上 ✗
+ *
+ * ⇒ 竖版下:
+ * - **绘图区吃满**(去掉写死的 height/width ✓)
+ * - **图例挪到底部**(在源注上面 ✓)—— 底下留出一条给它 ✓
+ * - 字号放大 ✓(在 echartsOption 里做 ✓)
+ */
+function portraitLayout(option: Obj): void {
+  const grid = firstObj(option.grid);
+  if (grid) {
+    // 写死的宽高 ⇒ 竖版下就成了一块小豆腐 ⇒ 去掉,让它吃满 ✓
+    delete grid.height;
+    delete grid.width;
+  }
+  let legend = firstObj(option.legend);
+  // **没写图例的**(echarts 会自动生成一个 ✗ —— 它落在画布中间,压着图 ✗)
+  // ⇒ 竖版下给它安个位置:底部,源注上面 ✓
+  const named = (Array.isArray(option.series) ? option.series : []).some(
+    (one) => isObj(one) && typeof one.name === 'string' && one.name !== '',
+  );
+  if (!legend && named) {
+    legend = { orient: 'horizontal', left: 'center', bottom: 60, itemWidth: 14, itemHeight: 9, textStyle: { fontSize: 15 } };
+    option.legend = legend;
+  }
+  const atBottom = !!legend && legend.bottom !== undefined && legend.top === undefined;
+  if (atBottom && legend) {
+    legend.bottom = 60; // 源注在最底下(6)上面 ✓
+    if (grid) grid.bottom = 120; // 图例那条带 ⇒ 绘图区让开 ✓
+  } else if (grid) {
+    grid.bottom = 48;
+  }
+}
+
 /** 把 option 里的字号整体放大(只动 fontSize ✓ 数据与配色不碰 ✓) */
 function scaleFonts(node: unknown, k: number): void {
   if (Array.isArray(node)) {
@@ -334,7 +372,10 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   if (isObj(option.title)) fillDefaults(option.title, { textStyle: { color: 'var(--d-ink)', fontWeight: 500 }, subtextStyle: { color: 'var(--d-muted)' } });
   if (isObj(option.legend)) fillDefaults(option.legend, { textStyle: { color: 'var(--d-muted)' } });
   // 字号放大(竖版模式 ✓)—— 放在补缺省之后 ⇒ 缺省的字号也跟着放大 ✓
-  if (fontScale !== 1) scaleFonts(option, fontScale);
+  if (fontScale !== 1) {
+    scaleFonts(option, fontScale);
+    portraitLayout(option);
+  }
   // 标题带/图例/绘图区排开:图例在顶部时不能压住标题(仓库硬规则:文字不得重叠)
   headLayout(option);
   // 块里面的字按那一块的底色取色(漏斗那块深蓝上的字原先是深色 ⇒ 看不见 ✗)
@@ -742,7 +783,9 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
   // 两个轴都藏着、而且给了明确的 min/max ⇒ 那不是数据坐标,是**像素坐标**
   // (手写的「流程图/示意图」多半这么写:点直接摆在该在的位置上)
   // ⇒ 画布不跟过来的话,整张图缩在左边一小块、或者糊成一团 ✗
-  if (!params.has('w') && !params.has('h')) {
+  // 像素坐标那套(轴藏着 + 给了 min/max ⇒ 那是画布坐标 ✓)只在**画布没定**时才算
+  // —— 竖版模式(m=1)与模板自带的 size 都是**画布定了** ✓ ⇒ 别拿坐标范围去顶 ✗
+  if (!params.has('w') && !params.has('h') && !portrait) {
     const xr = pixelRange(user, 'xAxis');
     const yr = pixelRange(user, 'yAxis');
     if (xr && yr) {
@@ -916,7 +959,8 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
     // 模板可以给个建议画布(时间线那种天生扁的图 ✓)—— URL 没给 w/h 才用
     const params = new URLSearchParams(url.searchParams);
     const size = tpl.meta.size;
-    if (size) {
+    const portrait = params.get('m') === '1';
+    if (size && !portrait) {
       if (!params.has('w')) params.set('w', String(size[0]));
       if (!params.has('h')) params.set('h', String(size[1]));
     }
