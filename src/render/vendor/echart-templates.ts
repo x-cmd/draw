@@ -34506,12 +34506,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 148,
+    "left": 146,
     "top": 168,
     "style": {
      "text": "可标准化",
      "fill": "#50FA7B",
-     "fontSize": 18,
+     "fontSize": 16,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -34637,12 +34637,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 424,
+    "left": 422,
     "top": 168,
     "style": {
      "text": "信息处理与知识检索",
      "fill": "#8BE9FD",
-     "fontSize": 18,
+     "fontSize": 16,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -34768,12 +34768,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 700,
+    "left": 698,
     "top": 168,
     "style": {
      "text": "深入理解业务",
      "fill": "#BD93F9",
-     "fontSize": 18,
+     "fontSize": 16,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -34899,12 +34899,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 700,
+    "left": 698,
     "top": 480,
     "style": {
      "text": "人承担判断与责任",
      "fill": "#FF5555",
-     "fontSize": 18,
+     "fontSize": 16,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -34975,9 +34975,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 297,
+     "x1": 298,
      "y1": 168,
-     "x2": 334,
+     "x2": 319,
      "y2": 168
     },
     "style": {
@@ -34988,9 +34988,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 334,
+     "x1": 319,
      "y1": 156.8,
-     "x2": 338.2,
+     "x2": 323.2,
      "y2": 168
     },
     "style": {
@@ -35001,9 +35001,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 334,
+     "x1": 319,
      "y1": 179.2,
-     "x2": 338.2,
+     "x2": 323.2,
      "y2": 168
     },
     "style": {
@@ -35014,9 +35014,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 573,
+     "x1": 574,
      "y1": 168,
-     "x2": 610,
+     "x2": 595,
      "y2": 168
     },
     "style": {
@@ -35027,9 +35027,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 610,
+     "x1": 595,
      "y1": 156.8,
-     "x2": 614.2,
+     "x2": 599.2,
      "y2": 168
     },
     "style": {
@@ -35040,9 +35040,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 610,
+     "x1": 595,
      "y1": 179.2,
-     "x2": 614.2,
+     "x2": 599.2,
      "y2": 168
     },
     "style": {
