@@ -109,7 +109,7 @@ export function echartTemplateCatalog(): EchartTemplateEntry[] {
  *
  * `tpl=trend-line` / `tpl=trend-line.compact` / `tpl=trend-line.compact.flat`
  */
-export function resolveEchartTemplate(id: string): EchartTemplate {
+export function resolveEchartTemplate(id: string, portraitVariant?: string): EchartTemplate {
   const parts = id.split('.').filter((p) => p !== '');
   const baseId = parts[0];
   const base = baseId ? REGISTRY[baseId] : undefined;
@@ -135,7 +135,9 @@ export function resolveEchartTemplate(id: string): EchartTemplate {
     throw new ApiError(400, `unknown template style "${id}"; the styles of "${baseId}" are: ${(base.meta?.styles ?? []).join(', ') || '(none)'}`);
   }
   // **竖版那一稿**:有就用它(排版整个换掉 ✓)—— 参数照样往上贴 ✓
-  const portraitOption = PORTRAITS[baseId];
+  //   (变体:PORTRAITS 里 "<名字>.<变体>" ✓ —— 例如倒 L 形那一稿 ✓)
+  // 竖版稿:默认那份 ✓ 或指定变体那份 ✓(pv=… ✓)
+  const portraitOption = portraitVariant ? PORTRAITS[`${baseId}.${portraitVariant}`] : PORTRAITS[baseId];
   return { id, meta: base.meta ?? {}, option, portraitOption: portraitOption ? repairEncoded(structuredClone(portraitOption)) as Obj : undefined };
 }
 

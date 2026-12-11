@@ -1185,7 +1185,8 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
   const tplId = url.searchParams.get('tpl');
   if (tplId) {
     // 模板 + 参数 ⇒ 合成整份 option
-    const tpl = resolveEchartTemplate(tplId);
+    // pv=<变体> ⇒ 换一份竖版的稿 ✓(例如倒 L 形 / 竖排线状 两个方案摆着看 ✓)
+    const tpl = resolveEchartTemplate(tplId, url.searchParams.get('pv') ?? undefined);
     let payload: unknown = {};
     if (raw !== null && raw !== '') {
       if (raw.length > D_MAX) {

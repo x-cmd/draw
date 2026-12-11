@@ -27,8 +27,12 @@ const CHECK = process.argv.includes('--check');
 
 /** 模板文件名的两种形态 */
 const BASE_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.echart\.json$/;
-/** **竖版那一稿** —— <name>.portrait.echart.json ✓(手机版的排版要重新设计 ✓) */
-const PORTRAIT_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.portrait\.echart\.json$/;
+/**
+ * **竖版那一稿** ✓(手机版的排版要重新设计 ✓)
+ *   <name>.portrait.echart.json            默认那一稿 ✓
+ *   <name>.<变体>.portrait.echart.json     另一个方案 ✓(倒 L / 竖排 ……)
+ */
+const PORTRAIT_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)(?:\.([a-z0-9]+(?:-[a-z0-9]+)*))?\.portrait\.echart\.json$/;
 const STYLE_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.([a-z0-9]+(?:-[a-z0-9]+)*)\.style\.echart\.json$/;
 
 const isObj = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -95,7 +99,8 @@ function readTemplates() {
     if (portrait) {
       // 竖版那一稿:整份 option(不是样式层 ✓ —— 排版整个换掉 ✓)
       const { $tpl, ...option } = raw;
-      portraits.set(portrait[1], option);
+      // 变体名(没有就是默认 ✓)⇒ 键 <名字> 或 <名字>.<变体> ✓
+      portraits.set(portrait[2] ? `${portrait[1]}.${portrait[2]}` : portrait[1], option);
       continue;
     }
     const style = STYLE_RE.exec(f);
