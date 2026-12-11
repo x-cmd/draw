@@ -84,7 +84,10 @@ function wrapText(s: string, maxEm: number): string {
  * - **标注整体缩放**(框缩了字也跟着缩 ✓)—— 否则字溢出框 ✗
  * - **底下留够位置**(轴标签 + 图注 ✓)—— 否则两者叠在一起 ✗
  */
-function portraitLayout(option: Obj, width: number, height: number, base?: [number, number], fontScale = 1, mode: 'stretch' | 'scale' = 'stretch'): void {
+function portraitLayout(option: Obj, width: number, height: number, base?: [number, number], fontScale = 1, mode: 'stretch' | 'scale' | 'hand' = 'stretch'): void {
+  // **竖版那一稿**:排版整个换过了 ⇒ **别再动它** ✓
+  //   (它就是照着竖版画布(900×1020 ✓)画的 ✓ ⇒ 再缩一遍就错位了 ✗)
+  if (mode === 'hand') return;
   const grid = firstObj(option.grid);
   // **等比缩放**那一套(纯示意图 ✓):整张图按一个比例缩、垂直居中 ✓
   //   —— 比例不变 ⇒ 谁都不挤 ✓(各按各的规矩缩 ✓)
@@ -217,6 +220,27 @@ function portraitLayout(option: Obj, width: number, height: number, base?: [numb
     }
   }
 
+  // **数据标签**(系列的 label ✓):**按画布比例缩**,不跟手机那套放大 ✓
+  //   —— 标签的位置是数据定的(点挤在一起 ⇒ 标签也挤 ✓)
+  //   —— 再把字放大 ⇒ 必然压成一团 ✗(43 个职业那种 ✓)
+  //   ⇒ 按画布比例缩 ⇒ 疏密跟作者设计的一样 ✓
+  if (base && base[0] > 0 && fontScale !== 1) {
+    const kx = width / base[0];
+    const series = Array.isArray(option.series) ? option.series : option.series ? [option.series] : [];
+    const fixLabel = (label: unknown): void => {
+      if (!isObj(label)) return;
+      if (typeof label.fontSize === 'number') {
+        label.fontSize = Math.max(9, Math.round((label.fontSize / fontScale) * kx));
+      }
+    };
+    for (const one of series) {
+      if (!isObj(one)) continue;
+      fixLabel(one.label);
+      const data = Array.isArray(one.data) ? one.data : [];
+      for (const d of data) if (isObj(d)) fixLabel(d.label);
+    }
+  }
+
   // **图注那些字**:装不下就折行、别跑出画布 ✓
   for (const g of graphic) {
     if (!isObj(g)) continue;
@@ -263,6 +287,12 @@ function portraitLayout(option: Obj, width: number, height: number, base?: [numb
       else if (y !== undefined && y > height - 140) noteH = Math.max(noteH, height - y + h + 10);
     }
     grid.bottom = Math.max(typeof grid.bottom === 'number' ? grid.bottom : 48, axisH + noteH);
+  }
+  // **x 轴有名字** ⇒ 名字画在轴标签下面 ⇒ 底下还得给它留一条 ✓
+  //   (不然它压在图例上 ✗ —— 这条得排在上面那段**之后** ✓ 不然被覆盖 ✗)
+  const xaName = firstObj(option.xAxis);
+  if (grid && xaName && typeof xaName.name === 'string' && xaName.name !== '') {
+    grid.bottom = (typeof grid.bottom === 'number' ? grid.bottom : 48) + 34;
   }
 }
 
@@ -550,7 +580,7 @@ export function headLayout(option: Obj): void {
 
 
 /** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
-export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number], portraitMode: 'stretch' | 'scale' = 'stretch'): EChartsOption {
+export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number], portraitMode: 'stretch' | 'scale' | 'hand' = 'stretch'): EChartsOption {
   // 色板给**具体的色**,不给 var(--d-sN):
   //   echarts 有些地方要**算**颜色(桑基的渐变、透明度、漏斗的深浅…)=> 它得 parse
   //   ⇒ var() 它不认 ⇒ 那一块渲成黑的 ✗(桑基的节点就是黑的 ✗)
@@ -573,7 +603,8 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   if (isObj(option.title)) fillDefaults(option.title, { textStyle: { color: 'var(--d-ink)', fontWeight: 500 }, subtextStyle: { color: 'var(--d-muted)' } });
   if (isObj(option.legend)) fillDefaults(option.legend, { textStyle: { color: 'var(--d-muted)' } });
   // 字号放大(竖版模式 ✓)—— 放在补缺省之后 ⇒ 缺省的字号也跟着放大 ✓
-  if (fontScale !== 1) {
+  // ⚠️ **竖版那一稿不用放大** ✓ —— 它自己的字号就是照竖版画布定的 ✓
+  if (fontScale !== 1 && portraitMode !== 'hand') {
     scaleFonts(option, fontScale);
     portraitLayout(option, width, height, baseSize, fontScale, portraitMode);
   }
@@ -966,7 +997,7 @@ export interface EchartExtras {
    * - `stretch` 拉伸:按数据排的那些铺满画布 ✓(默认 ✓)
    * - `scale`   等比:整张图按一个比例缩、垂直居中 ✓(纯示意图 ✓)
    */
-  portraitMode?: 'stretch' | 'scale';
+  portraitMode?: 'stretch' | 'scale' | 'hand';
 }
 
 /**
@@ -1172,8 +1203,15 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
     // **竖版的专用排版** —— 有些图天生是横的(时间线那种 ✓)
     //   拉成竖的 ⇒ 那些标注挤成一团 ✗
     // ⇒ 模板可以自己给一份竖版的改法(`$tpl.portrait` ✓ —— 路径 → 值 ✓)
-    let portraitMode: 'stretch' | 'scale' = 'stretch';
-    if (portrait && isObj(tpl.meta.portrait)) {
+    let portraitMode: 'stretch' | 'scale' | 'hand' = 'stretch';
+    // m=1&pscale=1 ⇒ **不用竖版那一稿**,改用"等比缩" ✓(两个版本摆着看 ✓)
+    const wantScale = params.get('pscale') === '1';
+    if (portrait && tpl.portraitOption && !wantScale) {
+      // **竖版那一稿** ⇒ 手机上的排版**重新设计**过 ✓
+      // (缩放救不了 —— 四栏并排的图,手机上就是竖着一列 ✓)
+      user = applyPayload(tpl.portraitOption, payload);
+      portraitMode = 'hand';
+    } else if (portrait && isObj(tpl.meta.portrait)) {
       user = applyPayload(user, tpl.meta.portrait);
     } else if (portrait && tpl.meta.portrait === 'scale') {
       // **纯示意图**:整张图等比缩到宽度、垂直居中 ✓

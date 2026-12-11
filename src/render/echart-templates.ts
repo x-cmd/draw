@@ -20,7 +20,7 @@
 //
 // 参数(payload)那一套在 ./echart-payload.ts(纯函数 ✓ 浏览器端也能用 ✓)
 import { ApiError } from '../specs/index.js';
-import { ECHART_TEMPLATES, ECHART_TEMPLATE_STYLES } from './vendor/echart-templates.js';
+import { ECHART_TEMPLATES, ECHART_TEMPLATE_STYLES, ECHART_TEMPLATE_PORTRAITS } from './vendor/echart-templates.js';
 import { applyPayload, repairEncoded } from './echart-payload.js';
 
 type Obj = Record<string, unknown>;
@@ -62,6 +62,11 @@ export interface EchartTemplate {
   meta: EchartTemplateMeta;
   /** 基础 option(已叠上样式层 ✓) */
   option: Obj;
+  /**
+   * **竖版那一稿**(有就是重新设计过的 ✓)
+   * —— 手机上排不下 ⇒ 缩放救不了 ⇒ 得另画一份 ✓
+   */
+  portraitOption?: Obj;
 }
 
 export interface EchartTemplateEntry {
@@ -79,6 +84,11 @@ export interface EchartTemplateEntry {
 const REGISTRY = ECHART_TEMPLATES as unknown as Record<string, { option: Obj; meta?: EchartTemplateMeta }>;
 /** 样式层表:链 id(如 "trend-line.compact")→ 路径→值 */
 const STYLES = ECHART_TEMPLATE_STYLES as Record<string, Record<string, unknown>>;
+/**
+ * **竖版那一稿**:模板名 → 整份 option ✓
+ * (手机版的排版要**重新设计** ✓ —— 缩放解决不了 ✓)
+ */
+const PORTRAITS = ECHART_TEMPLATE_PORTRAITS as Record<string, Obj>;
 
 /** 模板清单 —— 给站点(筛选/挑选)和 skill(index.tsv)用 ✓ */
 export function echartTemplateCatalog(): EchartTemplateEntry[] {
@@ -124,7 +134,9 @@ export function resolveEchartTemplate(id: string): EchartTemplate {
   if (parts.length > 1 && !hit) {
     throw new ApiError(400, `unknown template style "${id}"; the styles of "${baseId}" are: ${(base.meta?.styles ?? []).join(', ') || '(none)'}`);
   }
-  return { id, meta: base.meta ?? {}, option };
+  // **竖版那一稿**:有就用它(排版整个换掉 ✓)—— 参数照样往上贴 ✓
+  const portraitOption = PORTRAITS[baseId];
+  return { id, meta: base.meta ?? {}, option, portraitOption: portraitOption ? repairEncoded(structuredClone(portraitOption)) as Obj : undefined };
 }
 
 /** 模板 id 合不合法(站点拼 URL 前先问一句 ✓) */

@@ -27,6 +27,8 @@ const CHECK = process.argv.includes('--check');
 
 /** 模板文件名的两种形态 */
 const BASE_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.echart\.json$/;
+/** **竖版那一稿** —— <name>.portrait.echart.json ✓(手机版的排版要重新设计 ✓) */
+const PORTRAIT_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.portrait\.echart\.json$/;
 const STYLE_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.([a-z0-9]+(?:-[a-z0-9]+)*)\.style\.echart\.json$/;
 
 const isObj = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -79,6 +81,7 @@ function getPath(root, path) {
 function readTemplates() {
   const bases = new Map();
   const styles = new Map();
+  const portraits = new Map();
   for (const f of readdirSync(ECHART_DIR).sort()) {
     if (!f.endsWith('.echart.json')) continue; // README 那些不是模板
     const p = join(ECHART_DIR, f);
@@ -87,6 +90,13 @@ function readTemplates() {
       raw = JSON.parse(readFileSync(p, 'utf8'));
     } catch (e) {
       throw new Error(`${f}: JSON 坏了 —— ${e.message}`);
+    }
+    const portrait = PORTRAIT_RE.exec(f);
+    if (portrait) {
+      // 竖版那一稿:整份 option(不是样式层 ✓ —— 排版整个换掉 ✓)
+      const { $tpl, ...option } = raw;
+      portraits.set(portrait[1], option);
+      continue;
     }
     const style = STYLE_RE.exec(f);
     if (style) {
@@ -102,7 +112,7 @@ function readTemplates() {
     bases.set(base[1], { id: base[1], option, meta: $tpl });
   }
   if (!bases.size) throw new Error(`${ECHART_DIR}: 一个模板都没有`);
-  return { bases, styles };
+  return { bases, styles, portraits };
 }
 
 /* ── 示例参数:模板自己那份内容 ─────────────────────────────────────────── */
@@ -146,7 +156,7 @@ function renderReadme(tpl) {
 
 /* ── 产物 ──────────────────────────────────────────────────────────────── */
 
-function vendorSource(bases, styles) {
+function vendorSource(bases, styles, portraits) {
   const lines = [
     '/* eslint-disable */',
     '/**',
@@ -160,6 +170,12 @@ function vendorSource(bases, styles) {
     '',
     '/** 样式层:链 id("trend-line.compact")→ 路径→值 ✓ 叠在基础模板上 ✓ */',
     'export const ECHART_TEMPLATE_STYLES = ' + JSON.stringify(Object.fromEntries(styles), null, 1) + ';',
+    '',
+    '/**',
+    ' * 竖版那一稿 —— <name>.portrait.echart.json ✓',
+    ' * (手机版的排版要**重新设计** ✓ —— 缩放解决不了 ✓)',
+    ' */',
+    'export const ECHART_TEMPLATE_PORTRAITS = ' + JSON.stringify(Object.fromEntries(portraits), null, 1) + ';',
     '',
   ];
   return lines.join('\n');
@@ -182,7 +198,7 @@ function indexTsv(bases) {
 
 /* ── 走起 ──────────────────────────────────────────────────────────────── */
 
-const { bases, styles } = readTemplates();
+const { bases, styles, portraits } = readTemplates();
 
 // 样式层得指着真模板
 for (const chain of styles.keys()) {
@@ -196,7 +212,7 @@ for (const t of bases.values()) {
 }
 
 const outputs = [
-  { file: VENDOR, content: vendorSource(bases, styles) },
+  { file: VENDOR, content: vendorSource(bases, styles, portraits) },
   { file: INDEX, content: indexTsv(bases) },
   ...[...bases.values()].map((t) => renderReadme(t)),
 ];
