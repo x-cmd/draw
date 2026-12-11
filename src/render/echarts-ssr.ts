@@ -22,6 +22,27 @@ import type { EChartsOption } from 'echarts';
 // 而不是静默截断(数据在 URL 上是产品第一性原则,不可悄悄丢)
 const D_MAX = 16000;
 
+/**
+ * **竖版(手机优先)** —— `m=1`
+ *
+ * 手机上第一眼要看得清 ⇒ 画布竖着(900×1020 ✓)、字整体放大 ✓
+ * 同一份数据、同一套样式,只是"排版给手机看" ✓
+ */
+export const PORTRAIT = { w: 900, h: 1020, fontScale: 1.6 } as const;
+
+/** 把 option 里的字号整体放大(只动 fontSize ✓ 数据与配色不碰 ✓) */
+function scaleFonts(node: unknown, k: number): void {
+  if (Array.isArray(node)) {
+    for (const x of node) scaleFonts(x, k);
+    return;
+  }
+  if (!isObj(node)) return;
+  for (const [key, val] of Object.entries(node)) {
+    if (key === 'fontSize' && typeof val === 'number') node[key] = Math.round(val * k);
+    else scaleFonts(val, k);
+  }
+}
+
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 
@@ -290,7 +311,7 @@ export function headLayout(option: Obj): void {
 
 
 /** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
-export function echartsOption(user: Obj, skin: Skin, width: number, height: number): EChartsOption {
+export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1): EChartsOption {
   // 色板给**具体的色**,不给 var(--d-sN):
   //   echarts 有些地方要**算**颜色(桑基的渐变、透明度、漏斗的深浅…)=> 它得 parse
   //   ⇒ var() 它不认 ⇒ 那一块渲成黑的 ✗(桑基的节点就是黑的 ✗)
@@ -312,6 +333,8 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   if (isObj(option.textStyle)) fillDefaults(option.textStyle, { fontFamily: FONT, color: 'var(--d-text)' });
   if (isObj(option.title)) fillDefaults(option.title, { textStyle: { color: 'var(--d-ink)', fontWeight: 500 }, subtextStyle: { color: 'var(--d-muted)' } });
   if (isObj(option.legend)) fillDefaults(option.legend, { textStyle: { color: 'var(--d-muted)' } });
+  // 字号放大(竖版模式 ✓)—— 放在补缺省之后 ⇒ 缺省的字号也跟着放大 ✓
+  if (fontScale !== 1) scaleFonts(option, fontScale);
   // 标题带/图例/绘图区排开:图例在顶部时不能压住标题(仓库硬规则:文字不得重叠)
   headLayout(option);
   // 块里面的字按那一块的底色取色(漏斗那块深蓝上的字原先是深色 ⇒ 看不见 ✗)
@@ -707,11 +730,14 @@ export interface EchartExtras {
 export async function renderEchartsOption(user: Obj, params: URLSearchParams, extras?: EchartExtras): Promise<DrawResult> {
   const v = resolveVersion(params.get('v'));
   const skin = resolveSkin('line', params.get('t'), schemeParam(params)); // echarts 无专属变体,借用 line 的家族注册表
+  // 竖版(手机优先):画布竖着、字整体放大 ✓
+  const portrait = params.get('m') === '1';
+  const fontScale = portrait ? PORTRAIT.fontScale : 1;
   // 缺省画布:**按内容算的那个**(类目多 ⇒ 宽一点 ✓)—— 不是所有图都该 16:9 ✓
   // (「显卡天梯」那种行数多的图,固定尺寸根本放不下 ✓)
   const sug = suggestCanvasSize(user);
-  let width = clampInt(params, 'w', sug.w, 200, 1600);
-  let height = clampInt(params, 'h', sug.h, 140, 1200);
+  let width = clampInt(params, 'w', portrait ? PORTRAIT.w : sug.w, 200, 1600);
+  let height = clampInt(params, 'h', portrait ? PORTRAIT.h : sug.h, 140, 1200);
   // **画布按 option 里那套坐标给**(调用方没给 w/h 时)
   // 两个轴都藏着、而且给了明确的 min/max ⇒ 那不是数据坐标,是**像素坐标**
   // (手写的「流程图/示意图」多半这么写:点直接摆在该在的位置上)
@@ -748,7 +774,7 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
       height = Math.min(1200, Math.max(140, h));
     }
   }
-  const option = echartsOption(user, skin, width, height);
+  const option = echartsOption(user, skin, width, height, fontScale);
   // 世界地图挪到某个经度时:底图绕一圈(registerMaps 已注册绕圈后的数据),
   // 布局按份数放大 —— 两步都在 maps.ts,浏览器端跑同一份源码
   worldWrapLayout(option);
