@@ -12,8 +12,9 @@
 //   这一版:
 //     · 图链接 = **只要模板名**(数据在模板里 ✓ 抓图拉得动 ✓ 短 ✓)
 //     · 跳转链接 = 模板名 + **内容**(光读链接就知道画的是什么 ✓)
-//       用尖括号包起来 ⇒ 空格、中文、引号、大括号都能原样写 ✓
-//       (CommonMark 的 <…> 形式 ✓ GitHub 会自己编码 ✓ 实测过 ✓)
+//       中文、引号、方括号、大括号 —— **原样**(读起来就是一段 JSON ✓)
+//       空格/圆括号/尖括号/百分号 —— 编码(不然 markdown 会把链接吃掉 ✗
+//       —— github 的渲染器实测:目标里有个 '<' ⇒ 整条链接没了 ⇒ 满屏乱码 ✓)
 //     · 3K 的上限照旧(x-cmd/draw 的 lint 就查这个 ✓)
 //     · 手机版(竖排)另开一块 ✓
 //
@@ -27,7 +28,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // 参数(payload)那一套是**纯函数** —— 直接用库里那份(先 npm run build ✓)
-const { buildPayload, qEncode, readableUrl, mdTarget } = await import(join(ROOT, 'dist/render/echart-payload.js'));
+const { buildPayload, qEncode, readableUrl } = await import(join(ROOT, 'dist/render/echart-payload.js'));
 
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
@@ -66,17 +67,25 @@ function linkTargets(body) {
   let m;
   while ((m = re.exec(body))) {
     const open = m.index + m[0].length;
+    // **图**还是**跳转** —— 看这个 `](` 是不是**图**的那个 ✓
+    //   `![说明](图)` ⇒ 前面最近的那个 `![` 到这里之间没有 ']' ⇒ 是图 ✓
+    //   `[![说明](图)](跳转)` ⇒ 外层那个 `](` 前面是 ')' ⇒ 是跳转 ✓
+    //   (有的例子里**图**链接写的是 /draw/explore/echarts ⇒ 那是网页 ⇒
+    //    camo 拒收 ⇒ 图裂了 ✗ ⇒ 只能靠位置认 ⇒ 图一律重建成 /draw/echarts ✓)
+    const before = body.slice(0, m.index);
+    const bang = before.lastIndexOf('!');
+    const isImg = bang >= 0 && !before.slice(bang).includes(']');
     if (body[open] === '<') {
       const close = body.indexOf('>', open);
       if (close < 0) continue;
-      out.push({ start: open, end: close + 1, url: body.slice(open + 1, close) });
+      out.push({ start: open, end: close + 1, url: body.slice(open + 1, close), isImg });
       re.lastIndex = close + 1;
       continue;
     }
     // 普通写法:到**第一个空白或 ')'**为止 ✓
     let k = open;
     while (k < body.length && !/[\s)]/.test(body[k])) k += 1;
-    out.push({ start: open, end: k, url: body.slice(open, k) });
+    out.push({ start: open, end: k, url: body.slice(open, k), isImg });
     re.lastIndex = k;
   }
   return out;
@@ -151,21 +160,22 @@ const comments = JSON.parse(
 
 /** 手机版那一块(整块重写 ⇒ 幂等 ✓) */
 function mobileBlock(title, img, jump) {
-  return `${MARK}\n手机版(竖排、字大):\n\n[![phone](${img})](${mdTarget(jump)})\n`;
+  return `${MARK}\n手机版(竖排、字大):\n\n[![phone](${img})](${jump})\n`;
 }
 
 let changed = 0;
 for (const c of comments) {
   const body = c.body;
-  if (!body.includes('/draw/echarts')) continue;
+  // ⚠️ 别拿 `/draw/echarts` 当门槛 —— 有的例子里图链接写的是 `/draw/explore/echarts`
+  //   ⇒ 那种评论会被整个跳过 ⇒ **图裂了还修不掉** ✗ ⇒ 认链接就行 ✓
+  if (!body.includes('/draw/')) continue;
   const targets = linkTargets(body).filter((t) => isDraw(t.url));
   if (!targets.length) continue;
 
   // 先把每条链接认出来(模板名 ✓)
   const plan = targets.map((t) => {
     const name = tplOf(t.url);
-    const isImg = !t.url.includes('/explore/');
-    return { t, name, isImg };
+    return { t, name, isImg: t.isImg };
   });
   if (plan.some((p) => !p.name)) {
     console.log(`   跳过 ${c.id}:有认不出的链接`);
@@ -181,8 +191,8 @@ for (const c of comments) {
     if (p.isImg) {
       edits.push({ start: p.t.start, end: p.t.end, text: r.img });
     } else {
-      // 跳转链接 ⇒ 可读 + 尖括号(空格才不把目标切断 ✓)
-      edits.push({ start: p.t.start, end: p.t.end, text: mdTarget(r.jump) });
+      // 跳转链接 ⇒ 可读的那一份(空格之类该编码的都编码了 ✓)
+      edits.push({ start: p.t.start, end: p.t.end, text: r.jump });
     }
   }
   for (const e of edits.sort((a, b) => b.start - a.start)) {
