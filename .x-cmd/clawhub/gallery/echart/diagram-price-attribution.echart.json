@@ -6,8 +6,6 @@
       "diagram-price-attribution"
     ],
     "desc": "来自 x-cmd/gallery#19 的例子:。",
-    "portrait": false,
-    "portraitNote": "瀑布示意图:全是绝对定位的框 ⇒ 竖版挤成一团 ⇒ 不给竖版",
     "content": [
       "graphic[1].style.text",
       "graphic[6].style.text",
@@ -27,7 +25,9 @@
       "graphic[39].style.text",
       "graphic[40].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552010585)"
+    "source": "x-cmd/gallery#19 (comment 7552010585)",
+    "portrait": "scale",
+    "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓"
   },
   "backgroundColor": "#0C0F14",
   "animation": false,

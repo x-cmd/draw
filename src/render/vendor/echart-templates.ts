@@ -4410,8 +4410,6 @@ export const ECHART_TEMPLATES = {
     "diagram-price-attribution"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:。",
-   "portrait": false,
-   "portraitNote": "瀑布示意图:全是绝对定位的框 ⇒ 竖版挤成一团 ⇒ 不给竖版",
    "content": [
     "graphic[1].style.text",
     "graphic[6].style.text",
@@ -4431,7 +4429,9 @@ export const ECHART_TEMPLATES = {
     "graphic[39].style.text",
     "graphic[40].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552010585)"
+   "source": "x-cmd/gallery#19 (comment 7552010585)",
+   "portrait": "scale",
+   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓"
   }
  },
  "funnel-convert": {
@@ -26817,8 +26817,6 @@ export const ECHART_TEMPLATES = {
     "decomposition"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:。",
-   "portrait": "scale",
-   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓",
    "content": [
     "series[0].type",
     "series[0].data[0].value",
@@ -26864,7 +26862,9 @@ export const ECHART_TEMPLATES = {
    "size": [
     1200,
     560
-   ]
+   ],
+   "portrait": "scale",
+   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓"
   }
  },
  "scatter-ai-jobs": {
@@ -29672,8 +29672,6 @@ export const ECHART_TEMPLATES = {
     "diff"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:diff-tour 工作原理。",
-   "portrait": false,
-   "portraitNote": "流程示意图:全是绝对定位的框 ⇒ 竖版挤成一团 ⇒ 不给竖版",
    "content": [
     "title.text",
     "title.subtext",
@@ -29721,7 +29719,9 @@ export const ECHART_TEMPLATES = {
     "series[17].data[2].value",
     "series[17].data[2].name"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552302325)"
+   "source": "x-cmd/gallery#19 (comment 7552302325)",
+   "portrait": "scale",
+   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓"
   }
  },
  "scatter-exercise-fatigue": {
