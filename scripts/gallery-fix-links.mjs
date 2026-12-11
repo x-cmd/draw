@@ -84,15 +84,43 @@ function linkTargets(body) {
     if (body[open] === '<') {
       const close = body.indexOf('>', open);
       if (close < 0) continue;
-      out.push({ start: open, end: close + 1, url: body.slice(open + 1, close), isImg });
+      out.push({ start: open, end: close + 1, url: body.slice(open + 1, close), isImg, prefix: '<', suffix: '>' });
       re.lastIndex = close + 1;
       continue;
     }
-    // 普通写法:到**第一个空白或 ')'**为止 ✓
+    // 普通写法:**括号配平** ✓ —— 链接里可能有裸的 '(' ')'(内容里的 ✓)
+    //   "数据来源(git / 内置)" 这种 ⇒ 按第一个 ')' 截 ⇒ 链接只剩一半 ✗
+    //   ⇒ 括号配着数 ✓ 目标到**不成对的 ')'**或空白为止 ✓
     let k = open;
-    while (k < body.length && !/[\s)]/.test(body[k])) k += 1;
-    out.push({ start: open, end: k, url: body.slice(open, k), isImg });
-    re.lastIndex = k;
+    let depth = 0;
+    while (k < body.length) {
+      const ch = body[k];
+      if (ch === '(') depth += 1;
+      else if (ch === ')') {
+        if (depth === 0) break;
+        depth -= 1;
+      } else if (/\s/.test(ch)) break;
+      k += 1;
+    }
+    const end = k;
+    // **整段**(到收尾的 ')' 为止 ✓)—— 截断的那半截尾巴也在这儿 ⇒ 一起换掉 ✓
+    // (不换掉的话它就留在评论里当字面文本 ⇒ **满屏乱码** ✗)
+    let full = k;
+    if (body[k] === ')') {
+      let d = 0;
+      while (full < body.length) {
+        const ch = body[full];
+        if (ch === '(') d += 1;
+        else if (ch === ')') {
+          if (d === 0) break;
+          d -= 1;
+        }
+        full += 1;
+      }
+      full += 1; // 把那个 ')' 也算进去 ✓
+    }
+    out.push({ start: open, end: full, url: body.slice(open, end), isImg, prefix: '', suffix: ')' });
+    re.lastIndex = full;
   }
   return out;
 }
@@ -194,12 +222,9 @@ for (const c of comments) {
   for (const p of plan) {
     const isMobile = p.t.url.includes('m=1');
     const r = rebuild(p.t.url, p.name, isMobile);
-    if (p.isImg) {
-      edits.push({ start: p.t.start, end: p.t.end, text: r.img });
-    } else {
-      // 跳转链接 ⇒ 可读的那一份(空格之类该编码的都编码了 ✓)
-      edits.push({ start: p.t.start, end: p.t.end, text: r.jump });
-    }
+    const text = p.isImg ? r.img : r.jump;
+    // 整段换掉(含收尾的 ')' / '>' ✓)—— 截断的那半截尾巴也一起没 ✗
+    edits.push({ start: p.t.start, end: p.t.end, text: p.t.prefix + text + p.t.suffix });
   }
   for (const e of edits.sort((a, b) => b.start - a.start)) {
     next = next.slice(0, e.start) + e.text + next.slice(e.end);
@@ -223,6 +248,13 @@ for (const c of comments) {
 
   // 文档链接:旧名字已经 404 了 ⇒ 换成现在那个 ✓
   next = next.replace(/https:\/\/(?:www\.)?x-cmd\.com\/draw\/docs\/datalink-templates\//g, 'https://www.x-cmd.com/draw/docs/chart-templates/');
+
+  // **链接后面挂着的尾巴** —— 截断留下的那截 URL ✗
+  //   (它留在评论里就是字面文本 ⇒ **满屏乱码** ✓)
+  //   结构:`[![说明](图)尾巴]` ⇒ 尾巴到 ']' 为止 ✓
+  next = next.replace(/(\]\([^)\n]*\))([^\]\n]+)/g, (m, link, tail) => (
+    /%[0-9A-Fa-f]{2}/.test(tail) ? link : m
+  ));
 
   if (next === body) continue;
   changed += 1;
