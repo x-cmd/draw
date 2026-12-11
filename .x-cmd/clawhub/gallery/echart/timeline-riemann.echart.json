@@ -44,7 +44,11 @@
       "series[10].type",
       "series[10].data"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552071265)"
+    "source": "x-cmd/gallery#19 (comment 7552071265)",
+    "size": [
+      1500,
+      620
+    ]
   },
   "backgroundColor": "#fdf8ec",
   "title": {

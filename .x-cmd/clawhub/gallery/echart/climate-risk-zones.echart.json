@@ -81,7 +81,11 @@
       "series[0].data[34].name",
       "series[0].data[34].value"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552094669)"
+    "source": "x-cmd/gallery#19 (comment 7552094669)",
+    "size": [
+      720,
+      520
+    ]
   },
   "title": {
     "text": "2026/27 今冬明春中国气候风险分区（国家气候中心研判）",

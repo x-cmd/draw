@@ -3087,7 +3087,11 @@ export const ECHART_TEMPLATES = {
     "graphic[19].style.text",
     "graphic[20].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552167887)"
+   "source": "x-cmd/gallery#19 (comment 7552167887)",
+   "size": [
+    1400,
+    800
+   ]
   }
  },
  "climate-risk-zones": {
@@ -3522,7 +3526,11 @@ export const ECHART_TEMPLATES = {
     "series[0].data[34].name",
     "series[0].data[34].value"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552094669)"
+   "source": "x-cmd/gallery#19 (comment 7552094669)",
+   "size": [
+    720,
+    520
+   ]
   }
  },
  "combo-bar-line": {
@@ -5311,7 +5319,11 @@ export const ECHART_TEMPLATES = {
     "series[0].type",
     "series[0].data"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552391381)"
+   "source": "x-cmd/gallery#19 (comment 7552391381)",
+   "size": [
+    960,
+    720
+   ]
   }
  },
  "heatmap-chess-endgame": {
@@ -8843,7 +8855,11 @@ export const ECHART_TEMPLATES = {
     "series[0].data",
     "graphic[0].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552381795)"
+   "source": "x-cmd/gallery#19 (comment 7552381795)",
+   "size": [
+    900,
+    560
+   ]
   }
  },
  "line-activity-risk": {
@@ -9085,7 +9101,11 @@ export const ECHART_TEMPLATES = {
     "graphic[0].style.text",
     "graphic[1].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552286198)"
+   "source": "x-cmd/gallery#19 (comment 7552286198)",
+   "size": [
+    940,
+    560
+   ]
   }
  },
  "line-grid-power": {
@@ -9828,7 +9848,11 @@ export const ECHART_TEMPLATES = {
     "graphic[9].style.text",
     "graphic[10].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552269082)"
+   "source": "x-cmd/gallery#19 (comment 7552269082)",
+   "size": [
+    940,
+    600
+   ]
   }
  },
  "line-hdi-china": {
@@ -10629,7 +10653,11 @@ export const ECHART_TEMPLATES = {
     "graphic[10].style.text",
     "graphic[11].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552153567)"
+   "source": "x-cmd/gallery#19 (comment 7552153567)",
+   "size": [
+    940,
+    500
+   ]
   }
  },
  "line-hdi-global": {
@@ -11437,7 +11465,11 @@ export const ECHART_TEMPLATES = {
     "graphic[6].style.text",
     "graphic[7].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552156368)"
+   "source": "x-cmd/gallery#19 (comment 7552156368)",
+   "size": [
+    940,
+    520
+   ]
   }
  },
  "line-map-wilderness": {
@@ -13781,7 +13813,11 @@ export const ECHART_TEMPLATES = {
     "graphic[10].style.text",
     "graphic[11].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552278535)"
+   "source": "x-cmd/gallery#19 (comment 7552278535)",
+   "size": [
+    940,
+    660
+   ]
   }
  },
  "map-cables": {
@@ -17590,7 +17626,11 @@ export const ECHART_TEMPLATES = {
     "graphic[0].style.text",
     "graphic[1].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552367587)"
+   "source": "x-cmd/gallery#19 (comment 7552367587)",
+   "size": [
+    900,
+    560
+   ]
   }
  },
  "map-latency-cn": {
@@ -24450,7 +24490,11 @@ export const ECHART_TEMPLATES = {
     "legend.data",
     "graphic[48].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552323999)"
+   "source": "x-cmd/gallery#19 (comment 7552323999)",
+   "size": [
+    720,
+    430
+   ]
   }
  },
  "pie-share": {
@@ -25415,7 +25459,11 @@ export const ECHART_TEMPLATES = {
     "legend.data",
     "graphic[0].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552311050)"
+   "source": "x-cmd/gallery#19 (comment 7552311050)",
+   "size": [
+    1000,
+    580
+   ]
   }
  },
  "sankey-flow": {
@@ -25996,7 +26044,11 @@ export const ECHART_TEMPLATES = {
     "series[1].data[20].name",
     "series[1].data[20].value"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552017122)"
+   "source": "x-cmd/gallery#19 (comment 7552017122)",
+   "size": [
+    960,
+    540
+   ]
   }
  },
  "scatter-ai-decomposition": {
@@ -26804,7 +26856,11 @@ export const ECHART_TEMPLATES = {
     "graphic[26].style.text",
     "graphic[28].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7551970364)"
+   "source": "x-cmd/gallery#19 (comment 7551970364)",
+   "size": [
+    1200,
+    560
+   ]
   }
  },
  "scatter-ai-jobs": {
@@ -27655,7 +27711,11 @@ export const ECHART_TEMPLATES = {
     "series[2].data[20].name",
     "series[2].data[20].value"
    ],
-   "source": "x-cmd/gallery#19 (comment 7551950179)"
+   "source": "x-cmd/gallery#19 (comment 7551950179)",
+   "size": [
+    1200,
+    780
+   ]
   }
  },
  "scatter-calorie-food": {
@@ -33097,7 +33157,11 @@ export const ECHART_TEMPLATES = {
     "graphic[25].style.text",
     "graphic[26].style.text"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552261027)"
+   "source": "x-cmd/gallery#19 (comment 7552261027)",
+   "size": [
+    1200,
+    880
+   ]
   }
  },
  "stacked-bar-share": {
@@ -33946,7 +34010,11 @@ export const ECHART_TEMPLATES = {
     "series[10].type",
     "series[10].data"
    ],
-   "source": "x-cmd/gallery#19 (comment 7552071265)"
+   "source": "x-cmd/gallery#19 (comment 7552071265)",
+   "size": [
+    1500,
+    620
+   ]
   }
  },
  "treemap-share": {

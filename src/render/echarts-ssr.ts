@@ -42,7 +42,7 @@ export const PORTRAIT = { w: 900, h: 1020, fontScale: 1.6 } as const;
  * - **图例挪到底部**(在源注上面 ✓)—— 底下留出一条给它 ✓
  * - 字号放大 ✓(在 echartsOption 里做 ✓)
  */
-function portraitLayout(option: Obj): void {
+function portraitLayout(option: Obj, width: number, height: number, base?: [number, number]): void {
   const grid = firstObj(option.grid);
   if (grid) {
     // 写死的宽高 ⇒ 竖版下就成了一块小豆腐 ⇒ 去掉,让它吃满 ✓
@@ -58,6 +58,32 @@ function portraitLayout(option: Obj): void {
   if (!legend && named) {
     legend = { orient: 'horizontal', left: 'center', bottom: 60, itemWidth: 14, itemHeight: 9, textStyle: { fontSize: 15 } };
     option.legend = legend;
+  }
+  // **标注**(绝对定位的那些)按画布比例缩放 ✓
+  // —— 不缩的话它们留在原地 ⇒ 压在图上(乱成一团 ✗)
+  if (base && base[0] > 0 && base[1] > 0) {
+    const kx = width / base[0];
+    const ky = height / base[1];
+    const graphic = Array.isArray(option.graphic) ? option.graphic : option.graphic ? [option.graphic] : [];
+    for (const g of graphic) {
+      if (!isObj(g)) continue;
+      const style = isObj(g.style) ? g.style : undefined;
+      if (style) {
+        if (typeof style.x === 'number') style.x = Math.round(style.x * kx);
+        if (typeof style.y === 'number') style.y = Math.round(style.y * ky);
+      }
+      const shape = isObj(g.shape) ? g.shape : undefined;
+      if (shape) {
+        if (typeof shape.x === 'number') shape.x = Math.round(shape.x * kx);
+        if (typeof shape.y === 'number') shape.y = Math.round(shape.y * ky);
+        if (typeof shape.width === 'number') shape.width = Math.round(shape.width * kx);
+        if (typeof shape.height === 'number') shape.height = Math.round(shape.height * ky);
+      }
+      for (const key of ['left', 'top', 'right', 'bottom'] as const) {
+        const v = (g as Record<string, unknown>)[key];
+        if (typeof v === 'number') (g as Record<string, unknown>)[key] = Math.round(v * (key === 'left' || key === 'right' ? kx : ky));
+      }
+    }
   }
   const atBottom = !!legend && legend.bottom !== undefined && legend.top === undefined;
   if (atBottom && legend) {
@@ -349,7 +375,7 @@ export function headLayout(option: Obj): void {
 
 
 /** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
-export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1): EChartsOption {
+export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number]): EChartsOption {
   // 色板给**具体的色**,不给 var(--d-sN):
   //   echarts 有些地方要**算**颜色(桑基的渐变、透明度、漏斗的深浅…)=> 它得 parse
   //   ⇒ var() 它不认 ⇒ 那一块渲成黑的 ✗(桑基的节点就是黑的 ✗)
@@ -374,7 +400,7 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   // 字号放大(竖版模式 ✓)—— 放在补缺省之后 ⇒ 缺省的字号也跟着放大 ✓
   if (fontScale !== 1) {
     scaleFonts(option, fontScale);
-    portraitLayout(option);
+    portraitLayout(option, width, height, baseSize);
   }
   // 标题带/图例/绘图区排开:图例在顶部时不能压住标题(仓库硬规则:文字不得重叠)
   headLayout(option);
@@ -758,6 +784,8 @@ export interface EchartExtras {
   template?: string;
   /** 参数(路径 → 值) */
   payload?: unknown;
+  /** 模板那份 option 原本的画布 —— 竖版按它算比例,标注才跟着走 ✓ */
+  baseSize?: [number, number];
 }
 
 /**
@@ -817,7 +845,9 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
       height = Math.min(1200, Math.max(140, h));
     }
   }
-  const option = echartsOption(user, skin, width, height, fontScale);
+  // 标注缩放的比例:模板原本的画布 ✓(没记就用"按内容算"那个 ✓)
+  const base = extras?.baseSize ?? [sug.w, sug.h];
+  const option = echartsOption(user, skin, width, height, fontScale, base);
   // 世界地图挪到某个经度时:底图绕一圈(registerMaps 已注册绕圈后的数据),
   // 布局按份数放大 —— 两步都在 maps.ts,浏览器端跑同一份源码
   worldWrapLayout(option);

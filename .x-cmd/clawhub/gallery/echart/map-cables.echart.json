@@ -49,7 +49,11 @@
       "graphic[0].style.text",
       "graphic[1].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552367587)"
+    "source": "x-cmd/gallery#19 (comment 7552367587)",
+    "size": [
+      900,
+      560
+    ]
   },
   "backgroundColor": "#FAF8F5",
   "textStyle": {

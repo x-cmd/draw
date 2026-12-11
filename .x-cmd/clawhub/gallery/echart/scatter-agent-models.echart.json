@@ -64,7 +64,11 @@
       "series[1].data[20].name",
       "series[1].data[20].value"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552017122)"
+    "source": "x-cmd/gallery#19 (comment 7552017122)",
+    "size": [
+      960,
+      540
+    ]
   },
   "backgroundColor": "#0b0d12",
   "animation": false,

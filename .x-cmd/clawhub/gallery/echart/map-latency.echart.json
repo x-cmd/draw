@@ -50,7 +50,11 @@
       "legend.data",
       "graphic[48].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552323999)"
+    "source": "x-cmd/gallery#19 (comment 7552323999)",
+    "size": [
+      720,
+      430
+    ]
   },
   "backgroundColor": "#12161B",
   "textStyle": {

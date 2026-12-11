@@ -31,7 +31,11 @@
       "graphic[19].style.text",
       "graphic[20].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552167887)"
+    "source": "x-cmd/gallery#19 (comment 7552167887)",
+    "size": [
+      1400,
+      800
+    ]
   },
   "backgroundColor": "#16191d",
   "animation": false,

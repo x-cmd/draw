@@ -20,7 +20,11 @@
       "series[0].data",
       "graphic[0].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552381795)"
+    "source": "x-cmd/gallery#19 (comment 7552381795)",
+    "size": [
+      900,
+      560
+    ]
   },
   "backgroundColor": "#F6F0E2",
   "textStyle": {

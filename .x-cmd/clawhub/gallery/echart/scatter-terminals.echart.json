@@ -70,7 +70,11 @@
       "graphic[25].style.text",
       "graphic[26].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552261027)"
+    "source": "x-cmd/gallery#19 (comment 7552261027)",
+    "size": [
+      1200,
+      880
+    ]
   },
   "backgroundColor": "#0A0C12",
   "animation": false,

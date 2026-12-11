@@ -50,7 +50,11 @@
       "graphic[26].style.text",
       "graphic[28].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7551970364)"
+    "source": "x-cmd/gallery#19 (comment 7551970364)",
+    "size": [
+      1200,
+      560
+    ]
   },
   "backgroundColor": "#282A36",
   "animation": false,

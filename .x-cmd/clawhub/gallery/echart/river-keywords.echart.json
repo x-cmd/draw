@@ -18,7 +18,11 @@
       "legend.data",
       "graphic[0].style.text"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552311050)"
+    "source": "x-cmd/gallery#19 (comment 7552311050)",
+    "size": [
+      1000,
+      580
+    ]
   },
   "backgroundColor": "#FAF8F5",
   "animation": false,

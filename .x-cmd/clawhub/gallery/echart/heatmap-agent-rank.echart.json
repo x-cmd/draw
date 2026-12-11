@@ -18,7 +18,11 @@
       "series[0].type",
       "series[0].data"
     ],
-    "source": "x-cmd/gallery#19 (comment 7552391381)"
+    "source": "x-cmd/gallery#19 (comment 7552391381)",
+    "size": [
+      960,
+      720
+    ]
   },
   "backgroundColor": "#0b0d12",
   "textStyle": {
