@@ -48,9 +48,29 @@ Raw `{`, `}`, `[`, `]`, `"` in a path are fine, but the same characters in a
 **query** are what a proxy sees as structure — and some clients (curl among
 them) refuse to send a URL that contains a raw `[`.
 
+### Who encodes
+
+This is the whole question, really: **does the program that fetches the link
+know it has to encode?**
+
+| consumer | encodes by itself? |
+|---|---|
+| **the browser** | **yes, always** — the address bar shows the decoded form, the request carries the encoded one |
+| `curl` | no, not by default (raw bytes ⇒ the 400 above); `-G --data-urlencode` ⇒ 200 |
+| an image proxy (GitHub camo) | it fetches **server-side**, so the image URL has to arrive encoded |
+| a script in any language | it has to ask for it (`urlencode`, `encodeURIComponent`, `--data-urlencode`, …) |
+
+⇒ **A readable link is not a broken link.** It is a link whose *consumer* owes it
+an encoding — and the browser, the one that matters for people, already does
+that for free.
+
 ## 3. The rule we follow
 
 > **Display what people read; send what the protocol requires.**
+
+**We deliver a readable link.** That is the product: a person can read it, edit
+it, paste it. The encoding is the consumer's side of the bargain — and the
+browser, which is the consumer that matters for people, pays it for free.
 
 Concretely, in draw:
 
