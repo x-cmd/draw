@@ -4410,6 +4410,8 @@ export const ECHART_TEMPLATES = {
     "diagram-price-attribution"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:。",
+   "portrait": false,
+   "portraitNote": "瀑布示意图:全是绝对定位的框 ⇒ 竖版挤成一团 ⇒ 不给竖版",
    "content": [
     "graphic[1].style.text",
     "graphic[6].style.text",
@@ -29668,6 +29670,8 @@ export const ECHART_TEMPLATES = {
     "diff"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:diff-tour 工作原理。",
+   "portrait": false,
+   "portraitNote": "流程示意图:全是绝对定位的框 ⇒ 竖版挤成一团 ⇒ 不给竖版",
    "content": [
     "title.text",
     "title.subtext",
@@ -33972,6 +33976,8 @@ export const ECHART_TEMPLATES = {
     "timeline-riemann"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:黎曼猜想时间线。",
+   "portrait": false,
+   "portraitNote": "时间线:标注是绝对定位的 ⇒ 竖版挤成一团 ⇒ 不给竖版",
    "content": [
     "title.text",
     "title.subtext",

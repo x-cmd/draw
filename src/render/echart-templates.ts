@@ -41,6 +41,16 @@ export interface EchartTemplateMeta {
   styles?: string[];
   /** 建议画布(宽,高)—— URL 没给 w/h 时用它 ✓(时间线那种天生扁的图) */
   size?: [number, number];
+  /**
+   * **竖版(m=1)的专用改法** —— 路径 → 值 ✓(同参数那一套 ✓)
+   *
+   * 有些图天生是横的(时间线、示意图 ✓)—— 拉成竖的 ⇒ 那些标注挤成一团 ✗
+   * ⇒ 模板自己给一份竖版的排版 ✓(横竖两份,各合适 ✓)
+   *
+   * `false` = **这张图没有竖版** ⇒ 竖版请求就按它自己的画布画(横的 ✓)
+   *   —— 宁可横着,也不要挤成一团 ✗
+   */
+  portrait?: Record<string, unknown> | false;
 }
 
 export interface EchartTemplate {

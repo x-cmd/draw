@@ -6,6 +6,8 @@
       "timeline-riemann"
     ],
     "desc": "来自 x-cmd/gallery#19 的例子:黎曼猜想时间线。",
+    "portrait": false,
+    "portraitNote": "时间线:标注是绝对定位的 ⇒ 竖版挤成一团 ⇒ 不给竖版",
     "content": [
       "title.text",
       "title.subtext",

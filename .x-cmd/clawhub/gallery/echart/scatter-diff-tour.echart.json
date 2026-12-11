@@ -9,6 +9,8 @@
       "diff"
     ],
     "desc": "来自 x-cmd/gallery#19 的例子:diff-tour 工作原理。",
+    "portrait": false,
+    "portraitNote": "流程示意图:全是绝对定位的框 ⇒ 竖版挤成一团 ⇒ 不给竖版",
     "content": [
       "title.text",
       "title.subtext",

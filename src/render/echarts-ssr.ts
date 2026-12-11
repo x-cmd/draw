@@ -30,6 +30,45 @@ const D_MAX = 16000;
  */
 export const PORTRAIT = { w: 900, h: 1020, fontScale: 1.6 } as const;
 
+/** 文字宽度(以 em 计):中文/全角算 1,ASCII 算 0.55 ✓ */
+function textEm(s: string): number {
+  let w = 0;
+  for (const ch of s) {
+    // 中日韩、全角标点、假名、韩文 ⇒ 宽字符 ✓
+    w += /[⺀-〿぀-ヿ㐀-䶿一-鿿豈-﫿＀-｠￠-￦]/.test(ch) ? 1 : 0.55;
+  }
+  return w;
+}
+
+/**
+ * 按宽度折行 —— 中文按字断、西文按空格断 ✓
+ *
+ * 竖版里字放大了 ⇒ 一行放不下 ⇒ **折行**(别让它跑出画布 ✗)
+ */
+function wrapText(s: string, maxEm: number): string {
+  if (maxEm <= 2 || textEm(s) <= maxEm) return s;
+  const lines: string[] = [];
+  let cur = '';
+  let curEm = 0;
+  const flush = (): void => {
+    if (cur) { lines.push(cur.trimEnd()); cur = ''; curEm = 0; }
+  };
+  for (const seg of s.split('\n')) {
+    // 中文按字、西文按词、空格单独 ✓
+    const words = seg.match(/[⺀-〿぀-ヿ㐀-䶿一-鿿豈-﫿＀-｠￠-￦]|[^\s⺀-〿぀-ヿ㐀-䶿一-鿿豈-﫿＀-｠￠-￦]+|\s+/g) ?? [seg];
+    for (const w of words) {
+      const em = textEm(w);
+      if (curEm + em > maxEm && cur) {
+        flush();
+        if (/^\s+$/.test(w)) continue; // 行首不留空格 ✓
+      }
+      cur += w;
+      curEm += em;
+    }
+    flush();
+  }
+  return lines.join('\n');
+}
 
 /**
  * 竖版(手机优先)的**排版** ✓
@@ -41,8 +80,11 @@ export const PORTRAIT = { w: 900, h: 1020, fontScale: 1.6 } as const;
  * - **绘图区吃满**(去掉写死的 height/width ✓)
  * - **图例挪到底部**(在源注上面 ✓)—— 底下留出一条给它 ✓
  * - 字号放大 ✓(在 echartsOption 里做 ✓)
+ * - **装不下的字折行**(标题、图注 ✓)—— 跑出画布就是一片乱码 ✗
+ * - **标注整体缩放**(框缩了字也跟着缩 ✓)—— 否则字溢出框 ✗
+ * - **底下留够位置**(轴标签 + 图注 ✓)—— 否则两者叠在一起 ✗
  */
-function portraitLayout(option: Obj, width: number, height: number, base?: [number, number]): void {
+function portraitLayout(option: Obj, width: number, height: number, base?: [number, number], fontScale = 1): void {
   const grid = firstObj(option.grid);
   if (grid) {
     // 写死的宽高 ⇒ 竖版下就成了一块小豆腐 ⇒ 去掉,让它吃满 ✓
@@ -59,12 +101,13 @@ function portraitLayout(option: Obj, width: number, height: number, base?: [numb
     legend = { orient: 'horizontal', left: 'center', bottom: 60, itemWidth: 14, itemHeight: 9, textStyle: { fontSize: 15 } };
     option.legend = legend;
   }
+  const graphic = Array.isArray(option.graphic) ? option.graphic : option.graphic ? [option.graphic] : [];
+
   // **标注**(绝对定位的那些)按画布比例缩放 ✓
   // —— 不缩的话它们留在原地 ⇒ 压在图上(乱成一团 ✗)
   if (base && base[0] > 0 && base[1] > 0) {
     const kx = width / base[0];
     const ky = height / base[1];
-    const graphic = Array.isArray(option.graphic) ? option.graphic : option.graphic ? [option.graphic] : [];
     for (const g of graphic) {
       if (!isObj(g)) continue;
       const style = isObj(g.style) ? g.style : undefined;
@@ -83,14 +126,93 @@ function portraitLayout(option: Obj, width: number, height: number, base?: [numb
         const v = (g as Record<string, unknown>)[key];
         if (typeof v === 'number') (g as Record<string, unknown>)[key] = Math.round(v * (key === 'left' || key === 'right' ? kx : ky));
       }
+      // **标注里的字:跟着画布缩**(不跟手机那套放大 ✓)
+      //   —— 它们是**作者那份布局的一部分** ⇒ 跟着画布缩才不撞在一起 ✗
+      //   (框窄了字还是那么大 ⇒ 溢出框、压住别的标注 ⇒ 一团糊 ✗)
+      if (isObj(style) && typeof style.fontSize === 'number' && fontScale !== 1) {
+        style.fontSize = Math.max(9, Math.round((style.fontSize / fontScale) * kx));
+      }
     }
   }
+
+  // **标题**:右边有"Edit @X-CMD"那个牌子 ⇒ 别撞上 ✓
+  //   先试着**缩到一行**(缩到不低于 PC 那份的字号 ✓ —— 手机上不比电脑小 ✓)
+  //   还是装不下 ⇒ 折行 ✓(跑出画布就是乱码 ✗)
+  const title = firstObj(option.title);
+  if (title && typeof title.text === 'string' && title.text.trim() !== '') {
+    const style = isObj(title.textStyle) ? title.textStyle : undefined;
+    const fs = Number(style?.fontSize) || 18;
+    const em = textEm(title.text);
+    // 右边给牌子留一条(它在右上角 ✓)
+    const avail = width - 28 - 150;
+    if (em * fs > avail && !title.text.includes('\n')) {
+      const floor = Math.max(12, Math.round(fs / fontScale)); // 不比 PC 那份小 ✓
+      const smaller = Math.floor(avail / em);
+      if (smaller < fs && smaller >= floor) {
+        if (!style) title.textStyle = { fontSize: smaller };
+        else style.fontSize = smaller;
+      }
+    }
+    const fs2 = Number(isObj(title.textStyle) ? title.textStyle.fontSize : undefined) || fs;
+    const wrapped = wrapText(title.text, (width - 28) / fs2);
+    if (wrapped !== title.text) {
+      title.text = wrapped;
+      // 标题高了 ⇒ 绘图区让开 ✓(headLayout 也会算一遍 ✓)
+      if (grid) grid.top = (typeof grid.top === 'number' ? grid.top : 60) + (wrapped.split('\n').length - 1) * fs2 * 1.35;
+    }
+    // **居中的长标题会撞上右上角那个"Edit @X-CMD"牌子** ⇒ 改靠左 ✓
+    // (手机那边牌子还在 ⇒ 标题得给它让出右边那条 ✓)
+    if (title.left === 'center' && textEm(String(title.text)) * fs2 > width - 28 - 120) {
+      title.left = 'left';
+    }
+  }
+
+  // **图注那些字**:装不下就折行、别跑出画布 ✓
+  for (const g of graphic) {
+    if (!isObj(g)) continue;
+    const style = isObj(g.style) ? g.style : undefined;
+    if (!style || typeof style.text !== 'string' || style.text === '') continue;
+    const text = style.text as string;
+    const fs = Number(style.fontSize) || 12;
+    const shape = isObj(g.shape) ? g.shape : undefined;
+    const boxW = shape && typeof shape.width === 'number' ? shape.width : width;
+    const wrapped = wrapText(text, Math.max(4, (boxW - 16) / fs));
+    if (wrapped !== text) style.text = wrapped;
+    // 右边别跑出去 ✓
+    const tw = textEm(wrapped) * fs;
+    if (typeof style.x === 'number' && style.x + tw > width - 6) style.x = Math.max(6, Math.round(width - 6 - tw));
+    if (typeof g.left === 'number' && g.left + tw > width - 6) (g as Record<string, unknown>).left = Math.max(6, Math.round(width - 6 - tw));
+  }
+
   const atBottom = !!legend && legend.bottom !== undefined && legend.top === undefined;
   if (atBottom && legend) {
     legend.bottom = 60; // 源注在最底下(6)上面 ✓
     if (grid) grid.bottom = 120; // 图例那条带 ⇒ 绘图区让开 ✓
   } else if (grid) {
-    grid.bottom = 48;
+    // 底下要留够:**轴标签** + **压着底边的图注** ⇒ 两样都得有位置(不是二选一 ✓)
+    let axisH = 0;
+    const xa = firstObj(option.xAxis);
+    if (xa) {
+      const lab = firstObj(xa.axisLabel);
+      const fs = Number(lab?.fontSize) || 12;
+      const data = Array.isArray(xa.data) ? xa.data : [];
+      const lines = data.length ? Math.max(...data.map((d) => String(d).split('\n').length)) : 1;
+      axisH = lines * fs * 1.4 + 12;
+    }
+    // 图注占掉画布底部多少 ⇒ 轴标签得排在它上面 ✓
+    let noteH = 0;
+    for (const g of graphic) {
+      if (!isObj(g)) continue;
+      const style = isObj(g.style) ? g.style : undefined;
+      if (!style || typeof style.text !== 'string') continue;
+      const fs = Number(style.fontSize) || 12;
+      const h = style.text.split('\n').length * fs * 1.4;
+      const bottom = typeof g.bottom === 'number' ? g.bottom : undefined;
+      const y = typeof style.y === 'number' ? style.y : undefined;
+      if (bottom !== undefined) noteH = Math.max(noteH, bottom + h + 10);
+      else if (y !== undefined && y > height - 140) noteH = Math.max(noteH, height - y + h + 10);
+    }
+    grid.bottom = Math.max(typeof grid.bottom === 'number' ? grid.bottom : 48, axisH + noteH);
   }
 }
 
@@ -317,7 +439,10 @@ export function headLayout(option: Obj): void {
     ? R.subFont + R.subGap : 0;
   // 标题带高度按 max(实际字号, 18) 算:浏览器端(explore 页重画)的标题字号与
   // 服务端可能不同(16 vs 18),取下限才能让两端算出同一个图例位置。
-  const bandH = Math.max(fontSize, R.titleFont) + pad * 2;
+  // **标题折成几行**(竖版里字大 ⇒ 常会折 ✓)⇒ 每多一行带子就高一行 ✓
+  // (不然图例/绘图区会压在标题的第二行上 ✗)
+  const titleLines = titleText ? titleText.split('\n').length : 1;
+  const bandH = (titleLines - 1) * fontSize * 1.35 + Math.max(fontSize, R.titleFont) + pad * 2;
   // 标题靠左上角:和核心层(以及其余所有图种)一个位置 —— echarts 缺省是居中,
   // 居中的话标题会压在图上(饼图尤其明显)。用户自己写了 left/top 就不动。
   if (titleText && !titleAtBottom && title) {
@@ -400,7 +525,7 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   // 字号放大(竖版模式 ✓)—— 放在补缺省之后 ⇒ 缺省的字号也跟着放大 ✓
   if (fontScale !== 1) {
     scaleFonts(option, fontScale);
-    portraitLayout(option, width, height, baseSize);
+    portraitLayout(option, width, height, baseSize, fontScale);
   }
   // 标题带/图例/绘图区排开:图例在顶部时不能压住标题(仓库硬规则:文字不得重叠)
   headLayout(option);
@@ -985,11 +1110,23 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
         throw new ApiError(400, `"d" is not valid JSON (${e instanceof Error ? e.message : 'parse error'}); with tpl= it holds the template parameters, e.g. d={"title.text":"…"}`);
       }
     }
-    const user = applyPayload(tpl.option, payload);
-    // 模板可以给个建议画布(时间线那种天生扁的图 ✓)—— URL 没给 w/h 才用
     const params = new URLSearchParams(url.searchParams);
+    let portrait = params.get('m') === '1';
+    let user = applyPayload(tpl.option, payload);
+    // **竖版的专用排版** —— 有些图天生是横的(时间线那种 ✓)
+    //   拉成竖的 ⇒ 那些标注挤成一团 ✗
+    // ⇒ 模板可以自己给一份竖版的改法(`$tpl.portrait` ✓ —— 路径 → 值 ✓)
+    if (portrait && isObj(tpl.meta.portrait)) {
+      user = applyPayload(user, tpl.meta.portrait);
+    }
+    // **这张图没有竖版**(示意图那种 ✓)⇒ 竖版就别硬拉 ⇒
+    //   按它自己的画布画(横的 ✓)—— 宁可横着,也不要挤成一团 ✗
+    if (portrait && tpl.meta.portrait === false) {
+      portrait = false;
+      params.delete('m');
+    }
+    // 模板可以给个建议画布(时间线那种天生扁的图 ✓)—— URL 没给 w/h 才用
     const size = tpl.meta.size;
-    const portrait = params.get('m') === '1';
     if (size && !portrait) {
       if (!params.has('w')) params.set('w', String(size[0]));
       if (!params.has('h')) params.set('h', String(size[1]));

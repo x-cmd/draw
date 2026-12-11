@@ -52,6 +52,12 @@ const TEMPLATES = new Map();
   }
 }
 
+/** 这张图**没有竖版**吗(示意图那种 ✓)⇒ 手机版那块就不给了 ✓ */
+function hasPortrait(name) {
+  const t = TEMPLATES.get(name);
+  return !(t && t.meta.portrait === false);
+}
+
 /* ── 评论里的链接 ─────────────────────────────────────────────────────── */
 
 /**
@@ -205,9 +211,13 @@ for (const c of comments) {
     const before = next.slice(0, at);
     const pc = plan.find((p) => p.isImg && !p.t.url.includes('m=1'));
     const pcJump = plan.find((p) => !p.isImg && !p.t.url.includes('m=1'));
-    if (pc && pcJump) {
+    // **这张图没有竖版**(示意图那种 ✓)⇒ 手机版那块**撤掉** ✓
+    //   (给一个横着的图挂上"手机版" ⇒ 骗人 ✗)
+    if (pc && pcJump && hasPortrait(pc.name)) {
       const r = rebuild(pc.t.url, pc.name, true);
       next = before + mobileBlock('', r.img, r.jump);
+    } else {
+      next = before.replace(/\n+$/, '\n');
     }
   }
 
