@@ -123,7 +123,12 @@ export function qEncode(s: string): string {
   return encodeURIComponent(s)
     .replace(/%2C/g, ',')
     .replace(/%3A/g, ':')
-    .replace(/%22/g, '"');
+    .replace(/%22/g, '"')
+    // **括号要编码** —— encodeURIComponent 不管它 ✗
+    //   而 markdown 的链接目标里一个裸 ')' 就是**链接的结束** ✗
+    //   ("MB/s (faster →" 这种链接会被截断 ⇒ 整条评论报废 ✗)
+    .replace(/\(/g, '%28')
+    .replace(/\)/g, '%29');
 }
 
 
@@ -177,7 +182,19 @@ export function readableUrl(u: string): string {
     if (/%26/i.test(m)) return m;
     try { return decodeURIComponent(m); } catch { return m; }
   });
-  return out;
+  // **空格 / 圆括号 / 方括号 / 尖括号留着编码** ✓
+  //   空格会把 markdown 的链接目标切断 ✗(「[文字](…a b…)」不是一条链接 ✗)
+  //   圆括号同理(收尾的 ) 会被当成目标的结束 ✗)—— 链接里的 "Non-reasoning" 这种就会断 ✗
+  //   方括号 curl 干脆拒绝发 ✗ ⇒ 留着 ✓
+  return out
+    .replace(/%20/g, ' ')
+    .replace(/%28/g, '(').replace(/%29/g, ')')
+    .replace(/%5B/g, '[').replace(/%5D/g, ']')
+    .replace(/%3C/g, '<').replace(/%3E/g, '>')
+    .replace(/ /g, '%20')
+    .replace(/\(/g, '%28').replace(/\)/g, '%29')
+    .replace(/\[/g, '%5B').replace(/\]/g, '%5D')
+    .replace(/</g, '%3C').replace(/>/g, '%3E');
 }
 
 /* ── 参数 ──────────────────────────────────────────────────────────────── */

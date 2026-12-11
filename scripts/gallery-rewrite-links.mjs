@@ -100,16 +100,9 @@ function urlsOf(body) {
   let m;
   while ((m = re.exec(body))) {
     let k = m.index + m[0].length;
-    let depth = 0;
-    while (k < body.length) {
-      const c = body[k];
-      if (c === '(') depth += 1;
-      else if (c === ')') {
-        if (depth === 0) break;
-        depth -= 1;
-      } else if (c === ' ' || c === '\n') break;
-      k += 1;
-    }
+    // 链接里的括号是**编码**的(%28 %29 ✓)⇒ 第一个 ')' 就是链接的结束 ✓
+    // (数括号会把 "MB/s (faster" 这种链接一直吞到行尾 ✗ ⇒ 整条评论报废 ✗)
+    while (k < body.length && body[k] !== ')' && body[k] !== '\n') k += 1;
     out.push(body.slice(m.index, k));
     re.lastIndex = k;
   }
