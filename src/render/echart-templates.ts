@@ -49,8 +49,11 @@ export interface EchartTemplateMeta {
    *
    * `false` = **这张图没有竖版** ⇒ 竖版请求就按它自己的画布画(横的 ✓)
    *   —— 宁可横着,也不要挤成一团 ✗
+   *
+   * `'scale'` = **纯示意图**(框与字都是按像素写死的 ✓)
+   *   ⇒ 竖版下**等比缩**到宽度、垂直居中 ✓ —— 比例不变 ⇒ 谁都不挤 ✓
    */
-  portrait?: Record<string, unknown> | false;
+  portrait?: Record<string, unknown> | false | 'scale';
 }
 
 export interface EchartTemplate {

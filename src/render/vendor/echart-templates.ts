@@ -26817,6 +26817,8 @@ export const ECHART_TEMPLATES = {
     "decomposition"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:。",
+   "portrait": "scale",
+   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓",
    "content": [
     "series[0].type",
     "series[0].data[0].value",

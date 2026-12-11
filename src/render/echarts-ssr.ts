@@ -84,13 +84,63 @@ function wrapText(s: string, maxEm: number): string {
  * - **标注整体缩放**(框缩了字也跟着缩 ✓)—— 否则字溢出框 ✗
  * - **底下留够位置**(轴标签 + 图注 ✓)—— 否则两者叠在一起 ✗
  */
-function portraitLayout(option: Obj, width: number, height: number, base?: [number, number], fontScale = 1): void {
+function portraitLayout(option: Obj, width: number, height: number, base?: [number, number], fontScale = 1, mode: 'stretch' | 'scale' = 'stretch'): void {
   const grid = firstObj(option.grid);
+  // **等比缩放**那一套(纯示意图 ✓):整张图按一个比例缩、垂直居中 ✓
+  //   —— 比例不变 ⇒ 谁都不挤 ✓(各按各的规矩缩 ✓)
+  if (mode === 'scale' && base && base[0] > 0 && base[1] > 0) {
+    const k = width / base[0];               // 统一的比例 ✓
+    const dy = Math.max(0, (height - base[1] * k) / 2);   // 垂直居中 ✓
+    if (grid) {
+      // 绘图区 = 缩过的那块 ✓(示意图里那套坐标(0~100)正好落进去 ✓)
+      grid.left = 0;
+      grid.right = 0;
+      grid.top = Math.round(dy);
+      grid.bottom = 0;
+      grid.width = width;
+      grid.height = Math.round(base[1] * k);
+    }
+    const graphic = Array.isArray(option.graphic) ? option.graphic : option.graphic ? [option.graphic] : [];
+    for (const g of graphic) {
+      if (!isObj(g)) continue;
+      const style = isObj(g.style) ? g.style : undefined;
+      const shape = isObj(g.shape) ? g.shape : undefined;
+      if (style) {
+        if (typeof style.x === 'number') style.x = Math.round(style.x * k);
+        if (typeof style.y === 'number') style.y = Math.round(style.y * k + dy);
+      }
+      if (shape) {
+        for (const key of ['x', 'y', 'cx', 'cy', 'r', 'width', 'height'] as const) {
+          const v = (shape as Record<string, unknown>)[key];
+          if (typeof v === 'number') (shape as Record<string, unknown>)[key] = Math.round(v * k + (key === 'y' || key === 'cy' ? dy : 0));
+        }
+      }
+      for (const key of ['left', 'top', 'right', 'bottom'] as const) {
+        const v = (g as Record<string, unknown>)[key];
+        if (typeof v === 'number') (g as Record<string, unknown>)[key] = Math.round(v * k + (key === 'top' || key === 'bottom' ? dy : 0));
+      }
+    }
+    // 字号:图注那些**跟着缩**(不跟手机那套放大 ✓ —— 放大就撞了 ✗)
+    if (fontScale !== 1) {
+      for (const g of graphic) {
+        const style = isObj(g) && isObj(g.style) ? g.style : undefined;
+        if (style && typeof style.fontSize === 'number') {
+          style.fontSize = Math.max(8, Math.round((style.fontSize / fontScale) * k));
+        }
+      }
+    }
+    return;
+  }
   if (grid) {
     // 写死的宽高 ⇒ 竖版下就成了一块小豆腐 ⇒ 去掉,让它吃满 ✓
     delete grid.height;
     delete grid.width;
   }
+  // **x 轴的名字在"末端"** ⇒ echarts 会给它预留一条**横向**空间(字有多宽就多宽 ✓)
+  //   ⇒ 竖版字大 ⇒ 那条更宽 ⇒ **右边空一大片** ✗(绘图区没吃满 ✗)
+  // ⇒ 竖版下挪到**中间**(照样是轴名 ✓)⇒ 整幅宽都归绘图区 ✓
+  const xa0 = firstObj(option.xAxis);
+  if (xa0 && xa0.nameLocation === 'end') xa0.nameLocation = 'middle';
   let legend = firstObj(option.legend);
   // **没写图例的**(echarts 会自动生成一个 ✗ —— 它落在画布中间,压着图 ✗)
   // ⇒ 竖版下给它安个位置:底部,源注上面 ✓
@@ -500,7 +550,7 @@ export function headLayout(option: Obj): void {
 
 
 /** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
-export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number]): EChartsOption {
+export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number], portraitMode: 'stretch' | 'scale' = 'stretch'): EChartsOption {
   // 色板给**具体的色**,不给 var(--d-sN):
   //   echarts 有些地方要**算**颜色(桑基的渐变、透明度、漏斗的深浅…)=> 它得 parse
   //   ⇒ var() 它不认 ⇒ 那一块渲成黑的 ✗(桑基的节点就是黑的 ✗)
@@ -525,7 +575,7 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   // 字号放大(竖版模式 ✓)—— 放在补缺省之后 ⇒ 缺省的字号也跟着放大 ✓
   if (fontScale !== 1) {
     scaleFonts(option, fontScale);
-    portraitLayout(option, width, height, baseSize, fontScale);
+    portraitLayout(option, width, height, baseSize, fontScale, portraitMode);
   }
   // 标题带/图例/绘图区排开:图例在顶部时不能压住标题(仓库硬规则:文字不得重叠)
   headLayout(option);
@@ -911,6 +961,12 @@ export interface EchartExtras {
   payload?: unknown;
   /** 模板那份 option 原本的画布 —— 竖版按它算比例,标注才跟着走 ✓ */
   baseSize?: [number, number];
+  /**
+   * 竖版的排版法 ✓
+   * - `stretch` 拉伸:按数据排的那些铺满画布 ✓(默认 ✓)
+   * - `scale`   等比:整张图按一个比例缩、垂直居中 ✓(纯示意图 ✓)
+   */
+  portraitMode?: 'stretch' | 'scale';
 }
 
 /**
@@ -972,7 +1028,7 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
   }
   // 标注缩放的比例:模板原本的画布 ✓(没记就用"按内容算"那个 ✓)
   const base = extras?.baseSize ?? [sug.w, sug.h];
-  const option = echartsOption(user, skin, width, height, fontScale, base);
+  const option = echartsOption(user, skin, width, height, fontScale, base, extras?.portraitMode ?? 'stretch');
   // 世界地图挪到某个经度时:底图绕一圈(registerMaps 已注册绕圈后的数据),
   // 布局按份数放大 —— 两步都在 maps.ts,浏览器端跑同一份源码
   worldWrapLayout(option);
@@ -1116,8 +1172,13 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
     // **竖版的专用排版** —— 有些图天生是横的(时间线那种 ✓)
     //   拉成竖的 ⇒ 那些标注挤成一团 ✗
     // ⇒ 模板可以自己给一份竖版的改法(`$tpl.portrait` ✓ —— 路径 → 值 ✓)
+    let portraitMode: 'stretch' | 'scale' = 'stretch';
     if (portrait && isObj(tpl.meta.portrait)) {
       user = applyPayload(user, tpl.meta.portrait);
+    } else if (portrait && tpl.meta.portrait === 'scale') {
+      // **纯示意图**:整张图等比缩到宽度、垂直居中 ✓
+      //   —— 比例不变 ⇒ 谁都不挤 ✓(横竖都看得清 ✓)
+      portraitMode = 'scale';
     }
     // **这张图没有竖版**(示意图那种 ✓)⇒ 竖版就别硬拉 ⇒
     //   按它自己的画布画(横的 ✓)—— 宁可横着,也不要挤成一团 ✗
@@ -1131,7 +1192,10 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
       if (!params.has('w')) params.set('w', String(size[0]));
       if (!params.has('h')) params.set('h', String(size[1]));
     }
-    return renderEchartsOption(user, params, { template: tplId, payload });
+    // ⚠️ **模板原本的画布要传下去** ✓ —— 竖版按它算比例 ✓
+    //   不传的话会退回"按内容算"那个 ⇒ 示意图那套像素坐标(0~100 ✓)
+    //   算出来是 200×140 ⇒ 比例成了 4.5 倍 ⇒ **满屏放大、挤成一团** ✗
+    return renderEchartsOption(user, params, { template: tplId, payload, baseSize: size, portraitMode });
   }
   if (raw === null || raw === '') {
     throw new ApiError(400, `"d" is required: the urlencoded ECharts option JSON, e.g. /draw/echarts?d=${EXAMPLE_D}`);
