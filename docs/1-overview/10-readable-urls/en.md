@@ -105,7 +105,38 @@ spends 9 KB on `%2C` and `%22`:
 显示用: ?d={"title.text":"季度营收"}
 ```
 
-## 4. Why it matters
+## 4. Using a readable link from the command line
+
+The readable form is what you copy. Two ways to fetch it:
+
+**Already-encoded URL (the one we generate) — just use it:**
+
+```sh
+wget 'https://www.x-cmd.com/draw/echarts?tpl=scatter-compression&d=%7B%22title.text%22%3A%22…%22%7D' -O out.svg
+curl -s 'https://www.x-cmd.com/draw/echarts?tpl=scatter-compression&d=%7B%22title.text%22%3A%22…%22%7D' -o out.svg
+```
+
+**The readable form (Chinese as Chinese) — let the tool encode it:**
+
+```sh
+curl -G 'https://www.x-cmd.com/draw/echarts' \
+  --data-urlencode 'tpl=scatter-compression' \
+  --data-urlencode 'd={"title.text":"Compression: speed vs ratio"}' \
+  -o out.svg
+```
+
+`wget` has no `--data-urlencode`, so give it the encoded URL — or encode the
+value first:
+
+```sh
+python3 -c 'import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))' '{"title.text":"…"}'
+```
+
+> One trap worth knowing: **`encodeURIComponent` leaves `(` and `)` alone**, and a
+> bare `)` inside a markdown link ends the link. So the payload encodes them
+> (`%28` / `%29`) — otherwise `[text](…MB/s (faster…)` is not a link at all.
+
+## 5. Why it matters
 
 A link is a **sentence about a picture**. If the sentence is a wall of
 `%E5%AD%A3%E5%BA%A6`, nobody reads it, nobody edits it, and an agent asked to

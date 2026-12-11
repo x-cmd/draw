@@ -96,7 +96,38 @@ export function readableUrl(u: string): string {
 显示用: ?d={"title.text":"季度营收"}
 ```
 
-## 4. 为什么这事值得较真
+## 4. 命令行里怎么用那条可读的链接
+
+可读的那份就是你复制走的那份。两种取法:
+
+**已经编码好的那份(我们生成的那份)—— 直接用:**
+
+```sh
+wget 'https://www.x-cmd.com/draw/echarts?tpl=scatter-compression&d=%7B%22title.text%22%3A%22…%22%7D' -O out.svg
+curl -s 'https://www.x-cmd.com/draw/echarts?tpl=scatter-compression&d=%7B%22title.text%22%3A%22…%22%7D' -o out.svg
+```
+
+**可读的那份(中文原样)—— 让工具自己编码:**
+
+```sh
+curl -G 'https://www.x-cmd.com/draw/echarts' \
+  --data-urlencode 'tpl=scatter-compression' \
+  --data-urlencode 'd={"title.text":"Compression: speed vs ratio"}' \
+  -o out.svg
+```
+
+`wget` 没有 `--data-urlencode` ⇒ 给它编码好的那份 ✓ 或者先编一下:
+
+```sh
+python3 -c 'import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))' '{"title.text":"…"}'
+```
+
+> 有个坑值得记一笔:**`encodeURIComponent` 不管 `(` 和 `)`** ✗
+> 而 markdown 的链接里一个裸 `)` 就是**链接的结束** ✗
+> ⇒ 所以参数里的括号要编码(`%28` / `%29` ✓)——
+> 不然 `[文字](…MB/s (faster…)` 压根就不是一条链接 ✗
+
+## 5. 为什么这事值得较真
 
 链接是**关于一张图的一句话** ✗ 那句话要是一堵 `%E5%AD%A3%E5%BA%A6` ✗ ⇒ 没人读得懂 ✗
 没人改得动 ✗ agent 被叫去"把标题改对"的时候,先得花力气解码 ✗
