@@ -509,7 +509,7 @@ export function renderCalendar(spec: CalendarSpec, o: RenderOpts): string {
   const meta = [nItems ? `${nItems} 个日程` : '', nNotes ? `${nNotes} 条备注` : ''].filter(Boolean).join(' · ');
   // 右边让开 Edit @X-CMD 角标(它占右上角那一块 —— 标题 18px 时角标有 139px 宽)
   const badgeRoom = Math.min(TAG_RESERVE, bodyW * 0.45);
-  const titleSvg = titleBlock(title) + headerMeta(meta, PAD, 38, bodyW - badgeRoom);
+  const titleSvg = titleBlock(title) + headerMeta(meta, PAD, 58, bodyW - badgeRoom); // 摘要挪到标题下面(#240 标题变大后同一行会叠)
   // 图例:出现过的类别(坐底部一行 —— 类别多的时候放标题那行会压住标题)
   const legendSvg = legendItems.length
     ? `<g transform="translate(0 ${r2(height - footerH - 18)})">${topLegend(legendItems, PAD, 0, 'left', 'circle')}</g>`

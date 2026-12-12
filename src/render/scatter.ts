@@ -79,7 +79,7 @@ export function renderScatter(spec: ScatterSpec, o: RenderOpts): string {
   const py = (y: number): number =>
     maxY === minY ? (top + bottom) / 2 : bottom - ((y - minY) / (maxY - minY)) * (bottom - top);
 
-  const bg = card(width, height, true);
+  const bg = card(width, height, o.skin.rules.canvas === 'plain');
   const parts: string[] = [];
 
   // 网格 + 刻度(虚线 4 6)

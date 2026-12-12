@@ -31,6 +31,8 @@ export function assertDims(n: number): void {
   if (n > 12) throw new ApiError(400, `radar supports at most 12 dimensions, got ${n}`);
 }
 
+const AXIS_LABEL_MAX = 14; // 轴标签最多留几个字(#240:"Reliability" 被砍成 "Reliabili…")
+
 export function renderRadar(spec: ChartSpec, o: RenderOpts): string {
   if (spec.data.length < 3) {
     throw new ApiError(400, `radar needs at least 3 dimensions, got ${spec.data.length}`);
@@ -41,11 +43,11 @@ export function renderRadar(spec: ChartSpec, o: RenderOpts): string {
   const n = values.length;
 
   const pad = 24;
-  const contentTop = pad + (spec.title || spec.subtitle ? 42 : 0);
+  const contentTop = pad + (spec.title || spec.subtitle ? 62 : 0); // 图例在 pad+46,雷达本体再往下让一行
   const cx = width / 2;
   const cy = contentTop + (height - contentTop - pad) / 2;
   // 维度标签在 R+18 处:长标签/窄画布下 R 收敛(0.75×标签宽:侧锚全宽、中锚半宽的折中)
-  const maxLblW = Math.max(...spec.data.map((d) => textW(trunc(d.label, 10), 12)));
+  const maxLblW = Math.max(...spec.data.map((d) => textW(trunc(d.label, AXIS_LABEL_MAX), 12)));
   const R = Math.min((height - contentTop - pad) / 2 - 14, width / 2 - pad - 12 - maxLblW * 0.75);
 
   const angle = (i: number): number => -Math.PI / 2 + (i * 2 * Math.PI) / n;
@@ -87,7 +89,7 @@ export function renderRadar(spec: ChartSpec, o: RenderOpts): string {
     const ly = cy + (R + 18) * Math.sin(a);
     const anchor = Math.abs(Math.cos(a)) < 0.3 ? 'middle' : Math.cos(a) > 0 ? 'start' : 'end';
     const dy = Math.sin(a) > 0.3 ? 12 : Math.sin(a) < -0.3 ? 0 : 4;
-    parts.push(`<text x="${r2(lx)}" y="${r2(ly + dy)}" text-anchor="${anchor}" font-size="13" fill="var(--d-muted)">${esc(trunc(d.label, 10))}</text>`);
+    parts.push(`<text x="${r2(lx)}" y="${r2(ly + dy)}" text-anchor="${anchor}" font-size="13" fill="var(--d-muted)">${esc(trunc(d.label, AXIS_LABEL_MAX))}</text>`);
   });
 
   return svgDoc(width, height, 'radar', version, spec.title ?? 'radar chart', spec, skin, bg + titleBlock(spec.title) + subtitleBlock(spec.subtitle) + parts.join(''));
@@ -106,7 +108,7 @@ function renderRadarEvil(spec: MultiSpec, o: RenderOpts): string {
   // 轴端标签在 R+58 处,预算走 radialFit(保图优先):放不下先撤内嵌数值、
   // 再截短名、再压"标签与图的间距"(58→≥18),R 下限 0.45×,标签绝不溢出画布
   // 标题带:同族的另外两个变体都有图内标题 ⇒ 这一个也得有 ✓(#190)
-  const headH = spec.title || spec.subtitle ? 42 : 0;
+  const headH = spec.title || spec.subtitle ? 62 : 0;
   const innerH = height - headH;
   const cx = width / 2;
   const cy = headH + innerH * 0.478;
@@ -142,7 +144,7 @@ function renderRadarEvil(spec: MultiSpec, o: RenderOpts): string {
   const ring = (f: number): string =>
     `M${Array.from({ length: n }, (_, i) => pt(i, R * f).map(r2).join(' ')).join('L')}Z`;
 
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   // 网格环:4 圈虚线
   for (const f of [0.25, 0.5, 0.75, 1]) {
     parts.push(`<path d="${ring(f)}" fill="none" stroke="var(--d-grid)" stroke-width="1.3" stroke-dasharray="5 6"/>`);
@@ -185,7 +187,7 @@ function renderRadarEvil(spec: MultiSpec, o: RenderOpts): string {
   // 图例:坐**标题基线**那一行、靠右(同族其它变体都在那儿 ✓ —— 一族一份气质)
   // 用**公共那份**画法(topLegend ✓):它会向左让出右上角「Edit @X-CMD」的宽度 ✓
   const items = spec.series.map((s, i) => ({ name: trunc(s.name, 14), color: colors[i] }));
-  parts.push(topLegend(items, width - 24, 24 + 14, 'right', 'square'));
+  parts.push(topLegend(items, width - 24, spec.title || spec.subtitle ? 24 + 46 : 24 + 14, 'right', 'square'));
 
   return svgDoc(width, height, 'radar', version, spec.title ?? 'radar', spec, skin,
     titleBlock(spec.title) + subtitleBlock(spec.subtitle) + parts.join(''));
@@ -229,7 +231,7 @@ function renderRadarXcmd(spec: ChartSpec, o: RenderOpts): string {
   const ring = (f: number): string =>
     `M${Array.from({ length: n }, (_, i) => pt(i, R * f).map(r2).join(' ')).join('L')}Z`;
 
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   // 网格:外环实线,内两圈虚线(1/3、2/3)
   parts.push(`<path d="${ring(1)}" fill="none" stroke="var(--d-grid)" stroke-width="2"/>`);
   for (const f of [1 / 3, 2 / 3]) {

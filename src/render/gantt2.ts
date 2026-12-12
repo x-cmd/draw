@@ -7,6 +7,7 @@ import { ApiError } from '../specs/index.js';
 import { parseGantt, resolveSpans, type GanttDoc, type Span } from './gantt.js';
 import { resolveSkin, bgParam } from '../styles/index.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
+import { card } from '../theme.js';
 import { esc, legendRowY, r2, svgDoc, textW } from './svg.js';
 
 const DAY = 86400000;
@@ -205,7 +206,7 @@ export function renderGantt2Core(o: Gantt2Opts): DrawResult {
     width, height, 'gantt2', o.version,
     o.aria ?? o.title ?? `gantt chart, ${spans.length} tasks`,
     spec, o.skin,
-    titleSvg + defs + parts.join(''),
+    card(width, height, o.skin.rules.canvas === 'plain') + titleSvg + defs + parts.join(''),
     o.tagQuery, 'gantt2',
   );
   return { svg, version: o.version, cacheControl: o.cacheControl };

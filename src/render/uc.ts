@@ -13,6 +13,7 @@ import type { ArchBoundary } from './archmap.js';
 import { GRID_POS_RE, PX_POS_RE, parseBoundaries, splitFields } from './archmap.js';
 import { resolveSkin } from '../styles/index.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
+import { card } from '../theme.js';
 import { esc, r2, roundedPath, svgDoc, textW } from './svg.js';
 
 const PAD = 44;
@@ -314,7 +315,7 @@ export function renderUcCore(o: UcOpts): DrawResult {
     width, height, 'uc', o.version,
     o.title ?? `use case diagram, ${o.nodes.length} elements`,
     spec, o.skin,
-    titleSvg + boundarySvg + edges.join('') + nodes,
+    card(width, height, o.skin.rules.canvas === 'plain') + titleSvg + boundarySvg + edges.join('') + nodes,
     o.tagQuery, 'uc',
   );
   return { svg, version: o.version, cacheControl: o.cacheControl };

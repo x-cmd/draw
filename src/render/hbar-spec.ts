@@ -75,7 +75,7 @@ export function renderHbarOpendata(spec: ChartSpec, o: RenderOpts): string {
   const tickGap = plotW / Math.max(ticks.length - 1, 1);
   const tickStride = Math.max(1, Math.ceil((Math.max(...ticks.map((t) => textW(fmtNum(t), 11))) + 6) / tickGap));
 
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   // 竖直虚线网格 + 刻度(fmtNum 缩写大数:200k 而非 200000.0)
   ticks.forEach((t, i) => {
     const gx = x + (plotW * t) / yMax;
@@ -150,7 +150,7 @@ export function renderHbarCells(spec: ChartSpec, o: RenderOpts): string {
 
   // 行标签在 labelX..startX 之间:放不下按预算截短(fs18),不与像素格重叠
   const lblCut = fitCut(spec.data.map((d) => d.label), 16, startX - labelX - 10, 18);
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   if (spec.title) {
     parts.push(`<text x="${r2(labelX)}" y="${r2(shrunk ? 46 : height * 0.1533)}" font-size="19" font-weight="700" fill="${sVar(0)}">${esc(trunc(spec.title, 40))}</text>`);
   }
@@ -200,7 +200,7 @@ export function renderHbarDiverging(spec: MultiSpec, o: RenderOpts): string {
 
   // 行名在 0.0707w..0.2707w 之间(其后是左值):放不下按预算截短(fs16)
   const lblCut = fitCut(spec.labels, 12, width * 0.2707 - width * 0.0707 - 10, 16);
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   // 图例:house 规矩 —— **左缘**、坐顶那一行(#186)。
   // (原来在中间偏右:离左边的行名列老远,看着像另一张图的图例;
   //  也独占一条带,标题跟图例离得远。)
@@ -262,7 +262,7 @@ export function renderHbarLift(spec: MultiSpec, o: RenderOpts): string {
   const baseColor = sVar(0);
 
   const parts: string[] = [
-    card(width, height, true),
+    card(width, height, o.skin.rules.canvas === 'plain'),
     `<defs><pattern id="dgl-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">` +
       `<line x1="0" y1="0" x2="0" y2="8" stroke="${baseColor}" stroke-width="3"/></pattern></defs>`,
   ];

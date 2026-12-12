@@ -191,7 +191,7 @@ function renderSankeyBasic(spec: SankeySpec, o: RenderOpts): string {
   const styles = labelStyles(nodes, cols);
   const unit = spec.unit ? ` ${spec.unit}` : '';
   const tip = (text: string): string => (o.interactive ? ` data-tip="${esc(text)}"` : '');
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   for (const l of links) {
     parts.push(`<path d="${l.d}" fill="${sVar(l.from.colorIdx % skin.series.length)}" fill-opacity="0.46"${tip(`${l.from.name} → ${l.to.name} · ${fmtFull(l.link.value)}${unit}`)}/>`);
   }
@@ -221,7 +221,7 @@ function renderSankeyFund(spec: SankeySpec, o: RenderOpts): string {
   const { cols: fundCols } = { cols: 0 };
   void fundCols;
   const parts: string[] = [
-    card(width, height, true),
+    card(width, height, o.skin.rules.canvas === 'plain'),
     `<defs>${links.map((l, i) =>
       `<linearGradient id="sk-${i}" x1="0" x2="1"><stop stop-color="${sVar(l.from.colorIdx % k)}"/><stop offset="1" stop-color="${sVar(l.to.colorIdx % k)}"/></linearGradient>`).join('')}</defs>`,
   ];
@@ -284,7 +284,7 @@ function renderSankeyPipeline(spec: SankeySpec, o: RenderOpts): string {
   const midX = width / 2;
 
   const parts: string[] = [
-    card(width, height, true),
+    card(width, height, o.skin.rules.canvas === 'plain'),
     `<defs>` +
     `<linearGradient id="sk-in" x1="0" x2="1"><stop stop-color="${P.blue}"/><stop offset="1" stop-color="${P.purple}"/></linearGradient>` +
     `<linearGradient id="sk-out" x1="0" x2="1"><stop stop-color="${P.purple}"/><stop offset="1" stop-color="${P.rose}"/></linearGradient>` +

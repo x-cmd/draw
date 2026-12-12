@@ -76,7 +76,7 @@ export function renderBarMulti(spec: MultiSpec, o: RenderOpts): string {
   const right = (geo ? geo.right : width - pad) - refLabelReserve(refLinesOf(o));
   const bottom = geo ? geo.bottom : height - pad - 30;
   const xLabelY = geo ? geo.xLabelY : bottom + 20;
-  const legendY = pad + 14; // 图例坐标题基线,与 Edit 角标同排(#27)
+  const legendY = spec.title || spec.subtitle ? pad + 46 : pad + 14; // 图例单独一行,压在标题下面(#240 标题加大后同一行会打架)
 
   const yMax = ticks[ticks.length - 1];
   const y = (v: number): number => bottom - (v / yMax) * (bottom - contentTop);

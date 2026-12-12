@@ -59,13 +59,13 @@ function areaLayout(spec: { title?: string; unit?: string; subtitle?: string }, 
   const left = geo ? geo.left : pad + (rules.axisInline ? 42 : 48);
   return {
     headSvg,
-    contentTop: geo ? Math.max(geo.top, pad + headH + (hasLegendRow ? 26 : 14)) : pad + headH + (hasLegendRow ? 36 : 20),
+    contentTop: geo ? Math.max(geo.top, pad + headH + (hasLegendRow ? 30 : 14)) : pad + headH + (hasLegendRow ? 36 : 20),
     left,
     // 参考线文案在绘图区右边 —— 先给它腾出位置(否则只能翻到左边跟刻度叠字)
     right: (geo ? geo.right : width - pad) - refLabelReserve(refLinesOf(o)),
     bottom: geo ? geo.bottom : height - pad - 30,
     xLabelY: geo ? geo.xLabelY : height - pad - 30 + (rules.baseline === 'dots' ? 34 : 20),
-    legendY: pad + 14, // 图例坐标题基线,与 Edit 角标同排(#27)
+    legendY: spec.title || spec.subtitle ? pad + 46 : pad + 14, // 图例单独一行,压在标题下面(#240)
     // area-3:数据点自 left 内缩(时间轴留白)
     xFirst: rules.title === 'editorial' && geo ? left + Math.round(width * 0.0574) : left,
   };
@@ -448,7 +448,7 @@ function renderPolkaArea(spec: MultiSpec, o: RenderOpts): string {
   };
 
   const parts: string[] = [
-    card(width, height, true),
+    card(width, height, o.skin.rules.canvas === 'plain'),
     `<defs>${spec.series.map((_, i) =>
       `<pattern id="pk-${i}" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="${sVar(i % skin.series.length)}"/></pattern>`).join('')}</defs>`,
     `<line x1="${r2(x0)}" y1="${r2(y0)}" x2="${r2(x0 + w)}" y2="${r2(y0)}" stroke="var(--d-grid)"/>`,

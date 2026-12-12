@@ -6,6 +6,7 @@
 import { ApiError } from '../specs/index.js';
 import { resolveVersion, type VersionInfo } from '../version.js';
 import { resolveSkin, type Skin } from '../styles/index.js';
+import { card } from '../theme.js';
 import { esc, legendRowY, r2, svgDoc, textW, sVar } from './svg.js';
 import { schemeParam, type DrawResult } from './query.js';
 import { mermaidGanttParser } from './vendor/mermaid-gantt-parser.js';
@@ -160,7 +161,7 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
     .filter(([k]) => flagSet.has(k));
   const titleY = doc.title ? PAD + 18 : undefined;
   const legendY = legendRowY(titleY, PAD);
-  const titleH = doc.title ? 40 : 0;
+  const titleH = doc.title ? 58 : 0; // 轴头条落在 Edit 角标下面(#240:角标压住月份标签)
   // 图例行:标题下面那一行(有图例才占位);轴头条从图例下面开始
   const legendH = legendItems.length ? 26 : 0;
   const headH = legendItems.length ? Math.max(titleH + legendH, legendY + 12) : titleH;
@@ -393,7 +394,7 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
       `#am.hl [data-node],#am.hl text[data-row]{opacity:.3}` +
       `#am.hl [data-node].on,#am.hl text[data-row].on{opacity:1}</style>`
     : '';
-  const svg = svgDoc(width, height, 'gantt', opts.v.version, doc.title ?? `gantt, ${spans.length} tasks`, { type: 'gantt', doc }, opts.skin, interStyle + gtasksSvg + `<g id="am" data-scale="${mode}">${titleSvg + parts.join('')}</g>`, opts.tagQuery);
+  const svg = svgDoc(width, height, 'gantt', opts.v.version, doc.title ?? `gantt, ${spans.length} tasks`, { type: 'gantt', doc }, opts.skin, card(width, height, opts.skin.rules.canvas === 'plain') + interStyle + gtasksSvg + `<g id="am" data-scale="${mode}">${titleSvg + parts.join('')}</g>`, opts.tagQuery);
   return { svg, version: opts.v.version, cacheControl: opts.v.cacheControl };
 }
 

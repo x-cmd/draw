@@ -86,7 +86,7 @@ export function renderBarStacked(spec: MultiSpec, o: RenderOpts): string {
   // 卡片垫底(标题压在卡片之上)
   const bg = card(width, height);
   const parts: string[] = [
-    topLegend(spec.series.map((s, i) => ({ name: s.name, color: colors[i], ...(o.interactive ? { index: i } : {}) })), width - pad, pad + 14),
+    topLegend(spec.series.map((s, i) => ({ name: s.name, color: colors[i], ...(o.interactive ? { index: i } : {}) })), width - pad, spec.title || spec.subtitle ? pad + 46 : pad + 14),
   ];
   if (pctMode) {
     for (const t of tickVals) {

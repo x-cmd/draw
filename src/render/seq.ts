@@ -13,6 +13,7 @@ import type { ArchBoundary, ArchNode } from './archmap.js';
 import { packGrid, parseBoundaries, parseNodes } from './archmap.js';
 import { resolveSkin, bgParam } from '../styles/index.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
+import { card } from '../theme.js';
 import { esc, r2, svgDoc, textW } from './svg.js';
 
 const PAD = 40;
@@ -266,7 +267,7 @@ export function renderSeqCore(o: SeqOpts): DrawResult {
     width, height, 'seq', o.version,
     o.title ?? `sequence diagram, ${o.msgs.length} messages`,
     spec, o.skin,
-    titleSvg + headSvg + frags.boxes + parts.join('') + frags.labels,
+    card(width, height, o.skin.rules.canvas === 'plain') + titleSvg + headSvg + frags.boxes + parts.join('') + frags.labels,
     o.tagQuery, 'seq',
   );
   return { svg, version: o.version, cacheControl: o.cacheControl };

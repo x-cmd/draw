@@ -12,6 +12,7 @@
 import { ApiError } from '../specs/index.js';
 import { resolveVersion, type VersionInfo } from '../version.js';
 import { resolveSkin, type Skin } from '../styles/index.js';
+import { card } from '../theme.js';
 import { esc, r2, roundedPath, sVar, segRectIntersect, svgDoc, textW } from './svg.js';
 import { routeEdges, type RoutingCtx, type RoutingEngine } from './route.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
@@ -763,7 +764,7 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
   const dy = titleH + (height - titleH - bodyH) / 2;
   const children = titleSvg + `<g id="am" transform="translate(0 ${r2(dy)})">` + body + `</g>`;
   const spec: ArchSpec = { type: 'archmap', ...(o.title ? { title: o.title } : {}), nodes: o.nodes, edges: o.edges, boundaries: o.boundaries };
-  const svg = svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, children, o.tagQuery, o.tagKind);
+  const svg = svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind);
   return { svg, version: o.v.version, cacheControl: o.v.cacheControl };
 }
 

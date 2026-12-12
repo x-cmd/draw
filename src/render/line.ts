@@ -148,7 +148,7 @@ export function lineLayout(spec: MultiSpec, o: RenderOpts): {
       contentTop: Math.max(geo.top, pad + headH + (hasLegendRow ? 26 : 14) + 10),
       xLabelY: geo.xLabelY,
       // 右上图例坐标题基线(与 Edit 角标同排 #27);左上图例与左侧标题同位,保持标题下方独立行
-      legendY: rules.legend === 'top-left' ? pad + headH + 16 : pad + 14,
+      legendY: rules.legend === 'top-left' ? pad + headH + 16 : (spec.title || spec.subtitle ? pad + 46 : pad + 14),
     };
   }
   const bottom = o.height - pad - 30;

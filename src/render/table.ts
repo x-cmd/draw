@@ -9,6 +9,7 @@
 
 import { ApiError } from '../specs/index.js';
 import type { TableSpec } from '../specs/table.js';
+import { card } from '../theme.js';
 import { esc, svgDoc, textW, type RenderOpts } from './svg.js';
 
 /** 单元格左右内边距。 */
@@ -173,5 +174,5 @@ export function renderTable(spec: TableSpec, o: RenderOpts): string {
   }
 
   const aria = grid.title ? `${grid.title} — table` : 'table';
-  return svgDoc(width, height, 'table', o.version, aria, spec, o.skin, parts.join(''));
+  return svgDoc(width, height, 'table', o.version, aria, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + parts.join(''));
 }

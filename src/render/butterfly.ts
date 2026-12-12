@@ -84,7 +84,7 @@ export function renderButterfly(spec: ButterflySpec, o: RenderOpts): string {
     legendItems.push({ name: withUnit(line.name), color: 'var(--d-s9)', index: legendItems.length });
   }
 
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, skin.rules.canvas === 'plain')];
   // 图例单独一行(标题下面):双翼图的图例项可能很多,和标题并排会撞在一起
   const contentTop = PAD + titleH + (legendItems.length ? LEGEND_H : 0);
 

@@ -8,6 +8,7 @@
 import { ApiError } from '../specs/index.js';
 import { resolveVersion } from '../version.js';
 import { resolveSkin } from '../styles/index.js';
+import { card } from '../theme.js';
 import { esc, r2, sVar, onVar, svgDoc, textW } from './svg.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
 
@@ -406,6 +407,6 @@ export function renderMindmapFromUrl(url: URL, interactive = false): DrawResult 
   const inner = iStyle + `<g id="mm">` + body + `</g>`;
   const children = titleH ? titleSvg + `<g transform="translate(0 ${titleH})">` + inner + `</g>` : inner;
   const spec = { type: 'mindmap' as const, style, ...(title ? { title } : {}), paths };
-  const svg = svgDoc(width, height, 'mindmap', v.version, title ?? `mindmap: ${root.label}`, spec, skin, children, url.search);
+  const svg = svgDoc(width, height, 'mindmap', v.version, title ?? `mindmap: ${root.label}`, spec, skin, card(width, height, skin.rules.canvas === 'plain') + children, url.search);
   return { svg, version: v.version, cacheControl: v.cacheControl };
 }

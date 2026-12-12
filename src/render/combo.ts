@@ -50,7 +50,7 @@ export function renderCombo(spec: ComboSpec, o: RenderOpts): string {
   // 卡片垫底(标题压在卡片之上)
   const bg = card(width, height);
   const parts: string[] = [
-    topLegend(spec.series.map((s, i) => ({ name: s.name, color: colors[i], ...(o.interactive ? { index: i } : {}) })), width - pad, pad + 14),
+    topLegend(spec.series.map((s, i) => ({ name: s.name, color: colors[i], ...(o.interactive ? { index: i } : {}) })), width - pad, spec.title || spec.subtitle ? pad + 46 : pad + 14),
   ];
   for (const t of ticks) {
     const gy = r2(y(t));
@@ -239,7 +239,7 @@ function renderComboEvil(spec: ComboSpec, o: RenderOpts): string {
   const lineYMax = lineTicks[lineTicks.length - 1];
   const yLine = (v: number): number => y0 - (v / lineYMax) * h;
 
-  const parts: string[] = [card(width, height, true)];
+  const parts: string[] = [card(width, height, o.skin.rules.canvas === 'plain')];
   for (const t of ticks) {
     const gyN = yBar(t);
     parts.push(`<line x1="${x0}" y1="${r2(gyN)}" x2="${r2(x0 + w)}" y2="${r2(gyN)}" stroke="var(--d-grid)" stroke-dasharray="4 6"/>`);
@@ -275,7 +275,7 @@ function renderComboEvil(spec: ComboSpec, o: RenderOpts): string {
     ...(lines.length ? [{ name: lines[0].name, color: lineColor, idx: spec.series.indexOf(lines[0]) }] : []),
   ];
   let lx = x0 + w - TAG_RESERVE; // 右上图例向左让出 Edit 角标宽度(#27)
-  const legendY = 24 + 14; // 图例坐标题基线,与 Edit 角标同排(#27)
+  const legendY = 24 + (spec.title || spec.subtitle ? 46 : 14); // 图例单独一行,压在标题下面(#240)
   for (let i = items.length - 1; i >= 0; i--) {
     const it = items[i];
     const tw = textW(it.name, 13);

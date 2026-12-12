@@ -65,11 +65,14 @@ function renderGaugeSemi(spec: GaugeSpec, o: RenderOpts): string {
 
   // 几何(规范 860×480 实测):心 (430,340),首环 r=92,环距 34,弧宽 20。
   // 半圆弧横向至 cx±r、纵向至 cy-r:画布窄/环多时按比例整体收缩,最外环不出画布
+  // 标题带(pad+42)之下才是图区 —— 几何按图区高度算,别把表盘顶到天上去(#240)
+  const titleH = spec.title || spec.subtitle ? 42 : 0;
+  const contentH = height - titleH;
   const cx = width / 2;
-  const cy = height * 0.7083;
-  let sw = height * 0.0417;
-  let r0 = height * 0.1917;
-  let pitch = height * 0.0708;
+  const cy = titleH + contentH * 0.7083;
+  let sw = contentH * 0.0417;
+  let r0 = contentH * 0.1917;
+  let pitch = contentH * 0.0708;
   const rOut = r0 + (n - 1) * pitch + sw / 2;
   const rLim = Math.min(cx, cy) - 8;
   if (rOut > rLim) {
@@ -87,7 +90,7 @@ function renderGaugeSemi(spec: GaugeSpec, o: RenderOpts): string {
     return `M${r2(x0)} ${r2(y0)}A${r2(r)} ${r2(r)} 0 0 1 ${r2(x1)} ${r2(y1)}`;
   };
 
-  const bg = card(width, height, true);
+  const bg = card(width, height, o.skin.rules.canvas === 'plain');
   const parts: string[] = [];
   rows.forEach((row, i) => {
     const r = r0 + i * pitch;
@@ -157,7 +160,7 @@ function renderGaugeRings(spec: GaugeSpec, o: RenderOpts): string {
   });
 
   const parts: string[] = [
-    card(width, height, true),
+    card(width, height, o.skin.rules.canvas === 'plain'),
     `<defs>${gradIds.map((pair, i) =>
       `<linearGradient id="dgg-${i}" x1="0" x2="1">${pair.map((c, j) => `<stop offset="${r2(j / (pair.length - 1))}" stop-color="${c}"/>`).join('')}</linearGradient>`).join('')}</defs>`,
   ];

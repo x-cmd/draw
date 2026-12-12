@@ -398,7 +398,7 @@ export function svgDoc(
   // Edit @X-CMD 角标(#27):右上角,与标题同一基线(y=38/54,普通 baseline),蓝色链接胶囊
   // 可点击(#13 水印=广告):链到对应 explore 页;图表家族带 ?d= 全量数据,点击即得可编辑副本
   const tagFs = Math.max(10, Math.min(18, Math.round(width / 55)));
-  const tagY = skin.rules.title === 'editorial' ? 54 : 38;
+  const tagY = skin.rules.title === 'editorial' ? 54 : 42; // 跟标题基线齐(pad+18)
   let tagHref = 'https://x-cmd.com/draw';
   if (EXPLORE_D_KINDS.has(template)) {
     tagHref = `https://x-cmd.com/draw/explore?type=${template}&d=${encodeURIComponent(JSON.stringify(spec))}`;
@@ -908,6 +908,7 @@ export function pushBarLabelsAllOrNothing(
             mask +
             `<text x="${r2(cx)}" y="${r2(ty)}" text-anchor="middle" font-size="${r2(fs)}" ${l.peak ? 'font-weight="600" ' : ''}fill="${l.fill}"${l.haloColor ? ' data-mask="1"' : ''} style="${TAB}"${ds(l.series)}>${l.text}</text>`,
           );
+          placer.reserve(bx, ty - fs, tw + 2, fs + 2); // 占位:后面的线标签要避开它(#240)
           placed = true;
           break;
         }
@@ -1040,6 +1041,7 @@ export function pushLineLabel(
       parts.push(
         `<text x="${r2(c.x)}" y="${r2(c.y)}" text-anchor="${c.anchor}" font-size="${fs}" ${isPeak ? 'font-weight="600" ' : ''}fill="${isPeak ? 'var(--d-ink)' : 'var(--d-text)'}" ${HALO} style="${TAB}"${series === undefined ? '' : ` data-series="${series}"`}>${text}</text>`,
       );
+      placer.reserve(bx, by, w, fs); // 占位:后面的标签要避开它(#240)
       return;
     }
   }
