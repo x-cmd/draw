@@ -389,7 +389,7 @@ export function renderMindmapFromUrl(url: URL, interactive = false): DrawResult 
   const width = Math.max(W, clampInt(params, 'w', 0, 200, 2400));
   const height = Math.max(H + titleH, clampInt(params, 'h', 0, 140, 2000));
   const titleSvg = title
-    ? `<text x="${PAD}" y="${PAD + 14}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(title)}</text>`
+    ? `<text x="${PAD}" y="${PAD + 18}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(title)}</text>`
     : '';
   // interactive 悬停强调 + 点击整棵子树高亮(前缀匹配);脚本在 explore 落地页。
   // 悬停 = 提亮(盒) + 下划线(文字);选中 = 下划线 + 未选中淡化;不用 transform

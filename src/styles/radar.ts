@@ -23,7 +23,7 @@ export const RADAR_VARIANTS: Variant[] = [
     },
     size: [900, 540],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       radarMode: 'evil',
       radarMax: 100,
       // 图例坐**标题基线**那一行(同族另外两个变体都在那儿 ✓ —— 一族一份气质)
@@ -43,7 +43,7 @@ export const RADAR_VARIANTS: Variant[] = [
     },
     size: [900, 490],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       radarMode: 'xcmd',
       radarMax: 100,
       num: 'none',

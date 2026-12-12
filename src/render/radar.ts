@@ -41,7 +41,7 @@ export function renderRadar(spec: ChartSpec, o: RenderOpts): string {
   const n = values.length;
 
   const pad = 24;
-  const contentTop = pad + (spec.title || spec.subtitle ? 32 : 0);
+  const contentTop = pad + (spec.title || spec.subtitle ? 42 : 0);
   const cx = width / 2;
   const cy = contentTop + (height - contentTop - pad) / 2;
   // 维度标签在 R+18 处:长标签/窄画布下 R 收敛(0.75×标签宽:侧锚全宽、中锚半宽的折中)
@@ -106,7 +106,7 @@ function renderRadarEvil(spec: MultiSpec, o: RenderOpts): string {
   // 轴端标签在 R+58 处,预算走 radialFit(保图优先):放不下先撤内嵌数值、
   // 再截短名、再压"标签与图的间距"(58→≥18),R 下限 0.45×,标签绝不溢出画布
   // 标题带:同族的另外两个变体都有图内标题 ⇒ 这一个也得有 ✓(#190)
-  const headH = spec.title || spec.subtitle ? 32 : 0;
+  const headH = spec.title || spec.subtitle ? 42 : 0;
   const innerH = height - headH;
   const cx = width / 2;
   const cy = headH + innerH * 0.478;
@@ -202,7 +202,7 @@ function renderRadarXcmd(spec: ChartSpec, o: RenderOpts): string {
   // 几何(规范 900×490 实测):心 (450,245)、半径 102.5。
   // 手写标签在 R+52 处:同 evil 款走 radialFit 保图优先降级
   // 标题带(同族的另外两个变体都有图内标题 ⇒ 这一个也得有 ✓ #190)
-  const headH = spec.title || spec.subtitle ? 32 : 0;
+  const headH = spec.title || spec.subtitle ? 42 : 0;
   const innerH = height - headH;
   const cx = width / 2;
   const cy = headH + innerH / 2;

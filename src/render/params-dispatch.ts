@@ -14,7 +14,7 @@ import { parseCalendarSpec, calendarSpecFromParams } from '../specs/calendar.js'
 import { parseGaugeSpec, gaugeSpecFromParams } from '../specs/gauge.js';
 import { parseScatterSpec, scatterSpecFromParams } from '../specs/scatter.js';
 import type { ChartSpec, MultiSpec, ComboSpec, SankeySpec, GaugeSpec, ScatterSpec, QuadrantSpec, CompassSpec, ButterflySpec } from '../specs/index.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import type { Scheme, Skin } from '../styles/types.js';
 import { checkSlotColors, refParams as refLinesParam } from '../render/query.js';
 import type { RenderOpts } from './svg.js';
@@ -93,7 +93,7 @@ export function renderChartFromParams(
   params: URLSearchParams,
   scheme: Scheme = 'dark',
 ): { svg: string; spec: AnySpec; skin: Skin } {
-  const skin = resolveSkin(kind, params.get('t'), scheme === 'auto' ? 'dark' : scheme);
+  const skin = resolveSkin(kind, params.get('t'), scheme === 'auto' ? 'dark' : scheme, bgParam(params));
   const [dw, dh] = skin.size ?? DEF_SIZE[kind];
   const marks = parseMarks(params);
   const valueLabels = valueLabelsParam(params);

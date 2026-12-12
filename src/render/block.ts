@@ -11,7 +11,7 @@
 // 组的框会盖住箭头 —— 所以框画在箭头底下,箭头压在上面。
 import { ApiError } from '../specs/index.js';
 import { resolveVersion } from '../version.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import { card } from '../theme.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
 import { esc, r2, sVar, svgDoc, subtitleBlock, textW, titleBlock, trunc } from './svg.js';
@@ -407,7 +407,7 @@ export function renderBlockFromUrl(url: URL, interactive = false): DrawResult {
   const params = url.searchParams;
   const spec = blockSpecFromParams(params);
   const v = resolveVersion(params.get('v'));
-  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params));
+  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params), bgParam(params));
   const width = clampInt(params, 'w', 720, 200, 2400);
   const height = clampInt(params, 'h', 320, 140, 2400);
   const svg = renderBlock(spec, { width, height, version: v.version, skin, interactive });

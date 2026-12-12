@@ -134,7 +134,7 @@ export const PRIMER: FamilySkin = {
   ],
   neutrals: PRIMER_NEUTRALS,
   rules: {
-    canvas: 'plain', // 透明 —— 嵌 README 即页面本身,这是 feature
+    canvas: 'card', // 透明 —— 嵌 README 即页面本身,这是 feature
     grid: 'solid',
     barCorner: 6,
     legendShape: 'square',

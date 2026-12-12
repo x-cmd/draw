@@ -63,6 +63,7 @@ describe('new diagram kinds', () => {
     for (const m of body.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="(\d+)" fill="([^"]+)"/g)) {
       if (+m[3] < 60) continue;                 // 角标只有 20 宽
       if (m[6] === 'var(--d-link)') continue;   // Edit 角标不是节点
+      if (m[6] === 'var(--d-card)') continue;   // 卡片底不是节点框(#240 默认带底)
       boxes.push({ x: +m[1], y: +m[2], w: +m[3], h: +m[4] });
     }
     for (const m of body.matchAll(/<polygon points="([\d.]+),([\d.]+) ([\d.]+),([\d.]+) ([\d.]+),([\d.]+) ([\d.]+),([\d.]+)"/g)) {
@@ -202,7 +203,7 @@ describe('new diagram kinds', () => {
   it('ERD 字段行离标题条留出一口气(不贴着标题条下沿)', () => {
     const q = 'n=a;table;A;owner:string (pk)%0Aname:text;r0c0';
     const { svg } = renderKindFromUrl('erd', new URL('https://x-cmd.com/draw/erd?' + q));
-    const node = /<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="12"/.exec(svg)!;
+    const node = /<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="12"/.exec(svg)!; // 节点框(卡片底也是 rx=12,取第一个节点)
     const field = /<text x="[\d.]+" y="([\d.]+)"[^>]*>owner</.exec(svg)!;
     expect(node).toBeTruthy();
     expect(field).toBeTruthy();

@@ -15,7 +15,7 @@ import { renderArchCore, type BoundaryStyle, type HouseTypes } from './arch.js';
 import type { LayoutEngine } from './layout.js';
 import type { RoutingEngine } from './route.js';
 import { boundaryStyleParam } from './arch.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import { clampInt, dirParam, schemeParam, type DrawResult } from './query.js';
 
 /* ---------------------------------------------------------------- 词汇 */
@@ -186,7 +186,7 @@ export function renderKindFromUrl(
   const edges: ArchEdge[] = parseEdges(params.getAll('e'), seen);
   const boundaries: ArchBoundary[] = parseBoundaries(params.getAll('b'), seen);
   const v = parseInt(params.get('v') ?? '1', 10) || 1;
-  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params));
+  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params), bgParam(params));
   return renderArchCore({
     nodes, edges, boundaries,
     types: spec.types,

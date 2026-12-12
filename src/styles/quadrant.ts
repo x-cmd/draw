@@ -13,7 +13,7 @@ export const QUADRANT_VARIANTS: Variant[] = [
     neutrals: { grid: duo(C_scatterBlue['grid-light'], C_scatterBlue['grid-dark']) },
     size: [760, 520],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       num: 'none',
     },
   }),

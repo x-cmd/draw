@@ -226,7 +226,7 @@ function renderSankeyFund(spec: SankeySpec, o: RenderOpts): string {
       `<linearGradient id="sk-${i}" x1="0" x2="1"><stop stop-color="${sVar(l.from.colorIdx % k)}"/><stop offset="1" stop-color="${sVar(l.to.colorIdx % k)}"/></linearGradient>`).join('')}</defs>`,
   ];
   // 表头:标题 + 右注(unit)
-  if (spec.title) parts.push(`<text x="${r2(width * 0.033)}" y="${r2(height * 0.067)}" font-size="18" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(trunc(spec.title, 40))}</text>`);
+  if (spec.title) parts.push(`<text x="${r2(width * 0.033)}" y="${r2(height * 0.067 + 6)}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(trunc(spec.title, 40))}</text>`);
   if (spec.unit) parts.push(`<text x="${r2(width * 0.967)}" y="${r2(height * 0.067)}" text-anchor="end" font-size="13" fill="var(--d-muted)">${esc(trunc(spec.unit, 24))}</text>`);
   const unit = spec.unit ? ` ${spec.unit}` : '';
   const tip = (text: string): string => (o.interactive ? ` data-tip="${esc(text)}"` : '');

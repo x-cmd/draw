@@ -158,7 +158,7 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
   spans.forEach((s) => s.flags.forEach((f) => flagSet.add(f)));
   const legendItems = ([['done', 'Done'], ['active', 'Active'], ['crit', 'Critical'], ['milestone', 'Milestone']] as [string, string][])
     .filter(([k]) => flagSet.has(k));
-  const titleY = doc.title ? PAD + 14 : undefined;
+  const titleY = doc.title ? PAD + 18 : undefined;
   const legendY = legendRowY(titleY, PAD);
   const titleH = doc.title ? 40 : 0;
   // 图例行:标题下面那一行(有图例才占位);轴头条从图例下面开始
@@ -359,7 +359,7 @@ export function renderGantt(doc: GanttDoc, opts: { v: VersionInfo; skin: Skin; i
   }
 
   const titleSvg = doc.title
-    ? `<text x="${PAD}" y="${r2(titleY!)}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(doc.title)}</text>`
+    ? `<text x="${PAD}" y="${r2(titleY!)}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(doc.title)}</text>`
     : '';
   // interactive:内嵌解析后的任务元数据(explore 详情卡数据源:起止/时长/状态/进度/依赖)
   let gtasksSvg = '';

@@ -12,7 +12,7 @@ export const GAUGE_VARIANTS: Variant[] = [
     neutrals: { faint: duo(C_gauge['track-light'], C_gauge['track']) },
     size: [860, 480],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       gauge: 'semi',
       num: 'none',
     },
@@ -25,7 +25,7 @@ export const GAUGE_VARIANTS: Variant[] = [
     neutrals: { faint: duo(C_gaugeGradient['track-light'], C_gaugeGradient['track']) },
     size: [860, 480],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       gauge: 'rings',
       num: 'none',
     },
@@ -42,7 +42,7 @@ export const GAUGE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       gauge: 'zones',
       pieSliceGap: 6,
       pieCorner: 10,

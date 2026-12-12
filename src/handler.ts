@@ -39,7 +39,7 @@ import { renderReleaseBannerFromUrl } from './render/banner.js';
 import { renderOnepageFromUrl, renderOnepageFromMarkdown, renderOnepageFromSrc, toRawGithub, fetchSrcDoc } from './render/onepage.js';
 import { resolveSrcSpec } from './render/src-spec.js';
 import { renderOnesvg } from './render/onesvg.js';
-import { resolveSkin, VARIANTS } from './styles/index.js';
+import { resolveSkin, VARIANTS, DEFAULT_FAMILY } from './styles/index.js';
 import { indexHandler } from './demo.js';
 import {
   CHART_TEMPLATES, assertHash, fingerprint, getChart, putChart, readBody,
@@ -178,7 +178,7 @@ async function createHandler(request: Request, env: DrawEnv, platform: Platform,
   resolveSkin(template, themeParam, 'auto');
   // 缺省 t= 时存"第一个变体的 family"(与渲染端 resolveSkin 的默认解析一致;
   // 硬编码 'base' 会让默认非 base 的图种(bar=evil)短链与直接 GET 渲染不一致)
-  const theme = themeParam ?? VARIANTS[template][0].family;
+  const theme = themeParam ?? DEFAULT_FAMILY; // 缺省 = 霓虹(#240);短链存它,别存 VARIANTS[0]
 
   const body = await readBody(request);
   const ct = (request.headers.get('content-type') ?? '').split(';')[0].trim();

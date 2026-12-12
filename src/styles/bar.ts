@@ -13,7 +13,7 @@ export const BAR_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       grid: 'dashed', gridDash: '4 6', baseline: 'none',
       legend: 'top-right', legendShape: 'square',
       barCorner: 4, num: 'none', tickFont: 11,
@@ -47,7 +47,7 @@ export const BAR_VARIANTS: Variant[] = [
     },
     size: [960, 520],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       barMode: 'grid', grid: 'none', baseline: 'none',
       legend: 'none', num: 'none',
     },

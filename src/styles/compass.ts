@@ -13,7 +13,7 @@ export const COMPASS_VARIANTS: Variant[] = [
     neutrals: { grid: duo(C_scatterBlue['grid-light'], C_scatterBlue['grid-dark']) },
     size: [560, 460],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       num: 'none',
     },
   }),

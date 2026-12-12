@@ -112,7 +112,7 @@ describe('gitgraph rendering', () => {
   it('标题走 titleBlock 的样子', () => {
     const svg = renderGitGraphFromUrl(url('branch=main&commit=one|main|A||&title=Release flow')).svg;
     expect(svg).toContain('>Release flow<');
-    expect(svg).toContain('font-size="18"');
+    expect(svg).toContain('font-size="24"');
   });
 
   it('interactive:提交点带 data-tip,并落一个 metadata 岛', () => {

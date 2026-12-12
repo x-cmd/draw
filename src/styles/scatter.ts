@@ -13,7 +13,7 @@ export const SCATTER_VARIANTS: Variant[] = [
     neutrals: { grid: duo(C_scatterBlue['grid-light'], C_scatterBlue['grid-dark']) },
     size: [920, 490],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       axisTitle: true,
       legend: 'top-right', legendShape: 'circle',
       num: 'none',

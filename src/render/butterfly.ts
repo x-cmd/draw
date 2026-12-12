@@ -67,7 +67,7 @@ export function renderButterfly(spec: ButterflySpec, o: RenderOpts): string {
 
   let width = o.width;
   let height = o.height;
-  const titleH = spec.title ? 34 : 0;
+  const titleH = spec.title ? 44 : 0;
   const legendItems: { name: string; color: string; index?: number }[] = [];
   // 图例:有段名就列段名(一段时用侧名),否则列侧名 —— 单位跟着名字走
   const withUnit = (s: string): string => (unit ? `${s} (${unit})` : s);
@@ -400,7 +400,7 @@ export function renderButterfly(spec: ButterflySpec, o: RenderOpts): string {
 
   // 标题 + 图例
   const titleSvg = spec.title
-    ? `<text x="${PAD}" y="${PAD + 14}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(spec.title)}</text>`
+    ? `<text x="${PAD}" y="${PAD + 18}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(spec.title)}</text>`
     : '';
   const legendSvg = legendItems.length
     ? topLegend(legendItems, PAD, PAD + titleH + 12, 'left', 'square')

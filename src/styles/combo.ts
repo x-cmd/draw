@@ -27,7 +27,7 @@ export const COMBO_VARIANTS: Variant[] = [
     ],
     size: [960, 500],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       comboMode: 'evil',
       grid: 'dashed', gridDash: '4 6',
       legend: 'top-right', legendShape: 'square',

@@ -7,7 +7,8 @@ import { gridLayout, type LayoutEngine } from '../src/render/layout.js';
 // 这里测的是口子通不通 —— 不是引擎本身好不好。
 
 const frames = (svg: string): { x: number; y: number; w: number; h: number }[] =>
-  [...svg.matchAll(/<rect x="([-\d.]+)" y="([-\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="([\d.]+)"/g)]
+  [...svg.matchAll(/<rect x="([-\d.]+)" y="([-\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="([\d.]+)"([^>]*)/g)]
+    .filter((m) => !m[6].includes('var(--d-card)')) // 卡片底不是节点框(#240 默认带底)
     .map((m) => ({ x: +m[1], y: +m[2], w: +m[3], h: +m[4] }))
     .filter((b) => b.w >= 100 && b.h >= 40);
 

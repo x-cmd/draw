@@ -733,7 +733,7 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
     ...o.boundaries.map((bd, i) => cornerRect(bd, corners[i])),
   ];
   const titleSvg = o.title
-    ? `<text x="${PAD}" y="${PAD + 14}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
+    ? `<text x="${PAD}" y="${PAD + 18}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
     : '';
   // interactive 悬停强调 + 点击高亮(1-hop 连通)样式;客户端脚本在 explore 落地页。
   // Figma/Miro 式:悬停 = 提亮,选中 = 提亮 + 未选中淡化;无描边/无换色/无 transform

@@ -125,7 +125,7 @@ describe('block rendering', () => {
   it('标题走 titleBlock', () => {
     const { svg } = renderBlockFromUrl(url('item=a|0|A&title=Blocks'));
     expect(svg).toContain('>Blocks<');
-    expect(svg).toContain('font-size="18" font-weight="500"');
+    expect(svg).toContain('font-size="24" font-weight="600"');
   });
 
   it('交互模式:data-tip + metadata 岛', () => {

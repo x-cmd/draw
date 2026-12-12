@@ -96,7 +96,7 @@ describe('kanban rendering', () => {
   it('标题走 titleBlock 的样子', () => {
     const svg = renderKanbanFromUrl(url('column=Todo&task=Todo|A||&title=Sprint 12')).svg;
     expect(svg).toContain('>Sprint 12<');
-    expect(svg).toContain('font-size="18"');
+    expect(svg).toContain('font-size="24"');
   });
 
   it('interactive:卡片带 data-tip,并落一个 metadata 岛', () => {

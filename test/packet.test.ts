@@ -103,7 +103,7 @@ describe('packet rendering', () => {
   it('标题走 titleBlock 的样式', () => {
     const { svg } = renderPacketFromUrl(url('field=0|7|A&title=IPv4'));
     expect(svg).toContain('>IPv4<');
-    expect(svg).toContain('font-size="18" font-weight="500"');
+    expect(svg).toContain('font-size="24" font-weight="600"');
   });
 
   it('窄字段的名字放到段上面(不塞进段里)', () => {

@@ -8,7 +8,7 @@
 // 与核心手写渲染器同一机制(skinStyle 同源)。所有默认值仅在用户未写处落值。
 import { ApiError, clip } from '../specs/index.js';
 import { resolveVersion } from '../version.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import type { Skin } from '../styles/index.js';
 import { FONT } from '../theme.js';
 import { esc, metaTag, skinStyle, editTag } from './svg.js';
@@ -1010,7 +1010,7 @@ export interface EchartExtras {
  */
 export async function renderEchartsOption(user: Obj, params: URLSearchParams, extras?: EchartExtras): Promise<DrawResult> {
   const v = resolveVersion(params.get('v'));
-  const skin = resolveSkin('line', params.get('t'), schemeParam(params)); // echarts 无专属变体,借用 line 的家族注册表
+  const skin = resolveSkin('line', params.get('t'), schemeParam(params), bgParam(params)); // echarts 无专属变体,借用 line 的家族注册表
   // 竖版(手机优先):画布竖着、字整体放大 ✓
   const portrait = params.get('m') === '1';
   const fontScale = portrait ? PORTRAIT.fontScale : 1;

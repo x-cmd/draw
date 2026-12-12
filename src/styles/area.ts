@@ -13,7 +13,7 @@ export const AREA_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       grid: 'dashed', gridDash: '3 7', baseline: 'none',
       points: 'filled', pointR: 6, lineWidth: 1.7, lineDash: '5 5', smooth: false,
       areaGradient: true, areaTop: 0.22, areaBottom: 0.015,
@@ -56,7 +56,7 @@ export const AREA_VARIANTS: Variant[] = [
     },
     size: [766, 500],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       title: 'editorial',
       grid: 'solid', baseline: 'none', axisTitle: true, axisInline: true,
       points: 'filled', pointR: 3, lineWidth: 2, smooth: true,
@@ -79,7 +79,7 @@ export const AREA_VARIANTS: Variant[] = [
     },
     size: [900, 470],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       areaMode: 'pixel',
       title: 'center',
       grid: 'none', baseline: 'none',
@@ -96,7 +96,7 @@ export const AREA_VARIANTS: Variant[] = [
     },
     size: [900, 470],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       areaMode: 'polka',
       grid: 'solid', baseline: 'line',
       smooth: false,

@@ -8,7 +8,7 @@ export function renderHBar(spec: ChartSpec, o: RenderOpts): string {
   let height = o.height;
   // 行距过密时行标签会重叠 → 自动拉高(封顶 2.5×)
   if (o.autoHeight && spec.data.length > 0) {
-    const step0 = (height - 24 - 28 - (24 + (spec.title || spec.subtitle ? 32 : 0) + 8)) / spec.data.length;
+    const step0 = (height - 24 - 28 - (24 + (spec.title || spec.subtitle ? 42 : 0) + 8)) / spec.data.length;
     if (step0 > 0 && step0 < 20) height = Math.round(height * Math.min(2.5, 20 / step0));
   }
   const values = spec.data.map((d) => d.value);
@@ -17,7 +17,7 @@ export function renderHBar(spec: ChartSpec, o: RenderOpts): string {
   const n = spec.data.length;
 
   const pad = 24;
-  const contentTop = pad + (spec.title || spec.subtitle ? 32 : 0) + 8;
+  const contentTop = pad + (spec.title || spec.subtitle ? 42 : 0) + 8;
   // 标签上限可调(labelmax=):名字长的数据,名字本身就是信息,截了等于没说
   const cap = spec.labelmax ?? 16;
   const labelW = Math.min(160 + Math.max(0, cap - 16) * 7, Math.max(...spec.data.map((d) => textW(trunc(d.label, cap), 12.5))) + 4);

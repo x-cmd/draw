@@ -21,7 +21,7 @@ export function renderBarStacked(spec: MultiSpec, o: RenderOpts): string {
   const [peakS, peakP] = findPeak(spec.series);
 
   const pad = 24;
-  const fixedTop = pad + (spec.title || spec.subtitle ? 32 : 0) + (spec.unit ? 18 : 0) + 24;
+  const fixedTop = pad + (spec.title || spec.subtitle ? 42 : 0) + (spec.unit ? 18 : 0) + 24;
   // 刻度上限:5 档刻度更贴近数据(41842 → 50000,而非 4 档的 60000),减少顶部浪费
   const ticks0 = niceTicks(gMax, 5);
   const yMax0 = ticks0[ticks0.length - 1];

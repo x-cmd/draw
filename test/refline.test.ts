@@ -114,8 +114,8 @@ describe('参考线 ?ref=', () => {
   });
 
   it('绘图区右侧给文案留出位置(不跟纵轴刻度叠字)', () => {
-    const withRef = renderFromUrl(new URL(`${BASE}?type=bar&labels=A,B&values=50,100&ref=50;target`)).svg;
-    const without = renderFromUrl(new URL(`${BASE}?type=bar&labels=A,B&values=50,100`)).svg;
+    const withRef = renderFromUrl(new URL(`${BASE}?type=bar&t=evil&labels=A,B&values=50,100&ref=50;target`)).svg;
+    const without = renderFromUrl(new URL(`${BASE}?type=bar&t=evil&labels=A,B&values=50,100`)).svg;
     const rightOf = (svg: string): number => {
       const line = /<line[^>]*stroke="var\(--d-grid\)"[^>]*>/.exec(svg)![0];
       return Number(/x2="([\d.]+)"/.exec(line)![1]);

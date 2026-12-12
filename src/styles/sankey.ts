@@ -13,21 +13,21 @@ export const SANKEY_VARIANTS: Variant[] = [
     label: 'Evil Charts 基础款',
     series: S(['green', 'red', 'purple', 'cyan', 'blue', 'orange', 'lime', 'rose'].map((k) => (C_sankey as Record<string, string>)[k] ?? k)),
     size: [720, 420],
-    rules: { canvas: 'plain', sankeyMode: 'basic', num: 'none' },
+    rules: { canvas: 'card', sankeyMode: 'basic', num: 'none' },
   }),
   makeVariant({
     family: 'fund',
     label: 'Evil Charts Fund Allocation',
     series: S(['teal', 'yellow', 'orange', 'amber', 'purple', 'violet', 'indigo'].map((k) => (C_sankeyGradient as Record<string, string>)[k] ?? k)),
     size: [760, 460],
-    rules: { canvas: 'plain', sankeyMode: 'fund', num: 'none' },
+    rules: { canvas: 'card', sankeyMode: 'fund', num: 'none' },
   }),
   makeVariant({
     family: 'pipeline',
     label: 'Evil Charts Revenue Pipeline',
     series: S(['blue', 'indigo', 'violet', 'rose', 'red', 'pink', 'orange'].map((k) => (C_sankeyPipeline as Record<string, string>)[k] ?? k)),
     size: [760, 400],
-    rules: { canvas: 'plain', sankeyMode: 'pipeline', num: 'none' },
+    rules: { canvas: 'card', sankeyMode: 'pipeline', num: 'none' },
   }),
   // 跨图种皮肤(#133)。桑基渲染恒透明(canvas 规则对它无效),这几条主要喂给
   // arch2/cloud —— 它们 resolveSkin('sankey') 取皮肤,架构图由此换肤

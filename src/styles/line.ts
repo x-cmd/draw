@@ -17,7 +17,7 @@ export const LINE_VARIANTS: Variant[] = [
     series: [duo(C_shadcn['blue3']), duo(C_shadcn['blue1']), duo(C_shadcn['blue4']), duo(C_shadcn['blue2']), duo(C_shadcn['blue5'])],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       grid: 'dashed', gridDash: '3 8', baseline: 'none',
       points: 'hollow', pointR: 5, lineWidth: 2.75, smooth: true,
       // 图例:同族都坐**标题基线**那一行、靠右(左下那个位置留给别的变体 ✓)
@@ -32,7 +32,7 @@ export const LINE_VARIANTS: Variant[] = [
     series: evilSeries,
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       grid: 'dashed', gridDash: '3 7', baseline: 'dots',
       points: 'filled', pointR: 6, lineWidth: 1.6, smooth: false,
       areaGradient: false, legend: 'top-right', legendShape: 'square',
@@ -51,7 +51,7 @@ export const LINE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       grid: 'dashed', gridDash: '4 7', baseline: 'none',
       glow: true, points: 'none', lineWidth: 3, smooth: true,
       // 图例:两条线**不标就分不出谁是谁** ✗ ⇒ 补上(标题基线那一行,同族其它变体都在那儿 ✓)
@@ -69,7 +69,7 @@ export const LINE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       grid: 'dashed', gridDash: '4 7', baseline: 'dots',
       points: 'none', lineWidth: 2, smooth: false, dashSecondary: true,
       // 图例:黑白两条(一条虚线)不标就分不出谁是谁 ✗ ⇒ 补上 ✓
@@ -92,7 +92,7 @@ export const LINE_VARIANTS: Variant[] = [
     },
     size: [705, 500],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       title: 'editorial',
       grid: 'solid', baseline: 'none', axisTitle: true, axisInline: true,
       points: 'filled', pointR: 3, lineWidth: 2, smooth: true,

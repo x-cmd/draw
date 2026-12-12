@@ -87,7 +87,8 @@ describe('arch v2 rendering', () => {
       }
     }
     // 盒子(rx=12 的是节点框)
-    const boxes = [...body.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="12"/g)]
+    const boxes = [...body.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="12"([^>]*)/g)]
+      .filter((m) => !m[5].includes('var(--d-card)')) // 卡片底不是节点框(#240)
       .map((m) => ({ x: +m[1], y: +m[2], w: +m[3], h: +m[4] }));
     expect(boxes.length).toBe(4);
     // 任何一段线都不得穿过盒子(端点贴着边不算)

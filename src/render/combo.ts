@@ -26,7 +26,7 @@ export function renderCombo(spec: ComboSpec, o: RenderOpts): string {
   const lineMax = lines.length ? Math.max(...lines.flatMap((s) => s.values)) : 0;
   const dual = bars.length > 0 && lines.length > 0 && (lineMax * 5 < barMax || barMax * 5 < lineMax);
   // 双轴时绘图区下移,避免图例压顶部刻度
-  const contentTop = pad + (spec.title || spec.subtitle ? 32 : 0) + (spec.unit ? 18 : 0) + 24 + (dual ? 16 : 0);
+  const contentTop = pad + (spec.title || spec.subtitle ? 42 : 0) + (spec.unit ? 18 : 0) + 24 + (dual ? 16 : 0);
   const ticks = niceTicks(dual ? barMax : gMax, stacked ? 5 : 4); // 双轴时左轴只管柱;堆叠用 5 档收紧上限
   const lineTicks = dual ? niceTicks(lineMax, 4) : ticks;
   // 组数少(<5)时宽度贴内容收缩(下限 320)

@@ -18,7 +18,7 @@ export const PIE_VARIANTS: Variant[] = [
     ],
     size: [705, 500],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       title: 'editorial',
       pieLabels: 'onSlice',
       pieCenter: 'none',
@@ -41,7 +41,7 @@ export const PIE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       pieLabels: 'insideValue',
       pieCenter: 'none',
       pieSliceGap: 4,
@@ -67,7 +67,7 @@ export const PIE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       pieLabels: 'outside',
       pieCenter: 'none',
       pieSliceGap: 2,
@@ -94,7 +94,7 @@ export const PIE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       pieLabels: 'insidePct',
       pieCenter: 'total',
       pieSliceGap: 3,
@@ -120,7 +120,7 @@ export const PIE_VARIANTS: Variant[] = [
     },
     size: [960, 520],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       pieLabels: 'dots',
       pieCenter: 'value',
       pieSliceGap: 0,
@@ -146,7 +146,7 @@ export const PIE_VARIANTS: Variant[] = [
     ],
     size: [960, 520],
   rules: {
-      canvas: 'plain',
+      canvas: 'card',
       pieLabels: 'legend',
       pieCenter: 'total',
       pieSliceGap: 6,

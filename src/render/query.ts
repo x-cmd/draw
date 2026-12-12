@@ -40,7 +40,7 @@ import { renderArchmapFromUrl } from './archmap.js';
 import { parseTableSpec, tableSpecFromParams } from '../specs/table.js';
 import { renderTable, tableToGrid } from './table.js';
 import { renderMindmapFromUrl } from './mindmap.js';
-import { resolveSkin, type Scheme, type Skin } from '../styles/index.js';
+import { resolveSkin, type Scheme, type Skin, bgParam } from '../styles/index.js';
 import { isSlot } from '../styles/types.js';
 import { CHART_TEMPLATES, type ChartTemplate, type StoredChart } from '../store.js';
 
@@ -139,7 +139,7 @@ function chartRender(
 ): DrawResult {
   const input = parseInput(request.searchParams, kind);
   const v = resolveVersion(request.searchParams.get('v'));
-  const skin = resolveSkin(kind, request.searchParams.get('t'), schemeParam(request.searchParams));
+  const skin = resolveSkin(kind, request.searchParams.get('t'), schemeParam(request.searchParams), bgParam(request.searchParams));
   // 语义槽位前置校验(导出的同一份,hub 的两条直调路也用它)
   checkSlotColors(input, skin, request.searchParams.get('t'));
   const highlightRaw = request.searchParams.get('highlight');
@@ -242,7 +242,7 @@ function qrRender(request: URL): DrawResult {
   const fg = parseColor(request.searchParams.get('fg'), QR_DEFAULTS.fg, 'fg');
   const bg = parseColor(request.searchParams.get('bg'), QR_DEFAULTS.bg, 'bg');
   const v = resolveVersion(request.searchParams.get('v'));
-  const skin = resolveSkin('qr', request.searchParams.get('t'), schemeParam(request.searchParams));
+  const skin = resolveSkin('qr', request.searchParams.get('t'), schemeParam(request.searchParams), bgParam(request.searchParams));
   const [qw, qh] = skin.size ?? [240, 240];
   const width = clampInt(request.searchParams, 'w', qw, 120, 1000);
   const height = clampInt(request.searchParams, 'h', qh, 140, 1000);

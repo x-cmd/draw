@@ -106,9 +106,11 @@ describe('cross-chart skins: macaron / wabi-sabi / primer (#133)', () => {
       /rx="12" fill="var\(--d-card\)"/.test(renderArchFromUrl(new URL(`https://x-cmd.com/draw/arch2?t=${t}&${q}`)).svg);
     expect(carded('macaron')).toBe(true);
     expect(carded('wabi-sabi')).toBe(true);
-    expect(carded('primer')).toBe(false); // 透明是 primer 的语义
-    // 不带 t= 的默认架构图不受影响(无卡)
-    expect(renderArchFromUrl(new URL(`https://x-cmd.com/draw/arch2?${q}`)).svg).not.toMatch(/rx="12" fill="var\(--d-card\)"/);
+    expect(carded('primer')).toBe(true); // #240:默认一律带底;要透明显式 ?bg=transparent
+    // 不带 t= 的默认架构图:现在也带底(#240 默认一律带底;要透明显式 ?bg=transparent)
+    expect(renderArchFromUrl(new URL(`https://x-cmd.com/draw/arch2?${q}`)).svg).toMatch(/rx="12" fill="var\(--d-card\)"/);
+    // 显式要透明 ⇒ 真的没有底
+    expect(renderArchFromUrl(new URL(`https://x-cmd.com/draw/arch2?${q}&bg=transparent`)).svg).not.toMatch(/rx="12" fill="var\(--d-card\)"/);
   });
 });
 

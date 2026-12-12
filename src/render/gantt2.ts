@@ -5,7 +5,7 @@
 // 老路径 /draw/gantt 一行未动。
 import { ApiError } from '../specs/index.js';
 import { parseGantt, resolveSpans, type GanttDoc, type Span } from './gantt.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
 import { esc, legendRowY, r2, svgDoc, textW } from './svg.js';
 
@@ -92,7 +92,7 @@ export function renderGantt2Core(o: Gantt2Opts): DrawResult {
   const rowsTotal = doc.sections.reduce((n, s) => n + s.tasks.length, 0);
   // 图例:house 规矩 —— 坐**标题下一行、左缘**(#186);原来吊在底部一条带,离条老远。
   // (这张图有标题 ⇒ 图例在标题下面一行;没标题 ⇒ 坐标题本该坐的那一行。)
-  const titleY = o.title ? PAD + 16 : undefined;
+  const titleY = o.title ? PAD + 20 : undefined;
   const legendY = legendRowY(titleY, PAD);
   const axisTop = legendY + 14;
   const bodyTop = axisTop + AXIS_H;
@@ -197,7 +197,7 @@ export function renderGantt2Core(o: Gantt2Opts): DrawResult {
   }
 
   const titleSvg = o.title
-    ? `<text x="${PAD}" y="${r2(titleY!)}" font-size="19" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
+    ? `<text x="${PAD}" y="${r2(titleY!)}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
     : '';
   const defs = `<defs><marker id="g2-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--d-border)"/></marker></defs>`;
   const spec = { type: 'gantt2', title: o.title, sections: doc.sections };
@@ -227,7 +227,7 @@ export function renderGantt2FromUrl(url: URL, interactive = false): DrawResult {
   const m = params.get('m') ?? '';
   const doc = parseGantt(/^\s*gantt\b/i.test(m) ? m : `gantt\n${m}`);
   const v = parseInt(params.get('v') ?? '1', 10) || 1;
-  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params));
+  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params), bgParam(params));
   return renderGantt2Core({
     doc,
     title: params.get('title')?.trim() || doc.title,

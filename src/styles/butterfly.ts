@@ -25,7 +25,7 @@ export const BUTTERFLY_VARIANTS: Variant[] = [
     neutrals: { grid: duo('#E4E4E7', '#27272A') },
     size: [640, 420],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       num: 'none',
       grid: 'none',
       butterflyMode: 'bare',
@@ -39,7 +39,7 @@ export const BUTTERFLY_VARIANTS: Variant[] = [
     neutrals: { grid: duo('#E4E4E7', '#27272A') },
     size: [640, 420],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       num: 'none',
       grid: 'none',
       butterflyMode: 'track',
@@ -53,7 +53,7 @@ export const BUTTERFLY_VARIANTS: Variant[] = [
     neutrals: { grid: duo('#E4E4E7', '#27272A') },
     size: [640, 420],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       num: 'none',
       grid: 'solid',
       butterflyMode: 'bare',
@@ -67,7 +67,7 @@ export const BUTTERFLY_VARIANTS: Variant[] = [
     neutrals: { grid: duo('#E4E4E7', '#27272A') },
     size: [640, 420],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       num: 'none',
       grid: 'solid',
       butterflyMode: 'track',

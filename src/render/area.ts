@@ -49,7 +49,7 @@ function areaLayout(spec: { title?: string; unit?: string; subtitle?: string }, 
     headH = t.height + 6 + (spec.subtitle ? 26 : 0);
   } else {
     headSvg = titleBlock(spec.title, pad) + subtitleBlock(spec.subtitle, pad, !!spec.title);
-    if (spec.title || spec.subtitle) headH = 24 + (spec.subtitle ? 16 : 0);
+    if (spec.title || spec.subtitle) headH = 34 + (spec.subtitle ? 22 : 0);
   }
   const hasLegendRow = rules.legend.startsWith('top');
   // plain 画布用规范几何,card 变体用内边距布局

@@ -11,7 +11,7 @@ import { ApiError } from '../specs/index.js';
 import { BASELINE } from '../styles/baseline.js';
 import type { ArchBoundary, ArchNode } from './archmap.js';
 import { packGrid, parseBoundaries, parseNodes } from './archmap.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
 import { esc, r2, svgDoc, textW } from './svg.js';
 
@@ -257,7 +257,7 @@ export function renderSeqCore(o: SeqOpts): DrawResult {
   };
 
   const titleSvg = o.title
-    ? `<text x="${PAD}" y="${PAD + 16}" font-size="18" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
+    ? `<text x="${PAD}" y="${PAD + 20}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
     : '';
   const headSvg = placed.map((p) => headerBox(p.box.x, p.box.y, p.box.w, p.label, p.sub, p.color, o.interactive, p.id)).join('');
   const spec = { type: 'seq', title: o.title, participants: o.nodes, messages: o.msgs };
@@ -291,7 +291,7 @@ export function renderSeqFromUrl(url: URL, interactive = false): DrawResult {
   const frags = parseFrags(params.getAll('f'), msgs.length);
   const boundaries = parseBoundaries(params.getAll('b'), seen);
   const v = parseInt(params.get('v') ?? '1', 10) || 1;
-  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params));
+  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params), bgParam(params));
   return renderSeqCore({
     nodes, msgs, frags, boundaries, tagQuery: url.search,
     title: params.get('title')?.trim() || undefined,

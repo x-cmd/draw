@@ -437,7 +437,7 @@ function renderDots(spec: ChartSpec, o: RenderOpts, rows: Row[], total: number, 
   if (spec.title) {
     if (spec.unit) {
       parts.push(`<text x="${pad}" y="${pad + 10}" font-size="10" letter-spacing="0.08em" fill="var(--d-muted)" style="text-transform:uppercase">${esc(spec.unit.toUpperCase())}</text>`);
-      parts.push(`<text x="${pad}" y="${pad + 32}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(spec.title)}</text>`);
+      parts.push(`<text x="${pad}" y="${pad + 36}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(spec.title)}</text>`);
       parts.push(`<text x="${width - pad}" y="${pad + 10}" text-anchor="end" font-size="13" fill="var(--d-muted)" style="${TAB}">${fmtFull(total)} ${esc(spec.unit)}</text>`);
       headH = 48;
     } else {

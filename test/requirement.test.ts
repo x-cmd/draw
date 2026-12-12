@@ -128,7 +128,7 @@ describe('requirement rendering', () => {
   it('标题走 titleBlock', () => {
     const { svg } = renderRequirementFromUrl(url(QS + '&title=Reqs'));
     expect(svg).toContain('>Reqs<');
-    expect(svg).toContain('font-size="18" font-weight="500"');
+    expect(svg).toContain('font-size="24" font-weight="600"');
   });
 
   it('交互模式:data-tip + metadata 岛', () => {

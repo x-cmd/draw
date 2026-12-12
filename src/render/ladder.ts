@@ -137,7 +137,7 @@ export function renderLadder(spec: LadderSpec, o: RenderOpts): string {
   const titleSvg = spec.title
     ? `<text x="${PAD}" y="${PAD + 17}" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(spec.title)}</text>`
     : '';
-  const titleH = spec.title ? 38 : 0;
+  const titleH = spec.title ? 48 : 0;
   const legendItems = legendOf([{ items, side, fallback: 'var(--d-s1)' }]);
   const contentTop = PAD + titleH + (legendItems.length ? LEGEND_H : 0);
 
@@ -237,7 +237,7 @@ export function renderButterflyLadder(spec: LadderSpec, o: RenderOpts): string {
   const titleSvg = spec.title
     ? `<text x="${PAD}" y="${PAD + 17}" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(spec.title)}</text>`
     : '';
-  const contentTop = PAD + (spec.title ? 38 : 0) + (legendItems.length ? LEGEND_H : 0);
+  const contentTop = PAD + (spec.title ? 48 : 0) + (legendItems.length ? LEGEND_H : 0);
 
   // 行多的时候画布自动拉高(同上:h= 只是「最少这么高」✓)
   let height = o.height;

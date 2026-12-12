@@ -15,7 +15,7 @@ export function renderBar(spec: ChartSpec, o: RenderOpts): string {
   const peakIdx = values.indexOf(max);
 
   const pad = 24;
-  const contentTop = pad + (spec.title || spec.subtitle ? 32 : 0) + (spec.unit ? 18 : 0) + 20;
+  const contentTop = pad + (spec.title || spec.subtitle ? 42 : 0) + (spec.unit ? 18 : 0) + 20;
   // 柱宽不足以容纳数值标签时自动加宽画布(封顶 2.5×),让数字留在柱内
   const nBars = spec.data.length;
   // 按缩字号下限(7px)估标签宽:只有"扩了真能装进柱"才扩宽(封顶 1.5×),

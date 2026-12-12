@@ -126,7 +126,7 @@ export function renderTable(spec: TableSpec, o: RenderOpts): string {
   // 标题与角标共用顶边那一条(角标的基线固定在 38)
   if (grid.title) {
     parts.push(
-      `<text x="${PAD}" y="${TOP_LINE_Y}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(grid.title)}</text>`,
+      `<text x="${PAD}" y="${TOP_LINE_Y}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(grid.title)}</text>`,
     );
   }
 

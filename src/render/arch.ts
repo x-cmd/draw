@@ -18,7 +18,7 @@ import {
 } from './archmap.js';
 import { gridLayout, labelGaps, type LayoutEngine } from './layout.js';
 import { routeEdges, type RoutingCtx, type RoutingEngine } from './route.js';
-import { resolveSkin } from '../styles/index.js';
+import { resolveSkin, bgParam } from '../styles/index.js';
 import { card } from '../theme.js';
 import { clampInt, dirParam, schemeParam, type DrawResult } from './query.js';
 import { esc, r2, roundedPath, svgDoc, textW, trunc} from './svg.js';
@@ -1161,7 +1161,7 @@ export function renderArchFromUrl(
   const paperRaw = params.get('paper');
   const paper = paperRaw !== null && paperRaw !== '' && paperRaw !== '0' && paperRaw !== 'false';
   const v = parseInt(params.get('v') ?? '1', 10) || 1;
-  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params));
+  const skin = resolveSkin('sankey', params.get('t'), schemeParam(params), bgParam(params));
   return renderArchCore({
     nodes, edges, boundaries, title, gridCols, legend, paper, interactive,
     types,

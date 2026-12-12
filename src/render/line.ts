@@ -26,7 +26,7 @@ export function renderLine(spec: ChartSpec, o: RenderOpts): string {
     headH = t.height + 6 + (spec.subtitle ? 16 : 0);
   } else {
     headSvg = titleBlock(spec.title, pad) + subtitleBlock(spec.subtitle, pad, !!spec.title);
-    if (spec.title || spec.subtitle) headH = 24 + (spec.subtitle ? 16 : 0);
+    if (spec.title || spec.subtitle) headH = 34 + (spec.subtitle ? 22 : 0);
   }
   // 逐点色:colors= 指定了某个类目的颜色 ⇒ 那条线用自己的颜色(整条线一个色 ✓)
   const line = colorRef(spec.data.find((d) => d.color)?.color, 'var(--d-s1)');
@@ -131,7 +131,7 @@ export function lineLayout(spec: MultiSpec, o: RenderOpts): {
   if (rules.title === 'editorial' && spec.title) {
     headH = editorialTitle(spec.title, o.width, pad).height + 6 + (spec.subtitle ? 16 : 0);
   } else if (spec.title) {
-    headH = 24;
+    headH = 34;
   }
   const hasLegendRow = rules.legend.startsWith('top');
   if (rules.canvas === 'plain') {

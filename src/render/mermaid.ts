@@ -166,6 +166,8 @@ const PASSTHROUGH = ['title', 'subtitle', 'source', 'unit', 'w', 'h', 't', 'sche
 function targetUrl(plan: MermaidPlan, url: URL): URL {
   const u = new URL('https://x-cmd.com/draw');
   if ((CHART_TEMPLATES as readonly string[]).includes(plan.kind)) u.searchParams.set('type', plan.kind);
+  // mermaid 的 pie 走 opendata(on-slice 标注 + editorial 大标题)—— 默认家族已是霓虹(#240)
+  if (plan.kind === 'pie' && !u.searchParams.has('t')) u.searchParams.set('t', 'opendata');
   for (const [k, v] of plan.params) u.searchParams.append(k, v);
   for (const k of PASSTHROUGH) {
     const v = url.searchParams.get(k);

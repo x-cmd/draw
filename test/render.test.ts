@@ -27,15 +27,15 @@ import { INTER_WIDTHS } from '../src/styles/inter.js';
 import { renderHbarByMode } from '../src/render/hbar-spec.js';
 import { VARIANTS } from '../src/styles/index.js';
 import { resolveVersion, CURRENT_VERSION } from '../src/version.js';
-import { resolveSkin } from '../src/styles/index.js';
+import { resolveSkin, DEFAULT_FAMILY } from '../src/styles/index.js';
 
-const SKIN = resolveSkin('pie', null, 'light'); // 默认=opendata(onSlice)
+const SKIN = resolveSkin('pie', 'opendata', 'light'); // opendata=onSlice(默认家族现在是 neon,#240)
 const LEGEND_SKIN = resolveSkin('pie', 'market-mono', 'light'); // legend 模式
-const LINE_SKIN = resolveSkin('line', null, 'light'); // 默认=shadcn
+const LINE_SKIN = resolveSkin('line', 'shadcn', 'light'); // shadcn
 const BAR_SKIN = resolveSkin('bar', 'base', 'light'); // 显式 base(bar 默认已改 evil,num=none)
 const HBAR_SKIN = resolveSkin('hbar', null, 'light'); // base 水平柱
 const COMBO_SKIN = resolveSkin('combo', null, 'light'); // base 混合
-const AREA_SKIN = resolveSkin('area', null, 'light'); // 默认=evil(双系列虚线面积)
+const AREA_SKIN = resolveSkin('area', 'evil', 'light'); // 默认=evil(双系列虚线面积)
 const O = { width: 560, height: 300, version: 1, skin: SKIN };
 const OL = { width: 560, height: 300, version: 1, skin: LEGEND_SKIN };
 const LO = { width: 560, height: 300, version: 1, skin: LINE_SKIN };
@@ -375,7 +375,7 @@ describe('multi-series', () => {
     const svg = renderBarMulti(spec, { width: 960, height: 520, version: 1, skin });
     expect((svg.match(/rx="4"/g) ?? []).length).toBe(4); // 四角圆角柱
     expect(svg).toContain('stroke-dasharray="4 6"'); // 虚线网格
-    expect(svg).toContain('<line x1="76" y1="448" x2="910"'); // 规范几何:left 76/右 910/底 448
+    expect(svg).toContain('<line x1="68" y1="466" x2="936"'); // #240 带底后:左 68/右 936/底 466
     expect(svg).not.toMatch(/font-size="10.5"/); // 默认无数值标注
   });
 
@@ -883,8 +883,8 @@ describe('measure 层纯函数', () => {
 
 describe('短链与直接 GET 一致性', () => {
   it('缺省 t= 存第一个变体 family:短链渲染与直接 GET 同尺寸、标题保留', () => {
-    const theme = VARIANTS.bar[0].family; // createHandler 修复后的存储值
-    expect(theme).toBe('evil');
+    const theme = DEFAULT_FAMILY; // 缺省 t= 存解析后的默认家族(霓虹)
+    expect(theme).toBe('neon');
     const spec = { title: 'Weekly downloads', unit: 'stars', data: [{ label: 'Mon', value: 1200 }, { label: 'Tue', value: 1800 }, { label: 'Wed', value: 1500 }] };
     const svg = renderStored({ template: 'bar', theme, spec } as never, {
       width: 960, height: 520, version: 1,

@@ -17,7 +17,7 @@ export const HBAR_VARIANTS: Variant[] = [
     neutrals: { faint: duo(C_openHbar['slate']) }, // 参考线用石板灰
     size: [960, 480],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       hbarMode: 'rows',
       grid: 'dashed', gridDash: '4 6',
       num: 'none',
@@ -31,7 +31,7 @@ export const HBAR_VARIANTS: Variant[] = [
     neutrals: { faint: duo(C_xcmd['track-light'], C_xcmd['track']) },
     size: [920, 300],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       hbarMode: 'cells',
       grid: 'none', baseline: 'none',
       num: 'none',
@@ -45,7 +45,7 @@ export const HBAR_VARIANTS: Variant[] = [
     neutrals: { faint: duo(C_xcmd['track-light'], C_xcmd['track']) },
     size: [820, 370],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       hbarMode: 'diverging',
       grid: 'none', baseline: 'none',
       legend: 'top-right', legendShape: 'circle',
@@ -59,7 +59,7 @@ export const HBAR_VARIANTS: Variant[] = [
     series: [duo(C_scoreHbar['black'], '#E4E4E7')],
     size: [960, 560],
     rules: {
-      canvas: 'plain',
+      canvas: 'card',
       hbarMode: 'lift',
       grid: 'dashed', gridDash: '3 5',
       num: 'none',

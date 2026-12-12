@@ -69,8 +69,8 @@ export function renderBarMulti(spec: MultiSpec, o: RenderOpts): string {
   }
   const geo = plain ? barGeo(width, height, !!spec.title, { ticks }) : null;
   const contentTop = geo
-    ? Math.max(geo.top, pad + (spec.title || spec.subtitle ? 32 : 0) + (spec.unit ? 18 : 0) + 24)
-    : pad + (spec.title || spec.subtitle ? 32 : 0) + (spec.unit ? 18 : 0) + 24;
+    ? Math.max(geo.top, pad + (spec.title || spec.subtitle ? 42 : 0) + (spec.unit ? 18 : 0) + 24)
+    : pad + (spec.title || spec.subtitle ? 42 : 0) + (spec.unit ? 18 : 0) + 24;
   const left = geo ? geo.left : Math.max(pad + 44, yTickInset({ ticks }));
   // 参考线文案在绘图区右边 —— 先给它腾出位置(否则只能翻到左边跟刻度叠字)
   const right = (geo ? geo.right : width - pad) - refLabelReserve(refLinesOf(o));

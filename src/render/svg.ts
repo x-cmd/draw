@@ -112,7 +112,8 @@ export function scaleMeta(
  * @param titleBaseline 标题基线 y;没有标题传 undefined
  */
 export function legendRowY(titleBaseline: number | undefined, pad = 24): number {
-  return titleBaseline === undefined ? pad + 14 : titleBaseline + 22;
+  // 标题加大后,图例行往下让一让(#240:标题与图之间要「拼开距离」)
+  return titleBaseline === undefined ? pad + 14 : titleBaseline + 30;
 }
 
 // 顶部图例:anchor='left' 从左往右(shadcn 圆点) | 'right' 从右往左(Evil 方块)
@@ -458,15 +459,25 @@ export function editorialTitle(title: string, width: number, pad: number): { svg
   return { svg, height: lines.length * 34.5 + 10 };
 }
 
+// 主标题几何 —— 一处说了算(#240):字号 24 / 基线 pad+18 / 标题块占高 34。
+// 渲染器排版一律用 TITLE_BLOCK_H,别再各自写死 24/32(散了就得逐个改)。
+export const TITLE_FS = 24;
+export const TITLE_BLOCK_H = 34;
+
+/** 主标题一行 —— 字号/字重/基线统一走这里(别处别再手写 font-size="18") */
+export function titleText(title: string, x: number, y: number): string {
+  return `<text x="${r2(x)}" y="${r2(y)}" font-size="${TITLE_FS}" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(title)}</text>`;
+}
+
 export function titleBlock(title: string | undefined, pad = 24): string {
   if (!title) return '';
-  return `<text x="${pad}" y="${pad + 14}" font-size="18" font-weight="500" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(title)}</text>`;
+  return titleText(title, pad, pad + 18);
 }
 
 /** 副标题:标题下面那一行(小字、弱色)—— 跟标题共用左侧基线 ✓ */
 export function subtitleBlock(subtitle: string | undefined, pad = 24, hasTitle = true): string {
   if (!subtitle) return '';
-  const y = pad + (hasTitle ? 30 : 14);
+  const y = pad + (hasTitle ? 38 : 14);
   return `<text x="${pad}" y="${y}" font-size="13" fill="var(--d-muted)">${esc(subtitle)}</text>`;
 }
 
