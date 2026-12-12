@@ -34296,7 +34296,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        6.67,
-       33.14
+       33.73
       ],
       "symbol": "path://M21 3.3a1 1 0 1 0-1.9-.6l-8 26a1 1 0 0 0 1.9 .6zM9.7 8.3a1 1 0 0 1 0 1.4L3.4 16l6.3 6.3a1 1 0 0 1-1.4 1.4l-7-7a1 1 0 0 1 0-1.4l7-7a1 1 0 0 1 1.4 0m12.6 0a1 1 0 0 0 0 1.4L28.6 16l-6.3 6.3a1 1 0 0 0 1.4 1.4l7-7a1 1 0 0 0 0-1.4l-7-7a1 1 0 0 0-1.4 0",
       "symbolSize": 24,
@@ -34307,7 +34307,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        6.67,
-       29.61
+       30.39
       ],
       "symbol": "path://M5 16a11 11 0 0 1 16.5-9.5 1 1 0 0 0 1-1.7A13 13 0 1 0 29 16a1 1 0 0 0-2 0 11 11 0 1 1-22 0M30.7 6.7a1 1 0 0 0-1.4-1.4L16 18.6 10.7 13.3a1 1 0 1 0-1.4 1.4l6 6a1 1 0 0 0 1.4 0z",
       "symbolSize": 24,
@@ -34317,7 +34317,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       40,
+       38.22,
        37.45
       ],
       "symbol": "path://M16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
@@ -34328,8 +34328,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       39.56,
-       33.14
+       37.78,
+       33.73
       ],
       "symbol": "path://M2 5.7c1.8-.7 4.3-1.5 6.8-1.8 2.7-.3 4.9 .1 6.2 1.5v19.5c-1.9-1.1-4.2-1.2-6.4-1-2.4 .2-4.7 .9-6.6 1.6zm15-.3c1.3-1.4 3.6-1.8 6.2-1.5 2.5 .2 5 1 6.8 1.8v19.8c-1.8-.7-4.2-1.4-6.6-1.6-2.2-.2-4.6-.1-6.4 1zM16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
       "symbolSize": 24,
@@ -34339,8 +34339,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       39.56,
-       29.61
+       37.78,
+       30.39
       ],
       "symbol": "path://M15.9 4A.3 .3 0 0 1 16 4a.3 .3 0 0 1 .1 0 .3 .3 0 0 1 .1 .1l13.7 23.3c.1 .1 .1 .2 0 .4a.4 .4 0 0 1-.1 .1 .2 .2 0 0 1-.1 0H2.3a.2 .2 0 0 1-.1-0 .4 .4 0 0 1-.1-.1 .4 .4 0 0 1 0-.4L15.8 4.1a.3 .3 0 0 1 .1-.1m2.1-.9a2.3 2.3 0 0 0-3.9 0L.3 26.5c-.9 1.6 .2 3.5 2 3.5h27.4c1.8 0 2.9-2 2-3.5zM14 24a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14.2 12a1.8 1.8 0 1 1 3.6 0l-.7 7a1.1 1.1 0 0 1-2.2 0z",
       "symbolSize": 24,
@@ -34350,7 +34350,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       72.89,
+       69.33,
        37.45
       ],
       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zm-12 16A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm12 0A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm12 0a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z",
@@ -34361,8 +34361,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       72.44,
-       33.14
+       68.89,
+       33.73
       ],
       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zM17 10a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1zM0 23A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z",
       "symbolSize": 24,
@@ -34372,8 +34372,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       72.44,
-       29.61
+       68.89,
+       30.39
       ],
       "symbol": "path://M10 4V0H0v10h4v12H0v10h10v-4h12v4h10v-10h-4V10h4V0h-10v4zm12 2v4h4v12h-4v4H10v-4H6V10h4V6zm2-4h6v6h-6zm6 22v6h-6v-6zM8 30H2v-6h6zM2 8V2h6v6z",
       "symbolSize": 24,
@@ -34383,7 +34383,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       72.89,
+       69.33,
        65.1
       ],
       "symbol": "path://M10.1 1.1C12.3 .5 14.6 0 16 0s3.7 .5 5.9 1.1c2.2 .6 4.5 1.3 5.8 1.7a3.1 3.1 0 0 1 2.1 2.5c1.2 9-1.6 15.6-4.9 20a23.6 23.6 0 0 1-5 4.9 14 14 0 0 1-2.1 1.2c-.6 .3-1.2 .5-1.7 .5s-1.1-.2-1.7-.5a14 14 0 0 1-2.1-1.2 23.6 23.6 0 0 1-5-4.9C3.9 21 1.1 14.3 2.3 5.4A3.1 3.1 0 0 1 4.4 2.9 126 126 0 0 1 10.1 1.1",
@@ -34394,8 +34394,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       72.44,
-       60.78
+       68.89,
+       61.37
       ],
       "symbol": "path://M32 16s-6-11-16-11S0 16 0 16s6 11 16 11S32 16 32 16M2.3 16a26 26 0 0 1 3.3-4.1C8.2 9.3 11.8 7 16 7s7.8 2.3 10.3 4.9A26 26 0 0 1 29.7 16q-.2 .3-.4 .6c-.7 1-1.7 2.2-2.9 3.5C23.8 22.7 20.2 25 16 25s-7.8-2.3-10.3-4.9A26 26 0 0 1 2.3 16zM16 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10M9 16a7 7 0 1 1 14 0 7 7 0 0 1-14 0",
       "symbolSize": 24,
@@ -34405,8 +34405,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      },
      {
       "value": [
-       72.44,
-       57.25
+       68.89,
+       58.04
       ],
       "symbol": "path://M14 2.8V8H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10v12h4v-12h7.1a2 2 0 0 0 1.5-.7l3.9-4.6a1 1 0 0 0 0-1.3L26.6 8.7a2 2 0 0 0-1.5-.7H18V2.8a2 2 0 0 0-4 0M25.1 10l3.3 4-3.3 4H4V10z",
       "symbolSize": 24,
@@ -34453,7 +34453,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "shape": {
      "x": 20,
      "y": 604,
-     "width": 244,
+     "width": 232,
      "height": 216,
      "r": 16
     },
@@ -34522,7 +34522,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 86,
-    "top": 669,
+    "top": 663,
     "style": {
      "text": "写常规业务代码",
      "fill": "#F8F8F2",
@@ -34537,7 +34537,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 86,
-    "top": 705,
+    "top": 697,
     "style": {
      "text": "写单元测试",
      "fill": "#F8F8F2",
@@ -34553,7 +34553,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 86,
-     "y": 788,
+     "y": 786,
      "width": 116,
      "height": 26,
      "r": 13
@@ -34567,7 +34567,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 104.45,
-    "top": 788,
+    "top": 786,
     "style": {
      "text": "AI 直接接手",
      "fill": "#50FA7B",
@@ -34582,9 +34582,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 316,
+     "x": 300,
      "y": 604,
-     "width": 244,
+     "width": 232,
      "height": 216,
      "r": 16
     },
@@ -34597,7 +34597,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 316,
+     "x": 300,
      "y": 604,
      "width": 6,
      "height": 216,
@@ -34612,7 +34612,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "circle",
     "shape": {
-     "cx": 408,
+     "cx": 392,
      "cy": 638,
      "r": 15
     },
@@ -34622,7 +34622,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 403.6,
+    "left": 387.6,
     "top": 625,
     "style": {
      "text": "2",
@@ -34637,7 +34637,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 434,
+    "left": 418,
     "top": 625,
     "style": {
      "text": "信息处理与知识检索",
@@ -34652,8 +34652,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 382,
-    "top": 669,
+    "left": 366,
+    "top": 663,
     "style": {
      "text": "查文档",
      "fill": "#F8F8F2",
@@ -34667,8 +34667,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 382,
-    "top": 705,
+    "left": 366,
+    "top": 697,
     "style": {
      "text": "排查常见报错",
      "fill": "#F8F8F2",
@@ -34683,8 +34683,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 382,
-     "y": 788,
+     "x": 366,
+     "y": 786,
      "width": 158,
      "height": 26,
      "r": 13
@@ -34697,8 +34697,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 400.45,
-    "top": 788,
+    "left": 384.45,
+    "top": 786,
     "style": {
      "text": "AI 提效，人做取舍",
      "fill": "#8BE9FD",
@@ -34713,9 +34713,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 612,
+     "x": 580,
      "y": 604,
-     "width": 244,
+     "width": 232,
      "height": 216,
      "r": 16
     },
@@ -34728,7 +34728,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 612,
+     "x": 580,
      "y": 604,
      "width": 6,
      "height": 216,
@@ -34743,7 +34743,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "circle",
     "shape": {
-     "cx": 704,
+     "cx": 672,
      "cy": 638,
      "r": 15
     },
@@ -34753,7 +34753,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 699.6,
+    "left": 667.6,
     "top": 625,
     "style": {
      "text": "3",
@@ -34768,7 +34768,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 730,
+    "left": 698,
     "top": 625,
     "style": {
      "text": "深入理解业务",
@@ -34783,8 +34783,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 678,
-    "top": 669,
+    "left": 646,
+    "top": 663,
     "style": {
      "text": "拆解模糊需求",
      "fill": "#F8F8F2",
@@ -34798,8 +34798,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 678,
-    "top": 705,
+    "left": 646,
+    "top": 697,
     "style": {
      "text": "设计系统边界",
      "fill": "#F8F8F2",
@@ -34814,8 +34814,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 678,
-     "y": 788,
+     "x": 646,
+     "y": 786,
      "width": 158,
      "height": 26,
      "r": 13
@@ -34828,8 +34828,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 696.45,
-    "top": 788,
+    "left": 664.45,
+    "top": 786,
     "style": {
      "text": "人主导，AI 当副驾",
      "fill": "#BD93F9",
@@ -34844,9 +34844,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 612,
+     "x": 580,
      "y": 322,
-     "width": 244,
+     "width": 232,
      "height": 216,
      "r": 16
     },
@@ -34859,7 +34859,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 612,
+     "x": 580,
      "y": 322,
      "width": 6,
      "height": 216,
@@ -34874,7 +34874,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "circle",
     "shape": {
-     "cx": 704,
+     "cx": 672,
      "cy": 356,
      "r": 15
     },
@@ -34884,7 +34884,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 699.6,
+    "left": 667.6,
     "top": 343,
     "style": {
      "text": "4",
@@ -34899,7 +34899,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 730,
+    "left": 698,
     "top": 343,
     "style": {
      "text": "人承担判断与责任",
@@ -34914,8 +34914,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 678,
-    "top": 387,
+    "left": 646,
+    "top": 381,
     "style": {
      "text": "审查代码风险",
      "fill": "#F8F8F2",
@@ -34929,8 +34929,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 678,
-    "top": 423,
+    "left": 646,
+    "top": 415,
     "style": {
      "text": "生产环境决策",
      "fill": "#F8F8F2",
@@ -34945,8 +34945,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "rect",
     "shape": {
-     "x": 678,
-     "y": 506,
+     "x": 646,
+     "y": 504,
      "width": 116,
      "height": 26,
      "r": 13
@@ -34959,8 +34959,8 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 687,
-    "top": 506,
+    "left": 655,
+    "top": 504,
     "style": {
      "text": "短期内难以外包",
      "fill": "#FF5555",
@@ -34975,9 +34975,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 734,
+     "x1": 696,
      "y1": 576,
-     "x2": 734,
+     "x2": 696,
      "y2": 559
     },
     "style": {
@@ -34988,9 +34988,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 727,
+     "x1": 689,
      "y1": 563.2,
-     "x2": 734,
+     "x2": 696,
      "y2": 552
     },
     "style": {
@@ -35001,9 +35001,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 741,
+     "x1": 703,
      "y1": 563.2,
-     "x2": 734,
+     "x2": 696,
      "y2": 552
     },
     "style": {
@@ -35014,9 +35014,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 260,
+     "x1": 248,
      "y1": 638,
-     "x2": 279,
+     "x2": 267,
      "y2": 638
     },
     "style": {
@@ -35027,9 +35027,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 279,
+     "x1": 267,
      "y1": 626.8,
-     "x2": 283.2,
+     "x2": 271.2,
      "y2": 638
     },
     "style": {
@@ -35040,9 +35040,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 279,
+     "x1": 267,
      "y1": 649.2,
-     "x2": 283.2,
+     "x2": 271.2,
      "y2": 638
     },
     "style": {
@@ -35053,11 +35053,11 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 20,
-    "top": 861,
+    "top": 857,
     "style": {
      "text": "AI 接手 · 标准化执行，工时快速下降",
      "fill": "#8BE9FD",
-     "fontSize": 19,
+     "fontSize": 17,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -35069,9 +35069,48 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 20,
-     "y1": 902,
-     "x2": 490,
-     "y2": 902
+     "y1": 896,
+     "x2": 270,
+     "y2": 896
+    },
+    "style": {
+     "stroke": "#8BE9FD",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 254,
+     "y1": 896,
+     "x2": 277,
+     "y2": 896
+    },
+    "style": {
+     "stroke": "#8BE9FD",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 277,
+     "y1": 884.8,
+     "x2": 281.2,
+     "y2": 896
+    },
+    "style": {
+     "stroke": "#8BE9FD",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 277,
+     "y1": 907.2,
+     "x2": 281.2,
+     "y2": 896
     },
     "style": {
      "stroke": "#8BE9FD",
@@ -35080,7 +35119,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 333,
     "style": {
      "text": "人",
@@ -35095,7 +35134,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 353,
     "style": {
      "text": "来",
@@ -35110,7 +35149,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 373,
     "style": {
      "text": "做",
@@ -35125,7 +35164,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 393,
     "style": {
      "text": "主",
@@ -35140,7 +35179,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 873.325,
+    "left": 829.325,
     "top": 413,
     "style": {
      "text": "·",
@@ -35155,7 +35194,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 433,
     "style": {
      "text": "判",
@@ -35170,7 +35209,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 453,
     "style": {
      "text": "断",
@@ -35185,7 +35224,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 473,
     "style": {
      "text": "与",
@@ -35200,7 +35239,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 493,
     "style": {
      "text": "责",
@@ -35215,7 +35254,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 513,
     "style": {
      "text": "任",
@@ -35230,7 +35269,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 873.325,
+    "left": 829.325,
     "top": 533,
     "style": {
      "text": ",",
@@ -35245,7 +35284,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 553,
     "style": {
      "text": "价",
@@ -35260,7 +35299,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 573,
     "style": {
      "text": "值",
@@ -35275,7 +35314,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 593,
     "style": {
      "text": "上",
@@ -35290,7 +35329,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 869.5,
+    "left": 825.5,
     "top": 613,
     "style": {
      "text": "升",
@@ -35306,10 +35345,49 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "line",
     "shape": {
-     "x1": 893,
-     "y1": 332,
-     "x2": 893,
-     "y2": 646
+     "x1": 849,
+     "y1": 646,
+     "x2": 849,
+     "y2": 362
+    },
+    "style": {
+     "stroke": "#FF5555",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 849,
+     "y1": 378,
+     "x2": 849,
+     "y2": 369
+    },
+    "style": {
+     "stroke": "#FF5555",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 842,
+     "y1": 373.2,
+     "x2": 849,
+     "y2": 362
+    },
+    "style": {
+     "stroke": "#FF5555",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 856,
+     "y1": 373.2,
+     "x2": 849,
+     "y2": 362
     },
     "style": {
      "stroke": "#FF5555",
@@ -35348,7 +35426,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.67,
-       83.92
+       84.9
       ],
       "symbol": "path://M18.8 2.1c-.8-2.8-4.8-2.8-5.6 0l-.2 .7a2.9 2.9 0 0 1-4.2 1.7l-.6-.3c-2.6-1.4-5.4 1.4-4 4l.3 .6c.9 1.6 0 3.7-1.7 4.2l-.7 .2c-2.8 .8-2.8 4.8 0 5.6l.7 .2a2.9 2.9 0 0 1 1.7 4.2l-.3 .6c-1.4 2.6 1.4 5.4 4 4l.6-.3a2.9 2.9 0 0 1 4.2 1.7l.2 .7c.8 2.8 4.8 2.8 5.6 0l.2-.7a2.9 2.9 0 0 1 4.2-1.7l.6 .3c2.6 1.4 5.4-1.4 4-4l-.3-.6a2.9 2.9 0 0 1 1.7-4.2l.7-.2c2.8-.8 2.8-4.8 0-5.6l-.7-.2a2.9 2.9 0 0 1-1.7-4.2l.3-.6c1.4-2.6-1.4-5.4-4-4l-.6 .3a2.9 2.9 0 0 1-4.2-1.7zM16 21.9a5.9 5.9 0 1 1 0-11.7 5.9 5.9 0 0 1 0 11.7z",
       "symbolSize": 30,
@@ -35359,7 +35437,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       79.61
+       81.18
       ],
       "symbol": "path://M21 3.3a1 1 0 1 0-1.9-.6l-8 26a1 1 0 0 0 1.9 .6zM9.7 8.3a1 1 0 0 1 0 1.4L3.4 16l6.3 6.3a1 1 0 0 1-1.4 1.4l-7-7a1 1 0 0 1 0-1.4l7-7a1 1 0 0 1 1.4 0m12.6 0a1 1 0 0 0 0 1.4L28.6 16l-6.3 6.3a1 1 0 0 0 1.4 1.4l7-7a1 1 0 0 0 0-1.4l-7-7a1 1 0 0 0-1.4 0",
       "symbolSize": 24,
@@ -35370,7 +35448,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       76.08
+       77.84
       ],
       "symbol": "path://M5 16a11 11 0 0 1 16.5-9.5 1 1 0 0 0 1-1.7A13 13 0 1 0 29 16a1 1 0 0 0-2 0 11 11 0 1 1-22 0M30.7 6.7a1 1 0 0 0-1.4-1.4L16 18.6 10.7 13.3a1 1 0 1 0-1.4 1.4l6 6a1 1 0 0 0 1.4 0z",
       "symbolSize": 24,
@@ -35381,7 +35459,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.67,
-       64.31
+       67.75
       ],
       "symbol": "path://M16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
       "symbolSize": 30,
@@ -35392,7 +35470,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       60
+       64.02
       ],
       "symbol": "path://M2 5.7c1.8-.7 4.3-1.5 6.8-1.8 2.7-.3 4.9 .1 6.2 1.5v19.5c-1.9-1.1-4.2-1.2-6.4-1-2.4 .2-4.7 .9-6.6 1.6zm15-.3c1.3-1.4 3.6-1.8 6.2-1.5 2.5 .2 5 1 6.8 1.8v19.8c-1.8-.7-4.2-1.4-6.6-1.6-2.2-.2-4.6-.1-6.4 1zM16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
       "symbolSize": 24,
@@ -35403,7 +35481,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       56.47
+       60.69
       ],
       "symbol": "path://M15.9 4A.3 .3 0 0 1 16 4a.3 .3 0 0 1 .1 0 .3 .3 0 0 1 .1 .1l13.7 23.3c.1 .1 .1 .2 0 .4a.4 .4 0 0 1-.1 .1 .2 .2 0 0 1-.1 0H2.3a.2 .2 0 0 1-.1-0 .4 .4 0 0 1-.1-.1 .4 .4 0 0 1 0-.4L15.8 4.1a.3 .3 0 0 1 .1-.1m2.1-.9a2.3 2.3 0 0 0-3.9 0L.3 26.5c-.9 1.6 .2 3.5 2 3.5h27.4c1.8 0 2.9-2 2-3.5zM14 24a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14.2 12a1.8 1.8 0 1 1 3.6 0l-.7 7a1.1 1.1 0 0 1-2.2 0z",
       "symbolSize": 24,
@@ -35414,7 +35492,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.67,
-       44.71
+       45.2
       ],
       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zm-12 16A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm12 0A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm12 0a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z",
       "symbolSize": 30,
@@ -35425,7 +35503,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       40.39
+       41.47
       ],
       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zM17 10a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1zM0 23A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z",
       "symbolSize": 24,
@@ -35436,7 +35514,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       36.86
+       38.14
       ],
       "symbol": "path://M10 4V0H0v10h4v12H0v10h10v-4h12v4h10v-10h-4V10h4V0h-10v4zm12 2v4h4v12h-4v4H10v-4H6V10h4V6zm2-4h6v6h-6zm6 22v6h-6v-6zM8 30H2v-6h6zM2 8V2h6v6z",
       "symbolSize": 24,
@@ -35447,7 +35525,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.67,
-       25.1
+       28.04
       ],
       "symbol": "path://M10.1 1.1C12.3 .5 14.6 0 16 0s3.7 .5 5.9 1.1c2.2 .6 4.5 1.3 5.8 1.7a3.1 3.1 0 0 1 2.1 2.5c1.2 9-1.6 15.6-4.9 20a23.6 23.6 0 0 1-5 4.9 14 14 0 0 1-2.1 1.2c-.6 .3-1.2 .5-1.7 .5s-1.1-.2-1.7-.5a14 14 0 0 1-2.1-1.2 23.6 23.6 0 0 1-5-4.9C3.9 21 1.1 14.3 2.3 5.4A3.1 3.1 0 0 1 4.4 2.9 126 126 0 0 1 10.1 1.1",
       "symbolSize": 30,
@@ -35458,7 +35536,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       20.78
+       24.31
       ],
       "symbol": "path://M32 16s-6-11-16-11S0 16 0 16s6 11 16 11S32 16 32 16M2.3 16a26 26 0 0 1 3.3-4.1C8.2 9.3 11.8 7 16 7s7.8 2.3 10.3 4.9A26 26 0 0 1 29.7 16q-.2 .3-.4 .6c-.7 1-1.7 2.2-2.9 3.5C23.8 22.7 20.2 25 16 25s-7.8-2.3-10.3-4.9A26 26 0 0 1 2.3 16zM16 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10M9 16a7 7 0 1 1 14 0 7 7 0 0 1-14 0",
       "symbolSize": 24,
@@ -35469,7 +35547,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
      {
       "value": [
        34.22,
-       17.25
+       20.98
       ],
       "symbol": "path://M14 2.8V8H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10v12h4v-12h7.1a2 2 0 0 0 1.5-.7l3.9-4.6a1 1 0 0 0 0-1.3L26.6 8.7a2 2 0 0 0-1.5-.7H18V2.8a2 2 0 0 0-4 0M25.1 10l3.3 4-3.3 4H4V10z",
       "symbolSize": 24,
@@ -35515,9 +35593,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 130,
+     "y": 120,
      "width": 364,
-     "height": 168,
+     "height": 150,
      "r": 16
     },
     "style": {
@@ -35530,9 +35608,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 130,
+     "y": 120,
      "width": 6,
-     "height": 168,
+     "height": 150,
      "r": 3
     },
     "style": {
@@ -35545,7 +35623,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "circle",
     "shape": {
      "cx": 360,
-     "cy": 164,
+     "cy": 154,
      "r": 15
     },
     "style": {
@@ -35555,7 +35633,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 355.6,
-    "top": 151,
+    "top": 141,
     "style": {
      "text": "1",
      "fill": "#282A36",
@@ -35570,7 +35648,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 386,
-    "top": 151,
+    "top": 141,
     "style": {
      "text": "可标准化",
      "fill": "#50FA7B",
@@ -35585,7 +35663,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 195,
+    "top": 179,
     "style": {
      "text": "写常规业务代码",
      "fill": "#F8F8F2",
@@ -35600,7 +35678,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 231,
+    "top": 213,
     "style": {
      "text": "写单元测试",
      "fill": "#F8F8F2",
@@ -35616,7 +35694,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 334,
-     "y": 266,
+     "y": 236,
      "width": 137,
      "height": 26,
      "r": 13
@@ -35630,7 +35708,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 354.475,
-    "top": 266,
+    "top": 236,
     "style": {
      "text": "AI 直接接手",
      "fill": "#50FA7B",
@@ -35646,9 +35724,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 450,
-     "y1": 304,
+     "y1": 272,
      "x2": 450,
-     "y2": 319
+     "y2": 285
     },
     "style": {
      "stroke": "#50FA7B",
@@ -35659,9 +35737,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 443,
-     "y1": 314.8,
+     "y1": 280.8,
      "x2": 450,
-     "y2": 326
+     "y2": 292
     },
     "style": {
      "stroke": "#50FA7B",
@@ -35672,9 +35750,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 457,
-     "y1": 314.8,
+     "y1": 280.8,
      "x2": 450,
-     "y2": 326
+     "y2": 292
     },
     "style": {
      "stroke": "#50FA7B",
@@ -35685,9 +35763,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 330,
+     "y": 295,
      "width": 364,
-     "height": 168,
+     "height": 150,
      "r": 16
     },
     "style": {
@@ -35700,9 +35778,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 330,
+     "y": 295,
      "width": 6,
-     "height": 168,
+     "height": 150,
      "r": 3
     },
     "style": {
@@ -35715,7 +35793,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "circle",
     "shape": {
      "cx": 360,
-     "cy": 364,
+     "cy": 329,
      "r": 15
     },
     "style": {
@@ -35725,7 +35803,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 355.6,
-    "top": 351,
+    "top": 316,
     "style": {
      "text": "2",
      "fill": "#282A36",
@@ -35740,7 +35818,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 386,
-    "top": 351,
+    "top": 316,
     "style": {
      "text": "信息处理与知识检索",
      "fill": "#8BE9FD",
@@ -35755,7 +35833,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 395,
+    "top": 354,
     "style": {
      "text": "查文档",
      "fill": "#F8F8F2",
@@ -35770,7 +35848,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 431,
+    "top": 388,
     "style": {
      "text": "排查常见报错",
      "fill": "#F8F8F2",
@@ -35786,7 +35864,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 334,
-     "y": 466,
+     "y": 411,
      "width": 188,
      "height": 26,
      "r": 13
@@ -35800,7 +35878,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 354.475,
-    "top": 466,
+    "top": 411,
     "style": {
      "text": "AI 提效，人做取舍",
      "fill": "#8BE9FD",
@@ -35813,51 +35891,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     }
    },
    {
-    "type": "line",
-    "shape": {
-     "x1": 450,
-     "y1": 504,
-     "x2": 450,
-     "y2": 519
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 443,
-     "y1": 514.8,
-     "x2": 450,
-     "y2": 526
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 457,
-     "y1": 514.8,
-     "x2": 450,
-     "y2": 526
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 530,
+     "y": 525,
      "width": 364,
-     "height": 168,
+     "height": 150,
      "r": 16
     },
     "style": {
@@ -35870,9 +35909,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 530,
+     "y": 525,
      "width": 6,
-     "height": 168,
+     "height": 150,
      "r": 3
     },
     "style": {
@@ -35885,7 +35924,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "circle",
     "shape": {
      "cx": 360,
-     "cy": 564,
+     "cy": 559,
      "r": 15
     },
     "style": {
@@ -35895,7 +35934,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 355.6,
-    "top": 551,
+    "top": 546,
     "style": {
      "text": "3",
      "fill": "#282A36",
@@ -35910,7 +35949,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 386,
-    "top": 551,
+    "top": 546,
     "style": {
      "text": "深入理解业务",
      "fill": "#BD93F9",
@@ -35925,7 +35964,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 595,
+    "top": 584,
     "style": {
      "text": "拆解模糊需求",
      "fill": "#F8F8F2",
@@ -35940,7 +35979,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 631,
+    "top": 618,
     "style": {
      "text": "设计系统边界",
      "fill": "#F8F8F2",
@@ -35956,7 +35995,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 334,
-     "y": 666,
+     "y": 641,
      "width": 188,
      "height": 26,
      "r": 13
@@ -35970,7 +36009,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 354.475,
-    "top": 666,
+    "top": 641,
     "style": {
      "text": "人主导，AI 当副驾",
      "fill": "#BD93F9",
@@ -35986,9 +36025,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 450,
-     "y1": 704,
+     "y1": 677,
      "x2": 450,
-     "y2": 719
+     "y2": 690
     },
     "style": {
      "stroke": "#BD93F9",
@@ -35999,9 +36038,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 443,
-     "y1": 714.8,
+     "y1": 685.8,
      "x2": 450,
-     "y2": 726
+     "y2": 697
     },
     "style": {
      "stroke": "#BD93F9",
@@ -36012,9 +36051,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 457,
-     "y1": 714.8,
+     "y1": 685.8,
      "x2": 450,
-     "y2": 726
+     "y2": 697
     },
     "style": {
      "stroke": "#BD93F9",
@@ -36025,9 +36064,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 730,
+     "y": 700,
      "width": 364,
-     "height": 168,
+     "height": 150,
      "r": 16
     },
     "style": {
@@ -36040,9 +36079,9 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 268,
-     "y": 730,
+     "y": 700,
      "width": 6,
-     "height": 168,
+     "height": 150,
      "r": 3
     },
     "style": {
@@ -36055,7 +36094,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "circle",
     "shape": {
      "cx": 360,
-     "cy": 764,
+     "cy": 734,
      "r": 15
     },
     "style": {
@@ -36065,7 +36104,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 355.6,
-    "top": 751,
+    "top": 721,
     "style": {
      "text": "4",
      "fill": "#282A36",
@@ -36080,7 +36119,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 386,
-    "top": 751,
+    "top": 721,
     "style": {
      "text": "人承担判断与责任",
      "fill": "#FF5555",
@@ -36095,7 +36134,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 795,
+    "top": 759,
     "style": {
      "text": "审查代码风险",
      "fill": "#F8F8F2",
@@ -36110,7 +36149,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 334,
-    "top": 831,
+    "top": 793,
     "style": {
      "text": "生产环境决策",
      "fill": "#F8F8F2",
@@ -36126,7 +36165,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "rect",
     "shape": {
      "x": 334,
-     "y": 866,
+     "y": 816,
      "width": 137,
      "height": 26,
      "r": 13
@@ -36140,7 +36179,7 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    {
     "type": "text",
     "left": 343,
-    "top": 866,
+    "top": 816,
     "style": {
      "text": "短期内难以外包",
      "fill": "#FF5555",
@@ -36154,12 +36193,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 285.65,
-    "top": 899,
+    "left": 294.29999999999995,
+    "top": 459,
     "style": {
      "text": "AI 接手 · 标准化执行，工时快速下降",
      "fill": "#8BE9FD",
-     "fontSize": 19,
+     "fontSize": 18,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -36171,9 +36210,48 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 300,
-     "y1": 942,
-     "x2": 600,
-     "y2": 942
+     "y1": 494,
+     "x2": 578,
+     "y2": 494
+    },
+    "style": {
+     "stroke": "#8BE9FD",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 560,
+     "y1": 494,
+     "x2": 585,
+     "y2": 494
+    },
+    "style": {
+     "stroke": "#8BE9FD",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 585,
+     "y1": 482.8,
+     "x2": 589.2,
+     "y2": 494
+    },
+    "style": {
+     "stroke": "#8BE9FD",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 585,
+     "y1": 505.2,
+     "x2": 589.2,
+     "y2": 494
     },
     "style": {
      "stroke": "#8BE9FD",
@@ -36182,12 +36260,12 @@ export const ECHART_TEMPLATE_PORTRAITS = {
    },
    {
     "type": "text",
-    "left": 301.325,
-    "top": 957,
+    "left": 309.15,
+    "top": 869,
     "style": {
      "text": "人来做主 · 判断与责任，价值上升",
      "fill": "#FF5555",
-     "fontSize": 19,
+     "fontSize": 18,
      "fontWeight": "bold",
      "align": "left",
      "verticalAlign": "middle",
@@ -36199,9 +36277,48 @@ export const ECHART_TEMPLATE_PORTRAITS = {
     "type": "line",
     "shape": {
      "x1": 300,
-     "y1": 1000,
-     "x2": 600,
-     "y2": 1000
+     "y1": 904,
+     "x2": 578,
+     "y2": 904
+    },
+    "style": {
+     "stroke": "#FF5555",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 560,
+     "y1": 904,
+     "x2": 585,
+     "y2": 904
+    },
+    "style": {
+     "stroke": "#FF5555",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 585,
+     "y1": 892.8,
+     "x2": 589.2,
+     "y2": 904
+    },
+    "style": {
+     "stroke": "#FF5555",
+     "lineWidth": 3
+    }
+   },
+   {
+    "type": "line",
+    "shape": {
+     "x1": 585,
+     "y1": 915.2,
+     "x2": 589.2,
+     "y2": 904
     },
     "style": {
      "stroke": "#FF5555",
