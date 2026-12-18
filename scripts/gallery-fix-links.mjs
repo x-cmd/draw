@@ -12,9 +12,9 @@
 //   这一版:
 //     · 图链接 = **只要模板名**(数据在模板里 ✓ 抓图拉得动 ✓ 短 ✓)
 //     · 跳转链接 = 模板名 + **内容**(光读链接就知道画的是什么 ✓)
-//       中文、引号、方括号、大括号 —— **原样**(读起来就是一段 JSON ✓)
-//       空格/圆括号/尖括号/百分号 —— 编码(不然 markdown 会把链接吃掉 ✗
-//       —— github 的渲染器实测:目标里有个 '<' ⇒ 整条链接没了 ⇒ 满屏乱码 ✓)
+//       —— **一律 percent-encode**(枢纽 #239 ✓):非 ASCII 全编码 ✓
+//       (裸中文:边缘直接 400 ✗;裸的 '<' '(' ')':markdown 会把链接吃掉 ✗)
+//       ⇒ 「可读的那一份」只留给**编辑器里给人看** ⇒ 外发的不再是它 ✓
 //     · 3K 的上限照旧(x-cmd/draw 的 lint 就查这个 ✓)
 //     · 手机版(竖排)另开一块 ✓
 //
@@ -28,7 +28,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // 参数(payload)那一套是**纯函数** —— 直接用库里那份(先 npm run build ✓)
-const { buildPayload, qEncode, readableUrl } = await import(join(ROOT, 'dist/render/echart-payload.js'));
+const { buildPayload, qEncode } = await import(join(ROOT, 'dist/render/echart-payload.js'));
 
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
@@ -174,9 +174,10 @@ function rebuild(u, name, mobile) {
     const content = buildPayload(tpl.option, tpl.option, tpl.meta?.content ?? []);
     if (Object.keys(content).length) {
       const withData = `${jump}&d=${qEncode(JSON.stringify(content))}${tail}`;
-      // **可读**的那一份:空格、中文、引号、大括号全还原 ✓
-      const readable = readableUrl(withData);
-      if (readable.length <= LIMIT) jump = readable;
+      // **encode 那一份**(枢纽 #239 ✓)—— 非 ASCII 全编码 ⇒ 任何客户端都开得了 ✓
+      //   (裸中文边缘直接 400 ✗;markdown 里的裸 '<' '(' ')' 还会把链接吃掉 ✗)
+      // ⇒ 「可读的那一份」只留给编辑器里给人看 ⇒ 外发的不再是它 ✓
+      if (withData.length <= LIMIT) jump = withData;
     }
   }
   if (jump === `https://${host}/draw/explore/echarts?tpl=${encodeURIComponent(name)}`) jump += tail;

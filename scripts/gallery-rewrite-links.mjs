@@ -16,7 +16,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // 参数(payload)那一套是**纯函数** —— 直接用库里那份(先 npm run build ✓)
 // (浏览器端、服务端、脚本三处同一套 ⇒ 不会走偏 ✓)
-const { buildPayload, qEncode, readableUrl } = await import(join(ROOT, 'dist/render/echart-payload.js'));
+const { buildPayload, qEncode } = await import(join(ROOT, 'dist/render/echart-payload.js'));
 
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
@@ -94,8 +94,10 @@ function rewrite(url, name) {
   const tail = keep.length ? '&' + keep.join('&') : '';
   const withData = `https://${host}${u.pathname}?tpl=${name}${d}${tail}`;
   const link = withData.length <= LIMIT ? withData : `https://${host}${u.pathname}?tpl=${name}${tail}`;
-  // 显示用可读形态 ⇒ 浏览器自己会编码 ✓ 粘到哪儿都读得懂 ✓
-  return u.pathname.includes('/explore/') ? readableUrl(link) : link;
+  // **一律 percent-encode**(枢纽 #239 ✓)—— 非 ASCII 全编码 ⇒ 任何客户端都开得了 ✓
+  //   (裸中文:边缘直接 400 ✗;markdown 里的裸 '<' '(' ')':链接会被吃掉 ✗)
+  // ⇒ 「可读的那一份」只留给编辑器里给人看 ⇒ 外发的不再是它 ✓
+  return link;
 }
 
 

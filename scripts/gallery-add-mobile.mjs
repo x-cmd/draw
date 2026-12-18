@@ -7,13 +7,14 @@
 //   node scripts/gallery-add-mobile.mjs --dry      只看会改成什么样
 //
 // 图的链接**编码**(抓图是服务端去抓的 ✗ 原始中文它不收 ✓)
-// 跳转的链接**可读**(浏览器自己会编码 ✓ 粘到哪儿都读得懂 ✓)
+// 跳转的链接**也编码**(枢纽 #239 ✓ —— 一律 percent-encode ⇒ 任何客户端都开得了 ✓)
+// 「可读的那一份」只留给编辑器里给人看 ⇒ 外发的不再是它 ✓
 import { execFileSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const { qEncode, readableUrl } = await import(join(ROOT, 'dist/render/echart-payload.js'));
+const { qEncode } = await import(join(ROOT, 'dist/render/echart-payload.js'));
 
 const REPO = 'x-cmd/gallery';
 const NUMBER = 19;
@@ -59,7 +60,7 @@ for (const c of comments) {
   const imgMobile = strip(img).replace(/([?&])d=[^&]*/, '$1m=1');
   const jumpRaw = strip(jump);
   const jumpMobile = jumpRaw.length <= LIMIT ? jumpRaw + '&m=1' : jumpRaw.replace(/([?&])d=[^&]*/, '$1m=1');
-  const add = `\n\n${MARK}\n手机版(竖排、字大):\n\n[![phone](${imgMobile})](${readableUrl(jumpMobile)})\n`;
+  const add = `\n\n${MARK}\n手机版(竖排、字大):\n\n[![phone](${imgMobile})](${jumpMobile})\n`;
 
   const next = body.trimEnd() + add;
   changed += 1;
