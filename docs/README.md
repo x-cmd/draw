@@ -23,6 +23,7 @@ Folder names carry a numeric prefix for ordering — the prefix is dropped when 
 | [Diagram URLs](1-overview/06-diagram-urls/en.md) | one grammar for the diagrams — `n=` / `e=` / `b=`, positions, the type table per kind |
 | [Chart templates](1-overview/09-chart-templates/en.md) | the template carries the chart, the URL carries your change — short links, editable charts, and how to contribute a template |
 | [Readable URLs](1-overview/10-readable-urls/en.md) | display them decoded, send them encoded — why a link can be JSON with Chinese in it, and what the browser does about it |
+| [Where the defenses are](1-overview/11-security/en.md) | data, URLs and outbound requests — the escaping, the scheme allowlists, the SSRF gates, and a six-question checklist before adding an outlet |
 
 ## 2 · Data charts 数据图
 
