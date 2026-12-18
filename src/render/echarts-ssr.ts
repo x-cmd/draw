@@ -1180,6 +1180,25 @@ function pixelRange(option: unknown, key: 'xAxis' | 'yAxis'): { min: number; max
  *
  * @throws ApiError(400) with a corrective example on bad input
  */
+/**
+ * 参数只贴**竖版稿自己声明的那些路径** ✓
+ *
+ * 竖版稿是**另一套结构**(排版整个重画了 ✓)⇒ 基础模板那些路径贴上去
+ * **意思对不上** ⇒ 串味 ✗
+ *   (例:基础模板的 `graphic[5].style.text` 是「可标准化」;
+ *    竖版稿的 `graphic[5]` 可能是别的东西 ⇒ 贴上去就乱了 ✗)
+ * ⇒ 竖版稿的 `$tpl.content` 是**它自己的**路径表 ⇒ 按它过滤 ✓
+ *   (没声明的老稿子 ⇒ 原样贴 ✓ 不破坏已有的 ✓)
+ */
+function filterPayload(payload: unknown, content?: string[]): unknown {
+  if (!content || !content.length) return payload;
+  if (!isObj(payload)) return payload;
+  const keep = new Set(content);
+  const out: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(payload)) if (keep.has(k)) out[k] = v;
+  return out;
+}
+
 export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
   const raw = url.searchParams.get('d');
   const tplId = url.searchParams.get('tpl');
@@ -1210,7 +1229,8 @@ export async function renderEchartsFromUrl(url: URL): Promise<DrawResult> {
     if (portrait && tpl.portraitOption && !wantScale) {
       // **竖版那一稿** ⇒ 手机上的排版**重新设计**过 ✓
       // (缩放救不了 —— 四栏并排的图,手机上就是竖着一列 ✓)
-      user = applyPayload(tpl.portraitOption, payload);
+      // ⇒ 参数**只贴竖版稿自己声明的那些路径** ✓(见 filterPayload ✓)
+      user = applyPayload(tpl.portraitOption, filterPayload(payload, tpl.portraitMeta?.content));
       portraitMode = 'hand';
     } else if (portrait && isObj(tpl.meta.portrait)) {
       user = applyPayload(user, tpl.meta.portrait);

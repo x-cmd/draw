@@ -4430,8 +4430,7 @@ export const ECHART_TEMPLATES = {
     "graphic[40].style.text"
    ],
    "source": "x-cmd/gallery#19 (comment 7552010585)",
-   "portrait": "scale",
-   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓"
+   "portraitNote": "竖版另画一稿(另画一稿 ⇒ 排版整个换掉 ✓):diagram-price-attribution.portrait.echart.json ✓"
   }
  },
  "funnel-convert": {
@@ -29720,8 +29719,7 @@ export const ECHART_TEMPLATES = {
     "series[17].data[2].name"
    ],
    "source": "x-cmd/gallery#19 (comment 7552302325)",
-   "portrait": "scale",
-   "portraitNote": "纯示意图(框与字都按像素写死)⇒ 竖版等比缩到宽度、垂直居中 ✓"
+   "portraitNote": "竖版另画一稿(另画一稿 ⇒ 排版整个换掉 ✓):scatter-diff-tour.portrait.echart.json ✓"
   }
  },
  "scatter-exercise-fatigue": {
@@ -33978,8 +33976,7 @@ export const ECHART_TEMPLATES = {
     "timeline-riemann"
    ],
    "desc": "来自 x-cmd/gallery#19 的例子:黎曼猜想时间线。",
-   "portrait": false,
-   "portraitNote": "时间线:标注是绝对定位的 ⇒ 竖版挤成一团 ⇒ 不给竖版",
+   "portraitNote": "竖版另画一稿(时间从上往下流 ✓):timeline-riemann.portrait.echart.json ✓",
    "content": [
     "title.text",
     "title.subtext",
@@ -34253,2078 +34250,5012 @@ export const ECHART_TEMPLATE_STYLES = {
 /**
  * 竖版那一稿 —— <name>.portrait.echart.json ✓
  * (手机版的排版要**重新设计** ✓ —— 缩放解决不了 ✓)
+ * 每份带自己的 `$tpl` ⇒ 竖版稿认哪些路径,那份稿自己说了算 ✓
  */
 export const ECHART_TEMPLATE_PORTRAITS = {
+ "diagram-price-attribution": {
+  "option": {
+   "backgroundColor": "#0C0F14",
+   "animation": false,
+   "graphic": [
+    {
+     "type": "rect",
+     "shape": {
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "height": 1020
+     },
+     "style": {
+      "fill": {
+       "type": "linear",
+       "x": 0,
+       "y": 0,
+       "x2": 0,
+       "y2": 1,
+       "colorStops": [
+        {
+         "offset": 0,
+         "color": "#151A23"
+        },
+        {
+         "offset": 1,
+         "color": "#0C0F14"
+        }
+       ]
+      }
+     },
+     "silent": true,
+     "z": 0
+    },
+    {
+     "type": "text",
+     "left": 40,
+     "top": 28.8,
+     "style": {
+      "text": "每百万付费 Token 综合均价的下降归因",
+      "fill": "#E9EDF4",
+      "fontSize": 30,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 39,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 60
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 40,
+      "y1": 82,
+      "x2": 860,
+      "y2": 82
+     },
+     "style": {
+      "stroke": "#262E3A",
+      "lineWidth": 1
+     },
+     "silent": true,
+     "z": 2
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 28,
+      "y": 100,
+      "width": 844,
+      "height": 852,
+      "r": 12
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1,
+      "stroke": "#262E3A",
+      "lineWidth": 1
+     },
+     "silent": true,
+     "z": 1
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 40,
+      "y": 128,
+      "width": 820,
+      "height": 72,
+      "r": 8
+     },
+     "style": {
+      "fill": "#1E2530",
+      "opacity": 1,
+      "stroke": "#262E3A",
+      "lineWidth": 1
+     },
+     "silent": true,
+     "z": 1
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 58,
+      "y": 139,
+      "width": 9,
+      "height": 50,
+      "r": 4
+     },
+     "style": {
+      "fill": "#C9804F",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 86,
+     "top": 143.52,
+     "style": {
+      "text": "$0.88",
+      "fill": "#C9804F",
+      "fontSize": 32,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 42,
+      "fontWeight": 700
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 186.64,
+     "top": 151.84,
+     "style": {
+      "text": "1 月均价",
+      "fill": "#8E99A8",
+      "fontSize": 19,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 25
+     },
+     "silent": true,
+     "z": 6
+    },
+    {
+     "type": "text",
+     "left": 58,
+     "top": 256.56,
+     "style": {
+      "text": "缓存命中",
+      "fill": "#E9EDF4",
+      "fontSize": 21,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 27,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 252,
+      "width": 440,
+      "height": 36,
+      "r": 4
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 756,
+     "top": 254.64,
+     "style": {
+      "text": "−33%",
+      "fill": "#E9EDF4",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 31,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 58,
+     "top": 366.56,
+     "style": {
+      "text": "开放权重",
+      "fill": "#E9EDF4",
+      "fontSize": 21,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 27,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 362,
+      "width": 373,
+      "height": 36,
+      "r": 4
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 689,
+     "top": 364.64,
+     "style": {
+      "text": "−28%",
+      "fill": "#E9EDF4",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 31,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 58,
+     "top": 476.56,
+     "style": {
+      "text": "输入密集",
+      "fill": "#E9EDF4",
+      "fontSize": 21,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 27,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 472,
+      "width": 213,
+      "height": 36,
+      "r": 4
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 529,
+     "top": 474.64,
+     "style": {
+      "text": "−16%",
+      "fill": "#E9EDF4",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 31,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 58,
+     "top": 586.56,
+     "style": {
+      "text": "新模型降价",
+      "fill": "#E9EDF4",
+      "fontSize": 21,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 27,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 582,
+      "width": 40,
+      "height": 36,
+      "r": 4
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 356,
+     "top": 584.64,
+     "style": {
+      "text": "−3%",
+      "fill": "#E9EDF4",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 31,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 58,
+     "top": 696.56,
+     "style": {
+      "text": "其他结构项",
+      "fill": "#E9EDF4",
+      "fontSize": 21,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 27,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 692,
+      "width": 267,
+      "height": 36,
+      "r": 4
+     },
+     "style": {
+      "fill": "#59636F",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 583,
+     "top": 694.64,
+     "style": {
+      "text": "−20%",
+      "fill": "#E9EDF4",
+      "fontSize": 24,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 31,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 40,
+      "y": 766,
+      "width": 820,
+      "height": 72,
+      "r": 8
+     },
+     "style": {
+      "fill": "#1E2530",
+      "opacity": 1,
+      "stroke": "#262E3A",
+      "lineWidth": 1
+     },
+     "silent": true,
+     "z": 1
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 58,
+      "y": 777,
+      "width": 9,
+      "height": 50,
+      "r": 4
+     },
+     "style": {
+      "fill": "#7CB5A8",
+      "opacity": 1
+     },
+     "silent": true,
+     "z": 5
+    },
+    {
+     "type": "text",
+     "left": 86,
+     "top": 781.52,
+     "style": {
+      "text": "$0.14",
+      "fill": "#7CB5A8",
+      "fontSize": 32,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 42,
+      "fontWeight": 700
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 186.64,
+     "top": 789.84,
+     "style": {
+      "text": "11 月均价",
+      "fill": "#8E99A8",
+      "fontSize": 19,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 25
+     },
+     "silent": true,
+     "z": 6
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 40,
+      "y": 852,
+      "width": 820,
+      "height": 84,
+      "r": 10
+     },
+     "style": {
+      "fill": "#16212A",
+      "opacity": 1,
+      "stroke": "#9FCDC1",
+      "lineWidth": 1.5
+     },
+     "silent": true,
+     "z": 4
+    },
+    {
+     "type": "text",
+     "left": 421.5,
+     "top": 862.84,
+     "style": {
+      "text": "总降幅",
+      "fill": "#8E99A8",
+      "fontSize": 19,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 25,
+      "fontWeight": 600
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 410.4,
+     "top": 880.96,
+     "style": {
+      "text": "−84%",
+      "fill": "#9FCDC1",
+      "fontSize": 36,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 47,
+      "fontWeight": 700
+     },
+     "silent": true,
+     "z": 8
+    },
+    {
+     "type": "text",
+     "left": 40,
+     "top": 974.76,
+     "style": {
+      "text": "每百万付费 Token 综合均价，2026 年 1 月初至 11 月下旬",
+      "fill": "#8E99A8",
+      "fontSize": 16,
+      "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+      "lineHeight": 21
+     },
+     "silent": true,
+     "z": 8
+    }
+   ]
+  },
+  "meta": {
+   "title": "",
+   "cat": "other",
+   "keywords": [
+    "diagram-price-attribution"
+   ],
+   "desc": "来自 x-cmd/gallery#19 的例子:。",
+   "content": [
+    "graphic[1].style.text",
+    "graphic[6].style.text",
+    "graphic[7].style.text",
+    "graphic[8].style.text",
+    "graphic[10].style.text",
+    "graphic[11].style.text",
+    "graphic[13].style.text",
+    "graphic[14].style.text",
+    "graphic[16].style.text",
+    "graphic[17].style.text",
+    "graphic[19].style.text",
+    "graphic[20].style.text",
+    "graphic[22].style.text",
+    "graphic[25].style.text",
+    "graphic[26].style.text",
+    "graphic[28].style.text",
+    "graphic[29].style.text",
+    "graphic[30].style.text"
+   ],
+   "source": "x-cmd/gallery#19 (comment 7552010585)",
+   "portrait": "hand",
+   "portraitNote": "竖版重画:一行一个因子的横向条(PC 版的竖向瀑布在手机上不好读 ✓)"
+  }
+ },
  "scatter-ai-decomposition.l": {
-  "backgroundColor": "#282A36",
-  "animation": false,
-  "grid": {
-   "left": 0,
-   "right": 0,
-   "top": 0,
-   "bottom": 0
-  },
-  "xAxis": {
-   "type": "value",
-   "min": 0,
-   "max": 100,
-   "show": false
-  },
-  "yAxis": {
-   "type": "value",
-   "min": 0,
-   "max": 100,
-   "show": false
-  },
-  "series": [
-   {
-    "type": "scatter",
-    "symbolSize": 28,
-    "z": 10,
-    "data": [
-     {
-      "value": [
-       7.11,
-       37.45
-      ],
-      "symbol": "path://M18.8 2.1c-.8-2.8-4.8-2.8-5.6 0l-.2 .7a2.9 2.9 0 0 1-4.2 1.7l-.6-.3c-2.6-1.4-5.4 1.4-4 4l.3 .6c.9 1.6 0 3.7-1.7 4.2l-.7 .2c-2.8 .8-2.8 4.8 0 5.6l.7 .2a2.9 2.9 0 0 1 1.7 4.2l-.3 .6c-1.4 2.6 1.4 5.4 4 4l.6-.3a2.9 2.9 0 0 1 4.2 1.7l.2 .7c.8 2.8 4.8 2.8 5.6 0l.2-.7a2.9 2.9 0 0 1 4.2-1.7l.6 .3c2.6 1.4 5.4-1.4 4-4l-.3-.6a2.9 2.9 0 0 1 1.7-4.2l.7-.2c2.8-.8 2.8-4.8 0-5.6l-.7-.2a2.9 2.9 0 0 1-1.7-4.2l.3-.6c1.4-2.6-1.4-5.4-4-4l-.6 .3a2.9 2.9 0 0 1-4.2-1.7zM16 21.9a5.9 5.9 0 1 1 0-11.7 5.9 5.9 0 0 1 0 11.7z",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#50FA7B"
+  "option": {
+   "backgroundColor": "#282A36",
+   "animation": false,
+   "grid": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 100,
+    "show": false
+   },
+   "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 100,
+    "show": false
+   },
+   "series": [
+    {
+     "type": "scatter",
+     "symbolSize": 28,
+     "z": 10,
+     "data": [
+      {
+       "value": [
+        7.11,
+        37.45
+       ],
+       "symbol": "path://M18.8 2.1c-.8-2.8-4.8-2.8-5.6 0l-.2 .7a2.9 2.9 0 0 1-4.2 1.7l-.6-.3c-2.6-1.4-5.4 1.4-4 4l.3 .6c.9 1.6 0 3.7-1.7 4.2l-.7 .2c-2.8 .8-2.8 4.8 0 5.6l.7 .2a2.9 2.9 0 0 1 1.7 4.2l-.3 .6c-1.4 2.6 1.4 5.4 4 4l.6-.3a2.9 2.9 0 0 1 4.2 1.7l.2 .7c.8 2.8 4.8 2.8 5.6 0l.2-.7a2.9 2.9 0 0 1 4.2-1.7l.6 .3c2.6 1.4 5.4-1.4 4-4l-.3-.6a2.9 2.9 0 0 1 1.7-4.2l.7-.2c2.8-.8 2.8-4.8 0-5.6l-.7-.2a2.9 2.9 0 0 1-1.7-4.2l.3-.6c1.4-2.6-1.4-5.4-4-4l-.6 .3a2.9 2.9 0 0 1-4.2-1.7zM16 21.9a5.9 5.9 0 1 1 0-11.7 5.9 5.9 0 0 1 0 11.7z",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#50FA7B"
+       }
+      },
+      {
+       "value": [
+        6.67,
+        33.73
+       ],
+       "symbol": "path://M21 3.3a1 1 0 1 0-1.9-.6l-8 26a1 1 0 0 0 1.9 .6zM9.7 8.3a1 1 0 0 1 0 1.4L3.4 16l6.3 6.3a1 1 0 0 1-1.4 1.4l-7-7a1 1 0 0 1 0-1.4l7-7a1 1 0 0 1 1.4 0m12.6 0a1 1 0 0 0 0 1.4L28.6 16l-6.3 6.3a1 1 0 0 0 1.4 1.4l7-7a1 1 0 0 0 0-1.4l-7-7a1 1 0 0 0-1.4 0",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#50FA7B"
+       }
+      },
+      {
+       "value": [
+        6.67,
+        30.39
+       ],
+       "symbol": "path://M5 16a11 11 0 0 1 16.5-9.5 1 1 0 0 0 1-1.7A13 13 0 1 0 29 16a1 1 0 0 0-2 0 11 11 0 1 1-22 0M30.7 6.7a1 1 0 0 0-1.4-1.4L16 18.6 10.7 13.3a1 1 0 1 0-1.4 1.4l6 6a1 1 0 0 0 1.4 0z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#50FA7B"
+       }
+      },
+      {
+       "value": [
+        38.22,
+        37.45
+       ],
+       "symbol": "path://M16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#8BE9FD"
+       }
+      },
+      {
+       "value": [
+        37.78,
+        33.73
+       ],
+       "symbol": "path://M2 5.7c1.8-.7 4.3-1.5 6.8-1.8 2.7-.3 4.9 .1 6.2 1.5v19.5c-1.9-1.1-4.2-1.2-6.4-1-2.4 .2-4.7 .9-6.6 1.6zm15-.3c1.3-1.4 3.6-1.8 6.2-1.5 2.5 .2 5 1 6.8 1.8v19.8c-1.8-.7-4.2-1.4-6.6-1.6-2.2-.2-4.6-.1-6.4 1zM16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#8BE9FD"
+       }
+      },
+      {
+       "value": [
+        37.78,
+        30.39
+       ],
+       "symbol": "path://M15.9 4A.3 .3 0 0 1 16 4a.3 .3 0 0 1 .1 0 .3 .3 0 0 1 .1 .1l13.7 23.3c.1 .1 .1 .2 0 .4a.4 .4 0 0 1-.1 .1 .2 .2 0 0 1-.1 0H2.3a.2 .2 0 0 1-.1-0 .4 .4 0 0 1-.1-.1 .4 .4 0 0 1 0-.4L15.8 4.1a.3 .3 0 0 1 .1-.1m2.1-.9a2.3 2.3 0 0 0-3.9 0L.3 26.5c-.9 1.6 .2 3.5 2 3.5h27.4c1.8 0 2.9-2 2-3.5zM14 24a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14.2 12a1.8 1.8 0 1 1 3.6 0l-.7 7a1.1 1.1 0 0 1-2.2 0z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#8BE9FD"
+       }
+      },
+      {
+       "value": [
+        69.33,
+        37.45
+       ],
+       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zm-12 16A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm12 0A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm12 0a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#BD93F9"
+       }
+      },
+      {
+       "value": [
+        68.89,
+        33.73
+       ],
+       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zM17 10a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1zM0 23A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#BD93F9"
+       }
+      },
+      {
+       "value": [
+        68.89,
+        30.39
+       ],
+       "symbol": "path://M10 4V0H0v10h4v12H0v10h10v-4h12v4h10v-10h-4V10h4V0h-10v4zm12 2v4h4v12h-4v4H10v-4H6V10h4V6zm2-4h6v6h-6zm6 22v6h-6v-6zM8 30H2v-6h6zM2 8V2h6v6z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#BD93F9"
+       }
+      },
+      {
+       "value": [
+        69.33,
+        65.1
+       ],
+       "symbol": "path://M10.1 1.1C12.3 .5 14.6 0 16 0s3.7 .5 5.9 1.1c2.2 .6 4.5 1.3 5.8 1.7a3.1 3.1 0 0 1 2.1 2.5c1.2 9-1.6 15.6-4.9 20a23.6 23.6 0 0 1-5 4.9 14 14 0 0 1-2.1 1.2c-.6 .3-1.2 .5-1.7 .5s-1.1-.2-1.7-.5a14 14 0 0 1-2.1-1.2 23.6 23.6 0 0 1-5-4.9C3.9 21 1.1 14.3 2.3 5.4A3.1 3.1 0 0 1 4.4 2.9 126 126 0 0 1 10.1 1.1",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#FF5555"
+       }
+      },
+      {
+       "value": [
+        68.89,
+        61.37
+       ],
+       "symbol": "path://M32 16s-6-11-16-11S0 16 0 16s6 11 16 11S32 16 32 16M2.3 16a26 26 0 0 1 3.3-4.1C8.2 9.3 11.8 7 16 7s7.8 2.3 10.3 4.9A26 26 0 0 1 29.7 16q-.2 .3-.4 .6c-.7 1-1.7 2.2-2.9 3.5C23.8 22.7 20.2 25 16 25s-7.8-2.3-10.3-4.9A26 26 0 0 1 2.3 16zM16 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10M9 16a7 7 0 1 1 14 0 7 7 0 0 1-14 0",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#FF5555"
+       }
+      },
+      {
+       "value": [
+        68.89,
+        58.04
+       ],
+       "symbol": "path://M14 2.8V8H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10v12h4v-12h7.1a2 2 0 0 0 1.5-.7l3.9-4.6a1 1 0 0 0 0-1.3L26.6 8.7a2 2 0 0 0-1.5-.7H18V2.8a2 2 0 0 0-4 0M25.1 10l3.3 4-3.3 4H4V10z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#FF5555"
+       }
       }
-     },
-     {
-      "value": [
-       6.67,
-       33.73
-      ],
-      "symbol": "path://M21 3.3a1 1 0 1 0-1.9-.6l-8 26a1 1 0 0 0 1.9 .6zM9.7 8.3a1 1 0 0 1 0 1.4L3.4 16l6.3 6.3a1 1 0 0 1-1.4 1.4l-7-7a1 1 0 0 1 0-1.4l7-7a1 1 0 0 1 1.4 0m12.6 0a1 1 0 0 0 0 1.4L28.6 16l-6.3 6.3a1 1 0 0 0 1.4 1.4l7-7a1 1 0 0 0 0-1.4l-7-7a1 1 0 0 0-1.4 0",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#50FA7B"
-      }
-     },
-     {
-      "value": [
-       6.67,
-       30.39
-      ],
-      "symbol": "path://M5 16a11 11 0 0 1 16.5-9.5 1 1 0 0 0 1-1.7A13 13 0 1 0 29 16a1 1 0 0 0-2 0 11 11 0 1 1-22 0M30.7 6.7a1 1 0 0 0-1.4-1.4L16 18.6 10.7 13.3a1 1 0 1 0-1.4 1.4l6 6a1 1 0 0 0 1.4 0z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#50FA7B"
-      }
-     },
-     {
-      "value": [
-       38.22,
-       37.45
-      ],
-      "symbol": "path://M16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#8BE9FD"
-      }
-     },
-     {
-      "value": [
-       37.78,
-       33.73
-      ],
-      "symbol": "path://M2 5.7c1.8-.7 4.3-1.5 6.8-1.8 2.7-.3 4.9 .1 6.2 1.5v19.5c-1.9-1.1-4.2-1.2-6.4-1-2.4 .2-4.7 .9-6.6 1.6zm15-.3c1.3-1.4 3.6-1.8 6.2-1.5 2.5 .2 5 1 6.8 1.8v19.8c-1.8-.7-4.2-1.4-6.6-1.6-2.2-.2-4.6-.1-6.4 1zM16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#8BE9FD"
-      }
-     },
-     {
-      "value": [
-       37.78,
-       30.39
-      ],
-      "symbol": "path://M15.9 4A.3 .3 0 0 1 16 4a.3 .3 0 0 1 .1 0 .3 .3 0 0 1 .1 .1l13.7 23.3c.1 .1 .1 .2 0 .4a.4 .4 0 0 1-.1 .1 .2 .2 0 0 1-.1 0H2.3a.2 .2 0 0 1-.1-0 .4 .4 0 0 1-.1-.1 .4 .4 0 0 1 0-.4L15.8 4.1a.3 .3 0 0 1 .1-.1m2.1-.9a2.3 2.3 0 0 0-3.9 0L.3 26.5c-.9 1.6 .2 3.5 2 3.5h27.4c1.8 0 2.9-2 2-3.5zM14 24a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14.2 12a1.8 1.8 0 1 1 3.6 0l-.7 7a1.1 1.1 0 0 1-2.2 0z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#8BE9FD"
-      }
-     },
-     {
-      "value": [
-       69.33,
-       37.45
-      ],
-      "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zm-12 16A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm12 0A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm12 0a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#BD93F9"
-      }
-     },
-     {
-      "value": [
-       68.89,
-       33.73
-      ],
-      "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zM17 10a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1zM0 23A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#BD93F9"
-      }
-     },
-     {
-      "value": [
-       68.89,
-       30.39
-      ],
-      "symbol": "path://M10 4V0H0v10h4v12H0v10h10v-4h12v4h10v-10h-4V10h4V0h-10v4zm12 2v4h4v12h-4v4H10v-4H6V10h4V6zm2-4h6v6h-6zm6 22v6h-6v-6zM8 30H2v-6h6zM2 8V2h6v6z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#BD93F9"
-      }
-     },
-     {
-      "value": [
-       69.33,
-       65.1
-      ],
-      "symbol": "path://M10.1 1.1C12.3 .5 14.6 0 16 0s3.7 .5 5.9 1.1c2.2 .6 4.5 1.3 5.8 1.7a3.1 3.1 0 0 1 2.1 2.5c1.2 9-1.6 15.6-4.9 20a23.6 23.6 0 0 1-5 4.9 14 14 0 0 1-2.1 1.2c-.6 .3-1.2 .5-1.7 .5s-1.1-.2-1.7-.5a14 14 0 0 1-2.1-1.2 23.6 23.6 0 0 1-5-4.9C3.9 21 1.1 14.3 2.3 5.4A3.1 3.1 0 0 1 4.4 2.9 126 126 0 0 1 10.1 1.1",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#FF5555"
-      }
-     },
-     {
-      "value": [
-       68.89,
-       61.37
-      ],
-      "symbol": "path://M32 16s-6-11-16-11S0 16 0 16s6 11 16 11S32 16 32 16M2.3 16a26 26 0 0 1 3.3-4.1C8.2 9.3 11.8 7 16 7s7.8 2.3 10.3 4.9A26 26 0 0 1 29.7 16q-.2 .3-.4 .6c-.7 1-1.7 2.2-2.9 3.5C23.8 22.7 20.2 25 16 25s-7.8-2.3-10.3-4.9A26 26 0 0 1 2.3 16zM16 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10M9 16a7 7 0 1 1 14 0 7 7 0 0 1-14 0",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#FF5555"
-      }
-     },
-     {
-      "value": [
-       68.89,
-       58.04
-      ],
-      "symbol": "path://M14 2.8V8H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10v12h4v-12h7.1a2 2 0 0 0 1.5-.7l3.9-4.6a1 1 0 0 0 0-1.3L26.6 8.7a2 2 0 0 0-1.5-.7H18V2.8a2 2 0 0 0-4 0M25.1 10l3.3 4-3.3 4H4V10z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#FF5555"
-      }
+     ]
+    }
+   ],
+   "graphic": [
+    {
+     "type": "text",
+     "left": 30,
+     "top": 35,
+     "style": {
+      "text": "AI 拆解职业的思路",
+      "fill": "#F8F8F2",
+      "fontSize": 34,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
      }
-    ]
-   }
-  ],
-  "graphic": [
-   {
-    "type": "text",
-    "left": 30,
-    "top": 39,
-    "style": {
-     "text": "AI 拆解职业的思路",
-     "fill": "#F8F8F2",
-     "fontSize": 34,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 32,
-    "top": 81,
-    "style": {
-     "text": "下面以程序员为例",
-     "fill": "#A9ADC7",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 20,
-     "y": 604,
-     "width": 232,
-     "height": 216,
-     "r": 16
     },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 32,
+     "top": 84.5,
+     "style": {
+      "text": "下面以程序员为例",
+      "fill": "#A9ADC7",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 20,
-     "y": 604,
-     "width": 6,
-     "height": 216,
-     "r": 3
+    {
+     "type": "rect",
+     "shape": {
+      "x": 20,
+      "y": 604,
+      "width": 232,
+      "height": 216,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#50FA7B",
-     "opacity": 1
+    {
+     "type": "rect",
+     "shape": {
+      "x": 20,
+      "y": 604,
+      "width": 6,
+      "height": 216,
+      "r": 3
+     },
+     "style": {
+      "fill": "#50FA7B",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 112,
-     "cy": 638,
-     "r": 15
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 112,
+      "cy": 638,
+      "r": 15
+     },
+     "style": {
+      "fill": "#50FA7B"
+     }
     },
-    "style": {
-     "fill": "#50FA7B"
-    }
-   },
-   {
-    "type": "text",
-    "left": 107.6,
-    "top": 625,
-    "style": {
-     "text": "1",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 138,
-    "top": 625,
-    "style": {
-     "text": "可标准化",
-     "fill": "#50FA7B",
-     "fontSize": 19,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 86,
-    "top": 663,
-    "style": {
-     "text": "写常规业务代码",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 86,
-    "top": 697,
-    "style": {
-     "text": "写单元测试",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 86,
-     "y": 786,
-     "width": 116,
-     "height": 26,
-     "r": 13
+    {
+     "type": "text",
+     "left": 107.6,
+     "top": 630,
+     "style": {
+      "text": "1",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#50FA7B",
-     "opacity": 0.16
+    {
+     "type": "text",
+     "left": 138,
+     "top": 628.5,
+     "style": {
+      "text": "可标准化",
+      "fill": "#50FA7B",
+      "fontSize": 19,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 104.45,
-    "top": 786,
-    "style": {
-     "text": "AI 直接接手",
-     "fill": "#50FA7B",
-     "fontSize": 14,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 300,
-     "y": 604,
-     "width": 232,
-     "height": 216,
-     "r": 16
+    {
+     "type": "text",
+     "left": 86,
+     "top": 668,
+     "style": {
+      "text": "写常规业务代码",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 86,
+     "top": 702,
+     "style": {
+      "text": "写单元测试",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 300,
-     "y": 604,
-     "width": 6,
-     "height": 216,
-     "r": 3
+    {
+     "type": "rect",
+     "shape": {
+      "x": 86,
+      "y": 786,
+      "width": 116,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#50FA7B",
+      "opacity": 0.16
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#8BE9FD",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 104.45,
+     "top": 792,
+     "style": {
+      "text": "AI 直接接手",
+      "fill": "#50FA7B",
+      "fontSize": 14,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 392,
-     "cy": 638,
-     "r": 15
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 604,
+      "width": 232,
+      "height": 216,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#8BE9FD"
-    }
-   },
-   {
-    "type": "text",
-    "left": 387.6,
-    "top": 625,
-    "style": {
-     "text": "2",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 418,
-    "top": 625,
-    "style": {
-     "text": "信息处理与知识检索",
-     "fill": "#8BE9FD",
-     "fontSize": 15,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 366,
-    "top": 663,
-    "style": {
-     "text": "查文档",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 366,
-    "top": 697,
-    "style": {
-     "text": "排查常见报错",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 366,
-     "y": 786,
-     "width": 158,
-     "height": 26,
-     "r": 13
+    {
+     "type": "rect",
+     "shape": {
+      "x": 300,
+      "y": 604,
+      "width": 6,
+      "height": 216,
+      "r": 3
+     },
+     "style": {
+      "fill": "#8BE9FD",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#8BE9FD",
-     "opacity": 0.16
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 392,
+      "cy": 638,
+      "r": 15
+     },
+     "style": {
+      "fill": "#8BE9FD"
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 384.45,
-    "top": 786,
-    "style": {
-     "text": "AI 提效，人做取舍",
-     "fill": "#8BE9FD",
-     "fontSize": 14,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 580,
-     "y": 604,
-     "width": 232,
-     "height": 216,
-     "r": 16
+    {
+     "type": "text",
+     "left": 387.6,
+     "top": 630,
+     "style": {
+      "text": "2",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 418,
+     "top": 630.5,
+     "style": {
+      "text": "信息处理与知识检索",
+      "fill": "#8BE9FD",
+      "fontSize": 15,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 580,
-     "y": 604,
-     "width": 6,
-     "height": 216,
-     "r": 3
+    {
+     "type": "text",
+     "left": 366,
+     "top": 668,
+     "style": {
+      "text": "查文档",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#BD93F9",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 366,
+     "top": 702,
+     "style": {
+      "text": "排查常见报错",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 672,
-     "cy": 638,
-     "r": 15
+    {
+     "type": "rect",
+     "shape": {
+      "x": 366,
+      "y": 786,
+      "width": 158,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#8BE9FD",
+      "opacity": 0.16
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#BD93F9"
-    }
-   },
-   {
-    "type": "text",
-    "left": 667.6,
-    "top": 625,
-    "style": {
-     "text": "3",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 698,
-    "top": 625,
-    "style": {
-     "text": "深入理解业务",
-     "fill": "#BD93F9",
-     "fontSize": 19,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 646,
-    "top": 663,
-    "style": {
-     "text": "拆解模糊需求",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 646,
-    "top": 697,
-    "style": {
-     "text": "设计系统边界",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 646,
-     "y": 786,
-     "width": 158,
-     "height": 26,
-     "r": 13
+    {
+     "type": "text",
+     "left": 384.45,
+     "top": 792,
+     "style": {
+      "text": "AI 提效，人做取舍",
+      "fill": "#8BE9FD",
+      "fontSize": 14,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#BD93F9",
-     "opacity": 0.16
+    {
+     "type": "rect",
+     "shape": {
+      "x": 580,
+      "y": 604,
+      "width": 232,
+      "height": 216,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 664.45,
-    "top": 786,
-    "style": {
-     "text": "人主导，AI 当副驾",
-     "fill": "#BD93F9",
-     "fontSize": 14,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 580,
-     "y": 322,
-     "width": 232,
-     "height": 216,
-     "r": 16
+    {
+     "type": "rect",
+     "shape": {
+      "x": 580,
+      "y": 604,
+      "width": 6,
+      "height": 216,
+      "r": 3
+     },
+     "style": {
+      "fill": "#BD93F9",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 672,
+      "cy": 638,
+      "r": 15
+     },
+     "style": {
+      "fill": "#BD93F9"
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 580,
-     "y": 322,
-     "width": 6,
-     "height": 216,
-     "r": 3
+    {
+     "type": "text",
+     "left": 667.6,
+     "top": 630,
+     "style": {
+      "text": "3",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#FF5555",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 698,
+     "top": 628.5,
+     "style": {
+      "text": "深入理解业务",
+      "fill": "#BD93F9",
+      "fontSize": 19,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 672,
-     "cy": 356,
-     "r": 15
+    {
+     "type": "text",
+     "left": 646,
+     "top": 668,
+     "style": {
+      "text": "拆解模糊需求",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#FF5555"
-    }
-   },
-   {
-    "type": "text",
-    "left": 667.6,
-    "top": 343,
-    "style": {
-     "text": "4",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 698,
-    "top": 343,
-    "style": {
-     "text": "人承担判断与责任",
-     "fill": "#FF5555",
-     "fontSize": 15,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 646,
-    "top": 381,
-    "style": {
-     "text": "审查代码风险",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 646,
-    "top": 415,
-    "style": {
-     "text": "生产环境决策",
-     "fill": "#F8F8F2",
-     "fontSize": 16,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 646,
-     "y": 504,
-     "width": 116,
-     "height": 26,
-     "r": 13
+    {
+     "type": "text",
+     "left": 646,
+     "top": 702,
+     "style": {
+      "text": "设计系统边界",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "fill": "#FF5555",
-     "opacity": 0.16
+    {
+     "type": "rect",
+     "shape": {
+      "x": 646,
+      "y": 786,
+      "width": 158,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#BD93F9",
+      "opacity": 0.16
+     },
+     "silent": true
     },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 655,
-    "top": 504,
-    "style": {
-     "text": "短期内难以外包",
-     "fill": "#FF5555",
-     "fontSize": 14,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 696,
-     "y1": 576,
-     "x2": 696,
-     "y2": 559
+    {
+     "type": "text",
+     "left": 664.45,
+     "top": 792,
+     "style": {
+      "text": "人主导，AI 当副驾",
+      "fill": "#BD93F9",
+      "fontSize": 14,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 689,
-     "y1": 563.2,
-     "x2": 696,
-     "y2": 552
+    {
+     "type": "rect",
+     "shape": {
+      "x": 580,
+      "y": 322,
+      "width": 232,
+      "height": 216,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 703,
-     "y1": 563.2,
-     "x2": 696,
-     "y2": 552
+    {
+     "type": "rect",
+     "shape": {
+      "x": 580,
+      "y": 322,
+      "width": 6,
+      "height": 216,
+      "r": 3
+     },
+     "style": {
+      "fill": "#FF5555",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 248,
-     "y1": 638,
-     "x2": 267,
-     "y2": 638
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 672,
+      "cy": 356,
+      "r": 15
+     },
+     "style": {
+      "fill": "#FF5555"
+     }
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 267,
-     "y1": 626.8,
-     "x2": 271.2,
-     "y2": 638
+    {
+     "type": "text",
+     "left": 667.6,
+     "top": 348,
+     "style": {
+      "text": "4",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 267,
-     "y1": 649.2,
-     "x2": 271.2,
-     "y2": 638
+    {
+     "type": "text",
+     "left": 698,
+     "top": 348.5,
+     "style": {
+      "text": "人承担判断与责任",
+      "fill": "#FF5555",
+      "fontSize": 15,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "text",
-    "left": 20,
-    "top": 857,
-    "style": {
-     "text": "AI 接手 · 标准化执行，工时快速下降",
-     "fill": "#8BE9FD",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 20,
-     "y1": 896,
-     "x2": 270,
-     "y2": 896
+    {
+     "type": "text",
+     "left": 646,
+     "top": 386,
+     "style": {
+      "text": "审查代码风险",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 254,
-     "y1": 896,
-     "x2": 277,
-     "y2": 896
+    {
+     "type": "text",
+     "left": 646,
+     "top": 420,
+     "style": {
+      "text": "生产环境决策",
+      "fill": "#F8F8F2",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 277,
-     "y1": 884.8,
-     "x2": 281.2,
-     "y2": 896
+    {
+     "type": "rect",
+     "shape": {
+      "x": 646,
+      "y": 504,
+      "width": 116,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#FF5555",
+      "opacity": 0.16
+     },
+     "silent": true
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 277,
-     "y1": 907.2,
-     "x2": 281.2,
-     "y2": 896
+    {
+     "type": "text",
+     "left": 655,
+     "top": 510,
+     "style": {
+      "text": "短期内难以外包",
+      "fill": "#FF5555",
+      "fontSize": 14,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 333,
-    "style": {
-     "text": "人",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 353,
-    "style": {
-     "text": "来",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 373,
-    "style": {
-     "text": "做",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 393,
-    "style": {
-     "text": "主",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 829.325,
-    "top": 413,
-    "style": {
-     "text": "·",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 433,
-    "style": {
-     "text": "判",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 453,
-    "style": {
-     "text": "断",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 473,
-    "style": {
-     "text": "与",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 493,
-    "style": {
-     "text": "责",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 513,
-    "style": {
-     "text": "任",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 829.325,
-    "top": 533,
-    "style": {
-     "text": ",",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 553,
-    "style": {
-     "text": "价",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 573,
-    "style": {
-     "text": "值",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 593,
-    "style": {
-     "text": "上",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 825.5,
-    "top": 613,
-    "style": {
-     "text": "升",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 849,
-     "y1": 646,
-     "x2": 849,
-     "y2": 362
+    {
+     "type": "line",
+     "shape": {
+      "x1": 696,
+      "y1": 576,
+      "x2": 696,
+      "y2": 559
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 849,
-     "y1": 378,
-     "x2": 849,
-     "y2": 369
+    {
+     "type": "line",
+     "shape": {
+      "x1": 689,
+      "y1": 563.2,
+      "x2": 696,
+      "y2": 552
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 842,
-     "y1": 373.2,
-     "x2": 849,
-     "y2": 362
+    {
+     "type": "line",
+     "shape": {
+      "x1": 703,
+      "y1": 563.2,
+      "x2": 696,
+      "y2": 552
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 856,
-     "y1": 373.2,
-     "x2": 849,
-     "y2": 362
+    {
+     "type": "line",
+     "shape": {
+      "x1": 248,
+      "y1": 638,
+      "x2": 267,
+      "y2": 638
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
     },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
+    {
+     "type": "line",
+     "shape": {
+      "x1": 267,
+      "y1": 626.8,
+      "x2": 271.2,
+      "y2": 638
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 267,
+      "y1": 649.2,
+      "x2": 271.2,
+      "y2": 638
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "text",
+     "left": 20,
+     "top": 861.5,
+     "style": {
+      "text": "AI 接手 · 标准化执行，工时快速下降",
+      "fill": "#8BE9FD",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 20,
+      "y1": 896,
+      "x2": 490,
+      "y2": 896
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 474,
+      "y1": 896,
+      "x2": 497,
+      "y2": 896
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 497,
+      "y1": 884.8,
+      "x2": 501.2,
+      "y2": 896
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 497,
+      "y1": 907.2,
+      "x2": 501.2,
+      "y2": 896
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 337.5,
+     "style": {
+      "text": "人",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 357.5,
+     "style": {
+      "text": "来",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 377.5,
+     "style": {
+      "text": "做",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 397.5,
+     "style": {
+      "text": "主",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 829.325,
+     "top": 417.5,
+     "style": {
+      "text": "·",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 437.5,
+     "style": {
+      "text": "判",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 457.5,
+     "style": {
+      "text": "断",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 477.5,
+     "style": {
+      "text": "与",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 497.5,
+     "style": {
+      "text": "责",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 517.5,
+     "style": {
+      "text": "任",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 829.325,
+     "top": 537.5,
+     "style": {
+      "text": ",",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 557.5,
+     "style": {
+      "text": "价",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 577.5,
+     "style": {
+      "text": "值",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 597.5,
+     "style": {
+      "text": "上",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 825.5,
+     "top": 617.5,
+     "style": {
+      "text": "升",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 849,
+      "y1": 646,
+      "x2": 849,
+      "y2": 362
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 849,
+      "y1": 378,
+      "x2": 849,
+      "y2": 369
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 842,
+      "y1": 373.2,
+      "x2": 849,
+      "y2": 362
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 856,
+      "y1": 373.2,
+      "x2": 849,
+      "y2": 362
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
     }
-   }
-  ]
+   ]
+  },
+  "meta": {
+   "title": "",
+   "cat": "relation",
+   "keywords": [
+    "AI",
+    "拆解",
+    "象限",
+    "decomposition"
+   ],
+   "desc": "来自 x-cmd/gallery#19 的例子:。",
+   "content": [
+    "graphic[0].style.text",
+    "graphic[1].style.text",
+    "graphic[5].style.text",
+    "graphic[6].style.text",
+    "graphic[7].style.text",
+    "graphic[8].style.text",
+    "graphic[10].style.text",
+    "graphic[14].style.text",
+    "graphic[15].style.text",
+    "graphic[16].style.text",
+    "graphic[17].style.text",
+    "graphic[19].style.text",
+    "graphic[23].style.text",
+    "graphic[24].style.text",
+    "graphic[25].style.text",
+    "graphic[26].style.text",
+    "graphic[28].style.text",
+    "graphic[32].style.text",
+    "graphic[33].style.text",
+    "graphic[34].style.text",
+    "graphic[35].style.text",
+    "graphic[37].style.text",
+    "graphic[44].style.text",
+    "graphic[49].style.text",
+    "graphic[50].style.text",
+    "graphic[51].style.text",
+    "graphic[52].style.text",
+    "graphic[53].style.text",
+    "graphic[54].style.text",
+    "graphic[55].style.text",
+    "graphic[56].style.text",
+    "graphic[57].style.text",
+    "graphic[58].style.text",
+    "graphic[59].style.text",
+    "graphic[60].style.text",
+    "graphic[61].style.text",
+    "graphic[62].style.text",
+    "graphic[63].style.text"
+   ],
+   "source": "x-cmd/gallery#19 (comment 7551970364)",
+   "size": [
+    1200,
+    560
+   ],
+   "portrait": "hand",
+   "portraitNote": "竖版变体 B(倒 L 形 ✓):1 2 3 在底、4 在 3 的上面;AI 那条箭头跨 1 2 的底下、人那条在 3 4 的右侧从下指上 ✓"
+  }
  },
  "scatter-ai-decomposition": {
-  "backgroundColor": "#282A36",
-  "animation": false,
-  "grid": {
-   "left": 0,
-   "right": 0,
-   "top": 0,
-   "bottom": 0
-  },
-  "xAxis": {
-   "type": "value",
-   "min": 0,
-   "max": 100,
-   "show": false
-  },
-  "yAxis": {
-   "type": "value",
-   "min": 0,
-   "max": 100,
-   "show": false
-  },
-  "series": [
-   {
-    "type": "scatter",
-    "symbolSize": 28,
-    "z": 10,
-    "data": [
-     {
-      "value": [
-       34.67,
-       84.9
-      ],
-      "symbol": "path://M18.8 2.1c-.8-2.8-4.8-2.8-5.6 0l-.2 .7a2.9 2.9 0 0 1-4.2 1.7l-.6-.3c-2.6-1.4-5.4 1.4-4 4l.3 .6c.9 1.6 0 3.7-1.7 4.2l-.7 .2c-2.8 .8-2.8 4.8 0 5.6l.7 .2a2.9 2.9 0 0 1 1.7 4.2l-.3 .6c-1.4 2.6 1.4 5.4 4 4l.6-.3a2.9 2.9 0 0 1 4.2 1.7l.2 .7c.8 2.8 4.8 2.8 5.6 0l.2-.7a2.9 2.9 0 0 1 4.2-1.7l.6 .3c2.6 1.4 5.4-1.4 4-4l-.3-.6a2.9 2.9 0 0 1 1.7-4.2l.7-.2c2.8-.8 2.8-4.8 0-5.6l-.7-.2a2.9 2.9 0 0 1-1.7-4.2l.3-.6c1.4-2.6-1.4-5.4-4-4l-.6 .3a2.9 2.9 0 0 1-4.2-1.7zM16 21.9a5.9 5.9 0 1 1 0-11.7 5.9 5.9 0 0 1 0 11.7z",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#50FA7B"
+  "option": {
+   "backgroundColor": "#282A36",
+   "animation": false,
+   "grid": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 100,
+    "show": false
+   },
+   "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 100,
+    "show": false
+   },
+   "series": [
+    {
+     "type": "scatter",
+     "symbolSize": 28,
+     "z": 10,
+     "data": [
+      {
+       "value": [
+        34.67,
+        84.9
+       ],
+       "symbol": "path://M18.8 2.1c-.8-2.8-4.8-2.8-5.6 0l-.2 .7a2.9 2.9 0 0 1-4.2 1.7l-.6-.3c-2.6-1.4-5.4 1.4-4 4l.3 .6c.9 1.6 0 3.7-1.7 4.2l-.7 .2c-2.8 .8-2.8 4.8 0 5.6l.7 .2a2.9 2.9 0 0 1 1.7 4.2l-.3 .6c-1.4 2.6 1.4 5.4 4 4l.6-.3a2.9 2.9 0 0 1 4.2 1.7l.2 .7c.8 2.8 4.8 2.8 5.6 0l.2-.7a2.9 2.9 0 0 1 4.2-1.7l.6 .3c2.6 1.4 5.4-1.4 4-4l-.3-.6a2.9 2.9 0 0 1 1.7-4.2l.7-.2c2.8-.8 2.8-4.8 0-5.6l-.7-.2a2.9 2.9 0 0 1-1.7-4.2l.3-.6c1.4-2.6-1.4-5.4-4-4l-.6 .3a2.9 2.9 0 0 1-4.2-1.7zM16 21.9a5.9 5.9 0 1 1 0-11.7 5.9 5.9 0 0 1 0 11.7z",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#50FA7B"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        81.18
+       ],
+       "symbol": "path://M21 3.3a1 1 0 1 0-1.9-.6l-8 26a1 1 0 0 0 1.9 .6zM9.7 8.3a1 1 0 0 1 0 1.4L3.4 16l6.3 6.3a1 1 0 0 1-1.4 1.4l-7-7a1 1 0 0 1 0-1.4l7-7a1 1 0 0 1 1.4 0m12.6 0a1 1 0 0 0 0 1.4L28.6 16l-6.3 6.3a1 1 0 0 0 1.4 1.4l7-7a1 1 0 0 0 0-1.4l-7-7a1 1 0 0 0-1.4 0",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#50FA7B"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        77.84
+       ],
+       "symbol": "path://M5 16a11 11 0 0 1 16.5-9.5 1 1 0 0 0 1-1.7A13 13 0 1 0 29 16a1 1 0 0 0-2 0 11 11 0 1 1-22 0M30.7 6.7a1 1 0 0 0-1.4-1.4L16 18.6 10.7 13.3a1 1 0 1 0-1.4 1.4l6 6a1 1 0 0 0 1.4 0z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#50FA7B"
+       }
+      },
+      {
+       "value": [
+        34.67,
+        67.75
+       ],
+       "symbol": "path://M16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#8BE9FD"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        64.02
+       ],
+       "symbol": "path://M2 5.7c1.8-.7 4.3-1.5 6.8-1.8 2.7-.3 4.9 .1 6.2 1.5v19.5c-1.9-1.1-4.2-1.2-6.4-1-2.4 .2-4.7 .9-6.6 1.6zm15-.3c1.3-1.4 3.6-1.8 6.2-1.5 2.5 .2 5 1 6.8 1.8v19.8c-1.8-.7-4.2-1.4-6.6-1.6-2.2-.2-4.6-.1-6.4 1zM16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#8BE9FD"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        60.69
+       ],
+       "symbol": "path://M15.9 4A.3 .3 0 0 1 16 4a.3 .3 0 0 1 .1 0 .3 .3 0 0 1 .1 .1l13.7 23.3c.1 .1 .1 .2 0 .4a.4 .4 0 0 1-.1 .1 .2 .2 0 0 1-.1 0H2.3a.2 .2 0 0 1-.1-0 .4 .4 0 0 1-.1-.1 .4 .4 0 0 1 0-.4L15.8 4.1a.3 .3 0 0 1 .1-.1m2.1-.9a2.3 2.3 0 0 0-3.9 0L.3 26.5c-.9 1.6 .2 3.5 2 3.5h27.4c1.8 0 2.9-2 2-3.5zM14 24a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14.2 12a1.8 1.8 0 1 1 3.6 0l-.7 7a1.1 1.1 0 0 1-2.2 0z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#8BE9FD"
+       }
+      },
+      {
+       "value": [
+        34.67,
+        45.2
+       ],
+       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zm-12 16A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm12 0A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm12 0a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#BD93F9"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        41.47
+       ],
+       "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zM17 10a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1zM0 23A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#BD93F9"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        38.14
+       ],
+       "symbol": "path://M10 4V0H0v10h4v12H0v10h10v-4h12v4h10v-10h-4V10h4V0h-10v4zm12 2v4h4v12h-4v4H10v-4H6V10h4V6zm2-4h6v6h-6zm6 22v6h-6v-6zM8 30H2v-6h6zM2 8V2h6v6z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#BD93F9"
+       }
+      },
+      {
+       "value": [
+        34.67,
+        28.04
+       ],
+       "symbol": "path://M10.1 1.1C12.3 .5 14.6 0 16 0s3.7 .5 5.9 1.1c2.2 .6 4.5 1.3 5.8 1.7a3.1 3.1 0 0 1 2.1 2.5c1.2 9-1.6 15.6-4.9 20a23.6 23.6 0 0 1-5 4.9 14 14 0 0 1-2.1 1.2c-.6 .3-1.2 .5-1.7 .5s-1.1-.2-1.7-.5a14 14 0 0 1-2.1-1.2 23.6 23.6 0 0 1-5-4.9C3.9 21 1.1 14.3 2.3 5.4A3.1 3.1 0 0 1 4.4 2.9 126 126 0 0 1 10.1 1.1",
+       "symbolSize": 30,
+       "itemStyle": {
+        "color": "#FF5555"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        24.31
+       ],
+       "symbol": "path://M32 16s-6-11-16-11S0 16 0 16s6 11 16 11S32 16 32 16M2.3 16a26 26 0 0 1 3.3-4.1C8.2 9.3 11.8 7 16 7s7.8 2.3 10.3 4.9A26 26 0 0 1 29.7 16q-.2 .3-.4 .6c-.7 1-1.7 2.2-2.9 3.5C23.8 22.7 20.2 25 16 25s-7.8-2.3-10.3-4.9A26 26 0 0 1 2.3 16zM16 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10M9 16a7 7 0 1 1 14 0 7 7 0 0 1-14 0",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#FF5555"
+       }
+      },
+      {
+       "value": [
+        34.22,
+        20.98
+       ],
+       "symbol": "path://M14 2.8V8H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10v12h4v-12h7.1a2 2 0 0 0 1.5-.7l3.9-4.6a1 1 0 0 0 0-1.3L26.6 8.7a2 2 0 0 0-1.5-.7H18V2.8a2 2 0 0 0-4 0M25.1 10l3.3 4-3.3 4H4V10z",
+       "symbolSize": 24,
+       "itemStyle": {
+        "color": "#FF5555"
+       }
       }
-     },
-     {
-      "value": [
-       34.22,
-       81.18
-      ],
-      "symbol": "path://M21 3.3a1 1 0 1 0-1.9-.6l-8 26a1 1 0 0 0 1.9 .6zM9.7 8.3a1 1 0 0 1 0 1.4L3.4 16l6.3 6.3a1 1 0 0 1-1.4 1.4l-7-7a1 1 0 0 1 0-1.4l7-7a1 1 0 0 1 1.4 0m12.6 0a1 1 0 0 0 0 1.4L28.6 16l-6.3 6.3a1 1 0 0 0 1.4 1.4l7-7a1 1 0 0 0 0-1.4l-7-7a1 1 0 0 0-1.4 0",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#50FA7B"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       77.84
-      ],
-      "symbol": "path://M5 16a11 11 0 0 1 16.5-9.5 1 1 0 0 0 1-1.7A13 13 0 1 0 29 16a1 1 0 0 0-2 0 11 11 0 1 1-22 0M30.7 6.7a1 1 0 0 0-1.4-1.4L16 18.6 10.7 13.3a1 1 0 1 0-1.4 1.4l6 6a1 1 0 0 0 1.4 0z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#50FA7B"
-      }
-     },
-     {
-      "value": [
-       34.67,
-       67.75
-      ],
-      "symbol": "path://M16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#8BE9FD"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       64.02
-      ],
-      "symbol": "path://M2 5.7c1.8-.7 4.3-1.5 6.8-1.8 2.7-.3 4.9 .1 6.2 1.5v19.5c-1.9-1.1-4.2-1.2-6.4-1-2.4 .2-4.7 .9-6.6 1.6zm15-.3c1.3-1.4 3.6-1.8 6.2-1.5 2.5 .2 5 1 6.8 1.8v19.8c-1.8-.7-4.2-1.4-6.6-1.6-2.2-.2-4.6-.1-6.4 1zM16 3.6C14 1.9 11.2 1.6 8.6 1.9c-3 .3-6.1 1.3-8 2.2A1 1 0 0 0 0 5v22a1 1 0 0 0 1.4 .9c1.8-.8 4.6-1.8 7.4-2 2.8-.3 5.2 .2 6.4 1.8a1 1 0 0 0 1.6 0c1.3-1.6 3.6-2 6.4-1.8 2.8 .3 5.6 1.2 7.4 2A1 1 0 0 0 32 27v-22a1 1 0 0 0-.6-.9c-1.9-.9-5-1.9-8-2.2C20.8 1.6 18 1.9 16 3.6",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#8BE9FD"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       60.69
-      ],
-      "symbol": "path://M15.9 4A.3 .3 0 0 1 16 4a.3 .3 0 0 1 .1 0 .3 .3 0 0 1 .1 .1l13.7 23.3c.1 .1 .1 .2 0 .4a.4 .4 0 0 1-.1 .1 .2 .2 0 0 1-.1 0H2.3a.2 .2 0 0 1-.1-0 .4 .4 0 0 1-.1-.1 .4 .4 0 0 1 0-.4L15.8 4.1a.3 .3 0 0 1 .1-.1m2.1-.9a2.3 2.3 0 0 0-3.9 0L.3 26.5c-.9 1.6 .2 3.5 2 3.5h27.4c1.8 0 2.9-2 2-3.5zM14 24a2 2 0 1 1 4 0 2 2 0 0 1-4 0M14.2 12a1.8 1.8 0 1 1 3.6 0l-.7 7a1.1 1.1 0 0 1-2.2 0z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#8BE9FD"
-      }
-     },
-     {
-      "value": [
-       34.67,
-       45.2
-      ],
-      "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zm-12 16A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm12 0A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm12 0a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3z",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#BD93F9"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       41.47
-      ],
-      "symbol": "path://M12 7A3 3 0 0 1 15 4h2A3 3 0 0 1 20 7v2A3 3 0 0 1 17 12v2H28a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0V16h-10v1a1 1 0 0 1-2 0v-2A1 1 0 0 1 4 14h11V12A3 3 0 0 1 12 9zM17 10a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1zM0 23A3 3 0 0 1 3 20h2A3 3 0 0 1 8 23v2A3 3 0 0 1 5 28h-2A3 3 0 0 1 0 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1A3 3 0 0 1 15 20h2a3 3 0 0 1 3 3v2A3 3 0 0 1 17 28h-2A3 3 0 0 1 12 25zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1zm9 1a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#BD93F9"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       38.14
-      ],
-      "symbol": "path://M10 4V0H0v10h4v12H0v10h10v-4h12v4h10v-10h-4V10h4V0h-10v4zm12 2v4h4v12h-4v4H10v-4H6V10h4V6zm2-4h6v6h-6zm6 22v6h-6v-6zM8 30H2v-6h6zM2 8V2h6v6z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#BD93F9"
-      }
-     },
-     {
-      "value": [
-       34.67,
-       28.04
-      ],
-      "symbol": "path://M10.1 1.1C12.3 .5 14.6 0 16 0s3.7 .5 5.9 1.1c2.2 .6 4.5 1.3 5.8 1.7a3.1 3.1 0 0 1 2.1 2.5c1.2 9-1.6 15.6-4.9 20a23.6 23.6 0 0 1-5 4.9 14 14 0 0 1-2.1 1.2c-.6 .3-1.2 .5-1.7 .5s-1.1-.2-1.7-.5a14 14 0 0 1-2.1-1.2 23.6 23.6 0 0 1-5-4.9C3.9 21 1.1 14.3 2.3 5.4A3.1 3.1 0 0 1 4.4 2.9 126 126 0 0 1 10.1 1.1",
-      "symbolSize": 30,
-      "itemStyle": {
-       "color": "#FF5555"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       24.31
-      ],
-      "symbol": "path://M32 16s-6-11-16-11S0 16 0 16s6 11 16 11S32 16 32 16M2.3 16a26 26 0 0 1 3.3-4.1C8.2 9.3 11.8 7 16 7s7.8 2.3 10.3 4.9A26 26 0 0 1 29.7 16q-.2 .3-.4 .6c-.7 1-1.7 2.2-2.9 3.5C23.8 22.7 20.2 25 16 25s-7.8-2.3-10.3-4.9A26 26 0 0 1 2.3 16zM16 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10M9 16a7 7 0 1 1 14 0 7 7 0 0 1-14 0",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#FF5555"
-      }
-     },
-     {
-      "value": [
-       34.22,
-       20.98
-      ],
-      "symbol": "path://M14 2.8V8H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10v12h4v-12h7.1a2 2 0 0 0 1.5-.7l3.9-4.6a1 1 0 0 0 0-1.3L26.6 8.7a2 2 0 0 0-1.5-.7H18V2.8a2 2 0 0 0-4 0M25.1 10l3.3 4-3.3 4H4V10z",
-      "symbolSize": 24,
-      "itemStyle": {
-       "color": "#FF5555"
-      }
+     ]
+    }
+   ],
+   "graphic": [
+    {
+     "type": "text",
+     "left": 302.95,
+     "top": 35,
+     "style": {
+      "text": "AI 拆解职业的思路",
+      "fill": "#F8F8F2",
+      "fontSize": 34,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
      }
-    ]
-   }
-  ],
-  "graphic": [
-   {
-    "type": "text",
-    "left": 302.95,
-    "top": 39,
-    "style": {
-     "text": "AI 拆解职业的思路",
-     "fill": "#F8F8F2",
-     "fontSize": 34,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 374,
-    "top": 81,
-    "style": {
-     "text": "下面以程序员为例",
-     "fill": "#A9ADC7",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 120,
-     "width": 364,
-     "height": 150,
-     "r": 16
     },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
+    {
+     "type": "text",
+     "left": 374,
+     "top": 84.5,
+     "style": {
+      "text": "下面以程序员为例",
+      "fill": "#A9ADC7",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
     },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 120,
-     "width": 6,
-     "height": 150,
-     "r": 3
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 120,
+      "width": 364,
+      "height": 150,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#50FA7B",
-     "opacity": 1
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 120,
+      "width": 6,
+      "height": 150,
+      "r": 3
+     },
+     "style": {
+      "fill": "#50FA7B",
+      "opacity": 1
+     },
+     "silent": true
     },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 360,
-     "cy": 154,
-     "r": 15
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 360,
+      "cy": 154,
+      "r": 15
+     },
+     "style": {
+      "fill": "#50FA7B"
+     }
     },
-    "style": {
-     "fill": "#50FA7B"
+    {
+     "type": "text",
+     "left": 355.6,
+     "top": 146,
+     "style": {
+      "text": "1",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 386,
+     "top": 143,
+     "style": {
+      "text": "可标准化",
+      "fill": "#50FA7B",
+      "fontSize": 22,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 182.5,
+     "style": {
+      "text": "写常规业务代码",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 216.5,
+     "style": {
+      "text": "写单元测试",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 334,
+      "y": 236,
+      "width": 137,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#50FA7B",
+      "opacity": 0.16
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 354.475,
+     "top": 240.5,
+     "style": {
+      "text": "AI 直接接手",
+      "fill": "#50FA7B",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 272,
+      "x2": 450,
+      "y2": 285
+     },
+     "style": {
+      "stroke": "#50FA7B",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 443,
+      "y1": 280.8,
+      "x2": 450,
+      "y2": 292
+     },
+     "style": {
+      "stroke": "#50FA7B",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 457,
+      "y1": 280.8,
+      "x2": 450,
+      "y2": 292
+     },
+     "style": {
+      "stroke": "#50FA7B",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 295,
+      "width": 364,
+      "height": 150,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 295,
+      "width": 6,
+      "height": 150,
+      "r": 3
+     },
+     "style": {
+      "fill": "#8BE9FD",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 360,
+      "cy": 329,
+      "r": 15
+     },
+     "style": {
+      "fill": "#8BE9FD"
+     }
+    },
+    {
+     "type": "text",
+     "left": 355.6,
+     "top": 321,
+     "style": {
+      "text": "2",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 386,
+     "top": 318,
+     "style": {
+      "text": "信息处理与知识检索",
+      "fill": "#8BE9FD",
+      "fontSize": 22,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 357.5,
+     "style": {
+      "text": "查文档",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 391.5,
+     "style": {
+      "text": "排查常见报错",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 334,
+      "y": 411,
+      "width": 188,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#8BE9FD",
+      "opacity": 0.16
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 354.475,
+     "top": 415.5,
+     "style": {
+      "text": "AI 提效，人做取舍",
+      "fill": "#8BE9FD",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 525,
+      "width": 364,
+      "height": 150,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 525,
+      "width": 6,
+      "height": 150,
+      "r": 3
+     },
+     "style": {
+      "fill": "#BD93F9",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 360,
+      "cy": 559,
+      "r": 15
+     },
+     "style": {
+      "fill": "#BD93F9"
+     }
+    },
+    {
+     "type": "text",
+     "left": 355.6,
+     "top": 551,
+     "style": {
+      "text": "3",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 386,
+     "top": 548,
+     "style": {
+      "text": "深入理解业务",
+      "fill": "#BD93F9",
+      "fontSize": 22,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 587.5,
+     "style": {
+      "text": "拆解模糊需求",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 621.5,
+     "style": {
+      "text": "设计系统边界",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 334,
+      "y": 641,
+      "width": 188,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#BD93F9",
+      "opacity": 0.16
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 354.475,
+     "top": 645.5,
+     "style": {
+      "text": "人主导，AI 当副驾",
+      "fill": "#BD93F9",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 677,
+      "x2": 450,
+      "y2": 690
+     },
+     "style": {
+      "stroke": "#BD93F9",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 443,
+      "y1": 685.8,
+      "x2": 450,
+      "y2": 697
+     },
+     "style": {
+      "stroke": "#BD93F9",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 457,
+      "y1": 685.8,
+      "x2": 450,
+      "y2": 697
+     },
+     "style": {
+      "stroke": "#BD93F9",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 700,
+      "width": 364,
+      "height": 150,
+      "r": 16
+     },
+     "style": {
+      "fill": "#171C25",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 268,
+      "y": 700,
+      "width": 6,
+      "height": 150,
+      "r": 3
+     },
+     "style": {
+      "fill": "#FF5555",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 360,
+      "cy": 734,
+      "r": 15
+     },
+     "style": {
+      "fill": "#FF5555"
+     }
+    },
+    {
+     "type": "text",
+     "left": 355.6,
+     "top": 726,
+     "style": {
+      "text": "4",
+      "fill": "#282A36",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 386,
+     "top": 723,
+     "style": {
+      "text": "人承担判断与责任",
+      "fill": "#FF5555",
+      "fontSize": 22,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 762.5,
+     "style": {
+      "text": "审查代码风险",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 334,
+     "top": 796.5,
+     "style": {
+      "text": "生产环境决策",
+      "fill": "#F8F8F2",
+      "fontSize": 19,
+      "fontWeight": "normal",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 334,
+      "y": 816,
+      "width": 137,
+      "height": 26,
+      "r": 13
+     },
+     "style": {
+      "fill": "#FF5555",
+      "opacity": 0.16
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 343,
+     "top": 820.5,
+     "style": {
+      "text": "短期内难以外包",
+      "fill": "#FF5555",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "text",
+     "left": 294.29999999999995,
+     "top": 463,
+     "style": {
+      "text": "AI 接手 · 标准化执行，工时快速下降",
+      "fill": "#8BE9FD",
+      "fontSize": 18,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 300,
+      "y1": 494,
+      "x2": 578,
+      "y2": 494
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 560,
+      "y1": 494,
+      "x2": 585,
+      "y2": 494
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 585,
+      "y1": 482.8,
+      "x2": 589.2,
+      "y2": 494
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 585,
+      "y1": 505.2,
+      "x2": 589.2,
+      "y2": 494
+     },
+     "style": {
+      "stroke": "#8BE9FD",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "text",
+     "left": 309.15,
+     "top": 873,
+     "style": {
+      "text": "人来做主 · 判断与责任，价值上升",
+      "fill": "#FF5555",
+      "fontSize": 18,
+      "fontWeight": "bold",
+      "align": "left",
+      "verticalAlign": "middle",
+      "fontFamily": "sans-serif",
+      "lineHeight": 26
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 300,
+      "y1": 904,
+      "x2": 578,
+      "y2": 904
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 560,
+      "y1": 904,
+      "x2": 585,
+      "y2": 904
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 585,
+      "y1": 892.8,
+      "x2": 589.2,
+      "y2": 904
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 585,
+      "y1": 915.2,
+      "x2": 589.2,
+      "y2": 904
+     },
+     "style": {
+      "stroke": "#FF5555",
+      "lineWidth": 3
+     }
     }
-   },
-   {
-    "type": "text",
-    "left": 355.6,
-    "top": 141,
-    "style": {
-     "text": "1",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 386,
-    "top": 141,
-    "style": {
-     "text": "可标准化",
-     "fill": "#50FA7B",
-     "fontSize": 22,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 179,
-    "style": {
-     "text": "写常规业务代码",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 213,
-    "style": {
-     "text": "写单元测试",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 334,
-     "y": 236,
-     "width": 137,
-     "height": 26,
-     "r": 13
+   ]
+  },
+  "meta": {
+   "title": "",
+   "cat": "relation",
+   "keywords": [
+    "AI",
+    "拆解",
+    "象限",
+    "decomposition"
+   ],
+   "desc": "来自 x-cmd/gallery#19 的例子:。",
+   "content": [
+    "graphic[0].style.text",
+    "graphic[1].style.text",
+    "graphic[5].style.text",
+    "graphic[6].style.text",
+    "graphic[7].style.text",
+    "graphic[8].style.text",
+    "graphic[10].style.text",
+    "graphic[17].style.text",
+    "graphic[18].style.text",
+    "graphic[19].style.text",
+    "graphic[20].style.text",
+    "graphic[22].style.text",
+    "graphic[26].style.text",
+    "graphic[27].style.text",
+    "graphic[28].style.text",
+    "graphic[29].style.text",
+    "graphic[31].style.text",
+    "graphic[38].style.text",
+    "graphic[39].style.text",
+    "graphic[40].style.text",
+    "graphic[41].style.text",
+    "graphic[43].style.text",
+    "graphic[44].style.text",
+    "graphic[49].style.text"
+   ],
+   "source": "x-cmd/gallery#19 (comment 7551970364)",
+   "size": [
+    1200,
+    560
+   ],
+   "portrait": "hand",
+   "portraitNote": "竖版稿:排版整个重画了 ⇒ 它的 content 是**自己**那些路径 ⇒ 参数只贴这些 ✓"
+  }
+ },
+ "scatter-diff-tour": {
+  "option": {
+   "backgroundColor": "#FAF8F4",
+   "animation": false,
+   "graphic": [
+    {
+     "type": "text",
+     "left": 318.45,
+     "top": 23,
+     "style": {
+      "text": "diff-tour 工作原理",
+      "fill": "#262626",
+      "fontSize": 30,
+      "fontFamily": "sans-serif",
+      "lineHeight": 39,
+      "fontWeight": "bold"
+     },
+     "silent": true
     },
-    "style": {
-     "fill": "#50FA7B",
-     "opacity": 0.16
+    {
+     "type": "text",
+     "left": 140.11,
+     "top": 58,
+     "style": {
+      "text": "把一次 git 变更,变成一场资深工程师式的只读导览\n导出 → 撰写 → 校验 → 展示,全程不改你的任何文件",
+      "fill": "#6F6A63",
+      "fontSize": 14,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22
+     },
+     "silent": true
     },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 354.475,
-    "top": 236,
-    "style": {
-     "text": "AI 直接接手",
-     "fill": "#50FA7B",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 60,
+      "cy": 134,
+      "r": 14
+     },
+     "style": {
+      "fill": "#D9814C"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 52.85,
+     "top": 127.5,
+     "style": {
+      "text": "01",
+      "fill": "#FAF8F4",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 84,
+     "top": 124,
+     "style": {
+      "text": "导出",
+      "fill": "#262626",
+      "fontSize": 20,
+      "fontFamily": "sans-serif",
+      "lineHeight": 26,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 134,
+     "top": 128.5,
+     "style": {
+      "text": "EXPORT",
+      "fill": "#D9814C",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 199.48,
+     "top": 128.5,
+     "style": {
+      "text": "你的仓库 · 只读",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 152,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(217,129,76,.13)",
+      "opacity": 1,
+      "stroke": "#D9814C",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 159,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#D9814C",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 152.75,
+     "style": {
+      "text": "git archive <base>",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 172,
+     "style": {
+      "text": "变更前的文件",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 195,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(217,129,76,.13)",
+      "opacity": 1,
+      "stroke": "#D9814C",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 202,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#D9814C",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 195.75,
+     "style": {
+      "text": "git archive <head>",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 215,
+     "style": {
+      "text": "变更后的文件",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 238,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(217,129,76,.13)",
+      "opacity": 1,
+      "stroke": "#D9814C",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 245,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#D9814C",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 238.75,
+     "style": {
+      "text": "git diff · git log",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 258,
+     "style": {
+      "text": "change.diff · commits.txt",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 281,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(217,129,76,.13)",
+      "opacity": 1,
+      "stroke": "#D9814C",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 288,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#D9814C",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 281.75,
+     "style": {
+      "text": "内置 lessons",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 301,
+     "style": {
+      "text": "资深工程师的审查经验",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 322,
+      "x2": 450,
+      "y2": 340
+     },
+     "style": {
+      "stroke": "#4F8A86",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 340,
+      "x2": 454.0776045305957,
+      "y2": 330.8691105968769
+     },
+     "style": {
+      "stroke": "#4F8A86",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 340,
+      "x2": 445.9223954694043,
+      "y2": 330.8691105968769
+     },
+     "style": {
+      "stroke": "#4F8A86",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 464,
+     "top": 326,
+     "style": {
+      "text": "导出",
+      "fill": "#4F8A86",
+      "fontSize": 14,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 60,
+      "cy": 366,
+      "r": 14
+     },
+     "style": {
+      "fill": "#4F8A86"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 52.85,
+     "top": 359.5,
+     "style": {
+      "text": "02",
+      "fill": "#FAF8F4",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 84,
+     "top": 356,
+     "style": {
+      "text": "撰写",
+      "fill": "#262626",
+      "fontSize": 20,
+      "fontFamily": "sans-serif",
+      "lineHeight": 26,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 134,
+     "top": 360.5,
+     "style": {
+      "text": "WRITE",
+      "fill": "#4F8A86",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 186.48,
+     "top": 360.5,
+     "style": {
+      "text": "只读沙箱 · 写完即删",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 384,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(79,138,134,.11)",
+      "opacity": 1,
+      "stroke": "#4F8A86",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 391,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#4F8A86",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 384.75,
+     "style": {
+      "text": "缓存导出目录",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 404,
+     "style": {
+      "text": "base · head · diff log · lessons",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 427,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(79,138,134,.11)",
+      "opacity": 1,
+      "stroke": "#4F8A86",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 434,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#4F8A86",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 427.75,
+     "style": {
+      "text": "LLM CLI 撰写导览",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 447,
+     "style": {
+      "text": "Claude · Codex · Gemini OpenCode · Copilot",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 470,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(179,56,46,.09)",
+      "opacity": 1,
+      "stroke": "#B3382E",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 477,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#B3382E",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 470.75,
+     "style": {
+      "text": "只读权限 · 启动参数强制",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 490,
+     "style": {
+      "text": "仅 Read / Grep / Glob 无网络 · 无 MCP",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 342.5,
+      "y": 512.5,
+      "width": 215,
+      "height": 25,
+      "r": 12.5
+     },
+     "style": {
+      "fill": "rgba(255,255,255,.55)",
+      "opacity": 1,
+      "stroke": "#B3382E",
+      "lineWidth": 1.5
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 352.44,
+     "top": 518.75,
+     "style": {
+      "text": "约束:只读权限 → LLM CLI 撰写导览",
+      "fill": "#B3382E",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 533,
+      "x2": 450,
+      "y2": 551
+     },
+     "style": {
+      "stroke": "#4F8A86",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 551,
+      "x2": 454.0776045305957,
+      "y2": 541.8691105968769
+     },
+     "style": {
+      "stroke": "#4F8A86",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 551,
+      "x2": 445.9223954694043,
+      "y2": 541.8691105968769
+     },
+     "style": {
+      "stroke": "#4F8A86",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 464,
+     "top": 537,
+     "style": {
+      "text": "写出",
+      "fill": "#4F8A86",
+      "fontSize": 14,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 60,
+      "cy": 577,
+      "r": 14
+     },
+     "style": {
+      "fill": "#B3382E"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 52.85,
+     "top": 570.5,
+     "style": {
+      "text": "03",
+      "fill": "#FAF8F4",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 84,
+     "top": 567,
+     "style": {
+      "text": "校验",
+      "fill": "#262626",
+      "fontSize": 20,
+      "fontFamily": "sans-serif",
+      "lineHeight": 26,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 134,
+     "top": 571.5,
+     "style": {
+      "text": "CHECK",
+      "fill": "#B3382E",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 190.9,
+     "top": 571.5,
+     "style": {
+      "text": "tour 本体 · 无网络请求 · 无推测",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 595,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(79,138,134,.11)",
+      "opacity": 1,
+      "stroke": "#4F8A86",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 602,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#4F8A86",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 595.75,
+     "style": {
+      "text": "Tour JSON",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 615,
+     "style": {
+      "text": "指向文件与行号",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 638,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(179,56,46,.09)",
+      "opacity": 1,
+      "stroke": "#B3382E",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 645,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#B3382E",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 638.75,
+     "style": {
+      "text": "校验",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 658,
+     "style": {
+      "text": "文件与行号是否真实存在",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 681,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(79,138,134,.11)",
+      "opacity": 1,
+      "stroke": "#4F8A86",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 688,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#4F8A86",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 681.75,
+     "style": {
+      "text": "保存导览",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 701,
+     "style": {
+      "text": "~/.cache/tour/tours/",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 348,
+      "y": 723.5,
+      "width": 204,
+      "height": 25,
+      "r": 12.5
+     },
+     "style": {
+      "fill": "rgba(255,255,255,.55)",
+      "opacity": 1,
+      "stroke": "#B3382E",
+      "lineWidth": 1.5
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 357.94,
+     "top": 729.75,
+     "style": {
+      "text": "出错回传 最多 2 次 → Tour JSON",
+      "fill": "#B3382E",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 744,
+      "x2": 450,
+      "y2": 762
+     },
+     "style": {
+      "stroke": "#9A9186",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 762,
+      "x2": 454.0776045305957,
+      "y2": 752.8691105968769
+     },
+     "style": {
+      "stroke": "#9A9186",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 450,
+      "y1": 762,
+      "x2": 445.9223954694043,
+      "y2": 752.8691105968769
+     },
+     "style": {
+      "stroke": "#9A9186",
+      "lineWidth": 2.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 464,
+     "top": 748,
+     "style": {
+      "text": "代码 / diff",
+      "fill": "#262626",
+      "fontSize": 14,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 60,
+      "cy": 788,
+      "r": 14
+     },
+     "style": {
+      "fill": "#4F8A86"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 52.85,
+     "top": 781.5,
+     "style": {
+      "text": "04",
+      "fill": "#FAF8F4",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 84,
+     "top": 778,
+     "style": {
+      "text": "展示",
+      "fill": "#262626",
+      "fontSize": 20,
+      "fontFamily": "sans-serif",
+      "lineHeight": 26,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 134,
+     "top": 782.5,
+     "style": {
+      "text": "SHOW",
+      "fill": "#4F8A86",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 806,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(79,138,134,.11)",
+      "opacity": 1,
+      "stroke": "#4F8A86",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 813,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#4F8A86",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 806.75,
+     "style": {
+      "text": "TUI 逐步展示",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 826,
+     "style": {
+      "text": "← 翻页 · ? 追问 ⏎ 开编辑器",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 849,
+      "width": 780,
+      "height": 37,
+      "r": 9
+     },
+     "style": {
+      "fill": "rgba(79,138,134,.11)",
+      "opacity": 1,
+      "stroke": "#4F8A86",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 60,
+      "y": 856,
+      "width": 4,
+      "height": 23,
+      "r": 2
+     },
+     "style": {
+      "fill": "#4F8A86",
+      "opacity": 1
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 849.75,
+     "style": {
+      "text": "从 git 读取真实代码",
+      "fill": "#262626",
+      "fontSize": 15.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 76,
+     "top": 869,
+     "style": {
+      "text": "绝不照抄 LLM 的复刻",
+      "fill": "#6F6A63",
+      "fontSize": 13,
+      "fontFamily": "sans-serif",
+      "lineHeight": 17
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 232.0925,
+      "cy": 916,
+      "r": 7
+     },
+     "style": {
+      "fill": "#D9814C"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 246.09,
+     "top": 909.25,
+     "style": {
+      "text": "数据来源(git / 内置)",
+      "fill": "#6F6A63",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 396.7825,
+      "cy": 916,
+      "r": 7
+     },
+     "style": {
+      "fill": "#4F8A86"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 410.78,
+     "top": 909.25,
+     "style": {
+      "text": "处理与产出",
+      "fill": "#6F6A63",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 508.2825,
+      "cy": 916,
+      "r": 7
+     },
+     "style": {
+      "fill": "#B3382E"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 522.28,
+     "top": 909.25,
+     "style": {
+      "text": "安全把关(权限 / 校验)",
+      "fill": "#6F6A63",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 324,
+     "top": 939,
+     "style": {
+      "text": "实线 = 数据流  ·  虚线 = 约束 / 出错回传",
+      "fill": "#262626",
+      "fontSize": 14,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 256.44,
+     "top": 965.75,
+     "style": {
+      "text": "Source: github.com/init-co-jp/diff-tour  (README · How it works)",
+      "fill": "#6F6A63",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16
+     },
+     "silent": true
     }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 450,
-     "y1": 272,
-     "x2": 450,
-     "y2": 285
+   ]
+  },
+  "meta": {
+   "title": "diff-tour 工作原理",
+   "cat": "relation",
+   "keywords": [
+    "diff",
+    "tour",
+    "走查",
+    "diff"
+   ],
+   "desc": "来自 x-cmd/gallery#19 的例子:diff-tour 工作原理。",
+   "content": [
+    "graphic[0].style.text",
+    "graphic[1].style.text",
+    "graphic[3].style.text",
+    "graphic[4].style.text",
+    "graphic[5].style.text",
+    "graphic[6].style.text",
+    "graphic[9].style.text",
+    "graphic[10].style.text",
+    "graphic[13].style.text",
+    "graphic[14].style.text",
+    "graphic[17].style.text",
+    "graphic[18].style.text",
+    "graphic[21].style.text",
+    "graphic[22].style.text",
+    "graphic[26].style.text",
+    "graphic[28].style.text",
+    "graphic[29].style.text",
+    "graphic[30].style.text",
+    "graphic[31].style.text",
+    "graphic[34].style.text",
+    "graphic[35].style.text",
+    "graphic[38].style.text",
+    "graphic[39].style.text",
+    "graphic[42].style.text",
+    "graphic[43].style.text",
+    "graphic[45].style.text",
+    "graphic[49].style.text",
+    "graphic[51].style.text",
+    "graphic[52].style.text",
+    "graphic[53].style.text",
+    "graphic[54].style.text",
+    "graphic[57].style.text",
+    "graphic[58].style.text",
+    "graphic[61].style.text",
+    "graphic[62].style.text",
+    "graphic[65].style.text",
+    "graphic[66].style.text",
+    "graphic[68].style.text",
+    "graphic[72].style.text",
+    "graphic[74].style.text",
+    "graphic[75].style.text",
+    "graphic[76].style.text",
+    "graphic[79].style.text",
+    "graphic[80].style.text",
+    "graphic[83].style.text",
+    "graphic[84].style.text",
+    "graphic[86].style.text",
+    "graphic[88].style.text",
+    "graphic[90].style.text",
+    "graphic[91].style.text",
+    "graphic[92].style.text"
+   ],
+   "source": "x-cmd/gallery#19 (comment 7552302325)",
+   "portrait": "hand",
+   "portraitNote": "竖版重画过 ✓(四段竖排 ⇒ 手机上从上往下流 ✓)"
+  }
+ },
+ "timeline-riemann": {
+  "option": {
+   "backgroundColor": "#fdf8ec",
+   "animation": false,
+   "graphic": [
+    {
+     "type": "text",
+     "left": 345,
+     "top": 29,
+     "style": {
+      "text": "黎曼猜想时间线",
+      "fill": "#2b3440",
+      "fontSize": 30,
+      "fontFamily": "sans-serif",
+      "lineHeight": 39,
+      "fontWeight": "bold"
+     },
+     "silent": true
     },
-    "style": {
-     "stroke": "#50FA7B",
-     "lineWidth": 3
+    {
+     "type": "text",
+     "left": 306.68,
+     "top": 74.5,
+     "style": {
+      "text": "示意，非等比 · 线上为相邻节点的实际间隔",
+      "fill": "#6b7385",
+      "fontSize": 15,
+      "fontFamily": "sans-serif",
+      "lineHeight": 20
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 96,
+      "y1": 118,
+      "x2": 96,
+      "y2": 890
+     },
+     "style": {
+      "stroke": "#c79a3b",
+      "lineWidth": 6
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 86,
+      "y1": 118,
+      "x2": 106,
+      "y2": 118
+     },
+     "style": {
+      "stroke": "#c79a3b",
+      "lineWidth": 4
+     },
+     "silent": true
+    },
+    {
+     "type": "line",
+     "shape": {
+      "x1": 86,
+      "y1": 890,
+      "x2": 106,
+      "y2": 890
+     },
+     "style": {
+      "stroke": "#c79a3b",
+      "lineWidth": 4
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 150,
+      "r": 10
+     },
+     "style": {
+      "fill": "#8a5a2f",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 98,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#8a5a2f",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 107.5,
+     "style": {
+      "text": "1793",
+      "fill": "#8a5a2f",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 130.5,
+     "style": {
+      "text": "高斯的起点",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 152.25,
+     "style": {
+      "text": "16 岁开始研究素数分布",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 171.25,
+     "style": {
+      "text": "发现素数出现频率逐渐降低",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 268,
+      "r": 10
+     },
+     "style": {
+      "fill": "#8a5a2f",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 216,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#8a5a2f",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 225.5,
+     "style": {
+      "text": "1859",
+      "fill": "#8a5a2f",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 248.5,
+     "style": {
+      "text": "黎曼提出猜想",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 270.25,
+     "style": {
+      "text": "把素数计数误差转化为",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 289.25,
+     "style": {
+      "text": "Zeta 函数零点的位置问题",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 386,
+      "r": 10
+     },
+     "style": {
+      "fill": "#8a5a2f",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 334,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#8a5a2f",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 343.5,
+     "style": {
+      "text": "2000",
+      "fill": "#8a5a2f",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 366.5,
+     "style": {
+      "text": "Clay 千禧年难题",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 388.25,
+     "style": {
+      "text": "七大千禧年数学难题之一",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 407.25,
+     "style": {
+      "text": "悬赏奖金 100 万美元",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 504,
+      "r": 10
+     },
+     "style": {
+      "fill": "#3f7360",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 452,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#3f7360",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 461.5,
+     "style": {
+      "text": "2026 年 8 月",
+      "fill": "#3f7360",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 484.5,
+     "style": {
+      "text": "Claude 刷新下限",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 506.25,
+     "style": {
+      "text": "临界线上零点比例下限",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 525.25,
+     "style": {
+      "text": "41.6% → 67.2%，且为简单零点",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 622,
+      "r": 10
+     },
+     "style": {
+      "fill": "#3f7360",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 570,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#3f7360",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 579.5,
+     "style": {
+      "text": "2026 年 9 月",
+      "fill": "#3f7360",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 602.5,
+     "style": {
+      "text": "Lamzouri 新证明",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 624.25,
+     "style": {
+      "text": "arXiv 上给出同一结果",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 643.25,
+     "style": {
+      "text": "概念上更简洁的证明",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 740,
+      "r": 10
+     },
+     "style": {
+      "fill": "#b5322a",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 688,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#b5322a",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 697.5,
+     "style": {
+      "text": "2026-11-20",
+      "fill": "#b5322a",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 720.5,
+     "style": {
+      "text": "Alpöge 宣称证出",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 742.25,
+     "style": {
+      "text": "与 Claude 找到完整证明",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 761.25,
+     "style": {
+      "text": "14 个 Lean 包，可推广到 GRH",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 858,
+      "r": 10
+     },
+     "style": {
+      "fill": "#6b7385",
+      "stroke": "#ffffff",
+      "lineWidth": 3
+     },
+     "silent": true
+    },
+    {
+     "type": "rect",
+     "shape": {
+      "x": 136,
+      "y": 806,
+      "width": 734,
+      "height": 104,
+      "r": 12
+     },
+     "style": {
+      "fill": "#ffffff",
+      "opacity": 1,
+      "stroke": "#6b7385",
+      "lineWidth": 1.6
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 815.5,
+     "style": {
+      "text": "目前",
+      "fill": "#6b7385",
+      "fontSize": 19,
+      "fontFamily": "sans-serif",
+      "lineHeight": 25,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 838.5,
+     "style": {
+      "text": "独立验证进行中",
+      "fill": "#2b3440",
+      "fontSize": 17,
+      "fontFamily": "sans-serif",
+      "lineHeight": 22,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 860.25,
+     "style": {
+      "text": "陶哲轩：仍需验证与整理",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 156,
+     "top": 879.25,
+     "style": {
+      "text": "尚无人类可读的正式论文",
+      "fill": "#4a5568",
+      "fontSize": 13.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 18
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 209,
+      "r": 3.5
+     },
+     "style": {
+      "fill": "#8a6a2a"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 52.25,
+     "top": 202.75,
+     "style": {
+      "text": "66 年",
+      "fill": "#8a6a2a",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 327,
+      "r": 3.5
+     },
+     "style": {
+      "fill": "#8a6a2a"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 45.38,
+     "top": 320.75,
+     "style": {
+      "text": "141 年",
+      "fill": "#8a6a2a",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 445,
+      "r": 3.5
+     },
+     "style": {
+      "fill": "#8a6a2a"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 36.25,
+     "top": 438.75,
+     "style": {
+      "text": "约 26 年",
+      "fill": "#8a6a2a",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 563,
+      "r": 3.5
+     },
+     "style": {
+      "fill": "#8a6a2a"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 30.62,
+     "top": 556.75,
+     "style": {
+      "text": "约 1 个月",
+      "fill": "#8a6a2a",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 681,
+      "r": 3.5
+     },
+     "style": {
+      "fill": "#8a6a2a"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 32,
+     "top": 674.75,
+     "style": {
+      "text": "两个多月",
+      "fill": "#8a6a2a",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "circle",
+     "shape": {
+      "cx": 96,
+      "cy": 799,
+      "r": 3.5
+     },
+     "style": {
+      "fill": "#8a6a2a"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 44.5,
+     "top": 792.75,
+     "style": {
+      "text": "进行中",
+      "fill": "#8a6a2a",
+      "fontSize": 12.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 16,
+      "fontWeight": "bold"
+     },
+     "silent": true
+    },
+    {
+     "type": "text",
+     "left": 153.82,
+     "top": 982.25,
+     "style": {
+      "text": "来源：Anthropic 声明、arXiv、陶哲轩博客与克雷数学研究所（据本文整理）｜状态：宣称，尚未经数学界独立审查",
+      "fill": "#6b7385",
+      "fontSize": 11.5,
+      "fontFamily": "sans-serif",
+      "lineHeight": 15
+     },
+     "silent": true
     }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 443,
-     "y1": 280.8,
-     "x2": 450,
-     "y2": 292
-    },
-    "style": {
-     "stroke": "#50FA7B",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 457,
-     "y1": 280.8,
-     "x2": 450,
-     "y2": 292
-    },
-    "style": {
-     "stroke": "#50FA7B",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 295,
-     "width": 364,
-     "height": 150,
-     "r": 16
-    },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
-    },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 295,
-     "width": 6,
-     "height": 150,
-     "r": 3
-    },
-    "style": {
-     "fill": "#8BE9FD",
-     "opacity": 1
-    },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 360,
-     "cy": 329,
-     "r": 15
-    },
-    "style": {
-     "fill": "#8BE9FD"
-    }
-   },
-   {
-    "type": "text",
-    "left": 355.6,
-    "top": 316,
-    "style": {
-     "text": "2",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 386,
-    "top": 316,
-    "style": {
-     "text": "信息处理与知识检索",
-     "fill": "#8BE9FD",
-     "fontSize": 22,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 354,
-    "style": {
-     "text": "查文档",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 388,
-    "style": {
-     "text": "排查常见报错",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 334,
-     "y": 411,
-     "width": 188,
-     "height": 26,
-     "r": 13
-    },
-    "style": {
-     "fill": "#8BE9FD",
-     "opacity": 0.16
-    },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 354.475,
-    "top": 411,
-    "style": {
-     "text": "AI 提效，人做取舍",
-     "fill": "#8BE9FD",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 525,
-     "width": 364,
-     "height": 150,
-     "r": 16
-    },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
-    },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 525,
-     "width": 6,
-     "height": 150,
-     "r": 3
-    },
-    "style": {
-     "fill": "#BD93F9",
-     "opacity": 1
-    },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 360,
-     "cy": 559,
-     "r": 15
-    },
-    "style": {
-     "fill": "#BD93F9"
-    }
-   },
-   {
-    "type": "text",
-    "left": 355.6,
-    "top": 546,
-    "style": {
-     "text": "3",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 386,
-    "top": 546,
-    "style": {
-     "text": "深入理解业务",
-     "fill": "#BD93F9",
-     "fontSize": 22,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 584,
-    "style": {
-     "text": "拆解模糊需求",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 618,
-    "style": {
-     "text": "设计系统边界",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 334,
-     "y": 641,
-     "width": 188,
-     "height": 26,
-     "r": 13
-    },
-    "style": {
-     "fill": "#BD93F9",
-     "opacity": 0.16
-    },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 354.475,
-    "top": 641,
-    "style": {
-     "text": "人主导，AI 当副驾",
-     "fill": "#BD93F9",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 450,
-     "y1": 677,
-     "x2": 450,
-     "y2": 690
-    },
-    "style": {
-     "stroke": "#BD93F9",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 443,
-     "y1": 685.8,
-     "x2": 450,
-     "y2": 697
-    },
-    "style": {
-     "stroke": "#BD93F9",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 457,
-     "y1": 685.8,
-     "x2": 450,
-     "y2": 697
-    },
-    "style": {
-     "stroke": "#BD93F9",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 700,
-     "width": 364,
-     "height": 150,
-     "r": 16
-    },
-    "style": {
-     "fill": "#171C25",
-     "opacity": 1
-    },
-    "silent": true
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 268,
-     "y": 700,
-     "width": 6,
-     "height": 150,
-     "r": 3
-    },
-    "style": {
-     "fill": "#FF5555",
-     "opacity": 1
-    },
-    "silent": true
-   },
-   {
-    "type": "circle",
-    "shape": {
-     "cx": 360,
-     "cy": 734,
-     "r": 15
-    },
-    "style": {
-     "fill": "#FF5555"
-    }
-   },
-   {
-    "type": "text",
-    "left": 355.6,
-    "top": 721,
-    "style": {
-     "text": "4",
-     "fill": "#282A36",
-     "fontSize": 16,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 386,
-    "top": 721,
-    "style": {
-     "text": "人承担判断与责任",
-     "fill": "#FF5555",
-     "fontSize": 22,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 759,
-    "style": {
-     "text": "审查代码风险",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 334,
-    "top": 793,
-    "style": {
-     "text": "生产环境决策",
-     "fill": "#F8F8F2",
-     "fontSize": 19,
-     "fontWeight": "normal",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "rect",
-    "shape": {
-     "x": 334,
-     "y": 816,
-     "width": 137,
-     "height": 26,
-     "r": 13
-    },
-    "style": {
-     "fill": "#FF5555",
-     "opacity": 0.16
-    },
-    "silent": true
-   },
-   {
-    "type": "text",
-    "left": 343,
-    "top": 816,
-    "style": {
-     "text": "短期内难以外包",
-     "fill": "#FF5555",
-     "fontSize": 17,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "text",
-    "left": 294.29999999999995,
-    "top": 459,
-    "style": {
-     "text": "AI 接手 · 标准化执行，工时快速下降",
-     "fill": "#8BE9FD",
-     "fontSize": 18,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 300,
-     "y1": 494,
-     "x2": 578,
-     "y2": 494
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 560,
-     "y1": 494,
-     "x2": 585,
-     "y2": 494
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 585,
-     "y1": 482.8,
-     "x2": 589.2,
-     "y2": 494
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 585,
-     "y1": 505.2,
-     "x2": 589.2,
-     "y2": 494
-    },
-    "style": {
-     "stroke": "#8BE9FD",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "text",
-    "left": 309.15,
-    "top": 869,
-    "style": {
-     "text": "人来做主 · 判断与责任，价值上升",
-     "fill": "#FF5555",
-     "fontSize": 18,
-     "fontWeight": "bold",
-     "align": "left",
-     "verticalAlign": "middle",
-     "fontFamily": "sans-serif",
-     "lineHeight": 26
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 300,
-     "y1": 904,
-     "x2": 578,
-     "y2": 904
-    },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 560,
-     "y1": 904,
-     "x2": 585,
-     "y2": 904
-    },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 585,
-     "y1": 892.8,
-     "x2": 589.2,
-     "y2": 904
-    },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   },
-   {
-    "type": "line",
-    "shape": {
-     "x1": 585,
-     "y1": 915.2,
-     "x2": 589.2,
-     "y2": 904
-    },
-    "style": {
-     "stroke": "#FF5555",
-     "lineWidth": 3
-    }
-   }
-  ]
+   ]
+  },
+  "meta": {
+   "title": "黎曼猜想时间线",
+   "cat": "other",
+   "keywords": [
+    "timeline-riemann"
+   ],
+   "desc": "来自 x-cmd/gallery#19 的例子:黎曼猜想时间线。",
+   "portrait": "hand",
+   "portraitNote": "竖版重画过 ✓(时间线从上往下流 ⇒ 竖排 + 卡片 ✓)",
+   "content": [
+    "graphic[0].style.text",
+    "graphic[1].style.text",
+    "graphic[7].style.text",
+    "graphic[8].style.text",
+    "graphic[9].style.text",
+    "graphic[10].style.text",
+    "graphic[13].style.text",
+    "graphic[14].style.text",
+    "graphic[15].style.text",
+    "graphic[16].style.text",
+    "graphic[19].style.text",
+    "graphic[20].style.text",
+    "graphic[21].style.text",
+    "graphic[22].style.text",
+    "graphic[25].style.text",
+    "graphic[26].style.text",
+    "graphic[27].style.text",
+    "graphic[28].style.text",
+    "graphic[31].style.text",
+    "graphic[32].style.text",
+    "graphic[33].style.text",
+    "graphic[34].style.text",
+    "graphic[37].style.text",
+    "graphic[38].style.text",
+    "graphic[39].style.text",
+    "graphic[40].style.text",
+    "graphic[43].style.text",
+    "graphic[44].style.text",
+    "graphic[45].style.text",
+    "graphic[46].style.text",
+    "graphic[48].style.text",
+    "graphic[50].style.text",
+    "graphic[52].style.text",
+    "graphic[54].style.text",
+    "graphic[56].style.text",
+    "graphic[58].style.text",
+    "graphic[59].style.text"
+   ],
+   "source": "x-cmd/gallery#19 (comment 7552071265)",
+   "size": [
+    900,
+    1020
+   ]
+  }
  }
 };

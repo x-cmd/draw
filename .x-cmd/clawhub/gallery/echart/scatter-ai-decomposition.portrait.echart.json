@@ -10,45 +10,30 @@
     ],
     "desc": "来自 x-cmd/gallery#19 的例子:。",
     "content": [
-      "series[0].type",
-      "series[0].data[0].value",
-      "series[0].data[1].value",
-      "series[0].data[2].value",
-      "series[0].data[3].value",
-      "series[0].data[4].value",
-      "series[0].data[5].value",
-      "series[0].data[6].value",
-      "series[0].data[7].value",
-      "series[0].data[8].value",
-      "series[0].data[9].value",
-      "series[0].data[10].value",
-      "series[0].data[11].value",
-      "series[0].data[12].value",
-      "series[0].data[13].value",
       "graphic[0].style.text",
       "graphic[1].style.text",
-      "graphic[3].style.text",
-      "graphic[4].style.text",
       "graphic[5].style.text",
       "graphic[6].style.text",
       "graphic[7].style.text",
-      "graphic[9].style.text",
+      "graphic[8].style.text",
       "graphic[10].style.text",
-      "graphic[11].style.text",
-      "graphic[12].style.text",
-      "graphic[13].style.text",
-      "graphic[15].style.text",
-      "graphic[16].style.text",
       "graphic[17].style.text",
       "graphic[18].style.text",
       "graphic[19].style.text",
-      "graphic[21].style.text",
+      "graphic[20].style.text",
       "graphic[22].style.text",
-      "graphic[23].style.text",
-      "graphic[24].style.text",
-      "graphic[25].style.text",
       "graphic[26].style.text",
-      "graphic[28].style.text"
+      "graphic[27].style.text",
+      "graphic[28].style.text",
+      "graphic[29].style.text",
+      "graphic[31].style.text",
+      "graphic[38].style.text",
+      "graphic[39].style.text",
+      "graphic[40].style.text",
+      "graphic[41].style.text",
+      "graphic[43].style.text",
+      "graphic[44].style.text",
+      "graphic[49].style.text"
     ],
     "source": "x-cmd/gallery#19 (comment 7551970364)",
     "size": [
@@ -56,7 +41,7 @@
       560
     ],
     "portrait": "hand",
-    "portraitNote": "竖版重画过 ✓(两个方案:竖排线状 / 倒 L 形 ✓)"
+    "portraitNote": "竖版稿:排版整个重画了 ⇒ 它的 content 是**自己**那些路径 ⇒ 参数只贴这些 ✓"
   },
   "backgroundColor": "#282A36",
   "animation": false,
@@ -223,7 +208,7 @@
     {
       "type": "text",
       "left": 302.95,
-      "top": 39,
+      "top": 35,
       "style": {
         "text": "AI 拆解职业的思路",
         "fill": "#F8F8F2",
@@ -238,7 +223,7 @@
     {
       "type": "text",
       "left": 374,
-      "top": 81,
+      "top": 84.5,
       "style": {
         "text": "下面以程序员为例",
         "fill": "#A9ADC7",
@@ -294,7 +279,7 @@
     {
       "type": "text",
       "left": 355.6,
-      "top": 141,
+      "top": 146,
       "style": {
         "text": "1",
         "fill": "#282A36",
@@ -309,7 +294,7 @@
     {
       "type": "text",
       "left": 386,
-      "top": 141,
+      "top": 143,
       "style": {
         "text": "可标准化",
         "fill": "#50FA7B",
@@ -324,7 +309,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 179,
+      "top": 182.5,
       "style": {
         "text": "写常规业务代码",
         "fill": "#F8F8F2",
@@ -339,7 +324,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 213,
+      "top": 216.5,
       "style": {
         "text": "写单元测试",
         "fill": "#F8F8F2",
@@ -369,7 +354,7 @@
     {
       "type": "text",
       "left": 354.475,
-      "top": 236,
+      "top": 240.5,
       "style": {
         "text": "AI 直接接手",
         "fill": "#50FA7B",
@@ -464,7 +449,7 @@
     {
       "type": "text",
       "left": 355.6,
-      "top": 316,
+      "top": 321,
       "style": {
         "text": "2",
         "fill": "#282A36",
@@ -479,7 +464,7 @@
     {
       "type": "text",
       "left": 386,
-      "top": 316,
+      "top": 318,
       "style": {
         "text": "信息处理与知识检索",
         "fill": "#8BE9FD",
@@ -494,7 +479,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 354,
+      "top": 357.5,
       "style": {
         "text": "查文档",
         "fill": "#F8F8F2",
@@ -509,7 +494,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 388,
+      "top": 391.5,
       "style": {
         "text": "排查常见报错",
         "fill": "#F8F8F2",
@@ -539,7 +524,7 @@
     {
       "type": "text",
       "left": 354.475,
-      "top": 411,
+      "top": 415.5,
       "style": {
         "text": "AI 提效，人做取舍",
         "fill": "#8BE9FD",
@@ -595,7 +580,7 @@
     {
       "type": "text",
       "left": 355.6,
-      "top": 546,
+      "top": 551,
       "style": {
         "text": "3",
         "fill": "#282A36",
@@ -610,7 +595,7 @@
     {
       "type": "text",
       "left": 386,
-      "top": 546,
+      "top": 548,
       "style": {
         "text": "深入理解业务",
         "fill": "#BD93F9",
@@ -625,7 +610,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 584,
+      "top": 587.5,
       "style": {
         "text": "拆解模糊需求",
         "fill": "#F8F8F2",
@@ -640,7 +625,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 618,
+      "top": 621.5,
       "style": {
         "text": "设计系统边界",
         "fill": "#F8F8F2",
@@ -670,7 +655,7 @@
     {
       "type": "text",
       "left": 354.475,
-      "top": 641,
+      "top": 645.5,
       "style": {
         "text": "人主导，AI 当副驾",
         "fill": "#BD93F9",
@@ -765,7 +750,7 @@
     {
       "type": "text",
       "left": 355.6,
-      "top": 721,
+      "top": 726,
       "style": {
         "text": "4",
         "fill": "#282A36",
@@ -780,7 +765,7 @@
     {
       "type": "text",
       "left": 386,
-      "top": 721,
+      "top": 723,
       "style": {
         "text": "人承担判断与责任",
         "fill": "#FF5555",
@@ -795,7 +780,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 759,
+      "top": 762.5,
       "style": {
         "text": "审查代码风险",
         "fill": "#F8F8F2",
@@ -810,7 +795,7 @@
     {
       "type": "text",
       "left": 334,
-      "top": 793,
+      "top": 796.5,
       "style": {
         "text": "生产环境决策",
         "fill": "#F8F8F2",
@@ -840,7 +825,7 @@
     {
       "type": "text",
       "left": 343,
-      "top": 816,
+      "top": 820.5,
       "style": {
         "text": "短期内难以外包",
         "fill": "#FF5555",
@@ -855,7 +840,7 @@
     {
       "type": "text",
       "left": 294.29999999999995,
-      "top": 459,
+      "top": 463,
       "style": {
         "text": "AI 接手 · 标准化执行，工时快速下降",
         "fill": "#8BE9FD",
@@ -922,7 +907,7 @@
     {
       "type": "text",
       "left": 309.15,
-      "top": 869,
+      "top": 873,
       "style": {
         "text": "人来做主 · 判断与责任，价值上升",
         "fill": "#FF5555",

@@ -10,45 +10,44 @@
     ],
     "desc": "来自 x-cmd/gallery#19 的例子:。",
     "content": [
-      "series[0].type",
-      "series[0].data[0].value",
-      "series[0].data[1].value",
-      "series[0].data[2].value",
-      "series[0].data[3].value",
-      "series[0].data[4].value",
-      "series[0].data[5].value",
-      "series[0].data[6].value",
-      "series[0].data[7].value",
-      "series[0].data[8].value",
-      "series[0].data[9].value",
-      "series[0].data[10].value",
-      "series[0].data[11].value",
-      "series[0].data[12].value",
-      "series[0].data[13].value",
       "graphic[0].style.text",
       "graphic[1].style.text",
-      "graphic[3].style.text",
-      "graphic[4].style.text",
       "graphic[5].style.text",
       "graphic[6].style.text",
       "graphic[7].style.text",
-      "graphic[9].style.text",
+      "graphic[8].style.text",
       "graphic[10].style.text",
-      "graphic[11].style.text",
-      "graphic[12].style.text",
-      "graphic[13].style.text",
+      "graphic[14].style.text",
       "graphic[15].style.text",
       "graphic[16].style.text",
       "graphic[17].style.text",
-      "graphic[18].style.text",
       "graphic[19].style.text",
-      "graphic[21].style.text",
-      "graphic[22].style.text",
       "graphic[23].style.text",
       "graphic[24].style.text",
       "graphic[25].style.text",
       "graphic[26].style.text",
-      "graphic[28].style.text"
+      "graphic[28].style.text",
+      "graphic[32].style.text",
+      "graphic[33].style.text",
+      "graphic[34].style.text",
+      "graphic[35].style.text",
+      "graphic[37].style.text",
+      "graphic[44].style.text",
+      "graphic[49].style.text",
+      "graphic[50].style.text",
+      "graphic[51].style.text",
+      "graphic[52].style.text",
+      "graphic[53].style.text",
+      "graphic[54].style.text",
+      "graphic[55].style.text",
+      "graphic[56].style.text",
+      "graphic[57].style.text",
+      "graphic[58].style.text",
+      "graphic[59].style.text",
+      "graphic[60].style.text",
+      "graphic[61].style.text",
+      "graphic[62].style.text",
+      "graphic[63].style.text"
     ],
     "source": "x-cmd/gallery#19 (comment 7551970364)",
     "size": [
@@ -56,7 +55,7 @@
       560
     ],
     "portrait": "hand",
-    "portraitNote": "竖版重画过 ✓(两个方案:竖排线状 / 倒 L 形 ✓)"
+    "portraitNote": "竖版变体 B(倒 L 形 ✓):1 2 3 在底、4 在 3 的上面;AI 那条箭头跨 1 2 的底下、人那条在 3 4 的右侧从下指上 ✓"
   },
   "backgroundColor": "#282A36",
   "animation": false,
@@ -223,7 +222,7 @@
     {
       "type": "text",
       "left": 30,
-      "top": 39,
+      "top": 35,
       "style": {
         "text": "AI 拆解职业的思路",
         "fill": "#F8F8F2",
@@ -238,7 +237,7 @@
     {
       "type": "text",
       "left": 32,
-      "top": 81,
+      "top": 84.5,
       "style": {
         "text": "下面以程序员为例",
         "fill": "#A9ADC7",
@@ -294,7 +293,7 @@
     {
       "type": "text",
       "left": 107.6,
-      "top": 625,
+      "top": 630,
       "style": {
         "text": "1",
         "fill": "#282A36",
@@ -309,7 +308,7 @@
     {
       "type": "text",
       "left": 138,
-      "top": 625,
+      "top": 628.5,
       "style": {
         "text": "可标准化",
         "fill": "#50FA7B",
@@ -324,7 +323,7 @@
     {
       "type": "text",
       "left": 86,
-      "top": 663,
+      "top": 668,
       "style": {
         "text": "写常规业务代码",
         "fill": "#F8F8F2",
@@ -339,7 +338,7 @@
     {
       "type": "text",
       "left": 86,
-      "top": 697,
+      "top": 702,
       "style": {
         "text": "写单元测试",
         "fill": "#F8F8F2",
@@ -369,7 +368,7 @@
     {
       "type": "text",
       "left": 104.45,
-      "top": 786,
+      "top": 792,
       "style": {
         "text": "AI 直接接手",
         "fill": "#50FA7B",
@@ -425,7 +424,7 @@
     {
       "type": "text",
       "left": 387.6,
-      "top": 625,
+      "top": 630,
       "style": {
         "text": "2",
         "fill": "#282A36",
@@ -440,7 +439,7 @@
     {
       "type": "text",
       "left": 418,
-      "top": 625,
+      "top": 630.5,
       "style": {
         "text": "信息处理与知识检索",
         "fill": "#8BE9FD",
@@ -455,7 +454,7 @@
     {
       "type": "text",
       "left": 366,
-      "top": 663,
+      "top": 668,
       "style": {
         "text": "查文档",
         "fill": "#F8F8F2",
@@ -470,7 +469,7 @@
     {
       "type": "text",
       "left": 366,
-      "top": 697,
+      "top": 702,
       "style": {
         "text": "排查常见报错",
         "fill": "#F8F8F2",
@@ -500,7 +499,7 @@
     {
       "type": "text",
       "left": 384.45,
-      "top": 786,
+      "top": 792,
       "style": {
         "text": "AI 提效，人做取舍",
         "fill": "#8BE9FD",
@@ -556,7 +555,7 @@
     {
       "type": "text",
       "left": 667.6,
-      "top": 625,
+      "top": 630,
       "style": {
         "text": "3",
         "fill": "#282A36",
@@ -571,7 +570,7 @@
     {
       "type": "text",
       "left": 698,
-      "top": 625,
+      "top": 628.5,
       "style": {
         "text": "深入理解业务",
         "fill": "#BD93F9",
@@ -586,7 +585,7 @@
     {
       "type": "text",
       "left": 646,
-      "top": 663,
+      "top": 668,
       "style": {
         "text": "拆解模糊需求",
         "fill": "#F8F8F2",
@@ -601,7 +600,7 @@
     {
       "type": "text",
       "left": 646,
-      "top": 697,
+      "top": 702,
       "style": {
         "text": "设计系统边界",
         "fill": "#F8F8F2",
@@ -631,7 +630,7 @@
     {
       "type": "text",
       "left": 664.45,
-      "top": 786,
+      "top": 792,
       "style": {
         "text": "人主导，AI 当副驾",
         "fill": "#BD93F9",
@@ -687,7 +686,7 @@
     {
       "type": "text",
       "left": 667.6,
-      "top": 343,
+      "top": 348,
       "style": {
         "text": "4",
         "fill": "#282A36",
@@ -702,7 +701,7 @@
     {
       "type": "text",
       "left": 698,
-      "top": 343,
+      "top": 348.5,
       "style": {
         "text": "人承担判断与责任",
         "fill": "#FF5555",
@@ -717,7 +716,7 @@
     {
       "type": "text",
       "left": 646,
-      "top": 381,
+      "top": 386,
       "style": {
         "text": "审查代码风险",
         "fill": "#F8F8F2",
@@ -732,7 +731,7 @@
     {
       "type": "text",
       "left": 646,
-      "top": 415,
+      "top": 420,
       "style": {
         "text": "生产环境决策",
         "fill": "#F8F8F2",
@@ -762,7 +761,7 @@
     {
       "type": "text",
       "left": 655,
-      "top": 504,
+      "top": 510,
       "style": {
         "text": "短期内难以外包",
         "fill": "#FF5555",
@@ -855,7 +854,7 @@
     {
       "type": "text",
       "left": 20,
-      "top": 857,
+      "top": 861.5,
       "style": {
         "text": "AI 接手 · 标准化执行，工时快速下降",
         "fill": "#8BE9FD",
@@ -872,7 +871,7 @@
       "shape": {
         "x1": 20,
         "y1": 896,
-        "x2": 270,
+        "x2": 490,
         "y2": 896
       },
       "style": {
@@ -883,9 +882,9 @@
     {
       "type": "line",
       "shape": {
-        "x1": 254,
+        "x1": 474,
         "y1": 896,
-        "x2": 277,
+        "x2": 497,
         "y2": 896
       },
       "style": {
@@ -896,9 +895,9 @@
     {
       "type": "line",
       "shape": {
-        "x1": 277,
+        "x1": 497,
         "y1": 884.8,
-        "x2": 281.2,
+        "x2": 501.2,
         "y2": 896
       },
       "style": {
@@ -909,9 +908,9 @@
     {
       "type": "line",
       "shape": {
-        "x1": 277,
+        "x1": 497,
         "y1": 907.2,
-        "x2": 281.2,
+        "x2": 501.2,
         "y2": 896
       },
       "style": {
@@ -922,7 +921,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 333,
+      "top": 337.5,
       "style": {
         "text": "人",
         "fill": "#FF5555",
@@ -937,7 +936,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 353,
+      "top": 357.5,
       "style": {
         "text": "来",
         "fill": "#FF5555",
@@ -952,7 +951,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 373,
+      "top": 377.5,
       "style": {
         "text": "做",
         "fill": "#FF5555",
@@ -967,7 +966,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 393,
+      "top": 397.5,
       "style": {
         "text": "主",
         "fill": "#FF5555",
@@ -982,7 +981,7 @@
     {
       "type": "text",
       "left": 829.325,
-      "top": 413,
+      "top": 417.5,
       "style": {
         "text": "·",
         "fill": "#FF5555",
@@ -997,7 +996,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 433,
+      "top": 437.5,
       "style": {
         "text": "判",
         "fill": "#FF5555",
@@ -1012,7 +1011,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 453,
+      "top": 457.5,
       "style": {
         "text": "断",
         "fill": "#FF5555",
@@ -1027,7 +1026,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 473,
+      "top": 477.5,
       "style": {
         "text": "与",
         "fill": "#FF5555",
@@ -1042,7 +1041,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 493,
+      "top": 497.5,
       "style": {
         "text": "责",
         "fill": "#FF5555",
@@ -1057,7 +1056,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 513,
+      "top": 517.5,
       "style": {
         "text": "任",
         "fill": "#FF5555",
@@ -1072,7 +1071,7 @@
     {
       "type": "text",
       "left": 829.325,
-      "top": 533,
+      "top": 537.5,
       "style": {
         "text": ",",
         "fill": "#FF5555",
@@ -1087,7 +1086,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 553,
+      "top": 557.5,
       "style": {
         "text": "价",
         "fill": "#FF5555",
@@ -1102,7 +1101,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 573,
+      "top": 577.5,
       "style": {
         "text": "值",
         "fill": "#FF5555",
@@ -1117,7 +1116,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 593,
+      "top": 597.5,
       "style": {
         "text": "上",
         "fill": "#FF5555",
@@ -1132,7 +1131,7 @@
     {
       "type": "text",
       "left": 825.5,
-      "top": 613,
+      "top": 617.5,
       "style": {
         "text": "升",
         "fill": "#FF5555",

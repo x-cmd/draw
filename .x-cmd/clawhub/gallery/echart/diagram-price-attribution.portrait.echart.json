@@ -1,0 +1,533 @@
+{
+  "$tpl": {
+    "title": "",
+    "cat": "other",
+    "keywords": [
+      "diagram-price-attribution"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:。",
+    "content": [
+      "graphic[1].style.text",
+      "graphic[6].style.text",
+      "graphic[7].style.text",
+      "graphic[8].style.text",
+      "graphic[10].style.text",
+      "graphic[11].style.text",
+      "graphic[13].style.text",
+      "graphic[14].style.text",
+      "graphic[16].style.text",
+      "graphic[17].style.text",
+      "graphic[19].style.text",
+      "graphic[20].style.text",
+      "graphic[22].style.text",
+      "graphic[25].style.text",
+      "graphic[26].style.text",
+      "graphic[28].style.text",
+      "graphic[29].style.text",
+      "graphic[30].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552010585)",
+    "portrait": "hand",
+    "portraitNote": "竖版重画:一行一个因子的横向条(PC 版的竖向瀑布在手机上不好读 ✓)"
+  },
+  "backgroundColor": "#0C0F14",
+  "animation": false,
+  "graphic": [
+    {
+      "type": "rect",
+      "shape": {
+        "x": 0,
+        "y": 0,
+        "width": 900,
+        "height": 1020
+      },
+      "style": {
+        "fill": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "#151A23"
+            },
+            {
+              "offset": 1,
+              "color": "#0C0F14"
+            }
+          ]
+        }
+      },
+      "silent": true,
+      "z": 0
+    },
+    {
+      "type": "text",
+      "left": 40,
+      "top": 28.8,
+      "style": {
+        "text": "每百万付费 Token 综合均价的下降归因",
+        "fill": "#E9EDF4",
+        "fontSize": 30,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 39,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 60
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 40,
+        "y1": 82,
+        "x2": 860,
+        "y2": 82
+      },
+      "style": {
+        "stroke": "#262E3A",
+        "lineWidth": 1
+      },
+      "silent": true,
+      "z": 2
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 28,
+        "y": 100,
+        "width": 844,
+        "height": 852,
+        "r": 12
+      },
+      "style": {
+        "fill": "#171C25",
+        "opacity": 1,
+        "stroke": "#262E3A",
+        "lineWidth": 1
+      },
+      "silent": true,
+      "z": 1
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 40,
+        "y": 128,
+        "width": 820,
+        "height": 72,
+        "r": 8
+      },
+      "style": {
+        "fill": "#1E2530",
+        "opacity": 1,
+        "stroke": "#262E3A",
+        "lineWidth": 1
+      },
+      "silent": true,
+      "z": 1
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 58,
+        "y": 139,
+        "width": 9,
+        "height": 50,
+        "r": 4
+      },
+      "style": {
+        "fill": "#C9804F",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 86,
+      "top": 143.52,
+      "style": {
+        "text": "$0.88",
+        "fill": "#C9804F",
+        "fontSize": 32,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 42,
+        "fontWeight": 700
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 186.64,
+      "top": 151.84,
+      "style": {
+        "text": "1 月均价",
+        "fill": "#8E99A8",
+        "fontSize": 19,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 25
+      },
+      "silent": true,
+      "z": 6
+    },
+    {
+      "type": "text",
+      "left": 58,
+      "top": 256.56,
+      "style": {
+        "text": "缓存命中",
+        "fill": "#E9EDF4",
+        "fontSize": 21,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 27,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 300,
+        "y": 252,
+        "width": 440,
+        "height": 36,
+        "r": 4
+      },
+      "style": {
+        "fill": "#7CB5A8",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 756,
+      "top": 254.64,
+      "style": {
+        "text": "−33%",
+        "fill": "#E9EDF4",
+        "fontSize": 24,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 31,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 58,
+      "top": 366.56,
+      "style": {
+        "text": "开放权重",
+        "fill": "#E9EDF4",
+        "fontSize": 21,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 27,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 300,
+        "y": 362,
+        "width": 373,
+        "height": 36,
+        "r": 4
+      },
+      "style": {
+        "fill": "#7CB5A8",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 689,
+      "top": 364.64,
+      "style": {
+        "text": "−28%",
+        "fill": "#E9EDF4",
+        "fontSize": 24,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 31,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 58,
+      "top": 476.56,
+      "style": {
+        "text": "输入密集",
+        "fill": "#E9EDF4",
+        "fontSize": 21,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 27,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 300,
+        "y": 472,
+        "width": 213,
+        "height": 36,
+        "r": 4
+      },
+      "style": {
+        "fill": "#7CB5A8",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 529,
+      "top": 474.64,
+      "style": {
+        "text": "−16%",
+        "fill": "#E9EDF4",
+        "fontSize": 24,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 31,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 58,
+      "top": 586.56,
+      "style": {
+        "text": "新模型降价",
+        "fill": "#E9EDF4",
+        "fontSize": 21,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 27,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 300,
+        "y": 582,
+        "width": 40,
+        "height": 36,
+        "r": 4
+      },
+      "style": {
+        "fill": "#7CB5A8",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 356,
+      "top": 584.64,
+      "style": {
+        "text": "−3%",
+        "fill": "#E9EDF4",
+        "fontSize": 24,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 31,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 58,
+      "top": 696.56,
+      "style": {
+        "text": "其他结构项",
+        "fill": "#E9EDF4",
+        "fontSize": 21,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 27,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 300,
+        "y": 692,
+        "width": 267,
+        "height": 36,
+        "r": 4
+      },
+      "style": {
+        "fill": "#59636F",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 583,
+      "top": 694.64,
+      "style": {
+        "text": "−20%",
+        "fill": "#E9EDF4",
+        "fontSize": 24,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 31,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 40,
+        "y": 766,
+        "width": 820,
+        "height": 72,
+        "r": 8
+      },
+      "style": {
+        "fill": "#1E2530",
+        "opacity": 1,
+        "stroke": "#262E3A",
+        "lineWidth": 1
+      },
+      "silent": true,
+      "z": 1
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 58,
+        "y": 777,
+        "width": 9,
+        "height": 50,
+        "r": 4
+      },
+      "style": {
+        "fill": "#7CB5A8",
+        "opacity": 1
+      },
+      "silent": true,
+      "z": 5
+    },
+    {
+      "type": "text",
+      "left": 86,
+      "top": 781.52,
+      "style": {
+        "text": "$0.14",
+        "fill": "#7CB5A8",
+        "fontSize": 32,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 42,
+        "fontWeight": 700
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 186.64,
+      "top": 789.84,
+      "style": {
+        "text": "11 月均价",
+        "fill": "#8E99A8",
+        "fontSize": 19,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 25
+      },
+      "silent": true,
+      "z": 6
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 40,
+        "y": 852,
+        "width": 820,
+        "height": 84,
+        "r": 10
+      },
+      "style": {
+        "fill": "#16212A",
+        "opacity": 1,
+        "stroke": "#9FCDC1",
+        "lineWidth": 1.5
+      },
+      "silent": true,
+      "z": 4
+    },
+    {
+      "type": "text",
+      "left": 421.5,
+      "top": 862.84,
+      "style": {
+        "text": "总降幅",
+        "fill": "#8E99A8",
+        "fontSize": 19,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 25,
+        "fontWeight": 600
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 410.4,
+      "top": 880.96,
+      "style": {
+        "text": "−84%",
+        "fill": "#9FCDC1",
+        "fontSize": 36,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 47,
+        "fontWeight": 700
+      },
+      "silent": true,
+      "z": 8
+    },
+    {
+      "type": "text",
+      "left": 40,
+      "top": 974.76,
+      "style": {
+        "text": "每百万付费 Token 综合均价，2026 年 1 月初至 11 月下旬",
+        "fill": "#8E99A8",
+        "fontSize": 16,
+        "fontFamily": "Inter, 'Noto Sans SC', 'PingFang SC', sans-serif",
+        "lineHeight": 21
+      },
+      "silent": true,
+      "z": 8
+    }
+  ]
+}

@@ -100,7 +100,9 @@ function readTemplates() {
       // 竖版那一稿:整份 option(不是样式层 ✓ —— 排版整个换掉 ✓)
       const { $tpl, ...option } = raw;
       // 变体名(没有就是默认 ✓)⇒ 键 <名字> 或 <名字>.<变体> ✓
-      portraits.set(portrait[2] ? `${portrait[1]}.${portrait[2]}` : portrait[1], option);
+      // **$tpl 一起存** ✓ —— 竖版稿的 `content` 是**它自己**那些路径 ✓
+      //   (渲染竖版时,参数只贴它声明的那些 ⇒ PC 的路径不会串进来 ✓)
+      portraits.set(portrait[2] ? `${portrait[1]}.${portrait[2]}` : portrait[1], { option, meta: $tpl ?? {} });
       continue;
     }
     const style = STYLE_RE.exec(f);
@@ -179,6 +181,7 @@ function vendorSource(bases, styles, portraits) {
     '/**',
     ' * 竖版那一稿 —— <name>.portrait.echart.json ✓',
     ' * (手机版的排版要**重新设计** ✓ —— 缩放解决不了 ✓)',
+    ' * 每份带自己的 `$tpl` ⇒ 竖版稿认哪些路径,那份稿自己说了算 ✓',
     ' */',
     'export const ECHART_TEMPLATE_PORTRAITS = ' + JSON.stringify(Object.fromEntries(portraits), null, 1) + ';',
     '',

@@ -67,6 +67,14 @@ export interface EchartTemplate {
    * —— 手机上排不下 ⇒ 缩放救不了 ⇒ 得另画一份 ✓
    */
   portraitOption?: Obj;
+  /**
+   * **竖版稿自己的元信息** ✓
+   *
+   * 它的 `content` 是**竖版稿那些路径**(与基础模板**不是一套** ✓)
+   * ⇒ 渲染竖版时,参数**只贴它声明的那些路径** ✓
+   *   (基础模板的路径贴进来 ⇒ 意思对不上 ⇒ **串味** ✗)
+   */
+  portraitMeta?: EchartTemplateMeta;
 }
 
 export interface EchartTemplateEntry {
@@ -85,10 +93,10 @@ const REGISTRY = ECHART_TEMPLATES as unknown as Record<string, { option: Obj; me
 /** 样式层表:链 id(如 "trend-line.compact")→ 路径→值 */
 const STYLES = ECHART_TEMPLATE_STYLES as Record<string, Record<string, unknown>>;
 /**
- * **竖版那一稿**:模板名 → 整份 option ✓
+ * **竖版那一稿**:模板名 → { option, meta } ✓
  * (手机版的排版要**重新设计** ✓ —— 缩放解决不了 ✓)
  */
-const PORTRAITS = ECHART_TEMPLATE_PORTRAITS as Record<string, Obj>;
+const PORTRAITS = ECHART_TEMPLATE_PORTRAITS as unknown as Record<string, { option: Obj; meta?: EchartTemplateMeta }>;
 
 /** 模板清单 —— 给站点(筛选/挑选)和 skill(index.tsv)用 ✓ */
 export function echartTemplateCatalog(): EchartTemplateEntry[] {
@@ -134,11 +142,17 @@ export function resolveEchartTemplate(id: string, portraitVariant?: string): Ech
   if (parts.length > 1 && !hit) {
     throw new ApiError(400, `unknown template style "${id}"; the styles of "${baseId}" are: ${(base.meta?.styles ?? []).join(', ') || '(none)'}`);
   }
-  // **竖版那一稿**:有就用它(排版整个换掉 ✓)—— 参数照样往上贴 ✓
+  // **竖版那一稿**:有就用它(排版整个换掉 ✓)
   //   (变体:PORTRAITS 里 "<名字>.<变体>" ✓ —— 例如倒 L 形那一稿 ✓)
   // 竖版稿:默认那份 ✓ 或指定变体那份 ✓(pv=… ✓)
-  const portraitOption = portraitVariant ? PORTRAITS[`${baseId}.${portraitVariant}`] : PORTRAITS[baseId];
-  return { id, meta: base.meta ?? {}, option, portraitOption: portraitOption ? repairEncoded(structuredClone(portraitOption)) as Obj : undefined };
+  const entry = portraitVariant ? PORTRAITS[`${baseId}.${portraitVariant}`] : PORTRAITS[baseId];
+  return {
+    id,
+    meta: base.meta ?? {},
+    option,
+    portraitOption: entry ? repairEncoded(structuredClone(entry.option)) as Obj : undefined,
+    portraitMeta: entry?.meta,
+  };
 }
 
 /** 模板 id 合不合法(站点拼 URL 前先问一句 ✓) */

@@ -1,0 +1,893 @@
+{
+  "$tpl": {
+    "title": "黎曼猜想时间线",
+    "cat": "other",
+    "keywords": [
+      "timeline-riemann"
+    ],
+    "desc": "来自 x-cmd/gallery#19 的例子:黎曼猜想时间线。",
+    "portrait": "hand",
+    "portraitNote": "竖版重画过 ✓(时间线从上往下流 ⇒ 竖排 + 卡片 ✓)",
+    "content": [
+      "graphic[0].style.text",
+      "graphic[1].style.text",
+      "graphic[7].style.text",
+      "graphic[8].style.text",
+      "graphic[9].style.text",
+      "graphic[10].style.text",
+      "graphic[13].style.text",
+      "graphic[14].style.text",
+      "graphic[15].style.text",
+      "graphic[16].style.text",
+      "graphic[19].style.text",
+      "graphic[20].style.text",
+      "graphic[21].style.text",
+      "graphic[22].style.text",
+      "graphic[25].style.text",
+      "graphic[26].style.text",
+      "graphic[27].style.text",
+      "graphic[28].style.text",
+      "graphic[31].style.text",
+      "graphic[32].style.text",
+      "graphic[33].style.text",
+      "graphic[34].style.text",
+      "graphic[37].style.text",
+      "graphic[38].style.text",
+      "graphic[39].style.text",
+      "graphic[40].style.text",
+      "graphic[43].style.text",
+      "graphic[44].style.text",
+      "graphic[45].style.text",
+      "graphic[46].style.text",
+      "graphic[48].style.text",
+      "graphic[50].style.text",
+      "graphic[52].style.text",
+      "graphic[54].style.text",
+      "graphic[56].style.text",
+      "graphic[58].style.text",
+      "graphic[59].style.text"
+    ],
+    "source": "x-cmd/gallery#19 (comment 7552071265)",
+    "size": [
+      900,
+      1020
+    ]
+  },
+  "backgroundColor": "#fdf8ec",
+  "animation": false,
+  "graphic": [
+    {
+      "type": "text",
+      "left": 345,
+      "top": 29,
+      "style": {
+        "text": "黎曼猜想时间线",
+        "fill": "#2b3440",
+        "fontSize": 30,
+        "fontFamily": "sans-serif",
+        "lineHeight": 39,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 306.68,
+      "top": 74.5,
+      "style": {
+        "text": "示意，非等比 · 线上为相邻节点的实际间隔",
+        "fill": "#6b7385",
+        "fontSize": 15,
+        "fontFamily": "sans-serif",
+        "lineHeight": 20
+      },
+      "silent": true
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 96,
+        "y1": 118,
+        "x2": 96,
+        "y2": 890
+      },
+      "style": {
+        "stroke": "#c79a3b",
+        "lineWidth": 6
+      },
+      "silent": true
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 86,
+        "y1": 118,
+        "x2": 106,
+        "y2": 118
+      },
+      "style": {
+        "stroke": "#c79a3b",
+        "lineWidth": 4
+      },
+      "silent": true
+    },
+    {
+      "type": "line",
+      "shape": {
+        "x1": 86,
+        "y1": 890,
+        "x2": 106,
+        "y2": 890
+      },
+      "style": {
+        "stroke": "#c79a3b",
+        "lineWidth": 4
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 150,
+        "r": 10
+      },
+      "style": {
+        "fill": "#8a5a2f",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 98,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#8a5a2f",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 107.5,
+      "style": {
+        "text": "1793",
+        "fill": "#8a5a2f",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 130.5,
+      "style": {
+        "text": "高斯的起点",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 152.25,
+      "style": {
+        "text": "16 岁开始研究素数分布",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 171.25,
+      "style": {
+        "text": "发现素数出现频率逐渐降低",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 268,
+        "r": 10
+      },
+      "style": {
+        "fill": "#8a5a2f",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 216,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#8a5a2f",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 225.5,
+      "style": {
+        "text": "1859",
+        "fill": "#8a5a2f",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 248.5,
+      "style": {
+        "text": "黎曼提出猜想",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 270.25,
+      "style": {
+        "text": "把素数计数误差转化为",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 289.25,
+      "style": {
+        "text": "Zeta 函数零点的位置问题",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 386,
+        "r": 10
+      },
+      "style": {
+        "fill": "#8a5a2f",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 334,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#8a5a2f",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 343.5,
+      "style": {
+        "text": "2000",
+        "fill": "#8a5a2f",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 366.5,
+      "style": {
+        "text": "Clay 千禧年难题",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 388.25,
+      "style": {
+        "text": "七大千禧年数学难题之一",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 407.25,
+      "style": {
+        "text": "悬赏奖金 100 万美元",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 504,
+        "r": 10
+      },
+      "style": {
+        "fill": "#3f7360",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 452,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#3f7360",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 461.5,
+      "style": {
+        "text": "2026 年 8 月",
+        "fill": "#3f7360",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 484.5,
+      "style": {
+        "text": "Claude 刷新下限",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 506.25,
+      "style": {
+        "text": "临界线上零点比例下限",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 525.25,
+      "style": {
+        "text": "41.6% → 67.2%，且为简单零点",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 622,
+        "r": 10
+      },
+      "style": {
+        "fill": "#3f7360",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 570,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#3f7360",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 579.5,
+      "style": {
+        "text": "2026 年 9 月",
+        "fill": "#3f7360",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 602.5,
+      "style": {
+        "text": "Lamzouri 新证明",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 624.25,
+      "style": {
+        "text": "arXiv 上给出同一结果",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 643.25,
+      "style": {
+        "text": "概念上更简洁的证明",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 740,
+        "r": 10
+      },
+      "style": {
+        "fill": "#b5322a",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 688,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#b5322a",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 697.5,
+      "style": {
+        "text": "2026-11-20",
+        "fill": "#b5322a",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 720.5,
+      "style": {
+        "text": "Alpöge 宣称证出",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 742.25,
+      "style": {
+        "text": "与 Claude 找到完整证明",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 761.25,
+      "style": {
+        "text": "14 个 Lean 包，可推广到 GRH",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 858,
+        "r": 10
+      },
+      "style": {
+        "fill": "#6b7385",
+        "stroke": "#ffffff",
+        "lineWidth": 3
+      },
+      "silent": true
+    },
+    {
+      "type": "rect",
+      "shape": {
+        "x": 136,
+        "y": 806,
+        "width": 734,
+        "height": 104,
+        "r": 12
+      },
+      "style": {
+        "fill": "#ffffff",
+        "opacity": 1,
+        "stroke": "#6b7385",
+        "lineWidth": 1.6
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 815.5,
+      "style": {
+        "text": "目前",
+        "fill": "#6b7385",
+        "fontSize": 19,
+        "fontFamily": "sans-serif",
+        "lineHeight": 25,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 838.5,
+      "style": {
+        "text": "独立验证进行中",
+        "fill": "#2b3440",
+        "fontSize": 17,
+        "fontFamily": "sans-serif",
+        "lineHeight": 22,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 860.25,
+      "style": {
+        "text": "陶哲轩：仍需验证与整理",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 156,
+      "top": 879.25,
+      "style": {
+        "text": "尚无人类可读的正式论文",
+        "fill": "#4a5568",
+        "fontSize": 13.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 18
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 209,
+        "r": 3.5
+      },
+      "style": {
+        "fill": "#8a6a2a"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 52.25,
+      "top": 202.75,
+      "style": {
+        "text": "66 年",
+        "fill": "#8a6a2a",
+        "fontSize": 12.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 16,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 327,
+        "r": 3.5
+      },
+      "style": {
+        "fill": "#8a6a2a"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 45.38,
+      "top": 320.75,
+      "style": {
+        "text": "141 年",
+        "fill": "#8a6a2a",
+        "fontSize": 12.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 16,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 445,
+        "r": 3.5
+      },
+      "style": {
+        "fill": "#8a6a2a"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 36.25,
+      "top": 438.75,
+      "style": {
+        "text": "约 26 年",
+        "fill": "#8a6a2a",
+        "fontSize": 12.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 16,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 563,
+        "r": 3.5
+      },
+      "style": {
+        "fill": "#8a6a2a"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 30.62,
+      "top": 556.75,
+      "style": {
+        "text": "约 1 个月",
+        "fill": "#8a6a2a",
+        "fontSize": 12.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 16,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 681,
+        "r": 3.5
+      },
+      "style": {
+        "fill": "#8a6a2a"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 32,
+      "top": 674.75,
+      "style": {
+        "text": "两个多月",
+        "fill": "#8a6a2a",
+        "fontSize": 12.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 16,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "circle",
+      "shape": {
+        "cx": 96,
+        "cy": 799,
+        "r": 3.5
+      },
+      "style": {
+        "fill": "#8a6a2a"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 44.5,
+      "top": 792.75,
+      "style": {
+        "text": "进行中",
+        "fill": "#8a6a2a",
+        "fontSize": 12.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 16,
+        "fontWeight": "bold"
+      },
+      "silent": true
+    },
+    {
+      "type": "text",
+      "left": 153.82,
+      "top": 982.25,
+      "style": {
+        "text": "来源：Anthropic 声明、arXiv、陶哲轩博客与克雷数学研究所（据本文整理）｜状态：宣称，尚未经数学界独立审查",
+        "fill": "#6b7385",
+        "fontSize": 11.5,
+        "fontFamily": "sans-serif",
+        "lineHeight": 15
+      },
+      "silent": true
+    }
+  ]
+}
