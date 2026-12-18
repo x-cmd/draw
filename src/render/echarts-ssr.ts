@@ -1022,16 +1022,30 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
   const fontScale = portrait ? PORTRAIT.fontScale : 1;
   // 缺省画布:**按内容算的那个**(类目多 ⇒ 宽一点 ✓)—— 不是所有图都该 16:9 ✓
   // (「显卡天梯」那种行数多的图,固定尺寸根本放不下 ✓)
+  // —— 但**模板自带画布**时用它自己的那个(下面几行 ✓ ⇒ 预览与导出同图 ✓)
   const sug = suggestCanvasSize(user);
-  let width = clampInt(params, 'w', portrait ? PORTRAIT.w : sug.w, 200, 1600);
-  let height = clampInt(params, 'h', portrait ? PORTRAIT.h : sug.h, 140, 1200);
+  // **画布定了没有?** —— 定了就按它来,没定才「按内容算」✓
+  //   · URL 给了 w/h ⇒ 定了 ✓
+  //   · 竖版(m=1)⇒ 定了(竖版自己那套 ✓)
+  //   · **模板自带画布**(extras.baseSize ✓)⇒ 定了 ✓
+  //     —— 模板的画布就是它自己的那个 ✓(图片端点那条路**已经**这么做了 ✓ ⇒ 两端一致 ✓)
+  //     (之前这里**没算**它 ⇒ explore 页退回「按内容算」⇒ 18/51 个模板的首屏画布
+  //      跟导出那张对不上 ✗ ⇒ 三个甚至被夹到 200×140 ⇒ **字巨大且被裁** ✗
+  //      ⇒ 预览 ≠ 导出 ⇒ 用户在编辑器里看到的跟拿走的那张是两张图 ✗)
+  const tplSize = extras?.baseSize;
+  const base = tplSize ?? [sug.w, sug.h];
+  // 竖版不用模板那套画布(竖版自己那套 ✓ —— 库里的模板路径也是这么分的 ✓)
+  const canvasFromTemplate = tplSize !== undefined && !portrait;
+  const canvasDecided = params.has('w') || params.has('h') || portrait || canvasFromTemplate;
+  let width = clampInt(params, 'w', portrait ? PORTRAIT.w : base[0], 200, 1600);
+  let height = clampInt(params, 'h', portrait ? PORTRAIT.h : base[1], 140, 1200);
   // **画布按 option 里那套坐标给**(调用方没给 w/h 时)
   // 两个轴都藏着、而且给了明确的 min/max ⇒ 那不是数据坐标,是**像素坐标**
   // (手写的「流程图/示意图」多半这么写:点直接摆在该在的位置上)
   // ⇒ 画布不跟过来的话,整张图缩在左边一小块、或者糊成一团 ✗
   // 像素坐标那套(轴藏着 + 给了 min/max ⇒ 那是画布坐标 ✓)只在**画布没定**时才算
   // —— 竖版模式(m=1)与模板自带的 size 都是**画布定了** ✓ ⇒ 别拿坐标范围去顶 ✗
-  if (!params.has('w') && !params.has('h') && !portrait) {
+  if (!canvasDecided) {
     const xr = pixelRange(user, 'xAxis');
     const yr = pixelRange(user, 'yAxis');
     if (xr && yr) {
@@ -1047,7 +1061,7 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
   // **地图的画布按底图的形状给**(调用方只给了宽、没给高时)⇒ 地图填满宽度,
   // 画布里不留空带。不给形状的话,竖长的地图(中国/德国/日本)在 16:9 的画布里
   // 只占三成宽 —— 看着像「图小了一圈」✗
-  if (!params.has('h')) {
+  if (!params.has('h') && !canvasFromTemplate) {
     const mapName = mapNamesOf(user)[0];
     const aspect = mapName ? mapAspect(mapName) : undefined;
     if (aspect) {
@@ -1063,8 +1077,7 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
       height = Math.min(1200, Math.max(140, h));
     }
   }
-  // 标注缩放的比例:模板原本的画布 ✓(没记就用"按内容算"那个 ✓)
-  const base = extras?.baseSize ?? [sug.w, sug.h];
+  // 标注缩放的比例:模板原本的画布 ✓(上面那个 base ✓ —— 没记就用"按内容算"那个 ✓)
   const blocked: string[] = [];
   // **闸③**:先过一遍 ⇒ ⇒ 后面用的**全是闸过的那份** ✓
   //   (decorate 里的 metadata 与「Edit @X-CMD」链接也用它 ✓
