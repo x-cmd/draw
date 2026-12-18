@@ -170,3 +170,6 @@ export function draw(params: Record<string, string | string[]> | URLSearchParams
   // renderFromUrl 只读 searchParams;host 用占位符,不发起任何网络请求
   return renderFromUrl(new URL(`https://draw.local/?${sp.toString()}`));
 }
+export { guardExternalImages, imageAllowed } from './render/image-guard.js';
+export { assertSvgSize, MAX_SVG_BYTES } from './render/query.js';
+export { guardSvg } from './render/svg-guard.js';

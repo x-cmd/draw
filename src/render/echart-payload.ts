@@ -328,3 +328,6 @@ export function buildPayload(base: Obj, cur: Obj, content: string[]): Record<str
   }
   return out;
 }
+
+// **闸③**:外链图片的闸 —— 浏览器端重画时也要用同一份 ⇒ ⇒ 所以放在这儿导出 ✓
+export { guardExternalImages, imageAllowed } from './image-guard.js';

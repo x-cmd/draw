@@ -12,8 +12,10 @@ import { resolveSkin, bgParam } from '../styles/index.js';
 import type { Skin } from '../styles/index.js';
 import { FONT } from '../theme.js';
 import { esc, metaTag, skinStyle, editTag } from './svg.js';
-import { clampInt, schemeParam, type DrawResult } from './query.js';
+import { assertSvgSize, clampInt, schemeParam, type DrawResult } from './query.js';
+import { guardSvg } from './svg-guard.js';
 import { mapAspect, mapNamesOf, registerMaps, worldWrapLayout } from './maps.js';
+import { guardExternalImages } from './image-guard.js';
 import { applyPayload } from './echart-payload.js';
 import { resolveEchartTemplate } from './echart-templates.js';
 import type { EChartsOption } from 'echarts';
@@ -580,7 +582,7 @@ export function headLayout(option: Obj): void {
 
 
 /** 把用户的 option 补齐缺省(皮肤色板/字体/轴/标题/图例)—— **浏览器端也用这一份** */
-export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number], portraitMode: 'stretch' | 'scale' | 'hand' = 'stretch'): EChartsOption {
+export function echartsOption(user: Obj, skin: Skin, width: number, height: number, fontScale = 1, baseSize?: [number, number], portraitMode: 'stretch' | 'scale' | 'hand' = 'stretch', blockedOut?: string[]): EChartsOption {
   // 色板给**具体的色**,不给 var(--d-sN):
   //   echarts 有些地方要**算**颜色(桑基的渐变、透明度、漏斗的深浅…)=> 它得 parse
   //   ⇒ var() 它不认 ⇒ 那一块渲成黑的 ✗(桑基的节点就是黑的 ✗)
@@ -588,11 +590,15 @@ export function echartsOption(user: Obj, skin: Skin, width: number, height: numb
   // ⇒ 渲染时给具体色,**出图后再换回 var(--d-sN)**(decorate 里那道工序 ✓)
   //   ⇒ 主题切换(明暗、auto 的 media query)照样生效 ✓
   const side = skin.scheme === 'dark' ? 'dark' : 'light';
+  // **闸③**:用户给的 option 里的**外链图片**不许带 ⇒
+  //   浏览器会自动去取 ⇒ ⇒ 打开一条链接 = 替攻击者跑一次腿(访客的 IP/UA 漏出去 ✓)
+  // ⇒ 只放行 `data:` 与根路径 ⇒ ⇒ 被拦的记下来 ⇒ 站点可以明确告诉用户 ✓
+  const guarded = guardExternalImages(user);
+  if (blockedOut) blockedOut.push(...guarded.blocked);
   const option: Obj = {
     animation: false, // 静态 SVG:开动画只会输出第 0 帧
     color: skin.series.map((d) => d[side]), // 皮肤系列色板(padSeries 已补足 10 色)
-    textStyle: { fontFamily: FONT, color: 'var(--d-text)' },
-    ...user,
+    ...guarded.option,
   };
   // 标题/图例/绘图区的位置后面要算,先拷一份 —— 补缺省不该改到用户的对象
   for (const key of ['title', 'legend', 'grid']) {
@@ -1059,7 +1065,14 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
   }
   // 标注缩放的比例:模板原本的画布 ✓(没记就用"按内容算"那个 ✓)
   const base = extras?.baseSize ?? [sug.w, sug.h];
-  const option = echartsOption(user, skin, width, height, fontScale, base, extras?.portraitMode ?? 'stretch');
+  const blocked: string[] = [];
+  // **闸③**:先过一遍 ⇒ ⇒ 后面用的**全是闸过的那份** ✓
+  //   (decorate 里的 metadata 与「Edit @X-CMD」链接也用它 ✓
+  //    ⇒ 不然点一下 Edit,外链图片又回来了 ✗ ⇒ ⇒ 那条链接是**我们发出去的** ⇒ 得干净 ✓)
+  const firstGuard = guardExternalImages(user);
+  const guardedUser = firstGuard.option;
+  blocked.push(...firstGuard.blocked);
+  const option = echartsOption(guardedUser, skin, width, height, fontScale, base, extras?.portraitMode ?? 'stretch', blocked);
   // 世界地图挪到某个经度时:底图绕一圈(registerMaps 已注册绕圈后的数据),
   // 布局按份数放大 —— 两步都在 maps.ts,浏览器端跑同一份源码
   worldWrapLayout(option);
@@ -1073,7 +1086,10 @@ export async function renderEchartsOption(user: Obj, params: URLSearchParams, ex
   try {
     chart.setOption(option);
     const svg = chart.renderToSVGString();
-    return { svg: decorate(svg, skin, v.version, user, extras), version: v.version, cacheControl: v.cacheControl };
+    // **闸①**:出图前洗一遍 ✓ ⇒ **闸④**:输出太大 ⇒ 拒 ✓
+    const out: DrawResult = { svg: guardSvg(decorate(svg, skin, v.version, guardedUser, extras)), version: v.version, cacheControl: v.cacheControl, ...(blocked.length ? { blockedImages: blocked } : {}) };
+    assertSvgSize(out.svg);
+    return out;
   } catch (e) {
     const extra = warned.length > 0 ? `; echarts warnings: ${clip(warned.slice(0, 3).join(' | '), 300)}` : '';
     throw new ApiError(400, `echarts could not render this option: ${clip(e instanceof Error ? e.message : String(e), 200)}${extra}`);

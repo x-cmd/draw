@@ -36,6 +36,7 @@ import { renderLadder, renderButterflyLadder } from './ladder.js';
 import { renderCalendar } from './calendar.js';
 import { parseSankeySpec, sankeySpecFromParams } from '../specs/sankey.js';
 import { renderStored } from './dispatch.js';
+import { guardSvg } from './svg-guard.js';
 import { renderArchmapFromUrl } from './archmap.js';
 import { parseTableSpec, tableSpecFromParams } from '../specs/table.js';
 import { renderTable, tableToGrid } from './table.js';
@@ -52,6 +53,8 @@ export interface DrawResult {
   svg: string;
   version: number;
   cacheControl: string;
+  /** 被闸③拦下的外链图片(空 = 没有 ⇒ 不给这个字段也行 ✓) */
+  blockedImages?: string[];
 }
 
 // 各模板默认尺寸 [宽,高](renderFromUrl 与短链渲染共用,知识单点)
@@ -259,7 +262,32 @@ function qrRender(request: URL): DrawResult {
  * @throws ApiError(400) with a corrective example on bad params
  */
 export function renderFromUrl(url: URL): DrawResult {
-  return withAnnos(renderFromUrlInner(url), url);
+  const r = withAnnos(renderFromUrlInner(url), url);
+  // **闸①**:出图前洗一遍 ✓(只洗 SVG ✓ 别的逐字节不动 ✓)
+  const svg = guardSvg(r.svg);
+  assertSvgSize(svg);
+  return { ...r, svg };
+}
+
+/**
+ * **闸④:输出的体积闸** ✓
+ *
+ * 输入有上限(16000 字符 ✓)⇒ 但**放大率**没上限 ⇒
+ * 实测:15K 字符的简谱 ⇒ **1.78MB 的 SVG**(116× ✓)⇒ 转成位图还要 0.89 秒 ✓
+ * ⇒ ⇒ 「解析慢」不是问题(上限把它限住了 ✓)⇒ **「输出大」才是** ⇒ ⇒ ⇒
+ *
+ * ⇒ 正常输出在 8~85KB(实测 ✓)⇒ ⇒ **1MB** 离正常值有两个数量级 ⇒ ⇒ ⇒
+ * ⇒ ⇒ 超了就拒(413 ✓)⇒ ⇒ **别悄悄截断**(截出来的图是错的 ⇒ 比报错更糟 ✗)⇒ ⇒ ⇒
+ */
+export const MAX_SVG_BYTES = 1024 * 1024;
+
+/** SVG 太大 ⇒ 拒(413 ✓) */
+export function assertSvgSize(svg: string): void {
+  // 按**字节**算(中文一个字 3 字节 ⇒ 用字符数会低估 ⇒ ⇒ 用 TextEncoder ✓)
+  const n = typeof svg === 'string' ? new TextEncoder().encode(svg).length : 0;
+  if (n > MAX_SVG_BYTES) {
+    throw new ApiError(413, `the rendered SVG is too large (${n} bytes > ${MAX_SVG_BYTES})`);
+  }
 }
 
 /** 标注层(_oval=/_text=):在画好的 SVG 上面再叠一层 —— 图还是那张图 */
