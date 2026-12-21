@@ -100,4 +100,5 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web%20app;your%20browser;r0c0&n=api;be;API
 | 结构图 `n=/e=/b=`、时序、甘特、Mermaid、脑图 | [diagrams.md](references/diagrams.md) |
 | 写 GitHub Release：内容骨架、每个位置配什么图、mermaid 取舍、表格里嵌 emoji 条、落地清单 | [github-release.md](references/github-release.md) |
 | 一个 Go 项目从取数到 release notes 的完整例子 | [github-go-project-example.md](references/github-go-project-example.md) |
+| 不联网也能画的图：横条、堆叠条、迷你趋势、热力网格、象形图、状态矩阵、文本甘特 | [text-charts.md](references/text-charts.md) |
 | 完整任务模板 | [recipes.md](references/recipes.md) |
