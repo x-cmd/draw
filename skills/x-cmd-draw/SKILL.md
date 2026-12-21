@@ -98,5 +98,6 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web%20app;your%20browser;r0c0&n=api;be;API
 | `?d=` JSON、POST、CSV、tokei、ECharts、地图 | [json-schemas.md](references/json-schemas.md) |
 | 风格 `t=`、明暗、尺寸、标注层、多图组合 | [styles.md](references/styles.md) |
 | 结构图 `n=/e=/b=`、时序、甘特、Mermaid、脑图 | [diagrams.md](references/diagrams.md) |
-| 写 GitHub Release：内容骨架、每个位置配什么图、mermaid 与表格的取舍、落地清单 | [github-release.md](references/github-release.md) |
+| 写 GitHub Release：内容骨架、每个位置配什么图、mermaid 取舍、表格里嵌 emoji 条、落地清单 | [github-release.md](references/github-release.md) |
+| 一个 Go 项目从取数到 release notes 的完整例子 | [github-go-project-example.md](references/github-go-project-example.md) |
 | 完整任务模板 | [recipes.md](references/recipes.md) |
