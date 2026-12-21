@@ -76,6 +76,13 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web%20app;your%20browser;r0c0&n=api;be;API
 - **长期固定的分享**：用 POST 短链（内容寻址，永久不变）。`v=N` 只固定渲染器版本参数，不保证输出永久不变。
 - **定期更新的数据**：数据在 URL 里，图不会自动更新，需要重新取数、重新生成 URL。
 
+## 写 GitHub Release
+
+发版说明用图回答「这个版本长什么样、健不健康、欠了什么债」，而不只是「改了什么」。
+
+内容骨架、每个位置配什么图、和其他可视化工具（mermaid / 表格）的取舍、纪律与落地清单：
+[github-release.md](references/github-release.md)。
+
 ## 边界
 
 - **不适用**：需要复杂交互的图（SVG 是静态的，交互只在 explore 里）；海报级自由排版。遇到时直接说明，需要交互时给 explore 链接。
@@ -91,4 +98,5 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web%20app;your%20browser;r0c0&n=api;be;API
 | `?d=` JSON、POST、CSV、tokei、ECharts、地图 | [json-schemas.md](references/json-schemas.md) |
 | 风格 `t=`、明暗、尺寸、标注层、多图组合 | [styles.md](references/styles.md) |
 | 结构图 `n=/e=/b=`、时序、甘特、Mermaid、脑图 | [diagrams.md](references/diagrams.md) |
+| 写 GitHub Release：内容骨架、每个位置配什么图、mermaid 与表格的取舍、落地清单 | [github-release.md](references/github-release.md) |
 | 完整任务模板 | [recipes.md](references/recipes.md) |
