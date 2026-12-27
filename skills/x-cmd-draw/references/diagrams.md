@@ -106,6 +106,7 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web app;your browser;r0c0&n=api;be;API;Clo
 - 一步四件事:`reveal`(这一步讲到的元素,闪一圈光)/`focus`(聚焦,其余退到背景)/`pulse`(点沿边跑一趟)/`caption`(一句话)。
 - **图从头到尾都在**(没讲到的不是藏起来,是**暗着**;边也一样)⇒ 读者一打开就看全貌,故事是在图上"指哪儿"。
 - **两条通道**:`?animation=never`(不动)|`only-start`(只有入场)|`only-flow`(只有呼吸,慢速的流动)|`both`(默认,两条都有)。
+- 呼吸落在**关键信息**上:结构图是「一粒小点沿着边走 + 到站扩开一圈」;图表是数据本身明暗起伏(背景不动)。
 - 边在 `story` 里写 `from->to`;没被 `reveal` 点名的边跟着两个端点走。
 - 出来的 SVG 带 SMIL 时间轴 ⇒ 贴进 README 自己循环播;点角标的 **Play @X-CMD**
   去 `/draw/play` 一步步看(浏览器里跑,不用服务端算图)。

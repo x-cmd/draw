@@ -201,10 +201,10 @@ rather than making them wait for it to grow.
 | `both` (default) | both |
 
 - **start (the entrance)**: the first two or three seconds settle the picture.
-- **flow (the breathing)**: after that, a slow movement keeps going — a light
-  travels along the edges (data in flight) and the whole thing breathes very
-  slightly. The frequency is deliberately low (seconds per round): it is
-  "aliveness", not animation.
+- **flow (the breathing)**: after that, a slow movement keeps going — **one small
+  particle drifts along each edge** (data in flight), and when a story pulse
+  arrives, a ring opens on the destination node. The frequency is deliberately
+  low (seconds per round): it is "aliveness", not animation.
 
 - An element nobody names in `reveal` follows its neighbours: an edge follows
   its two ends, a boundary box follows its **last** member (a box that appears
