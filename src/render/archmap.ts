@@ -24,9 +24,9 @@ import {
 } from './archmap-spec.js';
 import { defaultResolver, type Scene, type SceneResolver } from './scene.js';
 import {
-  REDUCED_MOTION_CSS, captionLayer, emphasisAnimation, opacityAnimation, polyLength, pulseLayer,
+  REDUCED_MOTION_CSS, arrivalRing, captionLayer, emphasisAnimation, opacityAnimation, polyLength, pulseLayer,
 } from './smil.js';
-import { animMode, hasFlow, hasStart, parseAnimMode, withAnim, withoutSweep } from './anim.js';
+import { animMode, hasFlow, hasStart, parseAnimMode, withAnim, withoutFlowMarks } from './anim.js';
 
 // 契约(类型/常量/JSON 解析/覆盖)在 archmap-spec.ts;这里再导出一次,
 // 让别处(seq/uc/kinds/arch3d/…)原来的 import 不用改。
@@ -446,15 +446,16 @@ function drawRoutes(
       anim = opacityAnimation(scene, id, resolver);
       marks = ' data-anim="1"';
     }
-    // flow 通道:一段慢速的光沿着边走(数据一直在流)—— 每条边错开起跑,不一齐动
+    // flow 通道:**一粒**小点沿着边慢慢走(数据一直在流)——
+    // 各条边错开起跑,不一齐动;暗一点、小一点 ⇒ 是活感,不是干扰。
+    // 手法照 Storyink 的「pulse」(点沿着路线飞 + 到站有个环)。
     if (hasFlow(animMode()) && len > 12) {
-      const seg = Math.min(14, Math.max(6, len / 6));
+      const at = `-${r2((flowIdx % 6) * 1.15)}s`;
       flow =
-        `<path d="${d}" fill="none" stroke="var(--d-ink)" stroke-width="2" stroke-linecap="round" ` +
-        `stroke-dasharray="${r2(seg)} ${r2(len)}" stroke-dashoffset="${r2(seg)}" opacity="0">` +
-        `<animate attributeName="stroke-dashoffset" values="${r2(seg)};${r2(-len)}" dur="7s" begin="-${r2((flowIdx % 6) * 1.1)}s" repeatCount="indefinite"/>` +
-        `<animate attributeName="opacity" values="0;0.4;0" keyTimes="0;0.45;1" dur="7s" begin="-${r2((flowIdx % 6) * 1.1)}s" repeatCount="indefinite"/>` +
-        `</path>`;
+        `<circle r="2.6" fill="var(--d-ink)" opacity="0">` +
+        `<animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.1;0.72;1" dur="7s" begin="${at}" repeatCount="indefinite"/>` +
+        `<animateMotion dur="7s" begin="${at}" repeatCount="indefinite" calcMode="linear" path="${d}"/>` +
+        `</circle>`;
     }
     flowIdx++;
     return flow + `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash} marker-end="url(#${rt.marker})">${anim}</path>`;
@@ -873,7 +874,13 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
       const horiz = Math.abs((pts[pts.length - 1][0] ?? 0) - (pts[0][0] ?? 0)) >= Math.abs((pts[pts.length - 1][1] ?? 0) - (pts[0][1] ?? 0));
       // 边自己已经写了标签 ⇒ 脉冲不再重复一遍(两个一样的字挤在一处最难看)
       const pulse = route.e.label ? { ...p, label: undefined } : p;
-      return pulseLayer(story!, i, pulse, roundedPath(route.pts, 10), len, mid, horiz);
+      // 到达环:信号到了,目的地节点上扩开一圈
+      const destId = p.reverse ? route.e.from : route.e.to;
+      const destBox = byId.get(destId)?.box;
+      const ring = destBox
+        ? arrivalRing(story!, i, destBox.x + destBox.w / 2, destBox.y + destBox.h / 2)
+        : '';
+      return pulseLayer(story!, i, pulse, roundedPath(route.pts, 10), len, mid, horiz) + ring;
     }).join('')).join('') : '');
   const captionSvg = story && hasCaption ? captionLayer(story, width, height - 14) : '';
   const children = titleSvg
@@ -893,7 +900,7 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
     ? `https://x-cmd.com/draw/play?${new URLSearchParams(o.tagQuery.replace(/^\?/, '')).toString()}`
     : undefined;
   // 结构图族:flow 通道里用「光沿着边走」代替扫过(免得两道动效叠在一起)
-  const svg = withoutSweep(() => svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind, tagPlay));
+  const svg = withoutFlowMarks(() => svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind, tagPlay));
   return { svg, version: o.v.version, cacheControl: o.v.cacheControl };
 }
 

@@ -73,43 +73,28 @@ export function startLayer(inner: string): string {
 }
 
 /** 呼吸的幅度:小到看不出来就等于没动(用户判词:「没有动呀」)。 */
-export const FLOW_BREATH = 0.82;
+export const FLOW_BREATH = 0.72;
 
 /**
- * 呼吸那一层:透明度慢慢来回(不是亮度,不是位移 —— 不抢注意力)。
+ * 呼吸那一层:**呼吸的是关键信息**(数据本身),不是背景。
  *
- * 幅度别太小:0.955 那点变化**看不出来**(用户判词:「没看到呼吸」)⇒ 0.82,
- * 六秒一轮 —— 慢,但一眼就看得出来。
- */
-export function flowLayer(inner: string): string {
-  return (
-    `<g id="am-flow" opacity="1">` +
-    `<animate attributeName="opacity" values="1;${FLOW_BREATH};1" keyTimes="0;0.5;1" dur="${FLOW_DUR}s" repeatCount="indefinite"/>` +
-    inner +
-    `</g>`
-  );
-}
-
-/**
- * 一道慢光扫过整张图(十二秒一轮)—— 呼吸之外的「活感」。
+ * 用户判词(2026-12-28):「这个背景扫描光没必要。呼吸应该在关键信息上吧。
+ * 帮助聚焦。而不是 distraction。」⇒
+ *   · 背景、坐标轴、标签、卡片 —— 一律不动(背景一动就成干扰了);
+ *   · 数据本身(柱子/折线/扇区/线段)—— 慢速地明暗起伏 ⇒ 眼睛自然落在数据上。
  *
- * 为什么要有它:光是明暗起伏的话,盯着看才知道它在动 ⇒ 一道**在走**的光,
- * 一眼就知道这张图活着。颜色用主色(浅底深底都看得见 ✓)。
+ * 用 CSS 而不是 SMIL:要「挑出数据那些元素」得按属性选(CSS 能,SMIL 不能);
+ * CSS 动画在 SVG 里照跑(README 的 <img> 里也跑 ✓)。
  */
-export function sweepLayer(width: number, height: number): string {
-  const band = Math.max(120, Math.round(width * 0.28));
-  const from = -band - 20;
-  const to = width + band + 20;
+export function flowCss(): string {
+  const sel =
+    '[data-mark],[fill^="url(#dg-"],[fill^="var(--d-s"],[stroke^="var(--d-s"]';
   return (
-    `<defs><linearGradient id="am-sweep-g" x1="0" y1="0" x2="1" y2="0">` +
-    `<stop offset="0" stop-color="var(--d-primary)" stop-opacity="0"/>` +
-    `<stop offset="0.5" stop-color="var(--d-primary)" stop-opacity="0.22"/>` +
-    `<stop offset="1" stop-color="var(--d-primary)" stop-opacity="0"/>` +
-    `</linearGradient></defs>` +
-    `<rect x="${from}" y="0" width="${band}" height="${height}" fill="url(#am-sweep-g)" opacity="0">` +
-    `<animate attributeName="x" values="${from};${to}" dur="12s" repeatCount="indefinite"/>` +
-    `<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.14;0.74;1" dur="12s" repeatCount="indefinite"/>` +
-    `</rect>`
+    `<style>` +
+    `${sel}{animation:draw-breathe ${FLOW_DUR}s ease-in-out infinite}` +
+    `@keyframes draw-breathe{0%,100%{opacity:1}50%{opacity:${FLOW_BREATH}}}` +
+    `@media (prefers-reduced-motion: reduce){${sel}{animation:none}}` +
+    `</style>`
   );
 }
 
@@ -117,27 +102,27 @@ export function sweepLayer(width: number, height: number): string {
 export function animateLayers(mode: AnimMode, inner: string, width = 0, height = 0): string {
   if (mode === 'never') return inner;
   let out = inner;
-  if (mode === 'only-flow' || mode === 'both') {
-    out = flowLayer(out);
-    // 一道慢光扫过(结构图族自己有「光沿着边走」,就别再叠一道了)
-    if (width > 0 && height > 0 && !noSweep) out += sweepLayer(width, height);
-  }
   if (mode === 'only-start' || mode === 'both') out = startLayer(out);
   return out;
 }
 
-/** 结构图族:flow 通道里用「光沿着边走」代替扫过(免得两道动效叠在一起)。 */
-let noSweep = false;
+/** 结构图族:flow 用「光沿着边走」,不用「数据明暗起伏」(节点本来就在按故事变明暗)。 */
+let noFlowMarks = false;
 
-/** 这一张图不要那道扫过的光(结构图族用边上的光)。 */
-export function withoutSweep<T>(fn: () => T): T {
-  const prev = noSweep;
-  noSweep = true;
+/** 这一张图不要那层「数据呼吸」(结构图族用边上的光)。 */
+export function withoutFlowMarks<T>(fn: () => T): T {
+  const prev = noFlowMarks;
+  noFlowMarks = true;
   try {
     return fn();
   } finally {
-    noSweep = prev;
+    noFlowMarks = prev;
   }
+}
+
+/** 这一张图要不要「数据呼吸」那层 CSS。 */
+export function flowMarksOn(): boolean {
+  return !noFlowMarks;
 }
 
 /** 这一条通道开没开。 */

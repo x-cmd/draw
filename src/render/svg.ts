@@ -4,7 +4,7 @@ import { ticks as d3Ticks, tickStep } from 'd3-array';
 import { ApiError, type Mark } from '../specs/base.js';
 import { BASELINE } from '../styles/baseline.js';
 import { INTER_FACE_CSS, textW } from '../styles/inter.js';
-import { animateLayers, animMode } from './anim.js';
+import { animateLayers, animMode, flowCss, flowMarksOn } from './anim.js';
 // 字宽的度量住在字体那份(styles/inter.ts)—— 这里转出去,别处照旧 import ✓
 export { textW };
 import { isSlot, type Skin, type Duo } from '../styles/types.js';
@@ -427,10 +427,12 @@ export function svgDoc(
     : editTag(tagHref, width, tagY, tagFs);
   // 动画的两条通道(start 入场 / flow 呼吸)—— 统一在这儿包
   const body = animateLayers(animMode(), children, width, height);
+  // flow 通道:呼吸的是**数据本身**(背景不动 ⇒ 不抢注意力)
+  const flow = (animMode() === 'only-flow' || animMode() === 'both') && flowMarksOn() ? flowCss() : '';
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" ` +
     `font-family="${FONT}" role="img" aria-label="${esc(aria)}">` +
-    skinStyle(skin) + metaTag(template, version, spec) + body + tag + `</svg>`
+    skinStyle(skin) + flow + metaTag(template, version, spec) + body + tag + `</svg>`
   );
 }
 

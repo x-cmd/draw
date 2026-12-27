@@ -248,6 +248,45 @@ export function pulseLayer(
   );
 }
 
+/**
+ * 到达环:信号到站时,目的地节点上扩开一圈光环再收掉。
+ *
+ * 手法照 Storyink 的「ring-pulse」—— 脉冲的**另一半**:光斑在飞,到了要有个"到了"。
+ */
+export function arrivalRing(scene: Scene, stepIndex: number, cx: number, cy: number, color = 'var(--d-ink)'): string {
+  const pulse = scene.steps[stepIndex].pulse?.[0];
+  const dur = pulse?.dur ?? SCENE_TIMING.PULSE_DUR;
+  const [t0] = scene.windows[stepIndex];
+  const start = t0 + SCENE_TIMING.PULSE_DELAY + dur - 0.45;
+  const end = start + 0.45;
+  if (end > scene.duration) return '';
+  const tl = buildTimeline(
+    [
+      { t: 0, v: 0 },
+      { t: start, v: 0 },
+      { t: start + 0.05, v: 0.75 },
+      { t: end, v: 0 },
+      { t: scene.duration, v: 0 },
+    ],
+    scene.duration, () => EASE.out,
+  );
+  const tlR = buildTimeline(
+    [
+      { t: 0, v: 4 },
+      { t: start, v: 4 },
+      { t: end, v: 17 },
+      { t: scene.duration, v: 17 },
+    ],
+    scene.duration, () => EASE.out,
+  );
+  return (
+    `<circle cx="${r2(cx)}" cy="${r2(cy)}" r="4" fill="none" stroke="${color}" stroke-width="1.6" opacity="0">` +
+    `<animate attributeName="opacity" values="${tl.values}" keyTimes="${tl.keyTimes}" calcMode="spline" keySplines="${tl.keySplines}" dur="${r2(scene.duration)}s" repeatCount="indefinite"/>` +
+    `<animate attributeName="r" values="${tlR.values}" keyTimes="${tlR.keyTimes}" calcMode="spline" keySplines="${tlR.keySplines}" dur="${r2(scene.duration)}s" repeatCount="indefinite"/>` +
+    `</circle>`
+  );
+}
+
 /** 字幕层:每一步一句话,画在图下方,到点换一句。 */
 export function captionLayer(scene: Scene, width: number, baselineY: number): string {
   const parts: string[] = [];
