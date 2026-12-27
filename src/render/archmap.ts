@@ -13,170 +13,127 @@ import { ApiError } from '../specs/index.js';
 import { resolveVersion, type VersionInfo } from '../version.js';
 import { resolveSkin, type Skin } from '../styles/index.js';
 import { card } from '../theme.js';
-import { esc, r2, roundedPath, sVar, segRectIntersect, svgDoc, textW } from './svg.js';
+import { TAG_RESERVE, esc, r2, roundedPath, sVar, segRectIntersect, svgDoc, textW } from './svg.js';
 import { routeEdges, type RoutingCtx, type RoutingEngine } from './route.js';
 import { clampInt, schemeParam, type DrawResult } from './query.js';
+import {
+  GRID_POS_RE, ICON_FIELD_RE, ID_RE, PX_POS_RE, TYPE_COLOR, TYPES,
+  applyArchmapPatch, bad, parseArchmapSpec, parseBoundaryString, parseEdgeString, parseNodeString,
+  splitFields,
+  type ArchBoundary, type ArchEdge, type ArchNode, type ArchSpec, type Box, type EdgeVariant, type NodeType,
+} from './archmap-spec.js';
+import { defaultResolver, type Scene, type SceneResolver } from './scene.js';
+import {
+  REDUCED_MOTION_CSS, captionLayer, drawAnimation, opacityAnimation, polyLength, pulseLayer, riseAnimation,
+} from './smil.js';
 
-const TYPES = ['ext', 'fe', 'be', 'db', 'cloud', 'sec', 'bus', 'svc'] as const;
-export type NodeType = (typeof TYPES)[number];
-// 语义类型 → 系列色序号(ext 无色,走中性虚线框)
-export const TYPE_COLOR: Partial<Record<NodeType, number>> = {
-  fe: 0, be: 1, db: 2, cloud: 3, sec: 4, bus: 5, svc: 6,
-};
-export type EdgeVariant = 'plain' | 'main' | 'dash';
-
-export const ID_RE = /^[A-Za-z0-9][A-Za-z0-9_.-]*$/;
-export const GRID_POS_RE = /^r(\d+)c(\d+)(?:w([1-3]))?(?:h([1-3]))?$/;
-// 负数要能写:像素位置可以是负的(球面图里的经度就是负的)
-export const PX_POS_RE = /^p(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)(?:,(\d+)x(\d+))?$/;
+// 契约(类型/常量/JSON 解析/覆盖)在 archmap-spec.ts;这里再导出一次,
+// 让别处(seq/uc/kinds/arch3d/…)原来的 import 不用改。
+export {
+  GRID_POS_RE, ICON_FIELD_RE, ID_RE, PX_POS_RE, TYPE_COLOR, TYPES, splitFields,
+  type ArchBoundary, type ArchEdge, type ArchNode, type ArchSpec, type Box, type EdgeVariant, type NodeType,
+} from './archmap-spec.js';
 
 const GAP_X = 30;
 const GAP_Y = 34;
 const PAD = 26;
 const MIN_CELL_W = 96;
 const MIN_CELL_H = 40;
-const N_EXAMPLE = 'n=api;be;API Gateway;auth;r1c0w2';
 
-export interface Box { x: number; y: number; w: number; h: number }
-export interface ArchNode {
-  id: string;
-  type: NodeType;
-  label: string;
-  sub?: string;
-  /** 图标(diagrams 图标库的名字,如 aws:ec2)—— 画在角标的位置 */
-  icon?: string;
-  /**
-   * 图标解析结果(data URI 或 SVG 片段)。渲染前填一次:内置图标库命中就用它,
-   * 调用方注入的图标优先(见 ArchOpts.icons)。公开仓自己不带第三方素材 ——
-   * 公司/机构图标那族(org:)在私有仓里,由调用方注入;查不到就画组图标。
-   */
-  iconData?: string;
-  /** mermaid 源形状:方/菱(判定)/圆柱(存储)/圆角胶囊;缺省 rect */
-  shape?: 'rect' | 'diamond' | 'cylinder' | 'round';
-  grid?: { row: number; col: number; w: number; h: number };
-  px?: { x: number; y: number; w?: number; h?: number };
-}
-export interface ArchEdge { from: string; to: string; label?: string; variant: EdgeVariant }
-export interface ArchBoundary {
-  label: string;
-  ids: string[];
-  /** 可选的色板编号(1–10):b=名称;id id…;9 —— v2 用它给边界上色,v1 不用 */
-  color?: number;
-}
-interface ArchSpec {
-  type: 'archmap';
-  title?: string;
-  nodes: ArchNode[];
-  edges: ArchEdge[];
-  boundaries: ArchBoundary[];
+/** 字幕带高度(图下方那一行解说) */
+const CAP_H = 34;
+
+/** 标题按像素宽度截断(撞上角标就少几个字,加省略号)。 */
+function fitTitle(title: string, maxW: number, fs: number): string {
+  if (maxW <= 0) return '';
+  if (textW(title, fs) <= maxW) return title;
+  let out = title;
+  while (out.length > 1 && textW(`${out}…`, fs) > maxW) out = out.slice(0, -1);
+  return `${out}…`;
 }
 
-function bad(detail: string): never {
-  throw new ApiError(400, `${detail} Example: ${N_EXAMPLE}`);
+/** 没有场景时的空场景(给不需要动画的路径用) */
+const EMPTY_SCENE: Scene = { steps: [], stepDur: 1, duration: 1, windows: [] };
+
+/**
+ * 架构图的「出现时刻」口径:
+ *   节点 —— reveal 里直接点名;
+ *   边   —— 没点名就跟着它的两个端点走(两端都在了,线才画得出来);
+ *   边界框 —— 跟着它**最后一个**成员走(框早于成员出现是空的,晚于成员出现是悬空的);
+ *   成员里有一个永远不出现 ⇒ 框也不出现。
+ */
+function archmapResolver(scene: Scene, boundaries: ArchBoundary[]): SceneResolver {
+  const d = defaultResolver(scene);
+  return {
+    revealStep(id: string): number {
+      const base = d.revealStep(id);
+      if (base !== -2) return base;
+      if (id.includes('->')) {
+        const [from, to] = id.split('->');
+        const sf = d.revealStep(from);
+        const st = d.revealStep(to);
+        if (sf === -2 || st === -2) return -2;
+        return Math.max(sf, st);
+      }
+      const bd = boundaries.find((b) => b.label === id);
+      if (!bd) return -2;
+      let last = -1;
+      for (const m of bd.ids) {
+        const s = d.revealStep(m);
+        if (s === -2) return -2;
+        if (s > last) last = s;
+      }
+      return last;
+    },
+    focusAt(i: number): string[] {
+      return scene.steps[i].focus ?? [];
+    },
+  };
 }
 
 /**
- * 切节点字段:末尾的空段丢掉(至少留 id;type;label 三段)。
- * 这样 `n=id;type;label;;` 和 `n=id;type;label` 一样,不用作者数分号。
+ * 场景里点名的 id 必须真的存在 —— 写错就 400。
+ * (静默忽略 = 图少了一块,读者看不出来是哪儿错了)
  */
-export function splitFields(v: string): string[] {
-  const f = v.split(';');
-  while (f.length > 3 && f[f.length - 1].trim() === '') f.pop();
-  return f;
-}
-
-/**
- * 图标字段:<分类>:<概念>(aws:ec2 / infra:server / twemoji:1st-place-medal)
- *
- * 分类不限 —— 库里 49 个分类(自绘的、云厂商的、品牌标识、emoji、图标包)。
- * 只认形状、认不出就当没有 —— 图标键解析不了,顶多是那块空着。
- *
- * `org:` 是公司/机构图标 —— 那一族住在私有仓的内部图库里(商标图形不能公开分发),
- * 公开请求查不到就画组图标(见 render/orgicon.ts)。其余分类是公开可用的。
- */
-export const ICON_FIELD_RE = /^[a-z][a-z0-9-]*:[a-z0-9][a-z0-9-]*$/;
-
-export function parseNodes(raw: string[]): ArchNode[] {
-  return raw.map((v, i) => {
-    const f = splitFields(v);
-    const where = `"n=${v}" (#${i + 1})`;
-    if (f.length < 3 || f.length > 6) bad(`${where}: expected id;type;label[;sublabel][;pos][;icon] fields`);
-    const [id, type, label] = f;
-    // 图标按形状认(<分类>:<概念>),拿掉之后剩下的还是「副标题 + 位置」的老规矩。
-    // 文档里图标在最后一位 —— 先看最后一位,再回头扫(宽松:允许顺序不按规范)。
-    // 最后一位优先是有原因的:副标题可能长成 "note:hi" 这种带冒号的,
-    // 形状上跟图标键一模一样,扫全段就会把它当成图标。
-    const tail = f[f.length - 1] ?? '';
-    const icon = ICON_FIELD_RE.test(tail) ? tail : f.slice(3, -1).find((seg) => ICON_FIELD_RE.test(seg));
-    const rest = f.slice(3).filter((seg) => seg !== icon);
-    let sub: string | undefined;
-    let pos: string | undefined;
-    if (rest.length === 1) {
-      // 一段:像格位/像素坐标 → pos,否则视作 sublabel
-      if (GRID_POS_RE.test(rest[0]) || PX_POS_RE.test(rest[0])) pos = rest[0];
-      else sub = rest[0];
-    } else if (rest.length >= 2) {
-      sub = rest[0];
-      pos = rest[1];
-    }
-    if (!ID_RE.test(id)) bad(`${where}: id must be alnum/dot/dash/underscore, not starting with a digit-punct`);
-    if (!(TYPES as readonly string[]).includes(type)) bad(`${where}: unknown type "${type}" (one of ${TYPES.join('/')})`);
-    if (!label.trim()) bad(`${where}: label is required`);
-    let grid: ArchNode['grid'];
-    let px: ArchNode['px'];
-    if (pos !== undefined && pos !== '') {
-      const g = GRID_POS_RE.exec(pos);
-      if (g) grid = { row: +g[1], col: +g[2], w: g[3] ? +g[3] : 1, h: g[4] ? +g[4] : 1 };
-      else {
-        const p = PX_POS_RE.exec(pos);
-        if (!p) bad(`${where}: pos must look like r0c1[w2][h2] or p40,80[,120x48]`);
-        px = { x: +p[1], y: +p[2], ...(p[3] ? { w: +p[3], h: +p[4] } : {}) };
+function validateScene(scene: Scene, nodes: ArchNode[], edges: ArchEdge[], boundaries: ArchBoundary[]): void {
+  const nodeIds = new Set(nodes.map((n) => n.id));
+  const edgeIds = new Set(edges.map(edgeId));
+  const bdIds = new Set(boundaries.map((b) => b.label));
+  const known = (id: string): boolean => nodeIds.has(id) || edgeIds.has(id) || bdIds.has(id);
+  scene.steps.forEach((s, i) => {
+    for (const id of s.reveal ?? []) {
+      if (!known(id)) {
+        bad(`story.steps[${i}].reveal references unknown element "${id}" (nodes: ${[...nodeIds].join(', ')}; edges: ${[...edgeIds].join(', ') || 'none'})`);
       }
     }
-    return { id, type: type as NodeType, label: label.trim(), sub: sub?.trim() || undefined, icon, grid, px };
+    for (const id of s.focus ?? []) {
+      if (!known(id)) {
+        bad(`story.steps[${i}].focus references unknown element "${id}"`);
+      }
+    }
+    for (const p of s.pulse ?? []) {
+      if (!edgeIds.has(p.edge)) {
+        bad(`story.steps[${i}].pulse references unknown edge "${p.edge}" (edges: ${[...edgeIds].join(', ') || 'none'})`);
+      }
+    }
   });
+}
+
+/** 边的元素 id:`from->to`(场景里点名边就用这个写法)。 */
+export function edgeId(e: { from: string; to: string }): string {
+  return `${e.from}->${e.to}`;
+}
+
+export function parseNodes(raw: string[]): ArchNode[] {
+  return raw.map((v, i) => parseNodeString(v, `"n=${v}" (#${i + 1})`));
 }
 
 export function parseEdges(raw: string[], ids: Set<string>): ArchEdge[] {
-  return raw.map((v, i) => {
-    const f = v.split(';');
-    const where = `"e=${v}" (#${i + 1})`;
-    if (f.length < 2 || f.length > 4) bad(`${where}: expected from;to[;label][;variant] fields`);
-    const [from, to, label, variant] = f;
-    if (!ids.has(from)) bad(`${where}: unknown node "${from}"`);
-    if (!ids.has(to)) bad(`${where}: unknown node "${to}"`);
-    let va: EdgeVariant = 'plain';
-    if (variant !== undefined && variant !== '') {
-      if (variant !== 'main' && variant !== 'dash') bad(`${where}: unknown variant "${variant}" (main|dash)`);
-      va = variant;
-    }
-    return { from, to, label: label?.trim() || undefined, variant: va };
-  });
+  return raw.map((v, i) => parseEdgeString(v, `"e=${v}" (#${i + 1})`, ids));
 }
 
 export function parseBoundaries(raw: string[], ids: Set<string>): ArchBoundary[] {
-  return raw.map((v, i) => {
-    const sep = v.indexOf(';');
-    if (sep < 1) bad(`"b=${v}" (#${i + 1}): expected <label>;<id> <id> ...`);
-    const label = v.slice(0, sep).trim();
-    let rest = v.slice(sep + 1).trim();
-    // 可选的第三段:色板编号 1–10(b=名称;id id…;9)
-    let color: number | undefined;
-    const csep = rest.lastIndexOf(';');
-    if (csep > 0) {
-      const tail = rest.slice(csep + 1).trim();
-      if (/^\d{1,2}$/.test(tail)) {
-        const n = Number(tail);
-        if (n < 1 || n > 10) bad(`"b=${v}": colour must be a palette number 1-10, got "${tail}"`);
-        color = n;
-        rest = rest.slice(0, csep).trim();
-      }
-    }
-    const members = rest.split(/\s+/).filter(Boolean);
-    if (!label || !members.length) bad(`"b=${v}" (#${i + 1}): label and at least one member id required`);
-    for (const m of members) if (!ids.has(m)) bad(`"b=${v}": unknown node "${m}"`);
-    return { label, ids: members, ...(color ? { color } : {}) };
-  });
+  return raw.map((v, i) => parseBoundaryString(v, `"b=${v}" (#${i + 1})`, ids));
 }
 
 // 自然尺寸:label 13px 加左右内边距;副标 11px;盒高 40(带副标 56)
@@ -460,7 +417,10 @@ export function computeRoutes(
   });
 }
 
-function drawRoutes(routed: Routed[], interactive = false, style: ArchStyle = 'base', byId?: Map<string, Placed>): string {
+function drawRoutes(
+  routed: Routed[], interactive = false, style: ArchStyle = 'base', byId?: Map<string, Placed>,
+  scene?: Scene, resolver?: SceneResolver,
+): string {
   return routed.map(rt => {
     const d = roundedPath(rt.pts, 10);
     const ia = interactive ? ` data-from="${esc(rt.e.from)}" data-to="${esc(rt.e.to)}"` : '';
@@ -473,12 +433,33 @@ function drawRoutes(routed: Routed[], interactive = false, style: ArchStyle = 'b
     } else if (style === 'mono') {
       stroke = 'var(--d-muted)';
     }
-    return `<path d="${d}"${ia} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash} marker-end="url(#${rt.marker})"/>`;
+    // 动画(有场景时):线自己长出来(dashoffset)+ 出场淡入。
+    // 虚线边不吃 dasharray 那一套(它自己的虚线就是 dasharray)⇒ 只淡入。
+    let anim = '';
+    let dashAttr = '';
+    let marks = '';
+    if (scene && resolver) {
+      const id = edgeId(rt.e);
+      const len = polyLength(rt.pts);
+      const canDraw = rt.e.variant !== 'dash' && len > 0;
+      anim = opacityAnimation(scene, id, resolver);
+      if (canDraw) {
+        dashAttr = ` stroke-dasharray="${r2(len)} ${r2(len)}" stroke-dashoffset="${r2(len)}"`;
+        anim += drawAnimation(scene, id, resolver, len);
+        marks = ' data-anim="1" data-draw="1"';
+      } else {
+        marks = ' data-anim="1"';
+      }
+    }
+    return `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash}${dashAttr} marker-end="url(#${rt.marker})">${anim}</path>`;
   }).join('');
 }
 
 // 边标签多候选避让:弧长 7 档 × 线两侧(横线上/下,竖线右/左),首个不撞胜出
-function drawEdgeLabels(routed: Routed[], avoid: Box[], interactive = false): string {
+function drawEdgeLabels(
+  routed: Routed[], avoid: Box[], interactive = false,
+  scene?: Scene, resolver?: SceneResolver, nodeBoxes: Box[] = [],
+): string {
   const out: string[] = [];
   for (const rt of routed) {
     const text = rt.e.label;
@@ -500,7 +481,25 @@ function drawEdgeLabels(routed: Routed[], avoid: Box[], interactive = false): st
       }
       if (place) break;
     }
-    if (!place) place = { ...polyAt(rt.pts, 0.5), mirror: false };
+    if (!place) {
+      // 一处都放不下(线太短、标签太宽)⇒ 放到那排框的上方/下方 ——
+      // 压着节点比压着空白更糟。
+      const at = polyAt(rt.pts, 0.5);
+      // 抬到哪里:只看**节点盒**(标题那种整行的东西不算 —— 把它算进来,
+      // 标签会被抬到标题上面去,更糟)
+      const hit = nodeBoxes.filter((r) => rectsOverlap(rectOf(at.p, at.horiz, false), r));
+      if (hit.length && at.horiz) {
+        const top = Math.min(...hit.map((r) => r.y));
+        const bottom = Math.max(...hit.map((r) => r.y + r.h));
+        // 先试离得近的那边;撞了别的(标题、别的框)就换另一边
+        const cands = [top - 2, bottom + 14]
+          .sort((a, b) => Math.abs(a - at.p[1]) - Math.abs(b - at.p[1]))
+          .map((y) => ({ ...at, p: [at.p[0], y] as [number, number], mirror: false }));
+        place = cands.find((c) => !avoid.some((r) => rectsOverlap(rectOf(c.p, c.horiz, c.mirror), r))) ?? cands[0];
+      } else {
+        place = { ...at, mirror: false };
+      }
+    }
     const attrs = place.horiz
       ? `x="${r2(place.p[0])}" y="${r2(place.p[1] + (place.mirror ? 14 : -6))}" text-anchor="middle"`
       : `x="${r2(place.p[0] + (place.mirror ? -6 : 6))}" y="${r2(place.p[1] + 3.5)}" text-anchor="${place.mirror ? 'end' : 'start'}"`;
@@ -510,9 +509,14 @@ function drawEdgeLabels(routed: Routed[], avoid: Box[], interactive = false): st
     const ty = place.horiz ? place.p[1] + (place.mirror ? 14 : -6) : place.p[1] + 3.5;
     const chipX = place.horiz ? tx - w / 2 : place.mirror ? tx - w : tx;
     const chipY = place.horiz ? ty - 12 : ty - 11;
+    // 标签跟着边一起出场(线是暗的,标签飘在空处会看不懂是哪条线)
+    const anim = scene && resolver ? opacityAnimation(scene, edgeId(rt.e), resolver) : '';
     out.push(
-      `<rect x="${r2(chipX)}" y="${r2(chipY)}" width="${r2(w)}" height="15" rx="4" fill="var(--d-card)" stroke="var(--d-border)" stroke-width="1"/>`,
-      `<text${ia} ${attrs} font-size="13" fill="var(--d-text)">${esc(text)}</text>`,
+      `<g${scene ? ' data-anim="1"' : ''}>` +
+      `<rect x="${r2(chipX)}" y="${r2(chipY)}" width="${r2(w)}" height="15" rx="4" fill="var(--d-card)" stroke="var(--d-border)" stroke-width="1"/>` +
+      `<text${ia} ${attrs} font-size="13" fill="var(--d-text)">${esc(text)}</text>` +
+      anim +
+      `</g>`,
     );
   }
   return out.join('');
@@ -542,7 +546,10 @@ function nodeFrame(b: Box, shape: NonNullable<ArchNode['shape']>, style: ArchSty
   return `<rect x="${r2(b.x)}" y="${r2(b.y)}" width="${r2(b.w)}" height="${r2(b.h)}" rx="${rx}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"${dash}/>`;
 }
 
-function drawNode(n: Placed, interactive = false, degree = 0, style: ArchStyle = 'base'): string {
+function drawNode(
+  n: Placed, interactive = false, degree = 0, style: ArchStyle = 'base',
+  scene?: Scene, resolver?: SceneResolver,
+): string {
   const { box: b, color } = n;
   const dash = n.type === 'ext' ? ' stroke-dasharray="5 3"' : '';
   const tint = style === 'soft' && color >= 0 ? sVar(color) : null;
@@ -558,12 +565,19 @@ function drawNode(n: Placed, interactive = false, degree = 0, style: ArchStyle =
   const ia = interactive
     ? ` data-node="${esc(n.id)}" data-tip="${esc(`${n.label} · ${n.type}${n.sub ? ` · ${n.sub}` : ''}${degree ? ` · ${degree} link${degree > 1 ? 's' : ''}` : ''}`)}" tabindex="0"`
     : '';
+  // 动画(有场景时):淡入 + 从下往上浮 6px 落位。
+  const anim = scene && resolver
+    ? opacityAnimation(scene, n.id, resolver) + riseAnimation(scene, n.id, resolver)
+    : '';
+  // 降级 CSS 靠这两个标记挑人(减少动态效果时按终态显示)
+  const marks = scene ? ' data-anim="1" data-rise="1"' : '';
   return (
-    `<g${ia}>` +
+    `<g${ia}${marks}>` +
     frame +
     accent +
     `<text x="${r2(boxCx(b))}" y="${r2(labelY)}" text-anchor="middle" font-size="13" font-weight="500" fill="var(--d-ink)">${esc(n.label)}</text>` +
     sub +
+    anim +
     `</g>`
   );
 }
@@ -615,17 +629,25 @@ function boundaryLabelCorner(box: Box, label: string, routed: Routed[], boxes: B
   return best;
 }
 
-function drawBoundaries(placed: Placed[], boundaries: ArchBoundary[], corners: Corner[], interactive = false): string {
+function drawBoundaries(
+  placed: Placed[], boundaries: ArchBoundary[], corners: Corner[], interactive = false,
+  scene?: Scene, resolver?: SceneResolver,
+): string {
   const byId = new Map(placed.map(p => [p.id, p]));
   return boundaries.map((bd, i) => {
     const box = boundaryBox(byId, bd);
     const c = corners[i];
     // interactive:带成员 id 清单,选中态下客户端据此判断边界是否相关(相关=含 .on 节点)
-    const ia = interactive ? ` data-boundary="${esc(bd.ids.join(' '))}"` : '';
+    // data-boundary = 成员 id 清单(客户端据此判断边界是否相关);
+    // data-blabel = 边界自己的名字(场景里 focus 点名边界时用)
+    const ia = interactive ? ` data-boundary="${esc(bd.ids.join(' '))}" data-blabel="${esc(bd.label)}"` : '';
+    // 动画:边界框跟着最后一个成员出现 ⇒ 用它的名字当元素 id
+    const anim = scene && resolver ? opacityAnimation(scene, bd.label, resolver) : '';
     return (
-      `<g${ia}>` +
+      `<g${ia}${scene ? ' data-anim="1"' : ''}>` +
       `<rect x="${r2(box.x)}" y="${r2(box.y)}" width="${r2(box.w)}" height="${r2(box.h)}" rx="10" fill="none" stroke="var(--d-border)" stroke-width="1.2"/>` +
       `<text x="${r2(c.x)}" y="${r2(c.y)}" text-anchor="${c.anchor}" dominant-baseline="middle" font-size="10" font-weight="600" letter-spacing="1.2" fill="var(--d-faint)">${esc(bd.label.toUpperCase())}</text>` +
+      anim +
       `</g>`
     );
   }).join('');
@@ -641,6 +663,16 @@ const DEFS =
 /**
  * Render an architecture map from a URL's query params (`/draw/archmap`).
  *
+ * Two ways to give it the diagram:
+ *   · flat params — `n=` / `e=` / `b=` (short links, hand-written);
+ *   · `?d=<json>` — a full spec (nodes/edges/boundaries/**story**), which is
+ *     what `?src=<file>` resolves to. The JSON shape is the same as the
+ *     `<metadata>` block we emit, so a spec round-trips.
+ *
+ * When a JSON spec is the base, the flat params become **patches** on top of
+ * it (`n=api;be;New Label` renames a node, `title=` retitles the map) — the
+ * base stays editable in its file while the link carries only the delta.
+ *
  * Nodes carry their grid cell (`r0c1`, optional `w`/`h` spans up to 3) or a
  * pixel escape hatch (`p40,80`); the engine auto-sizes tracks, routes
  * orthogonal edges and rejects cell double-booking. Throws ApiError(400)
@@ -648,18 +680,36 @@ const DEFS =
  */
 export function renderArchmapFromUrl(url: URL, interactive = false): DrawResult {
   const params = url.searchParams;
-  const nRaw = params.getAll('n');
-  if (!nRaw.length) bad('at least one node is required');
-  const nodes = parseNodes(nRaw);
-  const seen = new Set<string>();
-  for (const n of nodes) {
-    if (seen.has(n.id)) bad(`duplicate node id "${n.id}"`);
-    seen.add(n.id);
+  const dRaw = params.get('d');
+  let nodes: ArchNode[];
+  let edges: ArchEdge[];
+  let boundaries: ArchBoundary[];
+  let title: string | undefined;
+  let scene: Scene | undefined;
+  if (dRaw !== null && dRaw !== '') {
+    const spec = parseArchmapSpec(dRaw);
+    const patched = applyArchmapPatch(spec, params);
+    nodes = patched.nodes;
+    edges = patched.edges;
+    boundaries = patched.boundaries;
+    title = patched.title;
+    scene = patched.story;
+  } else {
+    const nRaw = params.getAll('n');
+    if (!nRaw.length) bad('at least one node is required (n=id;type;label) — or give a JSON spec with ?d=');
+    nodes = parseNodes(nRaw);
+    const seen = new Set<string>();
+    for (const n of nodes) {
+      if (seen.has(n.id)) bad(`duplicate node id "${n.id}"`);
+      seen.add(n.id);
+    }
+    edges = parseEdges(params.getAll('e'), seen);
+    boundaries = parseBoundaries(params.getAll('b'), seen);
+    title = params.get('title')?.trim() || undefined;
   }
-  const edges = parseEdges(params.getAll('e'), seen);
-  const boundaries = parseBoundaries(params.getAll('b'), seen);
-  const title = params.get('title')?.trim() || undefined;
   const gridCols = clampInt(params, 'grid', 0, 1, 12);
+  // anim=0 ⇒ 不要动画(画廊缩略图要静图;要静图的人也可以直接要一张)
+  if (params.get('anim') === '0') scene = undefined;
   const v = resolveVersion(params.get('v'));
   // t= 为架构图自有风格(base/mono/soft);其余值透传 sankey 皮肤(调色板复用)
   const tParam = params.get('t');
@@ -667,6 +717,7 @@ export function renderArchmapFromUrl(url: URL, interactive = false): DrawResult 
   const skin = resolveSkin('sankey', style === 'base' ? tParam : null, schemeParam(params));
 
   return renderArchmapCore({ nodes, edges, boundaries, title, style, interactive, gridCols, v, skin,
+    ...(scene ? { scene } : {}),
     minW: clampInt(params, 'w', 0, 200, 2000), minH: clampInt(params, 'h', 0, 140, 2000),
     tagQuery: url.search });
 }
@@ -685,6 +736,8 @@ export interface ArchmapCoreOpts {
   v: VersionInfo;
   skin: Skin;
   aria?: string;
+  /** 分步讲解(场景)—— 给了 ⇒ 这张图带 SMIL 动画,自己会动 */
+  scene?: Scene;
   /** 正交折线(默认,格位架构图)或直连线(mermaid 流程图:迎面边直连,零弯折) */
   edgeMode?: 'ortho' | 'straight';
   /** 布线引擎(线怎么走)—— 不给就用库里那个基础版;调用方的事,不是 URL 参数 */
@@ -733,8 +786,9 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
     ...boxes.map(b => ({ x: b.x - 2, y: b.y - 2, w: b.w + 4, h: b.h + 4 })),
     ...o.boundaries.map((bd, i) => cornerRect(bd, corners[i])),
   ];
+  // 标题别撞上右上角的角标(Play / Edit 胶囊)⇒ 宽度不够就截断加省略号
   const titleSvg = o.title
-    ? `<text x="${PAD}" y="${PAD + 18}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(o.title)}</text>`
+    ? `<text x="${PAD}" y="${PAD + 18}" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="var(--d-ink)">${esc(fitTitle(o.title, width - PAD * 2 - TAG_RESERVE, 24))}</text>`
     : '';
   // interactive 悬停强调 + 点击高亮(1-hop 连通)样式;客户端脚本在 explore 落地页。
   // Figma/Miro 式:悬停 = 提亮,选中 = 提亮 + 未选中淡化;无描边/无换色/无 transform
@@ -754,17 +808,59 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
     degree.set(e.from, (degree.get(e.from) ?? 0) + 1);
     degree.set(e.to, (degree.get(e.to) ?? 0) + 1);
   }
-  const body = iStyle + DEFS
-    + drawBoundaries(placed, o.boundaries, corners, o.interactive)
-    + drawRoutes(routed, o.interactive, o.style, byId)
-    + placed.map(p => drawNode(p, o.interactive, degree.get(p.id) ?? 0, o.style)).join('')
-    // 边标签画在节点之上:标签比空档宽时会伸进节点里,压在节点下面就看不见了
-    + drawEdgeLabels(routed, avoid, o.interactive);
+  // ---- 场景(有 story ⇒ 这张图会自己动) ----
+  // 元素的「出现时刻」由渲染器回答:节点/边按 id;边界框跟着它最后一个成员走
+  // (框先于成员出现是空的,晚于成员出现是悬空的)。
+  const scene = o.scene;
+  if (scene) validateScene(scene, o.nodes, o.edges, o.boundaries);
+  const resolver: SceneResolver = scene ? archmapResolver(scene, o.boundaries) : defaultResolver(EMPTY_SCENE);
+  const hasCaption = !!scene && scene.steps.some((s) => !!s.caption);
+  const capH = hasCaption ? CAP_H : 0;
   // 标题占位下移 + h 垫高的剩余空间上下均分(内容垂直居中,标题仍在顶部)
-  const dy = titleH + (height - titleH - bodyH) / 2;
-  const children = titleSvg + `<g id="am" transform="translate(0 ${r2(dy)})">` + body + `</g>`;
-  const spec: ArchSpec = { type: 'archmap', ...(o.title ? { title: o.title } : {}), nodes: o.nodes, edges: o.edges, boundaries: o.boundaries };
-  const svg = svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind);
+  const dy = titleH + (height - titleH - capH - bodyH) / 2;
+  // 标题那块地方也算「要避开的」—— 边标签抬到第一行上面时会撞上它
+  if (o.title) {
+    avoid.push({ x: PAD - 4, y: PAD + 18 - 20 - dy, w: textW(o.title, 24) + 8, h: 30 });
+  }
+  const body = iStyle + (scene ? REDUCED_MOTION_CSS : '') + DEFS
+    + drawBoundaries(placed, o.boundaries, corners, o.interactive, scene, resolver)
+    + drawRoutes(routed, o.interactive, o.style, byId, scene, resolver)
+    + placed.map(p => drawNode(p, o.interactive, degree.get(p.id) ?? 0, o.style, scene, resolver)).join('')
+    // 边标签画在节点之上:标签比空档宽时会伸进节点里,压在节点下面就看不见了
+    + drawEdgeLabels(routed, avoid, o.interactive, scene, resolver, boxes)
+    // 脉冲点画在最上层(它要压在线和节点上面才看得见)
+    + (scene ? scene.steps.map((s, i) => (s.pulse ?? []).map((p) => {
+      const [from, to] = p.edge.split('->');
+      const route = routed.find((rt) => rt.e.from === from && rt.e.to === to);
+      if (!route) return '';
+      // 脉冲贴着线走 ⇒ 用边自己那条路径(同样的拐角、同样的圆角)
+      const len = polyLength(route.pts);
+      // 跟着跑的那行字落在折线中点、线的一侧(横线在上、竖线在右)
+      const pts = route.pts;
+      const mid: [number, number] = pts[Math.floor(pts.length / 2)];
+      const horiz = Math.abs((pts[pts.length - 1][0] ?? 0) - (pts[0][0] ?? 0)) >= Math.abs((pts[pts.length - 1][1] ?? 0) - (pts[0][1] ?? 0));
+      // 边自己已经写了标签 ⇒ 脉冲不再重复一遍(两个一样的字挤在一处最难看)
+      const pulse = route.e.label ? { ...p, label: undefined } : p;
+      return pulseLayer(scene, i, pulse, roundedPath(route.pts, 10), len, mid, horiz);
+    }).join('')).join('') : '');
+  const captionSvg = scene && hasCaption ? captionLayer(scene, width, height - 14) : '';
+  const children = titleSvg
+    + `<g id="am" transform="translate(0 ${r2(dy)})">` + body + `</g>`
+    + captionSvg;
+  const spec: ArchSpec = {
+    type: 'archmap',
+    ...(o.title ? { title: o.title } : {}),
+    nodes: o.nodes,
+    edges: o.edges,
+    boundaries: o.boundaries,
+    ...(scene ? { story: scene } : {}),
+  };
+  // 会动的图:角标指向播放器(点它去网页里一步步看),不是编辑器。
+  // 播放器的地址跟图的地址同参(只是换了路径)⇒ 底稿改了,链接还是那一条。
+  const tagPlay = scene && o.tagQuery
+    ? `https://x-cmd.com/draw/play?${new URLSearchParams(o.tagQuery.replace(/^\?/, '')).toString()}`
+    : undefined;
+  const svg = svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind, tagPlay);
   return { svg, version: o.v.version, cacheControl: o.v.cacheControl };
 }
 

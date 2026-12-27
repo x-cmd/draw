@@ -168,19 +168,21 @@ export const TAG_RESERVE = 150;
 const EXPLORE_D_KINDS = new Set(['pie', 'bar', 'hbar', 'line', 'area', 'radar', 'gauge', 'scatter', 'combo', 'sankey', 'butterfly']);
 
 export const EDIT_TAG_TEXT = 'Edit @X-CMD';
+/** 会动的图:角标换成「Play」—— 点它去网页里一步步看 */
+export const PLAY_TAG_TEXT = 'Play @X-CMD';
 /** 剥离角标的正则源(onepage/explore 内联/gantt 前端换图共用;rect 段可选兼容旧纯文本形) */
 export const EDIT_TAG_STRIP_SRC = '<a [^>]*>(?:<rect[^>]*>(?:</rect>)?)?<text[^>]*>Edit @X-CMD<\\/text><\\/a>';
 
 /** Edit @X-CMD 角标:蓝色链接胶囊(描边+淡底+同色文字),一眼可点;色值走 --d-link 明暗自适应。
  *  baselineY 为文字基线(与标题同基线),胶囊以其光学中心对齐 */
-export function editTag(href: string, width: number, baselineY: number, fs: number): string {
-  const tw = textW(EDIT_TAG_TEXT, fs);
+export function editTag(href: string, width: number, baselineY: number, fs: number, text = EDIT_TAG_TEXT): string {
+  const tw = textW(text, fs);
   const padX = Math.max(6, Math.round(fs * 0.55));
   const h = Math.round(fs * 1.85);
   const w = Math.round(tw + padX * 2 + 2);
   const x = width - 8 - w;
   const cy = baselineY - Math.round(fs * 0.32);
-  return `<a href="${esc(href)}" target="_blank" rel="noopener"><rect x="${r2(x)}" y="${r2(cy - h / 2)}" width="${w}" height="${h}" rx="${r2(h / 2)}" fill="var(--d-link)" fill-opacity="0.09" stroke="var(--d-link)" stroke-opacity="0.5"/><text x="${r2(x + w / 2)}" y="${baselineY}" text-anchor="middle" font-size="${fs}" font-weight="500" letter-spacing="0.2" fill="var(--d-link)">${EDIT_TAG_TEXT}</text></a>`;
+  return `<a href="${esc(href)}" target="_blank" rel="noopener"><rect x="${r2(x)}" y="${r2(cy - h / 2)}" width="${w}" height="${h}" rx="${r2(h / 2)}" fill="var(--d-link)" fill-opacity="0.09" stroke="var(--d-link)" stroke-opacity="0.5"/><text x="${r2(x + w / 2)}" y="${baselineY}" text-anchor="middle" font-size="${fs}" font-weight="500" letter-spacing="0.2" fill="var(--d-link)">${esc(text)}</text></a>`;
 }
 
 // ---- 标注层(marker layer,10-30 会议"杀手锏")----
@@ -394,6 +396,7 @@ export function svgDoc(
   children: string,
   tagQuery?: string,
   tagKind?: string, // 角标 explore 路径段(缺省=template;mermaid 流程图复用 archmap 引擎时覆盖为 'mermaid')
+  tagPlay?: string, // 会动的图:角标指向播放器(而不是编辑器)
 ): string {
   // Edit @X-CMD 角标(#27):右上角,与标题同一基线(y=38/54,普通 baseline),蓝色链接胶囊
   // 可点击(#13 水印=广告):链到对应 explore 页;图表家族带 ?d= 全量数据,点击即得可编辑副本
@@ -417,7 +420,10 @@ export function svgDoc(
     const qs = q.toString();
     if (qs) tagHref = `https://x-cmd.com/draw/explore/${tagKind ?? template}?${qs}`;
   }
-  const tag = editTag(tagHref, width, tagY, tagFs);
+  // 会动的图:角标指向播放器(点它去网页里一步步看),不是编辑器
+  const tag = tagPlay
+    ? editTag(tagPlay, width, tagY, tagFs, PLAY_TAG_TEXT)
+    : editTag(tagHref, width, tagY, tagFs);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" ` +
     `font-family="${FONT}" role="img" aria-label="${esc(aria)}">` +

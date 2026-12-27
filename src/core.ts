@@ -69,7 +69,9 @@ import { renderFromUrl, type DrawResult } from './render/query.js';
 export { renderFromUrl, renderStoredFromUrl, checkSlotColors, refParams as refLinesParam } from './render/query.js';
 // echarts 覆盖层:异步(SSR 引擎按需加载),与 GET /draw/echarts 同参同输出
 // archmap 拓扑图:同步,与 GET /draw/archmap 同参同输出(draw({type:'archmap', n:[...]}) 亦可)
-export { renderArchmapFromUrl, parseNodes, parseEdges, parseBoundaries } from './render/archmap.js';
+export { renderArchmapFromUrl, parseNodes, parseEdges, parseBoundaries, edgeId } from './render/archmap.js';
+export { parseArchmapSpec, applyArchmapPatch, type ArchSpec } from './render/archmap-spec.js';
+export { parseScene, defaultResolver, type Scene, type SceneStep, type ScenePulse, type SceneResolver } from './render/scene.js';
 export type { ArchNode, ArchEdge, ArchBoundary, NodeType, EdgeVariant, Box, Side, Placed } from './render/archmap.js';
 export { renderArchFromUrl, renderArchCore, renderCloudFromUrl, CLOUD_TYPES } from './render/arch.js';
 // 摆位引擎的挂载点:库只管把「怎么画」做好,「怎么摆」可以换 ——

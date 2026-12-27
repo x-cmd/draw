@@ -73,7 +73,9 @@ export type { EchartTemplate, EchartTemplateEntry, EchartTemplateMeta } from './
 // 单独一个入口 @x-cmd/draw/templates —— 别把整个渲染库拖进浏览器包 ✗
 export { applyPayload, buildPayload, contentOnly, getPath, setPath, parsePath, qEncode, readableUrl, repairEncoded } from './render/echart-payload.js';
 // archmap 拓扑图:同步,与 GET /draw/archmap 同参同输出(draw({type:'archmap', n:[...]}) 亦可)
-export { renderArchmapFromUrl, parseNodes, parseEdges, parseBoundaries } from './render/archmap.js';
+export { renderArchmapFromUrl, parseNodes, parseEdges, parseBoundaries, edgeId } from './render/archmap.js';
+export { parseArchmapSpec, applyArchmapPatch, type ArchSpec } from './render/archmap-spec.js';
+export { parseScene, defaultResolver, type Scene, type SceneStep, type ScenePulse, type SceneResolver } from './render/scene.js';
 export type { ArchNode, ArchEdge, ArchBoundary, NodeType, EdgeVariant, Box, Side, Placed } from './render/archmap.js';
 export { renderArchFromUrl, renderArchCore, renderCloudFromUrl, CLOUD_TYPES } from './render/arch.js';
 // 摆位引擎的挂载点:库只管把「怎么画」做好,「怎么摆」可以换 ——

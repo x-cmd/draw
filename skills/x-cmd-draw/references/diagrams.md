@@ -83,6 +83,45 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web app;your browser;r0c0&n=api;be;API;Clo
 
 其余细节以各图种的 explore 编辑页与文档站为准。
 
+### 会动的架构图:JSON 规格 + `story`
+
+架构图还可以整份写成 JSON(`?d=`),并带一段 `story` 让它**自己会动**:
+
+```json
+{
+  "type": "archmap",
+  "title": "一次请求的一生",
+  "nodes": ["web;fe;浏览器;r0c0", "gw;be;API 网关;r1c0"],
+  "edges": ["web;gw;GET /draw"],
+  "story": {
+    "steps": [
+      { "caption": "浏览器发起请求", "reveal": ["web"] },
+      { "caption": "网关接住请求", "reveal": ["gw"], "pulse": [{ "edge": "web->gw", "label": "GET /draw" }] }
+    ]
+  }
+}
+```
+
+- 节点/边/边界可以写紧凑字符串(同 `n=` / `e=` / `b=` 语法)或展开对象。
+- 一步四件事:`reveal`(出现)/`focus`(聚焦,其余淡出)/`pulse`(点沿边跑一趟)/`caption`(一句话)。
+- 边在 `story` 里写 `from->to`;没被 `reveal` 点名的边跟着两个端点走。
+- 出来的 SVG 带 SMIL 时间轴 ⇒ 贴进 README 自己循环播;点角标的 **Play @X-CMD**
+  去 `/draw/play` 一步步看(浏览器里跑,不用服务端算图)。
+
+**底稿 + 改动**:规格放仓里当底稿,链接只带改动(`n=` 按 id、`e=` 按 from;to、`b=` 按名字;
+没写 = 不改,`-` = 清掉;底稿里没有那个 id = 400):
+
+```
+https://x-cmd.com/draw/archmap?src=https://x-cmd.com/draw/scenes/request-life.json&title=我的变体
+```
+
+现成底稿:`https://x-cmd.com/draw/scenes/{request-life,deploy-pipeline,review-to-report,data-pipeline,auth-flow}.json`;
+现成成品(静态 SVG,自包含、会动):同名的 `.svg`。
+
+**两侧的分工**:README 那一侧 = SMIL SVG(自播、循环);网页那一侧(`/draw/play`)走同一条
+时间轴但**更强**(镜头推到聚焦处、解说、拍点、键盘)⇒ SVG 是成品,播放器取静态文件即可,
+不用服务端算图。
+
 ### 新图族(各有自己的参数,跟上面的 n=/e=/b= 不是一套)
 
 | 图种 | 参数 |

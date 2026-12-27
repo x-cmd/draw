@@ -49,6 +49,7 @@ https://x-cmd.com/draw?type=pie&labels=TS,Py,Go&values=4821,2312,980
 | 优先级矩阵、四向模型 | `quadrant` / `compass` | | parameters.md |
 | 日历、表格、二维码 | `calendar` / `table` / `qr` | | parameters.md |
 | 系统架构 | `/draw/arch2` `/draw/archmap`，云图标用 `/draw/cloud` | 没有事实依据不连线 | diagrams.md |
+| 会动的架构图（要讲过程） | `/draw/archmap?d=<json>`，JSON 里带 `story` | 出来的 SVG 自己会动；点角标去 `/draw/play` 步进 | diagrams.md |
 | UML、数据流、状态、ER、类图 | `/draw/uc` `/draw/dataflow` `/draw/lifecycle` `/draw/erd` `/draw/class` | 同上 | diagrams.md |
 | 时序图 | `/draw/seq` | | diagrams.md |
 | 甘特图 | `/draw/gantt` `/draw/gantt2` | | diagrams.md |

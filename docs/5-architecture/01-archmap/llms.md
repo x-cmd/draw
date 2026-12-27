@@ -15,6 +15,9 @@ core_features:
   - `e=` edge: `from;to[;label][;variant]` (variant `main` / `dash`)
   - `b=` boundary: `label;id id …` boxes the named nodes together
   - `t=` style: `base` / `mono` / `soft`; `grid=` forces 1–12 columns
+  - `?d=` — the whole diagram as one JSON spec (same shape as the `<metadata>` readback)
+  - `story` — a step list that makes the diagram move: `reveal` / `focus` / `pulse` / `caption`
+  - `?src=` — the spec lives in a file; the URL carries the changes on top (`n=` by id, `e=` by from;to, `b=` by name)
 
 # Key Information
 
@@ -27,6 +30,9 @@ highlights:
   - `e=` edge: `from;to[;label][;variant]` (variant `main` / `dash`)
   - `b=` boundary: `label;id id …` boxes the named nodes together
   - `t=` style: `base` / `mono` / `soft`; `grid=` forces 1–12 columns
+  - `?d=` — the whole diagram as one JSON spec (same shape as the `<metadata>` readback)
+  - `story` — a step list that makes the diagram move: `reveal` / `focus` / `pulse` / `caption`
+  - `?src=` — the spec lives in a file; the URL carries the changes on top (`n=` by id, `e=` by from;to, `b=` by name)
 
 # Use Cases
 
@@ -36,6 +42,7 @@ use_cases:
   - Three-tier web app (browser → CDN → gateway → services → data layer)
   - Kubernetes namespaces and other boundary groups
   - Release and deployment overviews
+  - A diagram that explains itself: the SVG plays in a README, `/draw/play` steps through it
 
 # Related Resources
 
@@ -44,4 +51,10 @@ official:
   repo: https://github.com/x-cmd/draw
 related:
   overview: docs/1-overview/01-what-is-draw/cn.md
+  scenes:
+    - https://x-cmd.com/draw/scenes/request-life.json
+    - https://x-cmd.com/draw/scenes/deploy-pipeline.json
+    - https://x-cmd.com/draw/scenes/review-to-report.json
+    - https://x-cmd.com/draw/scenes/data-pipeline.json
+    - https://x-cmd.com/draw/scenes/auth-flow.json
   showcases: docs/9-showcases/01-github/cn.md

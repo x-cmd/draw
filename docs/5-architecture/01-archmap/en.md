@@ -137,7 +137,112 @@ b=label;id id …
 Everything named after the semicolon is boxed together under the label. A
 boundary with no members is a 400.
 
-## 6. Pitfalls
+## 6. The spec as JSON (`?d=`)
+
+A diagram can also be written as one JSON document handed over in `?d=`.
+**The JSON shape is the shape `<metadata>` reads back** ⇒ a stored spec can be
+drawn again as it is.
+
+```json
+{
+  "type": "archmap",
+  "title": "The life of a request",
+  "nodes": ["web;fe;Browser;r0c0", "gw;be;API Gateway;r1c0"],
+  "edges": ["web;gw;GET /draw"],
+  "boundaries": ["Data Layer;pg cache"]
+}
+```
+
+- Nodes, edges and boundaries take either form: the **compact string** above
+  (same grammar as the URL) or the expanded object
+  (`{"id":"web","type":"fe","label":"Browser","pos":"r0c0"}`).
+- A position is a grid cell (`pos: "r0c0"`) or pixels (`p40,80`).
+
+## 7. A diagram that moves (`story`)
+
+Add a `story` to the spec and the diagram **moves by itself**:
+
+```json
+{
+  "type": "archmap",
+  "nodes": ["web;fe;Browser;r0c0", "gw;be;API Gateway;r1c0"],
+  "edges": ["web;gw;GET /draw"],
+  "story": {
+    "steps": [
+      { "caption": "The browser asks", "reveal": ["web"] },
+      { "caption": "The gateway takes it", "reveal": ["gw"], "pulse": [{ "edge": "web->gw", "label": "GET /draw" }] }
+    ]
+  }
+}
+```
+
+A step does four things:
+
+| field | meaning |
+|---|---|
+| `reveal` | the elements that **appear** in this step (node id as is; edge as `from->to`; boundary by its name) |
+| `focus` | the elements this step **focuses** — the rest fade back |
+| `pulse` | send a dot along an edge (`edge` / `label` / `dur` / `reverse`) |
+| `caption` | one sentence for this step — drawn under the diagram |
+
+- An element nobody names in `reveal` follows its neighbours: an edge follows
+  its two ends, a boundary box follows its **last** member (a box that appears
+  before its members is empty; one that appears after is hanging in the air).
+- Every id the story names must exist ⇒ a typo is a 400 (never a silently
+  missing piece).
+- A step lasts 1.6 s (`story.stepDur` changes that); the reveal fades in and
+  rises over 0.35 s.
+
+The SVG carries a **SMIL timeline**: it loops on its own in a GitHub README,
+and the **Play @X-CMD** badge in the corner opens `/draw/play` — a page that
+steps through it in the browser, with no server-side rendering.
+
+```text
+https://x-cmd.com/draw/archmap?d=<that JSON>
+```
+
+**What each side does** (consistency comes from the same data, not the same
+technology):
+
+| | the README side (SMIL SVG) | the web side (`/draw/play`) |
+|---|---|---|
+| who moves it | the browser, on its own (looping) | the browser, at your pace |
+| what it can do | reveal, fade, draw a line, data in flight | all of that, plus **the camera pushing in on whatever the step focuses on**, narration, beat markers, keyboard |
+| computing | none (the SVG is a static file) | none (the page is a shell, the diagram is a static file) |
+
+⇒ **The web side has to be the stronger one**, or nobody clicks through.
+The camera is exactly the kind of thing SMIL cannot do.
+
+**The SVG is the artefact, not an intermediate**: what comes out is one
+self-contained static file — GitHub, a CDN, a repository, anywhere. The player
+fetches that file and needs no computing at all.
+
+## 8. A base file plus a change (`?src=`)
+
+Keep the spec in a repository as the **base**, point the link at it, and add a
+few changes of your own:
+
+```text
+https://x-cmd.com/draw/archmap?src=https://x-cmd.com/draw/scenes/request-life.json&n=gw;be;Gateway&title=My variant
+```
+
+- The file behind `src=` is one JSON document (GitHub blob links turn into raw
+  automatically; http(s) only; 1MB cap).
+- The link **wins** over the base: nodes are matched by `id`, edges by
+  `from;to`, boundaries by name. A field you leave out is unchanged; `-` clears
+  it.
+- An id the base does not have is a 400 (no node gets added behind your back).
+- The base can change and the link still works — the base is alive, the link
+  only says what this time differs.
+
+Bases you can point at right now:
+[request-life.json](https://x-cmd.com/draw/scenes/request-life.json),
+[deploy-pipeline.json](https://x-cmd.com/draw/scenes/deploy-pipeline.json),
+[review-to-report.json](https://x-cmd.com/draw/scenes/review-to-report.json),
+[data-pipeline.json](https://x-cmd.com/draw/scenes/data-pipeline.json),
+[auth-flow.json](https://x-cmd.com/draw/scenes/auth-flow.json).
+
+## 9. Pitfalls
 
 - **An edge can only point at a node that exists** — a typo in an id is a
   400, not a silently dropped line.
@@ -149,3 +254,9 @@ boundary with no members is a 400.
 - **`grid=` sets the column count** (1–12) for the packed nodes; nodes with
   an explicit cell keep their place.
 
+- **A moving diagram**: SMIL only touches `opacity` / `transform` /
+  `stroke-dashoffset` ⇒ when the animation is stripped (some platforms do
+  that) the elements fall back to their natural state ⇒ a still picture, not
+  half a picture.
+- **A system with "reduce motion" on**: the diagram shows its final state
+  (everything visible, nothing moving) — CSS `!important` wins over SMIL.
