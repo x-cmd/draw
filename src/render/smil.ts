@@ -138,6 +138,23 @@ export function drawAnimation(scene: Scene, id: string, r: SceneResolver, length
   return `<animate attributeName="stroke-dashoffset" values="${tl.values}" keyTimes="${tl.keyTimes}"${splineAttr(tl)} dur="${r2(scene.duration)}s" repeatCount="indefinite"/>`;
 }
 
+/**
+ * 「路线底稿」的淡出:边在出场前先以一条淡淡的虚线显示(路线一直看得见),
+ * 出场时实线画上来,虚线退掉。
+ */
+export function ghostAnimation(scene: Scene, id: string, r: SceneResolver): string {
+  const i = r.revealStep(id);
+  if (i < 0) return '';
+  const t0 = scene.windows[i][0];
+  if (t0 <= 1e-6) return '';
+  const trans = Math.min(SCENE_TIMING.REVEAL_DUR, (scene.windows[i][1] - t0) / 2);
+  const tl = buildTimeline(
+    [{ t: 0, v: 0.22 }, { t: t0, v: 0.22 }, { t: t0 + trans, v: 0 }, { t: scene.duration, v: 0 }],
+    scene.duration, () => EASE.linear,
+  );
+  return `<animate attributeName="opacity" values="${tl.values}" keyTimes="${tl.keyTimes}" dur="${r2(scene.duration)}s" repeatCount="indefinite"/>`;
+}
+
 /** 一段折线的弧长(脉冲跑多快、线多长,都用它)。 */
 export function polyLength(pts: readonly (readonly [number, number])[]): number {
   let L = 0;

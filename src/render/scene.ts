@@ -182,13 +182,24 @@ export function defaultResolver(scene: Scene): SceneResolver {
   };
 }
 
-/** 元素在这一步该是什么透明度:没出现 = 0;出现但没被聚焦 = 淡出;否则 1。 */
+/**
+ * 还没轮到的元素:不是「藏起来」,是**淡淡的影子**(全局一直看得见那张图)。
+ *
+ * 教训(2026-12-27):藏起来的那几版,每一步的画面都是一张几乎空白的画布 ——
+ * 读者看到的是「一张图慢慢长出来」,不是「一张图在讲一件事」。
+ * 影子版:整张图一直在,故事靠**点亮**来讲 ⇒ 每一步都有全局可读性。
+ */
+export const GHOST = 0.2;
+/** 已经出场、但这一步没被点名 ⇒ 退到背景(比影子亮一点) */
+export const DIM = 0.36;
+
+/** 元素在这一步该是什么透明度:没轮到 = 影子;没被聚焦 = 退后;否则 1。 */
 export function opacityAt(scene: Scene, id: string, i: number, r: SceneResolver): number {
   const step = r.revealStep(id);
   if (step === -2) return 0;
-  if (step >= 0 && step > i) return 0;
+  if (step >= 0 && step > i) return GHOST;
   const focus = r.focusAt(i);
-  if (focus.length && !focus.includes(id)) return 0.28;
+  if (focus.length && !focus.includes(id)) return DIM;
   return 1;
 }
 

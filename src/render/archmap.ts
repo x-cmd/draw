@@ -24,7 +24,7 @@ import {
 } from './archmap-spec.js';
 import { defaultResolver, type Scene, type SceneResolver } from './scene.js';
 import {
-  REDUCED_MOTION_CSS, captionLayer, drawAnimation, opacityAnimation, polyLength, pulseLayer, riseAnimation,
+  REDUCED_MOTION_CSS, captionLayer, drawAnimation, ghostAnimation, opacityAnimation, polyLength, pulseLayer, riseAnimation,
 } from './smil.js';
 
 // 契约(类型/常量/JSON 解析/覆盖)在 archmap-spec.ts;这里再导出一次,
@@ -438,6 +438,7 @@ function drawRoutes(
     let anim = '';
     let dashAttr = '';
     let marks = '';
+    let ghost = '';
     if (scene && resolver) {
       const id = edgeId(rt.e);
       const len = polyLength(rt.pts);
@@ -450,8 +451,11 @@ function drawRoutes(
       } else {
         marks = ' data-anim="1"';
       }
+      // 路线底稿:实线画出来之前,先有一条淡淡的虚线(路线一直看得见 ⇒
+      // 整张图从头到尾都在,不是「慢慢长出来」)
+      ghost = `<path d="${d}" fill="none" stroke="var(--d-border)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.22">${ghostAnimation(scene, id, resolver)}</path>`;
     }
-    return `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash}${dashAttr} marker-end="url(#${rt.marker})">${anim}</path>`;
+    return ghost + `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash}${dashAttr} marker-end="url(#${rt.marker})">${anim}</path>`;
   }).join('');
 }
 
@@ -495,7 +499,11 @@ function drawEdgeLabels(
         const cands = [top - 2, bottom + 14]
           .sort((a, b) => Math.abs(a - at.p[1]) - Math.abs(b - at.p[1]))
           .map((y) => ({ ...at, p: [at.p[0], y] as [number, number], mirror: false }));
-        place = cands.find((c) => !avoid.some((r) => rectsOverlap(rectOf(c.p, c.horiz, c.mirror), r))) ?? cands[0];
+        const overlapOf = (c: typeof cands[number]): number =>
+          avoid.reduce((sum, r) => sum + (rectsOverlap(rectOf(c.p, c.horiz, c.mirror), r) ? 1 : 0), 0);
+        // 都不干净 ⇒ 挑重叠少的那个(压在标题上比压在空白里更糟)
+        place = cands.find((c) => overlapOf(c) === 0)
+          ?? cands.slice().sort((a, b) => overlapOf(a) - overlapOf(b))[0];
       } else {
         place = { ...at, mirror: false };
       }
@@ -751,7 +759,8 @@ export interface ArchmapCoreOpts {
 export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
   const { placed, W, H } = packGrid(o.nodes, o.gridCols);
   // 无标题也留 30px 角标带(#44):Edit 胶囊占右上 y≈25–45,不留带会压住首行节点
-  const titleH = o.title ? 40 : 30;
+  // 有场景时多留一条:第一行上边要放得下边标签(抬上去会撞标题 ⇒ 给它留位置)
+  const titleH = o.title ? (o.scene ? 54 : 40) : 30;
   let width = Math.max(W, 320);
   let bodyH = H;
   for (const p of placed) { // 像素节点可能超出轨道画布
