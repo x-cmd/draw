@@ -103,7 +103,8 @@ https://x-cmd.com/draw/arch2?n=web;fe;Web app;your browser;r0c0&n=api;be;API;Clo
 ```
 
 - 节点/边/边界可以写紧凑字符串(同 `n=` / `e=` / `b=` 语法)或展开对象。
-- 一步四件事:`reveal`(出现)/`focus`(聚焦,其余淡出)/`pulse`(点沿边跑一趟)/`caption`(一句话)。
+- 一步四件事:`reveal`(这一步讲到的元素,闪一圈光)/`focus`(聚焦,其余退到背景)/`pulse`(点沿边跑一趟)/`caption`(一句话)。
+- **图从头到尾都在**(没讲到的不是藏起来,是退到背景)⇒ 读者一打开就看全貌,故事是在图上"指哪儿"。
 - 边在 `story` 里写 `from->to`;没被 `reveal` 点名的边跟着两个端点走。
 - 出来的 SVG 带 SMIL 时间轴 ⇒ 贴进 README 自己循环播;点角标的 **Play @X-CMD**
   去 `/draw/play` 一步步看(浏览器里跑,不用服务端算图)。

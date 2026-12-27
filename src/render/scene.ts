@@ -183,21 +183,20 @@ export function defaultResolver(scene: Scene): SceneResolver {
 }
 
 /**
- * 还没轮到的元素:不是「藏起来」,是**淡淡的影子**(全局一直看得见那张图)。
+ * **全貌先在,故事后讲。**
  *
- * 教训(2026-12-27):藏起来的那几版,每一步的画面都是一张几乎空白的画布 ——
- * 读者看到的是「一张图慢慢长出来」,不是「一张图在讲一件事」。
- * 影子版:整张图一直在,故事靠**点亮**来讲 ⇒ 每一步都有全局可读性。
+ * 教训(2026-12-27,连踩两次):
+ *   ① 藏起来 ⇒ 每一步的画面都是一张几乎空白的画布;
+ *   ② 淡淡的影子 ⇒ 读者还是得等好几秒才看全貌 ⇒ 「超级蠢的设计」。
+ * ⇒ 规矩:**图从头到尾都在**(不藏、不淡到看不见);
+ *   故事靠**强调**来讲:这一步点名的元素闪一下圈,没被点名的退到背景(不是消失)。
  */
-export const GHOST = 0.2;
-/** 已经出场、但这一步没被点名 ⇒ 退到背景(比影子亮一点) */
-export const DIM = 0.36;
+export const DIM = 0.55;
 
-/** 元素在这一步该是什么透明度:没轮到 = 影子;没被聚焦 = 退后;否则 1。 */
+/** 元素在这一步该是什么透明度:没被聚焦 = 退到背景;否则 1(永远看得见)。 */
 export function opacityAt(scene: Scene, id: string, i: number, r: SceneResolver): number {
   const step = r.revealStep(id);
   if (step === -2) return 0;
-  if (step >= 0 && step > i) return GHOST;
   const focus = r.focusAt(i);
   if (focus.length && !focus.includes(id)) return DIM;
   return 1;

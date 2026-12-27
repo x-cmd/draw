@@ -180,10 +180,15 @@ A step does four things:
 
 | field | meaning |
 |---|---|
-| `reveal` | the elements that **appear** in this step (node id as is; edge as `from->to`; boundary by its name) |
-| `focus` | the elements this step **focuses** — the rest fade back |
+| `reveal` | the elements this step **talks about** (node id as is; edge as `from->to`; boundary by its name) — they get a flash of a ring |
+| `focus` | the elements this step **focuses** — the rest step back into the background (they do not disappear) |
 | `pulse` | send a dot along an edge (`edge` / `label` / `dur` / `reverse`) |
 | `caption` | one sentence for this step — drawn under the diagram |
+
+**The whole picture is there from the first frame**: what a step does not talk
+about is not hidden, it steps back into the background (still legible). The
+reader sees the full picture immediately; the story points at parts of it
+rather than making them wait for it to grow.
 
 - An element nobody names in `reveal` follows its neighbours: an edge follows
   its two ends, a boundary box follows its **last** member (a box that appears

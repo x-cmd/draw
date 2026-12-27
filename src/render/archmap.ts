@@ -24,7 +24,7 @@ import {
 } from './archmap-spec.js';
 import { defaultResolver, type Scene, type SceneResolver } from './scene.js';
 import {
-  REDUCED_MOTION_CSS, captionLayer, drawAnimation, ghostAnimation, opacityAnimation, polyLength, pulseLayer, riseAnimation,
+  REDUCED_MOTION_CSS, captionLayer, drawAnimation, emphasisAnimation, ghostAnimation, opacityAnimation, polyLength, pulseLayer,
 } from './smil.js';
 
 // 契约(类型/常量/JSON 解析/覆盖)在 archmap-spec.ts;这里再导出一次,
@@ -451,9 +451,9 @@ function drawRoutes(
       } else {
         marks = ' data-anim="1"';
       }
-      // 路线底稿:实线画出来之前,先有一条淡淡的虚线(路线一直看得见 ⇒
-      // 整张图从头到尾都在,不是「慢慢长出来」)
-      ghost = `<path d="${d}" fill="none" stroke="var(--d-border)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.22">${ghostAnimation(scene, id, resolver)}</path>`;
+      // 路线底稿:实线画出来之前,先有一条淡淡的线(**拓扑从一开始就看得见**
+      // —— 读者不用等就知道这张图有几条路、去哪儿)
+      ghost = `<path d="${d}" fill="none" stroke="var(--d-border)" stroke-width="1.4" opacity="0.5">${ghostAnimation(scene, id, resolver)}</path>`;
     }
     return ghost + `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash}${dashAttr} marker-end="url(#${rt.marker})">${anim}</path>`;
   }).join('');
@@ -580,14 +580,21 @@ function drawNode(
   const ia = interactive
     ? ` data-node="${esc(n.id)}" data-tip="${esc(`${n.label} · ${n.type}${n.sub ? ` · ${n.sub}` : ''}${degree ? ` · ${degree} link${degree > 1 ? 's' : ''}` : ''}`)}" tabindex="0"`
     : '';
-  // 动画(有场景时):淡入 + 从下往上浮 6px 落位。
-  const anim = scene && resolver
-    ? opacityAnimation(scene, n.id, resolver) + riseAnimation(scene, n.id, resolver)
-    : '';
+  // 动画(有场景时):透明度 + 「这一处刚被点到」的一圈光晕。
+  // ⚠ 不再藏、不再淡到看不见 —— **图从头到尾都在**(见 scene.ts 的教训);
+  //   故事靠这圈光与脉冲讲,不是靠"它冒出来"。
+  // ⚠ 一个元素上只能挂一个同名动画(后一个赢)—— 强调的那条**只**给光晕,
+  //   挂到组上会把节点的透明度动画顶掉(节点就整个不见了 ✗ 踩过)
+  const anim = scene && resolver ? opacityAnimation(scene, n.id, resolver) : '';
   // 降级 CSS 靠这两个标记挑人(减少动态效果时按终态显示)
-  const marks = scene ? ' data-anim="1" data-rise="1"' : '';
+  const marks = scene ? ' data-anim="1"' : '';
+  // 光晕:围着节点的一圈线,闪一下收掉
+  const ring = scene && resolver
+    ? `<rect x="${r2(b.x - 5)}" y="${r2(b.y - 5)}" width="${r2(b.w + 10)}" height="${r2(b.h + 10)}" rx="12" fill="none" stroke="var(--d-ink)" stroke-width="1.6" opacity="0">${emphasisAnimation(scene, n.id, resolver)}</rect>`
+    : '';
   return (
     `<g${ia}${marks}>` +
+    ring +
     frame +
     accent +
     `<text x="${r2(boxCx(b))}" y="${r2(labelY)}" text-anchor="middle" font-size="13" font-weight="500" fill="var(--d-ink)">${esc(n.label)}</text>` +
