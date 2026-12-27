@@ -426,7 +426,7 @@ export function svgDoc(
     ? editTag(tagPlay, width, tagY, tagFs, PLAY_TAG_TEXT)
     : editTag(tagHref, width, tagY, tagFs);
   // 动画的两条通道(start 入场 / flow 呼吸)—— 统一在这儿包
-  const body = animateLayers(animMode(), children);
+  const body = animateLayers(animMode(), children, width, height);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" ` +
     `font-family="${FONT}" role="img" aria-label="${esc(aria)}">` +

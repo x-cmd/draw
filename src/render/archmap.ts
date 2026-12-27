@@ -26,7 +26,7 @@ import { defaultResolver, type Scene, type SceneResolver } from './scene.js';
 import {
   REDUCED_MOTION_CSS, captionLayer, emphasisAnimation, opacityAnimation, polyLength, pulseLayer,
 } from './smil.js';
-import { animMode, hasFlow, hasStart, parseAnimMode, withAnim } from './anim.js';
+import { animMode, hasFlow, hasStart, parseAnimMode, withAnim, withoutSweep } from './anim.js';
 
 // 契约(类型/常量/JSON 解析/覆盖)在 archmap-spec.ts;这里再导出一次,
 // 让别处(seq/uc/kinds/arch3d/…)原来的 import 不用改。
@@ -892,7 +892,8 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
   const tagPlay = scene && o.tagQuery
     ? `https://x-cmd.com/draw/play?${new URLSearchParams(o.tagQuery.replace(/^\?/, '')).toString()}`
     : undefined;
-  const svg = svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind, tagPlay);
+  // 结构图族:flow 通道里用「光沿着边走」代替扫过(免得两道动效叠在一起)
+  const svg = withoutSweep(() => svgDoc(width, height, 'archmap', o.v.version, o.aria ?? o.title ?? `architecture map, ${o.nodes.length} nodes`, spec, o.skin, card(width, height, o.skin.rules.canvas === 'plain') + children, o.tagQuery, o.tagKind, tagPlay));
   return { svg, version: o.v.version, cacheControl: o.v.cacheControl };
 }
 

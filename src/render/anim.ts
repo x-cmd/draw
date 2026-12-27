@@ -72,23 +72,71 @@ export function startLayer(inner: string): string {
   );
 }
 
-/** 呼吸那一层:透明度慢慢来回(不是亮度,不是位移 —— 不抢注意力)。 */
+/** 呼吸的幅度:小到看不出来就等于没动(用户判词:「没有动呀」)。 */
+export const FLOW_BREATH = 0.9;
+
+/**
+ * 呼吸那一层:透明度慢慢来回(不是亮度,不是位移 —— 不抢注意力)。
+ *
+ * 幅度别太小:0.955 那点变化**看不出来** ⇒ 0.9,六秒一轮 —— 慢,但看得见。
+ */
 export function flowLayer(inner: string): string {
   return (
     `<g id="am-flow" opacity="1">` +
-    `<animate attributeName="opacity" values="1;0.955;1" keyTimes="0;0.5;1" dur="${FLOW_DUR}s" repeatCount="indefinite"/>` +
+    `<animate attributeName="opacity" values="1;${FLOW_BREATH};1" keyTimes="0;0.5;1" dur="${FLOW_DUR}s" repeatCount="indefinite"/>` +
     inner +
     `</g>`
   );
 }
 
+/**
+ * 一道慢光扫过整张图(十二秒一轮)—— 呼吸之外的「活感」。
+ *
+ * 为什么要有它:光是明暗起伏的话,盯着看才知道它在动 ⇒ 一道**在走**的光,
+ * 一眼就知道这张图活着。颜色用主色(浅底深底都看得见 ✓)。
+ */
+export function sweepLayer(width: number, height: number): string {
+  const band = Math.max(120, Math.round(width * 0.28));
+  const from = -band - 20;
+  const to = width + band + 20;
+  return (
+    `<defs><linearGradient id="am-sweep-g" x1="0" y1="0" x2="1" y2="0">` +
+    `<stop offset="0" stop-color="var(--d-primary)" stop-opacity="0"/>` +
+    `<stop offset="0.5" stop-color="var(--d-primary)" stop-opacity="0.14"/>` +
+    `<stop offset="1" stop-color="var(--d-primary)" stop-opacity="0"/>` +
+    `</linearGradient></defs>` +
+    `<rect x="${from}" y="0" width="${band}" height="${height}" fill="url(#am-sweep-g)" opacity="0">` +
+    `<animate attributeName="x" values="${from};${to}" dur="12s" repeatCount="indefinite"/>` +
+    `<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.14;0.74;1" dur="12s" repeatCount="indefinite"/>` +
+    `</rect>`
+  );
+}
+
 /** 按通道把内容包起来。 */
-export function animateLayers(mode: AnimMode, inner: string): string {
+export function animateLayers(mode: AnimMode, inner: string, width = 0, height = 0): string {
   if (mode === 'never') return inner;
   let out = inner;
-  if (mode === 'only-flow' || mode === 'both') out = flowLayer(out);
+  if (mode === 'only-flow' || mode === 'both') {
+    out = flowLayer(out);
+    // 一道慢光扫过(结构图族自己有「光沿着边走」,就别再叠一道了)
+    if (width > 0 && height > 0 && !noSweep) out += sweepLayer(width, height);
+  }
   if (mode === 'only-start' || mode === 'both') out = startLayer(out);
   return out;
+}
+
+/** 结构图族:flow 通道里用「光沿着边走」代替扫过(免得两道动效叠在一起)。 */
+let noSweep = false;
+
+/** 这一张图不要那道扫过的光(结构图族用边上的光)。 */
+export function withoutSweep<T>(fn: () => T): T {
+  const prev = noSweep;
+  noSweep = true;
+  try {
+    return fn();
+  } finally {
+    noSweep = prev;
+  }
 }
 
 /** 这一条通道开没开。 */
