@@ -24,8 +24,9 @@ import {
 } from './archmap-spec.js';
 import { defaultResolver, type Scene, type SceneResolver } from './scene.js';
 import {
-  REDUCED_MOTION_CSS, captionLayer, drawAnimation, emphasisAnimation, ghostAnimation, opacityAnimation, polyLength, pulseLayer,
+  REDUCED_MOTION_CSS, captionLayer, emphasisAnimation, opacityAnimation, polyLength, pulseLayer,
 } from './smil.js';
+import { animMode, hasFlow, hasStart, parseAnimMode, withAnim } from './anim.js';
 
 // 契约(类型/常量/JSON 解析/覆盖)在 archmap-spec.ts;这里再导出一次,
 // 让别处(seq/uc/kinds/arch3d/…)原来的 import 不用改。
@@ -421,6 +422,7 @@ function drawRoutes(
   routed: Routed[], interactive = false, style: ArchStyle = 'base', byId?: Map<string, Placed>,
   scene?: Scene, resolver?: SceneResolver,
 ): string {
+  let flowIdx = 0; // flow 那束光的错开起跑(别所有边一齐动)
   return routed.map(rt => {
     const d = roundedPath(rt.pts, 10);
     const ia = interactive ? ` data-from="${esc(rt.e.from)}" data-to="${esc(rt.e.to)}"` : '';
@@ -433,29 +435,29 @@ function drawRoutes(
     } else if (style === 'mono') {
       stroke = 'var(--d-muted)';
     }
-    // 动画(有场景时):线自己长出来(dashoffset)+ 出场淡入。
-    // 虚线边不吃 dasharray 那一套(它自己的虚线就是 dasharray)⇒ 只淡入。
+    // 边:**一直都在**,只是「还没轮到」的那些暗着(用户判词:暗的,不要隐藏)。
+    // ⇒ 不用 dashoffset 把它藏起来(那样静态渲染/PNG 里这条边就没了 ✗)。
     let anim = '';
-    let dashAttr = '';
     let marks = '';
-    let ghost = '';
+    let flow = '';
+    const len = polyLength(rt.pts);
     if (scene && resolver) {
       const id = edgeId(rt.e);
-      const len = polyLength(rt.pts);
-      const canDraw = rt.e.variant !== 'dash' && len > 0;
       anim = opacityAnimation(scene, id, resolver);
-      if (canDraw) {
-        dashAttr = ` stroke-dasharray="${r2(len)} ${r2(len)}" stroke-dashoffset="${r2(len)}"`;
-        anim += drawAnimation(scene, id, resolver, len);
-        marks = ' data-anim="1" data-draw="1"';
-      } else {
-        marks = ' data-anim="1"';
-      }
-      // 路线底稿:实线画出来之前,先有一条淡淡的线(**拓扑从一开始就看得见**
-      // —— 读者不用等就知道这张图有几条路、去哪儿)
-      ghost = `<path d="${d}" fill="none" stroke="var(--d-border)" stroke-width="1.4" opacity="0.5">${ghostAnimation(scene, id, resolver)}</path>`;
+      marks = ' data-anim="1"';
     }
-    return ghost + `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash}${dashAttr} marker-end="url(#${rt.marker})">${anim}</path>`;
+    // flow 通道:一段慢速的光沿着边走(数据一直在流)—— 每条边错开起跑,不一齐动
+    if (hasFlow(animMode()) && len > 12) {
+      const seg = Math.min(14, Math.max(6, len / 6));
+      flow =
+        `<path d="${d}" fill="none" stroke="var(--d-ink)" stroke-width="2" stroke-linecap="round" ` +
+        `stroke-dasharray="${r2(seg)} ${r2(len)}" stroke-dashoffset="${r2(seg)}" opacity="0">` +
+        `<animate attributeName="stroke-dashoffset" values="${r2(seg)};${r2(-len)}" dur="7s" begin="-${r2((flowIdx % 6) * 1.1)}s" repeatCount="indefinite"/>` +
+        `<animate attributeName="opacity" values="0;0.4;0" keyTimes="0;0.45;1" dur="7s" begin="-${r2((flowIdx % 6) * 1.1)}s" repeatCount="indefinite"/>` +
+        `</path>`;
+    }
+    flowIdx++;
+    return flow + `<path d="${d}"${ia}${marks} fill="none" stroke="${stroke}" stroke-width="${width}"${rt.dash} marker-end="url(#${rt.marker})">${anim}</path>`;
   }).join('');
 }
 
@@ -702,6 +704,8 @@ const DEFS =
  */
 export function renderArchmapFromUrl(url: URL, interactive = false): DrawResult {
   const params = url.searchParams;
+  // ?animation=never|only-start|only-flow —— 两条通道(入场 / 呼吸)选哪几条
+  const mode = parseAnimMode(params.get('animation'));
   const dRaw = params.get('d');
   let nodes: ArchNode[];
   let edges: ArchEdge[];
@@ -738,10 +742,10 @@ export function renderArchmapFromUrl(url: URL, interactive = false): DrawResult 
   const style: ArchStyle = tParam === 'mono' || tParam === 'soft' ? tParam : 'base';
   const skin = resolveSkin('sankey', style === 'base' ? tParam : null, schemeParam(params));
 
-  return renderArchmapCore({ nodes, edges, boundaries, title, style, interactive, gridCols, v, skin,
+  return withAnim(mode, () => renderArchmapCore({ nodes, edges, boundaries, title, style, interactive, gridCols, v, skin,
     ...(scene ? { scene } : {}),
     minW: clampInt(params, 'w', 0, 200, 2000), minH: clampInt(params, 'h', 0, 140, 2000),
-    tagQuery: url.search });
+    tagQuery: url.search }));
 }
 
 // spec 级入口:节点/边/边界 + 版本与皮肤由调用方备好(mermaid 语法糖复用此层)
@@ -799,9 +803,11 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
   width = Math.max(width, o.minW ?? 0);
   const scene = o.scene;
   if (scene) validateScene(scene, o.nodes, o.edges, o.boundaries);
+  // start 通道关掉 ⇒ 故事不演(静态图:邮件、打印、PNG)—— 但规格里还留着它
+  const story = hasStart(animMode()) ? scene : undefined;
   const resolver: SceneResolver = scene ? archmapResolver(scene, o.boundaries) : defaultResolver(EMPTY_SCENE);
   // 有场景才有字幕带(图下方那一行解说)
-  const hasCaption = !!scene && scene.steps.some((s) => !!s.caption);
+  const hasCaption = !!story && story.steps.some((s) => !!s.caption);
   const capH = hasCaption ? CAP_H : 0;
   // 画布要装得下:标题带 + 内容 + 字幕带(有场景时)—— 少算一段,内容就压到标题上
   const height = Math.max(bodyH + titleH + capH, o.minH ?? 0);
@@ -849,13 +855,13 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
     avoid.push({ x: PAD - 4, y: PAD + 18 - 20 - dy, w: textW(o.title, 24) + 8, h: 30 });
   }
   const body = iStyle + (scene ? REDUCED_MOTION_CSS : '') + DEFS
-    + drawBoundaries(placed, o.boundaries, corners, o.interactive, scene, resolver)
-    + drawRoutes(routed, o.interactive, o.style, byId, scene, resolver)
-    + placed.map(p => drawNode(p, o.interactive, degree.get(p.id) ?? 0, o.style, scene, resolver)).join('')
+    + drawBoundaries(placed, o.boundaries, corners, o.interactive, story, resolver)
+    + drawRoutes(routed, o.interactive, o.style, byId, story, resolver)
+    + placed.map(p => drawNode(p, o.interactive, degree.get(p.id) ?? 0, o.style, story, resolver)).join('')
     // 边标签画在节点之上:标签比空档宽时会伸进节点里,压在节点下面就看不见了
-    + drawEdgeLabels(routed, avoid, o.interactive, scene, resolver, boxes)
+    + drawEdgeLabels(routed, avoid, o.interactive, story, resolver, boxes)
     // 脉冲点画在最上层(它要压在线和节点上面才看得见)
-    + (scene ? scene.steps.map((s, i) => (s.pulse ?? []).map((p) => {
+    + (story ? story.steps.map((s, i) => (s.pulse ?? []).map((p) => {
       const [from, to] = p.edge.split('->');
       const route = routed.find((rt) => rt.e.from === from && rt.e.to === to);
       if (!route) return '';
@@ -867,9 +873,9 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
       const horiz = Math.abs((pts[pts.length - 1][0] ?? 0) - (pts[0][0] ?? 0)) >= Math.abs((pts[pts.length - 1][1] ?? 0) - (pts[0][1] ?? 0));
       // 边自己已经写了标签 ⇒ 脉冲不再重复一遍(两个一样的字挤在一处最难看)
       const pulse = route.e.label ? { ...p, label: undefined } : p;
-      return pulseLayer(scene, i, pulse, roundedPath(route.pts, 10), len, mid, horiz);
+      return pulseLayer(story!, i, pulse, roundedPath(route.pts, 10), len, mid, horiz);
     }).join('')).join('') : '');
-  const captionSvg = scene && hasCaption ? captionLayer(scene, width, height - 14) : '';
+  const captionSvg = story && hasCaption ? captionLayer(story, width, height - 14) : '';
   const children = titleSvg
     + `<g id="am" transform="translate(0 ${r2(dy)})">` + body + `</g>`
     + captionSvg;

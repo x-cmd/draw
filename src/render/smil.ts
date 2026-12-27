@@ -257,7 +257,8 @@ export function captionLayer(scene: Scene, width: number, baselineY: number): st
     // 字幕的淡入淡出比脉冲点柔(0.18s)—— 文字要看得清,闪一下等于没读
     const curve = windowCurve(t0, Math.min(t1, scene.duration), scene.duration, 0.18);
     parts.push(
-      `<text x="${r2(width / 2)}" y="${r2(baselineY)}" text-anchor="middle" font-size="13" fill="var(--d-text)" data-cap="1" data-anim="1">` +
+      // base 的 opacity=0 ⇒ 静态渲染(PNG/截图)时不会把几句解说叠在一处
+      `<text x="${r2(width / 2)}" y="${r2(baselineY)}" text-anchor="middle" font-size="13" fill="var(--d-text)" data-cap="1" data-anim="1" opacity="0">` +
       `${s.caption.replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c] as string))}` +
       `<animate attributeName="opacity" values="${curve.values}" keyTimes="${curve.keyTimes}" dur="${r2(scene.duration)}s" repeatCount="indefinite"/>` +
       `</text>`,

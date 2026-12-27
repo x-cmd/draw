@@ -191,12 +191,21 @@ export function defaultResolver(scene: Scene): SceneResolver {
  * ⇒ 规矩:**图从头到尾都在**(不藏、不淡到看不见);
  *   故事靠**强调**来讲:这一步点名的元素闪一下圈,没被点名的退到背景(不是消失)。
  */
-export const DIM = 0.55;
+export const DIM = 0.45;
 
-/** 元素在这一步该是什么透明度:没被聚焦 = 退到背景;否则 1(永远看得见)。 */
+/**
+ * 还没轮到的那一处:**暗,但不藏**。
+ *
+ * (用户判词:「没有动画到的边是暗的,不要隐藏」—— 边是这样,节点也一样:
+ *  全貌一直在,只是暗;轮到它,它才亮。)
+ */
+export const PENDING = 0.55;
+
+/** 元素在这一步该是什么透明度:没轮到 = 暗;没被聚焦 = 退到背景;否则 1。 */
 export function opacityAt(scene: Scene, id: string, i: number, r: SceneResolver): number {
   const step = r.revealStep(id);
   if (step === -2) return 0;
+  if (step >= 0 && step > i) return PENDING;
   const focus = r.focusAt(i);
   if (focus.length && !focus.includes(id)) return DIM;
   return 1;

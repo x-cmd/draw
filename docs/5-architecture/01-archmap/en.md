@@ -186,9 +186,25 @@ A step does four things:
 | `caption` | one sentence for this step — drawn under the diagram |
 
 **The whole picture is there from the first frame**: what a step does not talk
-about is not hidden, it steps back into the background (still legible). The
-reader sees the full picture immediately; the story points at parts of it
+about is not hidden, it is **dimmed** (still legible) — and the same goes for
+the edges: an edge that has not been animated yet is dim, not missing.
+The reader sees the full picture immediately; the story points at parts of it
 rather than making them wait for it to grow.
+
+**Two channels** (`?animation=`):
+
+| value | meaning |
+|---|---|
+| `never` | nothing moves at all (a still: mail, print, screenshots) |
+| `only-start` | the entrance only (it settles, then stays still) |
+| `only-flow` | the breathing only (a slow flow keeps it alive) |
+| `both` (default) | both |
+
+- **start (the entrance)**: the first two or three seconds settle the picture.
+- **flow (the breathing)**: after that, a slow movement keeps going — a light
+  travels along the edges (data in flight) and the whole thing breathes very
+  slightly. The frequency is deliberately low (seconds per round): it is
+  "aliveness", not animation.
 
 - An element nobody names in `reveal` follows its neighbours: an edge follows
   its two ends, a boundary box follows its **last** member (a box that appears

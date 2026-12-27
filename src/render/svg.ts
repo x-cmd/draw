@@ -4,6 +4,7 @@ import { ticks as d3Ticks, tickStep } from 'd3-array';
 import { ApiError, type Mark } from '../specs/base.js';
 import { BASELINE } from '../styles/baseline.js';
 import { INTER_FACE_CSS, textW } from '../styles/inter.js';
+import { animateLayers, animMode } from './anim.js';
 // 字宽的度量住在字体那份(styles/inter.ts)—— 这里转出去,别处照旧 import ✓
 export { textW };
 import { isSlot, type Skin, type Duo } from '../styles/types.js';
@@ -424,10 +425,12 @@ export function svgDoc(
   const tag = tagPlay
     ? editTag(tagPlay, width, tagY, tagFs, PLAY_TAG_TEXT)
     : editTag(tagHref, width, tagY, tagFs);
+  // 动画的两条通道(start 入场 / flow 呼吸)—— 统一在这儿包
+  const body = animateLayers(animMode(), children);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" ` +
     `font-family="${FONT}" role="img" aria-label="${esc(aria)}">` +
-    skinStyle(skin) + metaTag(template, version, spec) + children + tag + `</svg>`
+    skinStyle(skin) + metaTag(template, version, spec) + body + tag + `</svg>`
   );
 }
 

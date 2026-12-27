@@ -34,6 +34,7 @@ export {
 } from './render/globe-keys.js';
 export { parseLadderSpec, ladderSpecFromParams, type LadderSpec, type LadderItem, type LadderSide } from './specs/ladder.js';
 export { resolveSrcSpec } from './render/src-spec.js';
+export { parseAnimMode, withAnim, withAnimUrl, animMode, type AnimMode } from './render/anim.js';
 export { footerUnit, headerMeta, tipUnit, tipHeight, type FooterItem, type TipRow } from './render/units.js';
 export { renderSankey } from './render/sankey.js';
 export { trimSvgToContent } from './render/svg.js';

@@ -37,6 +37,7 @@ import { renderCalendar } from './calendar.js';
 import { parseSankeySpec, sankeySpecFromParams } from '../specs/sankey.js';
 import { renderStored } from './dispatch.js';
 import { guardSvg } from './svg-guard.js';
+import { parseAnimMode, withAnim } from './anim.js';
 import { renderArchmapFromUrl } from './archmap.js';
 import { parseTableSpec, tableSpecFromParams } from '../specs/table.js';
 import { renderTable, tableToGrid } from './table.js';
@@ -262,7 +263,9 @@ function qrRender(request: URL): DrawResult {
  * @throws ApiError(400) with a corrective example on bad params
  */
 export function renderFromUrl(url: URL): DrawResult {
-  const r = withAnnos(renderFromUrlInner(url), url);
+  // ?animation=never|only-start|only-flow —— 两条通道(入场 / 呼吸)选哪几条
+  const mode = parseAnimMode(url.searchParams.get('animation'));
+  const r = withAnnos(withAnim(mode, () => renderFromUrlInner(url)), url);
   // **闸①**:出图前洗一遍 ✓(只洗 SVG ✓ 别的逐字节不动 ✓)
   const svg = guardSvg(r.svg);
   assertSvgSize(svg);
