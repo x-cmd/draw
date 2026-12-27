@@ -474,20 +474,26 @@ function drawEdgeLabels(
       horiz
         ? { x: p[0] - w / 2, y: mirror ? p[1] + 2 : p[1] - 17, w, h: 16 }
         : { x: mirror ? p[0] - w - 4 : p[0] + 4, y: p[1] - 8, w, h: 16 };
-    let place: { p: [number, number]; horiz: boolean; mirror: boolean } | undefined;
+    // 候选位:沿线 7 个点 × 线两侧;先挑一个不撞的(节点、别的标签、标题),
+    // 都撞 ⇒ 挑重叠最少的那个(退一步,别叠在一起)。
+    type Spot = { p: [number, number]; horiz: boolean; mirror: boolean };
+    // 重叠按**面积**算(按个数算:压一个框与压三个框都算 1 分 ⇒ 挑不出更干净的那个)
+    const overlapOf = (c: Spot): number => {
+      const b = rectOf(c.p, c.horiz, c.mirror);
+      return avoid.reduce((sum, r) => {
+        const w = Math.min(b.x + b.w, r.x + r.w) - Math.max(b.x, r.x);
+        const h = Math.min(b.y + b.h, r.y + r.h) - Math.max(b.y, r.y);
+        return sum + (w > 0 && h > 0 ? w * h : 0);
+      }, 0);
+    };
+    const spots: Spot[] = [];
     for (const t of [0.5, 0.38, 0.62, 0.3, 0.7, 0.2, 0.8]) {
       const at = polyAt(rt.pts, t);
-      for (const mirror of [false, true]) {
-        if (!avoid.some(r => rectsOverlap(rectOf(at.p, at.horiz, mirror), r))) {
-          place = { ...at, mirror };
-          break;
-        }
-      }
-      if (place) break;
+      spots.push({ ...at, mirror: false }, { ...at, mirror: true });
     }
+    let place = spots.find((c) => overlapOf(c) === 0);
     if (!place) {
-      // 一处都放不下(线太短、标签太宽)⇒ 放到那排框的上方/下方 ——
-      // 压着节点比压着空白更糟。
+      // 线太短、标签太宽 ⇒ 放到那排框的上方/下方(压着节点比压着空白更糟)
       const at = polyAt(rt.pts, 0.5);
       // 抬到哪里:只看**节点盒**(标题那种整行的东西不算 —— 把它算进来,
       // 标签会被抬到标题上面去,更糟)
@@ -495,17 +501,13 @@ function drawEdgeLabels(
       if (hit.length && at.horiz) {
         const top = Math.min(...hit.map((r) => r.y));
         const bottom = Math.max(...hit.map((r) => r.y + r.h));
-        // 先试离得近的那边;撞了别的(标题、别的框)就换另一边
-        const cands = [top - 2, bottom + 14]
+        const lifts: Spot[] = [top - 2, bottom + 14]
           .sort((a, b) => Math.abs(a - at.p[1]) - Math.abs(b - at.p[1]))
           .map((y) => ({ ...at, p: [at.p[0], y] as [number, number], mirror: false }));
-        const overlapOf = (c: typeof cands[number]): number =>
-          avoid.reduce((sum, r) => sum + (rectsOverlap(rectOf(c.p, c.horiz, c.mirror), r) ? 1 : 0), 0);
-        // 都不干净 ⇒ 挑重叠少的那个(压在标题上比压在空白里更糟)
-        place = cands.find((c) => overlapOf(c) === 0)
-          ?? cands.slice().sort((a, b) => overlapOf(a) - overlapOf(b))[0];
+        place = lifts.find((c) => overlapOf(c) === 0)
+          ?? lifts.slice().sort((a, b) => overlapOf(a) - overlapOf(b))[0];
       } else {
-        place = { ...at, mirror: false };
+        place = spots.slice().sort((a, b) => overlapOf(a) - overlapOf(b))[0];
       }
     }
     const attrs = place.horiz
@@ -519,6 +521,11 @@ function drawEdgeLabels(
     const chipY = place.horiz ? ty - 12 : ty - 11;
     // 标签跟着边一起出场(线是暗的,标签飘在空处会看不懂是哪条线)
     const anim = scene && resolver ? opacityAnimation(scene, edgeId(rt.e), resolver) : '';
+    // **放好的标签也算「要避开的地方」** —— 否则两个标签会叠在一起
+    // (之前只避开节点,标签之间互相不看 ⇒ 「验证通过」压在「带令牌」上 ✗)
+    const chipX2 = place.horiz ? tx - w / 2 : place.mirror ? tx - w : tx;
+    const chipY2 = place.horiz ? ty - 12 : ty - 11;
+    avoid.push({ x: chipX2 - 2, y: chipY2 - 2, w: w + 4, h: 19 });
     out.push(
       `<g${scene ? ' data-anim="1"' : ''}>` +
       `<rect x="${r2(chipX)}" y="${r2(chipY)}" width="${r2(w)}" height="15" rx="4" fill="var(--d-card)" stroke="var(--d-border)" stroke-width="1"/>` +
