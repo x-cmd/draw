@@ -706,7 +706,8 @@ const DEFS =
 export function renderArchmapFromUrl(url: URL, interactive = false): DrawResult {
   const params = url.searchParams;
   // ?animation=never|only-start|only-flow —— 两条通道(入场 / 呼吸)选哪几条
-  const mode = parseAnimMode(params.get('animation'));
+  const animRaw = params.get('animation');
+  const mode = parseAnimMode(animRaw);
   const dRaw = params.get('d');
   let nodes: ArchNode[];
   let edges: ArchEdge[];
@@ -746,7 +747,7 @@ export function renderArchmapFromUrl(url: URL, interactive = false): DrawResult 
   return withAnim(mode, () => renderArchmapCore({ nodes, edges, boundaries, title, style, interactive, gridCols, v, skin,
     ...(scene ? { scene } : {}),
     minW: clampInt(params, 'w', 0, 200, 2000), minH: clampInt(params, 'h', 0, 140, 2000),
-    tagQuery: url.search }));
+    tagQuery: url.search }), animRaw !== null && animRaw !== '');
 }
 
 // spec 级入口:节点/边/边界 + 版本与皮肤由调用方备好(mermaid 语法糖复用此层)

@@ -264,8 +264,9 @@ function qrRender(request: URL): DrawResult {
  */
 export function renderFromUrl(url: URL): DrawResult {
   // ?animation=never|only-start|only-flow —— 两条通道(入场 / 呼吸)选哪几条
-  const mode = parseAnimMode(url.searchParams.get('animation'));
-  const r = withAnnos(withAnim(mode, () => renderFromUrlInner(url)), url);
+  const raw = url.searchParams.get('animation');
+  const mode = parseAnimMode(raw);
+  const r = withAnnos(withAnim(mode, () => renderFromUrlInner(url), raw !== null && raw !== ''), url);
   // **闸①**:出图前洗一遍 ✓(只洗 SVG ✓ 别的逐字节不动 ✓)
   const svg = guardSvg(r.svg);
   assertSvgSize(svg);

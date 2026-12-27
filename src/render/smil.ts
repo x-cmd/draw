@@ -221,28 +221,26 @@ export function pulseLayer(
   const s0 = scene.windows[stepIndex][0] + SCENE_TIMING.PULSE_DELAY;
   const s1 = Math.min(s0 + (pulse.dur ?? SCENE_TIMING.PULSE_DUR), scene.duration);
   if (s1 <= s0) return '';
-  // dash 长 16px;gap 取全长 ⇒ 路径上只可能有一小段亮 dash;
-  // dashoffset 从 16 滑到 -全长 ⇒ 这段 dash 从起点走到终点。
-  const seg = Math.min(16, Math.max(6, length / 3));
-  const from = pulse.reverse ? -length : seg;
-  const to = pulse.reverse ? seg : -length;
-  const curve = windowCurve(s0, s1, scene.duration);
-  // 跟着跑的那行字:落在折线中点、线的一侧(横线在上,竖线在右)——
-  // 压在线上像标签,躲开又像没有。
-  const lx = horiz ? mid[0] : mid[0] + 9;
-  const ly = horiz ? mid[1] - 10 : mid[1] + 4;
+  const dur = scene.duration;
+  // 时间的比例(整条时间轴上的位置)
+  const a = s0 / dur;                 // 起飞
+  const b = (s0 + 0.08) / dur;       // 亮起
+  const c = s1 / dur;                // 落地
+  const d2 = Math.min(1, c + 0.06);  // 灭
+  // **一粒粒子**沿着线飞(用户判词:「用粒子做方向。。。现在还是长条」)
+  // —— 方向感来自"点从哪儿飞到哪儿",不是一根长条扫过去。
+  // 跟着跑的那行字也坐在这个粒子里 ⇒ 字跟着走。
+  const dot = pulse.reverse ? 1 : 0;
   const label = pulse.label
-    ? `<g data-anim="1"><text x="${r2(lx)}" y="${r2(ly)}" text-anchor="${horiz ? 'middle' : 'start'}" font-size="12" font-weight="600" fill="var(--d-ink)">${pulse.label.replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c] as string))}</text>` +
-      `<animate attributeName="opacity" values="${curve.values}" keyTimes="${curve.keyTimes}" dur="${r2(scene.duration)}s" repeatCount="indefinite"/></g>`
+    ? `<text x="0" y="-9" text-anchor="middle" font-size="12" font-weight="600" fill="var(--d-ink)">${pulse.label.replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c] as string))}</text>`
     : '';
   return (
-    `<g data-pulse="1">` +
-    `<path d="${d}" fill="none" stroke="var(--d-ink)" stroke-width="3" stroke-linecap="round" ` +
-    `stroke-dasharray="${r2(seg)} ${r2(length)}" stroke-dashoffset="${r2(from)}" opacity="0">` +
-    `<animate attributeName="opacity" values="${curve.values}" keyTimes="${curve.keyTimes}" dur="${r2(scene.duration)}s" repeatCount="indefinite"/>` +
-    `<animate attributeName="stroke-dashoffset" values="${r2(from)};${r2(from)};${r2(to)};${r2(to)}" ` +
-    `keyTimes="0;${r2(s0 / scene.duration)};${r2(s1 / scene.duration)};1" dur="${r2(scene.duration)}s" repeatCount="indefinite"/>` +
-    `</path>` +
+    `<g data-pulse="1" opacity="0">` +
+    `<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;${r2(a)};${r2(b)};${r2(c)};${r2(d2)}" dur="${r2(dur)}s" repeatCount="indefinite"/>` +
+    `<animateMotion dur="${r2(dur)}s" repeatCount="indefinite" calcMode="linear" path="${d}" ` +
+    `keyPoints="${dot};${dot};${pulse.reverse ? 0 : 1};${pulse.reverse ? 0 : 1}" ` +
+    `keyTimes="0;${r2(a)};${r2(c)};1"/>` +
+    `<circle r="4.2" fill="var(--d-ink)"/>` +
     label +
     `</g>`
   );
