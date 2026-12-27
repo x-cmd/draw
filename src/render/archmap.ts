@@ -774,7 +774,14 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
     }
   }
   width = Math.max(width, o.minW ?? 0);
-  const height = Math.max(bodyH + titleH, o.minH ?? 0);
+  const scene = o.scene;
+  if (scene) validateScene(scene, o.nodes, o.edges, o.boundaries);
+  const resolver: SceneResolver = scene ? archmapResolver(scene, o.boundaries) : defaultResolver(EMPTY_SCENE);
+  // 有场景才有字幕带(图下方那一行解说)
+  const hasCaption = !!scene && scene.steps.some((s) => !!s.caption);
+  const capH = hasCaption ? CAP_H : 0;
+  // 画布要装得下:标题带 + 内容 + 字幕带(有场景时)—— 少算一段,内容就压到标题上
+  const height = Math.max(bodyH + titleH + capH, o.minH ?? 0);
   const byId = new Map(placed.map(p => [p.id, p]));
   const boxes = placed.map(p => p.box);
   const corners = o.boundaries.map(bd => boundaryLabelCorner(boundaryBox(byId, bd), bd.label.toUpperCase(), routed, boxes));
@@ -811,13 +818,9 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
   // ---- 场景(有 story ⇒ 这张图会自己动) ----
   // 元素的「出现时刻」由渲染器回答:节点/边按 id;边界框跟着它最后一个成员走
   // (框先于成员出现是空的,晚于成员出现是悬空的)。
-  const scene = o.scene;
-  if (scene) validateScene(scene, o.nodes, o.edges, o.boundaries);
-  const resolver: SceneResolver = scene ? archmapResolver(scene, o.boundaries) : defaultResolver(EMPTY_SCENE);
-  const hasCaption = !!scene && scene.steps.some((s) => !!s.caption);
-  const capH = hasCaption ? CAP_H : 0;
   // 标题占位下移 + h 垫高的剩余空间上下均分(内容垂直居中,标题仍在顶部)
-  const dy = titleH + (height - titleH - capH - bodyH) / 2;
+  // 内容比留给它的空间还高时 ⇒ 贴着标题带放,不许压到标题上
+  const dy = Math.max(titleH, titleH + (height - titleH - capH - bodyH) / 2);
   // 标题那块地方也算「要避开的」—— 边标签抬到第一行上面时会撞上它
   if (o.title) {
     avoid.push({ x: PAD - 4, y: PAD + 18 - 20 - dy, w: textW(o.title, 24) + 8, h: 30 });
