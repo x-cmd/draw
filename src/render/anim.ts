@@ -73,12 +73,13 @@ export function startLayer(inner: string): string {
 }
 
 /** 呼吸的幅度:小到看不出来就等于没动(用户判词:「没有动呀」)。 */
-export const FLOW_BREATH = 0.9;
+export const FLOW_BREATH = 0.82;
 
 /**
  * 呼吸那一层:透明度慢慢来回(不是亮度,不是位移 —— 不抢注意力)。
  *
- * 幅度别太小:0.955 那点变化**看不出来** ⇒ 0.9,六秒一轮 —— 慢,但看得见。
+ * 幅度别太小:0.955 那点变化**看不出来**(用户判词:「没看到呼吸」)⇒ 0.82,
+ * 六秒一轮 —— 慢,但一眼就看得出来。
  */
 export function flowLayer(inner: string): string {
   return (
@@ -102,7 +103,7 @@ export function sweepLayer(width: number, height: number): string {
   return (
     `<defs><linearGradient id="am-sweep-g" x1="0" y1="0" x2="1" y2="0">` +
     `<stop offset="0" stop-color="var(--d-primary)" stop-opacity="0"/>` +
-    `<stop offset="0.5" stop-color="var(--d-primary)" stop-opacity="0.14"/>` +
+    `<stop offset="0.5" stop-color="var(--d-primary)" stop-opacity="0.22"/>` +
     `<stop offset="1" stop-color="var(--d-primary)" stop-opacity="0"/>` +
     `</linearGradient></defs>` +
     `<rect x="${from}" y="0" width="${band}" height="${height}" fill="url(#am-sweep-g)" opacity="0">` +
