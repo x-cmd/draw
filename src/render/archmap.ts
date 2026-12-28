@@ -811,8 +811,9 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
   // 有场景才有字幕带(图下方那一行解说)
   const hasCaption = !!story && story.steps.some((s) => !!s.caption);
   const capH = hasCaption ? CAP_H : 0;
-  // 画布要装得下:标题带 + 内容 + 字幕带(有场景时)—— 少算一段,内容就压到标题上
-  const height = Math.max(bodyH + titleH + capH, o.minH ?? 0);
+  // 画布**贴着内容**:标题带 + 内容 + 字幕带 —— 不留大片空白
+  // (之前字幕钉在画布最底下,内容一短,中间就空一大块 ✗)
+  const height = Math.max(titleH + bodyH + capH + 10, o.minH ?? 0);
   const byId = new Map(placed.map(p => [p.id, p]));
   const boxes = placed.map(p => p.box);
   const corners = o.boundaries.map(bd => boundaryLabelCorner(boundaryBox(byId, bd), bd.label.toUpperCase(), routed, boxes));
@@ -883,7 +884,8 @@ export function renderArchmapCore(o: ArchmapCoreOpts): DrawResult {
         : '';
       return pulseLayer(story!, i, pulse, roundedPath(route.pts, 10), len, mid, horiz) + ring;
     }).join('')).join('') : '');
-  const captionSvg = story && hasCaption ? captionLayer(story, width, height - 14) : '';
+  // 字幕**紧跟在内容下面**(不是画布最底下)—— 两者之间不该有一段空白
+  const captionSvg = story && hasCaption ? captionLayer(story, width, dy + bodyH + 18) : '';
   const children = titleSvg
     + `<g id="am" transform="translate(0 ${r2(dy)})">` + body + `</g>`
     + captionSvg;
